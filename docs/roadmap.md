@@ -6,40 +6,61 @@
 
 ---
 
-## Fase 1 — MVP
+## Fase 1 — MVP (objetivo: finales de octubre, previo al Buen Fin)
 
-<!-- Funcionalidades mínimas para validar que el producto tiene sentido.
-     El criterio: ¿qué necesita existir para que un usuario real lo use y lo encuentre útil?
-     
-     - [ ] ... -->
+- [ ] [M-01] Navegación y descubrimiento de catálogo
+- [ ] [M-02] Registro e inicio de sesión (Passkeys/FIDO2 + fallback QR)
+- [ ] [M-03] Identificación de cliente Totalplay por teléfono
+- [ ] [M-04] Carrito unificado multi-seller con multicaptura
+- [ ] [M-05] Checkout con tarjeta
+- [ ] [M-06] Checkout con Préstamo Totalplay (solo clientes elegibles)
+- [ ] [M-07] Autorización biométrica cruzada web → app
+- [ ] [M-08] Vinculación de usuario secundario a contrato existente
+- [ ] [M-09] Instrumentación de analytics del embudo completo
+- [ ] [S-01] Recomendaciones de producto (Einstein, si aplica al storefront elegido)
+- [ ] [S-02] Smart URL / continuidad web-app
+- [ ] [S-03] Recuperación de acceso sin depender exclusivamente de OTP
 
-**Objetivo de validación:** <!-- Qué quieres haber aprendido al terminar esta fase -->
+**Objetivo de validación:** confirmar que un visitante público y un cliente Totalplay pueden
+completar una compra de principio a fin (con tarjeta, y con Préstamo Totalplay en el caso
+elegible) sin cobros duplicados, con el embudo instrumentado y con la aprobación de Seguridad de
+Información sobre los flujos de autenticación y pago.
+
+**Decisiones bloqueantes antes de poder ejecutar esta fase con confianza** (ver "por definir" en
+[architecture.md](./architecture.md) y [prd.md](./prd.md)):
+- Stack del storefront (Storefront Next vs. stack propio sobre AWS).
+- Pasarela de pagos con tarjeta.
+- Mecanismo de respaldo cuando Passkeys no está disponible.
+- Manejo de fallas parciales de pago/captura por seller.
+- Reglas de elegibilidad y validación reforzada de Préstamo Totalplay para montos > $2,500.
 
 ---
 
 ## Fase 2 — Mejora sobre validación
 
-<!-- Mejoras basadas en el feedback real de la Fase 1.
-     No planificar esto en detalle hasta haber terminado la Fase 1.
-     
-     - [ ] ... -->
+<!-- No planificar en detalle hasta cerrar la Fase 1. Candidatas mencionadas por negocio: -->
+
+- [ ] Promociones diferenciadas para clientes Totalplay frente a público general (MVP 2.0).
+- [ ] Ratings y reviews de producto, si se priorizan.
+- [ ] Ratings/reviews y campañas dinámicas y avanzadas.
 
 ---
 
 ## Fase 3 — Escalado
 
-<!-- Funcionalidades de crecimiento, rendimiento o monetización avanzada.
-     Solo relevante si el producto ha validado su mercado.
-     
-     - [ ] ... -->
+<!-- Vinculado a la visión de "Super App" del ecosistema completo (ver business.md), no exclusivo
+     de Web Commerce: -->
+
+- [ ] Mayor integración con wallet / servicios financieros del ecosistema Totalplay.
+- [ ] Programa de beneficios y lealtad aplicado también al canal web.
+- [ ] Personalización del catálogo y ofertas por perfil de usuario.
 
 ---
 
 ## Descartado (con motivo)
 
-<!-- Funcionalidades que se han considerado y descartado explícitamente.
-     Registrarlas evita reabrir debates.
-     
-     | Funcionalidad | Motivo del descarte |
-     |---------------|---------------------|
-     | ... | ... | -->
+| Funcionalidad | Motivo del descarte |
+|---------------|---------------------|
+| Pago mediante QR como nuevo desarrollo | Decisión explícita de negocio de no implementarlo por el momento |
+| Ratings y reviews en el MVP | Fuera de alcance salvo que se priorice explícitamente |
+| Promociones diferenciadas por segmento en el MVP | Se consideran para una versión posterior (MVP 2.0), no bloquean el lanzamiento del Buen Fin |

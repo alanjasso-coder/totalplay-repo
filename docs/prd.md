@@ -8,101 +8,185 @@
 
 ## Resumen ejecutivo
 
-<!-- 2-3 párrafos que expliquen el producto a alguien que no lo conoce.
-     Qué es, para quién, por qué existe ahora. -->
+Totalplay Shop es la tienda web (web commerce) de Totalplay, abierta tanto a clientes Totalplay
+como a público general, construida como parte del ecosistema digital omnicanal de la compañía
+(app + web) descrito en [business.md](./business.md). El objetivo del MVP es lanzar antes de
+finales de octubre una experiencia funcional y segura para el Buen Fin que cubra: descubrimiento
+de productos, autenticación segura (Passkeys/FIDO2), carrito unificado multi-seller y checkout con
+tarjeta; para clientes Totalplay elegibles, también debe habilitar el pago con **Préstamo
+Totalplay** mediante autorización biométrica en la app.
+
+Este documento cubre el producto **Web Commerce (Totalplay Shop)**. El rediseño de la app móvil
+de Totalplay es un proyecto paralelo que comparte sistema de diseño, marca y objetivos de negocio
+(ver [business.md](./business.md)); la web se integra con la app únicamente en los puntos de
+autenticación cruzada y autorización biométrica de Préstamo Totalplay descritos aquí.
 
 ---
 
 ## Problema que resuelve
 
-<!-- Describir el problema desde la perspectiva del usuario, no desde la solución técnica. -->
+Totalplay concentra hoy sus canales digitales en una app móvil de uso exclusivo para clientes
+registrados. El Marketplace dentro de la app existe pero tiene adopción moderada, y no hay ningún
+canal digital abierto a público no cliente. Esto deja fuera a un segmento grande de usuarios
+potenciales (no clientes, o clientes que no tienen la app instalada) que no pueden comprar en el
+ecosistema Totalplay, y limita el Marketplace a un canal secundario dentro de una experiencia
+pensada para gestión de servicios, no para compra.
+
+Web Commerce resuelve esto abriendo un canal de venta público, indexable y optimizado para
+adquisición, que además permite a los clientes Totalplay aprovechar un medio de pago exclusivo
+(Préstamo Totalplay) que hoy no está disponible fuera de la app.
 
 ---
 
 ## Usuario objetivo
 
-<!-- Describir quién es el usuario principal.
-     Si hay varios perfiles de usuario, describir cada uno por separado.
-     Incluir persona si se ha definido:
-     - Nombre ficticio
-     - Edad, contexto
-     - Motivación principal
-     - Frustración principal que este producto resuelve -->
+Se identifican cuatro segmentos:
+
+- **Visitante no autenticado** — Navega, busca y consulta productos libremente. Debe registrarse
+  o iniciar sesión para completar la compra.
+- **Cliente nuevo / no Totalplay** — Se registra con teléfono o correo (mecanismo exacto por
+  definir). Compra con los métodos generales habilitados, principalmente tarjeta.
+- **Cliente Totalplay titular** — Se identifica por su número telefónico y los contratos
+  asociados a él. Si cumple las reglas de elegibilidad, puede pagar con Préstamo Totalplay.
+- **Usuario secundario del hogar** — Puede solicitar vincularse a un contrato existente. Requiere
+  autorización del titular mediante el flujo ya diseñado para la app (ver
+  [FLOW-04] en [user-flows.md](./user-flows.md)).
 
 ---
 
 ## Funcionalidades core (MoSCoW)
 
-<!-- Priorizar con:
-     - MUST: imprescindible para el MVP
-     - SHOULD: importante pero no bloqueante
-     - COULD: deseable si hay tiempo
-     - WON'T: explícitamente fuera de alcance en esta versión
-
-     Cada funcionalidad lleva dos cosas obligatorias:
-
-     1. UN IDENTIFICADOR ESTABLE — `M-01`, `S-01`, `C-01`. Es el nombre por el que la
-        funcionalidad se cita en el resto del repo: en la ficha de `docs/features/`, en el
-        changelog, en el PR y en el nombre del test. Nunca se reutiliza ni se renumera: si una
-        funcionalidad se cae, su ID se queda vacante.
-
-     2. UN CRITERIO DE ACEPTACIÓN COMPROBABLE — redactado como
-        "Dado [contexto], cuando [acción], entonces [resultado observable]".
-
-     El criterio no es literatura: es lo que después se convierte en aserción del test. Por eso
-     el "entonces" tiene que ser algo que se pueda mirar y decir sí o no (un mensaje visible, una
-     redirección, un registro creado), no un adjetivo. "Entonces la experiencia es fluida" no vale.
-     Añade el caso negativo siempre que el fallo sea previsible: es donde se esconden los bugs.
-
-     Sin criterio de aceptación, "hecho" acaba siendo una opinión, y con agentes de por medio
-     acaba siendo la del agente.
-
-     Ejemplo:
-
-     ### MUST
-     - **[M-01] Registro con email** — Dado un visitante sin cuenta, cuando envía un email válido
-       y una contraseña de 8+ caracteres, entonces recibe email de confirmación y accede al
-       dashboard vacío.
-       *Negativo:* dado un email ya registrado, cuando lo envía, entonces ve un error inline y no
-       se crea ninguna cuenta. -->
+<!-- IDs asignados a partir del alcance funcional definido en el documento de contexto de negocio.
+     Los criterios de aceptación de alto nivel del documento fuente se han desglosado por
+     funcionalidad; varios puntos siguen "Por definir" en origen y se han marcado como tal en
+     lugar de inventar el detalle. -->
 
 ### MUST
-- <!-- **[M-01] Título** — Dado ..., cuando ..., entonces ... -->
+
+- **[M-01] Navegación y descubrimiento de catálogo** — Dado un visitante en la tienda, cuando
+  navega el árbol de categorías (2-3 niveles) o usa el buscador, entonces ve resultados filtrados
+  por categoría y accede a páginas de categoría, producto y tienda/seller.
+  *Negativo:* dado un término de búsqueda sin resultados, cuando busca, entonces ve un estado
+  vacío explicativo, no un error.
+
+- **[M-02] Registro e inicio de sesión** — Dado un visitante sin cuenta, cuando se registra o
+  inicia sesión con Passkeys/FIDO2 (o el mecanismo de respaldo que se defina), entonces queda
+  autenticado y puede continuar al checkout.
+  *Negativo:* dado un dispositivo sin biometría disponible, cuando intenta autenticarse, entonces
+  se le ofrece autenticación cruzada por QR hacia el celular.
+
+- **[M-03] Identificación de cliente Totalplay** — Dado un usuario que se identifica con su
+  número telefónico de 10 dígitos, cuando el sistema lo reconoce como cliente Totalplay, entonces
+  recupera y muestra los contratos/cuentas asociados a ese teléfono para que seleccione cuál usar.
+
+- **[M-04] Carrito unificado multi-seller** — Dado un carrito con productos de más de un seller,
+  cuando el usuario agrega productos, entonces el carrito calcula y muestra totales, promociones,
+  envío e impuestos por seller sin cobros duplicados.
+  *Negativo:* dado un fallo parcial de captura en un seller, cuando ocurre, entonces el usuario ve
+  qué parte del pedido falló sin perder el resto del carrito (comportamiento exacto ante fallas
+  parciales: **por definir**).
+
+- **[M-05] Checkout con tarjeta** — Dado un usuario autenticado con productos en el carrito,
+  cuando selecciona o agrega una dirección, elige tarjeta como método de pago y confirma, entonces
+  ve una confirmación de compra con el detalle del pedido.
+  *Negativo:* dado un pago rechazado por la pasarela, cuando ocurre, entonces el usuario ve el
+  motivo y puede reintentar sin que se duplique el cargo (manejo exacto de rechazos/reintentos:
+  **por definir**).
+
+- **[M-06] Checkout con Préstamo Totalplay** — Dado un cliente Totalplay identificado y elegible,
+  cuando llega al checkout, entonces ve Préstamo Totalplay como método de pago disponible; los
+  clientes no elegibles o no identificados no lo ven en ningún caso.
+  *Negativo:* dado un cliente elegible cuya autorización biométrica en la app vence sin respuesta,
+  cuando expira el timeout, entonces el checkout muestra el estado "autorización vencida" y permite
+  reintentar (duración exacta del timeout: **por definir**).
+
+- **[M-07] Autorización biométrica web→app** — Dado un usuario que selecciona Préstamo Totalplay
+  en el checkout web, cuando el sistema envía la notificación push a la app, entonces el usuario
+  autoriza con biometría (local para montos bajos, validación reforzada para montos mayores a
+  $2,500 — mecanismo exacto **por confirmar**) y el resultado vuelve inequívocamente al checkout
+  web para continuar o rechazar la compra.
+
+- **[M-08] Vinculación de usuario secundario** — Dado un usuario que solicita asociarse a un
+  contrato existente, cuando el titular recibe y aprueba la solicitud vía OTP al teléfono
+  registrado (u otro mecanismo aprobado), entonces la cuenta secundaria queda vinculada y ambos
+  usuarios ven la confirmación.
+
+- **[M-09] Instrumentación de analytics** — Dado cualquier paso del embudo (adquisición,
+  navegación, búsqueda, producto, carrito, login, checkout, autorización, compra), cuando el
+  usuario lo completa, entonces se registra un evento correspondiente en Google Analytics
+  (taxonomía exacta de eventos: **por definir**).
 
 ### SHOULD
-- <!-- **[S-01] Título** — Dado ..., cuando ..., entonces ... -->
+
+- **[S-01] Recomendaciones de producto** — Dado un usuario navegando catálogo o producto, cuando
+  Einstein (Salesforce) esté disponible, entonces ve recomendaciones relevantes en la página.
+
+- **[S-02] Smart URL / continuidad web-app** — Dado un enlace de campaña, cuando el usuario lo
+  abre, entonces el sistema detecta si la app está instalada: si sí, abre el destino dentro de
+  ella; si no, abre la página equivalente en web, conservando parámetros de atribución (tecnología
+  de deep linking y fallback exactos: **por definir**).
+
+- **[S-03] Recuperación de acceso** — Dado un usuario que no puede autenticarse con su mecanismo
+  habitual, cuando solicita recuperación, entonces puede recuperar acceso sin depender
+  exclusivamente de OTP (riesgo de fraude señalado por Seguridad de Información).
 
 ### COULD
-- <!-- **[C-01] Título** — Dado ..., cuando ..., entonces ... -->
+
+- **[C-01] Ratings y reviews de producto** — Fuera del MVP salvo priorización explícita.
 
 ### WON'T (esta versión)
-- <!-- ... -->
 
-<!-- Las WON'T no llevan ID ni criterio: no se van a construir. Si alguna entra más adelante,
-     se le asigna ID nuevo al moverla de sección. -->
+- Promociones diferenciadas para clientes Totalplay frente a público general (candidata a MVP 2.0).
+- Promociones dinámicas y de campaña avanzadas.
+- Pago mediante QR como nuevo desarrollo — decisión explícita de no implementarlo por ahora.
+- Cualquier funcionalidad no necesaria para login, carrito, multicaptura y checkout del Buen Fin.
 
 ---
 
 ## Flujos de usuario principales
 
-<!-- Describir narrativamente los flujos más importantes.
-     No hace falta diagramas aquí (van en architecture.md si se necesitan).
-     Ejemplo:
-     
-     **Flujo de registro:**
-     El usuario llega a la landing, hace clic en "Crear cuenta", introduce email y contraseña,
-     recibe email de confirmación, confirma y accede al dashboard vacío. -->
+Ver el detalle completo, con diagramas y casos de error, en [user-flows.md](./user-flows.md):
+
+- **Flujo A** — Compra de usuario no Totalplay (descubrimiento → registro → checkout con tarjeta).
+- **Flujo B** — Compra de cliente Totalplay con tarjeta (identificación por teléfono → Passkey →
+  checkout).
+- **Flujo C** — Compra con Préstamo Totalplay (checkout web → autorización biométrica en app →
+  confirmación).
+- **Flujo D** — Vinculación de usuario secundario a un contrato existente.
+- **Flujo E** — Smart URL (continuidad campaña → app/web). *No aplica al prototipo actual.*
 
 ---
 
 ## Requisitos no funcionales
 
-<!-- Rendimiento, accesibilidad, SEO, internacionalización, seguridad, etc.
-     Solo los que sean relevantes para este proyecto. -->
+- **Seguridad:** cumplimiento FIDO2/WebAuthn para Passkeys, cifrado en tránsito, controles contra
+  apropiación de cuenta / fraude / SIM swapping, registro auditable de autenticaciones y
+  autorizaciones de pago. Revisión y aprobación de Seguridad de Información antes del lanzamiento
+  (obligatoria antes de merge a producción — ver también `/security-review` en `CLAUDE.md`).
+- **Rendimiento:** objetivos de carga para páginas clave y Core Web Vitals — **por definir**.
+  Las integraciones externas (contratos, crédito, pagos, app) no deben bloquear navegación ni
+  checkout; requieren timeouts y degradación controlada.
+- **Disponibilidad:** SLA/SLO de storefront, login y checkout — **por definir**. Observabilidad,
+  alertas y trazabilidad de transacciones. Idempotencia para prevenir compras o cobros duplicados.
+- **Accesibilidad:** objetivo sugerido WCAG 2.1 AA (por validar). Navegación por teclado,
+  contraste, etiquetas accesibles, mensajes de error comprensibles.
+- **Compatibilidad:** versiones vigentes de Chrome, Safari, Edge y navegadores móviles
+  principales. Matriz exacta de dispositivos/versiones — **por definir**.
+- **SEO e indexación:** metadatos, URLs canónicas, sitemap, robots y datos estructurados;
+  estrategia de indexación de producto/categoría/seller sin afectar al sitio principal de
+  Totalplay. Dominio propuesto: `shop.totalplay.com.mx` (evaluar frente a alternativas).
+- **Responsive:** cobertura mínima móvil, tablet y escritorio reutilizando el sistema de diseño de
+  la nueva app (ver [design-system.md](./design-system.md)). Breakpoints exactos — **por
+  definir**. Incluir estados vacíos, de carga, error y éxito en todos los flujos.
 
 ---
 
 ## Fuera de alcance (explícito)
 
-<!-- Lista de cosas que se han discutido y decidido NO incluir.
-     Tenerlas escritas evita reabrir decisiones ya tomadas. -->
+- Pago mediante QR como nuevo desarrollo (decisión explícita: no se implementará por el momento).
+- Ratings y reviews, salvo que se prioricen explícitamente más adelante.
+- Promociones diferenciadas por segmento de cliente — candidatas para una versión posterior
+  (MVP 2.0).
+- Construcción de código o integración técnica del rediseño de la app móvil — ese proyecto es
+  paralelo y su diseño/UX lo lidera la misma célula, pero no forma parte de este repositorio de
+  producto (ver [business.md](./business.md) para el contexto completo de la "Super App").

@@ -7,10 +7,15 @@
 
 ## Filosofía
 
-<!-- Describe el enfoque de testing del proyecto.
-     Ejemplo: "Priorizamos tests de integración sobre unitarios porque nuestro valor
-     está en los flujos completos, no en funciones aisladas."
-     o: "Seguimos la pirámide clásica: muchos unitarios, integración selectiva, pocos e2e." -->
+Priorizamos tests de integración y e2e sobre los flujos críticos de dinero e identidad —
+autenticación, vinculación de contrato, carrito multi-seller, checkout con tarjeta y checkout con
+Préstamo Totalplay— porque ahí es donde un fallo cuesta caro (cobro duplicado, autorización
+biométrica que no cierra el ciclo, método de pago mostrado a quien no es elegible). El resto del
+storefront (catálogo, navegación, recomendaciones) puede cubrirse con menos exhaustividad.
+
+Todo requisito MUST de [prd.md](./prd.md) con criterio de aceptación "Dado/cuando/entonces" debe
+tener su caso positivo y su caso negativo cubiertos — es la regla que hace cumplir el script de
+`scripts/` en cada PR.
 
 ---
 
@@ -56,9 +61,9 @@ Reglas que se derivan de eso:
 
 | Tipo | Herramienta |
 |------|-------------|
-| Unitario | <!-- --> |
-| Integración | <!-- --> |
-| E2E | <!-- --> |
+| Unitario | Por definir (depende del stack — ver [architecture.md](./architecture.md)) |
+| Integración | Por definir |
+| E2E | Por definir |
 
 ---
 
@@ -70,10 +75,20 @@ Reglas que se derivan de eso:
      NO → componentes puramente visuales, integraciones con terceros (mockear en su lugar) -->
 
 ### Sí testear
-- <!-- -->
+- Elegibilidad de Préstamo Totalplay: nunca debe mostrarse a un cliente no identificado o no
+  elegible ([M-06]).
+- Ciclo completo de autorización biométrica web → app → web, incluyendo timeout y rechazo ([M-07]).
+- Carrito multi-seller: totales, promociones, envío e impuestos calculados sin cobros duplicados
+  ([M-04]).
+- Selección de contrato cuando un teléfono tiene múltiples contratos asociados ([M-03]).
+- Vinculación de usuario secundario, incluyendo expiración de la solicitud OTP ([M-08]).
+- Fallback de autenticación (QR cruzado) cuando no hay biometría disponible ([M-02]).
 
 ### No testear (o mockear)
-- <!-- -->
+- Recomendaciones de producto vía Einstein — mockear la respuesta, no probar el motor de
+  recomendación de terceros.
+- Pasarela de pago real — usar sandbox/mocks del proveedor una vez esté definido.
+- Envío real de notificaciones push — mockear la entrega, probar solo el manejo del resultado.
 
 ---
 

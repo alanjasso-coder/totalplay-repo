@@ -7,27 +7,12 @@ Lee este archivo completo antes de hacer cualquier cambio.
 
 Antes de hacer cualquier cosa, comprueba el estado del repositorio:
 
-1. Lee todos los archivos de `docs/`
-2. Comprueba si existe la carpeta `.template/`. Si existe, este repo sigue siendo la plantilla
-   sin inicializar: hay andamiaje, todavía no hay proyecto.
-3. Si los documentos están vacíos o incompletos (solo tienen comentarios, sin contenido real):
-   - No escribas código
-   - No rellenes nada todavía
-   - Empieza con esta pregunta: "¿Qué quieres construir y para quién?"
-   - Con la respuesta en la mano, decide **qué documentación necesita este proyecto** según la
-     tabla de la sección siguiente, y dilo antes de empezar a preguntar. No pidas ocho documentos
-     para una landing.
-   - Completa los documentos que apliquen en este orden: prd.md → business.md →
-     design-system.md → architecture.md → data-model.md → roadmap.md → user-flows.md
-   - Confirma con el usuario antes de pasar al siguiente documento
-   - Cuando estén rellenos, ejecuta la **inicialización del proyecto** (sección
-     siguiente) y solo después pregunta: "¿Empezamos a construir?"
-
-4. Si los documentos ya tienen contenido: lee todo lo que haya en `docs/` antes de actuar.
-   Si además `.template/` sigue existiendo, la inicialización quedó a medias: avisa al usuario
-   y ofrécete a completarla antes de seguir.
-
-5. Mira `docs/features/`. Si hay alguna ficha en estado **En construcción**, ahí está el trabajo a
+1. Lee todos los archivos de `docs/`.
+2. Varios documentos siguen con secciones marcadas "por definir" — son decisiones pendientes con
+   negocio/técnica (stack de storefront, pasarela de pago, mecanismos de respaldo, etc.), no
+   documentos incompletos por descuido. Antes de construir sobre uno de esos puntos, confirma la
+   decisión con el usuario en lugar de asumir un valor.
+3. Mira `docs/features/`. Si hay alguna ficha en estado **En construcción**, ahí está el trabajo a
    medias: léela antes de proponer nada nuevo. Es más rápido y más fiable que reconstruir el
    contexto a partir del historial de git.
 
@@ -72,55 +57,6 @@ Reglas de la tabla:
 
 ---
 
-## Inicialización del proyecto (una sola vez)
-
-Esta plantilla se distribuye con documentación que habla **de la plantilla**, no del proyecto.
-En cuanto los documentos de `docs/` estén rellenos, conviértela en el repo de *este* proyecto.
-Hazlo por iniciativa propia, sin esperar a que el usuario lo pida.
-
-Puedes lanzar el proceso completo con `/init-proyecto`.
-
-**Checklist de inicialización:**
-
-1. **`README.md`** — reescríbelo entero para el proyecto, a partir de lo que hay en `docs/`.
-   Debe explicar el producto, no la plantilla. Estructura sugerida: nombre y descripción de
-   una línea, qué problema resuelve, requisitos previos, variables de entorno (referencia a
-   `.env.example`), instalación y desarrollo (`pnpm install`, `pnpm dev`), estructura de
-   carpetas, cómo contribuir (referencia a `CLAUDE.md` y al protocolo) y estado del proyecto.
-   Los badges de la cabecera apuntan al repositorio de la plantilla: quítalos o repóntalos al
-   tuyo, o quedarán enseñando el estado de un repo que no es este.
-2. **`CLAUDE.md`** — rellena los placeholders de este mismo archivo: nombre, descripción,
-   estado, stack tecnológico, estructura de carpetas, convenciones de código y "Qué NO hacer".
-   Borra los comentarios `<!-- ... -->` que ya no apliquen, esta sección de inicialización
-   (deja de tener sentido una vez hecha), el comando `.claude/commands/init-proyecto.md` y las
-   referencias a `.template/` del arranque y del protocolo de changelog. El "Protocolo de MCPs"
-   se queda: sigue aplicando cada vez que entre una integración nueva.
-3. **`LICENSE`** — la plantilla se distribuye con el copyright de su autor. Sustituye esa línea
-   por el año actual y el titular de *este* proyecto. Pregunta el nombre si no lo sabes.
-4. **`.env.example`** — deja solo las variables que el stack elegido necesita de verdad.
-5. **MCPs** — con el stack ya decidido, pregunta al usuario qué servidores MCP quiere y con qué
-   alcance, siguiendo el "Protocolo de MCPs" (o lanza `/mcp-setup`).
-6. **`changelog/`** — debe quedar sin entradas heredadas. Crea la primera entrada real del
-   proyecto (tipo: Configuración) describiendo la inicialización, y quita de
-   `changelog/README.md` la referencia a la plantilla (o borra el archivo).
-7. **`docs/`** — borra los archivos que este proyecto no necesite, según la tabla "Qué
-   documentación necesita cada proyecto". Un documento que no aplica se borra; no se deja vacío.
-   `docs/features/` se queda como está: empieza sin fichas, solo con su `README.md`.
-8. **`mejoras/backlog.md`** — borra el ejemplo comentado y déjalo listo para entradas reales.
-9. **`.template/`** — bórrala entera (`rm -rf .template`). Es el historial de la plantilla, no
-   del proyecto. Con ella se van también las imágenes del README, así que quita las referencias
-   que queden apuntando a `.template/assets/` (hay una en `docs/features/README.md`).
-10. **Verificación final** — busca referencias sobrantes:
-    `grep -ril "plantilla\|template" . --exclude-dir=.git --exclude-dir=node_modules`.
-    Revisa cada resultado y corrígelo si habla de la plantilla en lugar del proyecto.
-
-**Regla general:** después de la inicialización, ningún archivo del repo debe describirse a sí
-mismo como plantilla ni explicar cómo usar la plantilla. Toda la documentación habla del
-producto que se está construyendo. Si más adelante encuentras un resto de la plantilla en
-cualquier archivo, corrígelo en esa misma sesión.
-
----
-
 ## Protocolo de MCPs
 
 Muchos servicios del stack (Supabase, Resend, Stripe, Vercel, Sentry…) publican un servidor MCP que
@@ -152,15 +88,17 @@ El procedimiento completo —comprobar lo ya configurado, elegir alcance (`user`
 
 ## Descripción del proyecto
 
-<!-- Escribe aquí 3-4 líneas que expliquen qué es este proyecto, qué problema resuelve y para quién.
-     Ejemplo:
-     "Plataforma web para que coleccionistas de vinilos cataloguen y compartan sus colecciones.
-     Usuario objetivo: adultos 25-45 con colecciones físicas que quieren digitalizar su catálogo.
-     Stack principal: Next.js + Supabase + Vercel." -->
+Totalplay Shop es la tienda web (web commerce) de Totalplay: una plataforma de e-commerce abierta
+tanto a clientes Totalplay como a público general, con catálogo, carrito unificado multi-seller y
+checkout con tarjeta o con Préstamo Totalplay (autorizado por biometría desde la app móvil).
+Usuario objetivo: visitantes públicos, clientes Totalplay nuevos, clientes Totalplay titulares y
+usuarios secundarios del hogar (ver `docs/prd.md`). Es parte del ecosistema digital omnicanal de
+Totalplay (app + web), documentado en `docs/business.md`.
 
-**Nombre:** <!-- nombre-del-proyecto -->
-**Descripción:** <!-- una frase -->
-**Estado actual:** <!-- En desarrollo / Beta / Producción -->
+**Nombre:** Totalplay Shop (Web Commerce)
+**Descripción:** Tienda web de Totalplay con checkout con tarjeta y Préstamo Totalplay vía
+autorización biométrica cruzada web-app.
+**Estado actual:** En desarrollo — MVP en definición, objetivo de lanzamiento a finales de octubre.
 
 ---
 
@@ -180,56 +118,45 @@ al empezar una sesión para saber qué hay en marcha (ver "Ciclo de trabajo de u
 
 ## Stack tecnológico
 
-<!-- Completa esto con el stack real del proyecto.
-     Ejemplo:
-     - Framework: Next.js 14 (App Router)
-     - Base de datos: Supabase (PostgreSQL + Auth + Storage)
-     - Estilos: Tailwind CSS + shadcn/ui
-     - Despliegue: Vercel
-     - Pagos: Stripe
-     - Email: Resend -->
+**No hay stack técnico cerrado todavía.** Ver `docs/architecture.md` para el detalle y la
+decisión pendiente (Storefront Next vs. stack propio sobre AWS). No asumas ninguna de las dos
+opciones al escribir código o instrucciones: confirma con el usuario primero.
 
-- Framework: <!-- ... -->
-- Base de datos: <!-- ... -->
-- Estilos: <!-- ... -->
-- Despliegue: <!-- ... -->
-- Otras integraciones: <!-- ... -->
+- Framework / storefront: por decidir
+- Base de datos: por decidir
+- Autenticación: Passkeys/FIDO2 (decidido), proveedor concreto por definir
+- Pagos: pasarela para tarjeta por definir; Préstamo Totalplay vía autorización biométrica app
+- Despliegue: por decidir
+- Otras integraciones: Google Analytics (decidido), Einstein/Salesforce (condicional al
+  storefront elegido)
 
 ---
 
 ## Estructura de carpetas
 
-<!-- Documenta aquí la estructura real del proyecto una vez inicializado.
-     Ejemplo:
-     src/
-     ├── app/          → rutas (App Router)
-     ├── components/   → componentes reutilizables
-     ├── lib/          → utilidades, clientes de servicios externos
-     ├── hooks/        → custom hooks
-     └── types/        → tipos TypeScript compartidos
-     
-     docs/             → documentación del proyecto (ver sección anterior)
-     docs/features/    → fichas de las features acordadas, con su tabla de cobertura
-     changelog/        → registro de cambios (ver protocolo más abajo)
-     mejoras/          → ideas futuras no implementadas -->
+Todavía no hay código de aplicación (sin stack decidido). Estructura actual del repositorio de
+producto:
+
+```
+docs/             → documentación del proyecto (ver sección anterior)
+docs/features/    → fichas de las features acordadas, con su tabla de cobertura
+changelog/        → registro de cambios (ver protocolo más abajo)
+mejoras/          → ideas futuras no implementadas
+```
+
+Se documentará la estructura de `src/` (o equivalente) en cuanto arranque la implementación y se
+actualizará `docs/architecture.md` en la misma sesión.
 
 ---
 
 ## Convenciones de código
 
-<!-- Define aquí las reglas de estilo específicas del proyecto.
-     Ejemplo:
-     - TypeScript estricto. No usar `any`.
-     - Componentes en PascalCase, archivos en kebab-case.
-     - Toda función async debe manejar errores explícitamente.
-     - No usar `console.log` en producción.
-     - Comentarios en español. -->
+Por definir en detalle una vez se cierre el stack (`docs/architecture.md`). Lo ya decidido:
 
 - Gestor de paquetes: pnpm v11. No usar npm ni yarn.
-- Idioma de comentarios y variables: <!-- español / inglés -->
-- Nombrado de componentes: <!-- PascalCase -->
-- Nombrado de archivos: <!-- kebab-case -->
-- <!-- Añade más reglas según el proyecto -->
+- Idioma de documentación y comunicación del proyecto: español.
+- El resto (naming de componentes/archivos, estilo de TypeScript, etc.) se define al elegir el
+  stack y se registra aquí en esa misma sesión.
 
 ---
 
@@ -251,7 +178,13 @@ al empezar una sesión para saber qué hay en marcha (ver "Ciclo de trabajo de u
 - No dar por hecho lo que no has ejecutado. Si no has visto pasar el build o los tests, no digas
   que pasan: di que no los has ejecutado.
 - No desactivar, saltar ni vaciar de aserciones un test para que deje de fallar.
-- <!-- ... -->
+- No mostrar Préstamo Totalplay como método de pago a un usuario no identificado como cliente
+  Totalplay o no elegible ([M-06] en `docs/prd.md`) — es una regla de negocio y de seguridad, no
+  solo de UX.
+- No asumir un mecanismo de autenticación distinto de Passkeys/FIDO2 como principal, ni depender
+  exclusivamente de OTP para login (riesgo de fraude señalado por Seguridad de Información).
+- No dar por cerrada una decisión marcada "por definir" en `docs/` sin confirmarla antes con el
+  usuario (stack de storefront, pasarela de pago, timeouts de autorización, etc.).
 
 ---
 
@@ -314,10 +247,7 @@ El formato de la ficha, los tres estados y el detalle de qué valida el script e
 
 Cada vez que hagas un cambio importante:
 
-1. **Entrada en `changelog/`**, con `/changelog`. Mientras el repo siga siendo la plantilla sin
-   inicializar (existe `.template/`), los cambios sobre el andamiaje van a `.template/changelog/`,
-   para que quien use la plantilla arranque con el changelog limpio. El formato está en
-   `changelog/README.md`.
+1. **Entrada en `changelog/`**, con `/changelog`. El formato está en `changelog/README.md`.
 2. **Actualiza la documentación que el cambio deja desfasada, en la misma sesión.** Tabla nueva →
    `docs/data-model.md`. Patrón visual nuevo → `docs/design-system.md`. Cambio de estructura o
    servidor MCP → `docs/architecture.md`. Alcance nuevo → `docs/prd.md` y `docs/roadmap.md`, con su
@@ -331,7 +261,7 @@ Cada vez que hagas un cambio importante:
 
 ## Protocolo de pull requests
 
-**Los PRs los crea el agente, no el usuario**: así la plantilla llega rellena y el checklist
+**Los PRs los crea el agente, no el usuario**: así la plantilla de PR llega rellena y el checklist
 verificado. Basta con pedírselo. Si abres el PR a mano desde GitHub, tendrás que rellenarlo tú — es
 comportamiento normal de GitHub, no un fallo del flujo.
 

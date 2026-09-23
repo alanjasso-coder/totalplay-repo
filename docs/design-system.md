@@ -6,23 +6,24 @@
 
 ---
 
+## Fuente de verdad
+
+El sistema de diseño **no se crea desde cero para este proyecto**: la restricción explícita del
+negocio es reutilizar el sistema de diseño de la nueva app de Totalplay (definido y gobernado en
+Figma) como base, adaptando componentes, patrones y tokens a una experiencia web responsiva y
+manteniendo alineación visual y funcional entre web y app.
+
+Los diseños viven en Figma; este documento se completa a medida que los tokens y componentes se
+traducen a código para la web (paleta, tipografía, espaciado, etc. — **por definir**, pendientes
+de extraer del archivo de Figma real).
+
+**Link al archivo de Figma:** por añadir.
+
+---
+
 ## Paleta de colores
 
-<!-- Define todos los colores con su rol semántico y código hex.
-     Ejemplo:
-     | Rol | Nombre | Hex |
-     |-----|--------|-----|
-     | Primary | Violeta principal | #7665FF |
-     | Secondary | ... | ... |
-     | Accent | ... | ... |
-     | Background | Fondo base | #FFFFFF |
-     | Surface | Fondo de cards | #F8F8F8 |
-     | Text primary | Texto principal | #111111 |
-     | Text secondary | Texto secundario | #666666 |
-     | Success | Estados positivos | #22C55E |
-     | Error | Estados de error | #EF4444 |
-     | Warning | Advertencias | #F59E0B |
--->
+<!-- Extraer del Figma del design system de la app una vez se tenga acceso al archivo. -->
 
 | Rol | Nombre | Hex |
 |-----|--------|-----|
@@ -36,67 +37,59 @@
 
 ## Tipografía
 
-<!-- Define fuentes, tamaños y pesos.
-     Ejemplo:
-     - **Display / Headings:** Fraunces, serif
-     - **Body:** Outfit, sans-serif
-     - **Monospace / Code:** Space Mono
-     
-     | Nivel | Fuente | Tamaño | Peso |
-     |-------|--------|--------|------|
-     | H1 | Fraunces | 48px | 700 |
-     | H2 | Fraunces | 36px | 600 |
-     | Body | Outfit | 16px | 400 |
-     | Caption | Outfit | 12px | 400 |
--->
+<!-- Extraer del Figma del design system de la app. -->
 
 ---
 
 ## Espaciado y grid
 
-<!-- Define la escala de espaciado y el sistema de grid.
-     Ejemplo:
-     - Escala: 4px base (4, 8, 12, 16, 24, 32, 48, 64, 96)
-     - Grid: 12 columnas, gutter 24px, max-width 1200px -->
+Cobertura mínima requerida: móvil, tablet y escritorio. Breakpoints exactos — por definir.
 
 ---
 
 ## Estilo de componentes
 
-<!-- Describe las decisiones de estilo que aplican globalmente.
-     Ejemplo:
-     - Border radius: 8px para cards, 4px para inputs, full para badges
-     - Sombras: solo en modales y dropdowns, nunca decorativas
-     - Densidad: compacta (menos padding) en tablas, estándar en el resto
-     - Iconos: Lucide React, tamaño base 20px -->
+<!-- Extraer del Figma del design system de la app. -->
 
 ---
 
 ## Tono visual
 
-<!-- Descripción en prosa del look & feel.
-     Qué sensación debe transmitir el producto. Qué NO debe parecer.
-     Ejemplo:
-     "Profesional pero accesible. No corporativo ni frío.
-      Limpio, con espacio para respirar. Nada de efectos decorativos gratuitos.
-      La información es el protagonista, la UI desaparece." -->
+El rediseño de la app (contexto compartido de marca, ver [business.md](./business.md)) busca
+resolver la "falta de narrativa de marca unificada" detectada en la experiencia actual: hoy la
+app se percibe como herramienta utilitaria y no como extensión de la marca Totalplay. El objetivo
+declarado es que la experiencia refuerce los valores de innovación, cercanía y entretenimiento de
+la marca, con un hilo conductor coherente entre módulos en lugar de sentirse fragmentada.
+
+Para la web, esto se traduce en mantener la misma narrativa y no tratar Totalplay Shop como un
+storefront genérico desconectado del resto del ecosistema.
 
 ---
 
 ## Componentes definidos
 
-<!-- A medida que se crean componentes reutilizables, documentarlos aquí.
-     Nombre, propósito, props principales, cuándo usarlo y cuándo no.
-     Ejemplo:
-     
-     ### StatusBadge
-     Muestra el estado de un elemento (activo, inactivo, pendiente).
-     Props: `status: 'active' | 'inactive' | 'pending'`
-     Usar en tablas y cards. No usar en formularios. -->
+<!-- A medida que se traducen componentes del Figma de la app a código web, documentarlos aquí:
+     nombre, propósito, props principales, cuándo usarlo y cuándo no. -->
+
+---
+
+## Estados requeridos en todos los flujos
+
+Requisito explícito del negocio (no específico de un componente): todo flujo de la web debe
+contemplar, como mínimo:
+
+- Estado vacío
+- Estado de carga
+- Estado de error
+- Estado de éxito
+- Accesibilidad básica (objetivo sugerido: WCAG 2.1 AA, por validar — ver
+  [prd.md](./prd.md#requisitos-no-funcionales))
 
 ---
 
 ## Referencias visuales
 
-<!-- Links o descripciones de diseños, productos o webs que han servido de referencia.
-     Útil para mantener coherencia cuando entra alguien nuevo al proyecto. -->
+- Diseños existentes de la app de Totalplay en Figma (fase de refinamiento actual, base de la
+  visión "Super App" — ver [business.md](./business.md)).
+- Referencia de mercado citada por negocio: Baz (Grupo Salinas), como ejemplo de super app que
+  integra banca, retail y contenido en una sola experiencia coherente.

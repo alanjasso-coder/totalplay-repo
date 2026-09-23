@@ -8,129 +8,119 @@
 
 ## Stack seleccionado
 
-<!-- Lista el stack con justificación breve de cada decisión.
-     Ejemplo:
-     - **Next.js 14 (App Router):** Server Components para reducir bundle, mejor SEO.
-     - **Supabase:** Base de datos + Auth + Storage en un solo servicio, bien integrado con Next.js.
-     - **Tailwind CSS + shadcn/ui:** Velocidad de desarrollo sin sacrificar personalización.
-     - **Vercel:** Despliegue zero-config para Next.js, previews por rama. -->
+**No hay stack técnico cerrado todavía.** El documento de negocio fuente menciona la tienda
+construida "sobre Storefront Next o la tecnología acordada Amazon AWS", sin resolver cuál. Esta
+decisión debe tomarse con el equipo técnico antes de iniciar implementación — no se debe asumir
+ninguna de las dos.
 
 | Capa | Tecnología | Justificación |
 |------|-----------|---------------|
-| Framework | <!-- --> | <!-- --> |
-| Base de datos | <!-- --> | <!-- --> |
-| Autenticación | <!-- --> | <!-- --> |
-| Estilos | <!-- --> | <!-- --> |
-| Despliegue | <!-- --> | <!-- --> |
+| Storefront / e-commerce | Storefront Next **o** stack sobre AWS — por decidir | Pendiente de decisión con equipo técnico |
+| Recomendaciones de producto | Einstein (Salesforce), si el storefront es Salesforce Commerce | Mencionado en el alcance del MVP como "cuando esté disponible" |
+| Autenticación | Passkeys/FIDO2 como mecanismo principal | Evitar dependencia exclusiva de OTP por riesgo de fraude/SIM swapping (señalado por Seguridad de Información) |
+| Pasarela de pagos | Por definir | Documento fuente: "integrar la pasarela de pagos acordada", sin nombrar proveedor |
+| Analytics | Google Analytics | Instrumentación del embudo completo (adquisición → compra) |
+| Despliegue | Por definir | — |
 
 ---
 
 ## Diagrama de componentes
 
-<!-- Diagrama en Mermaid que muestre cómo interactúan los componentes principales.
-     Ejemplo:
-     ```mermaid
-     graph TD
-       Client[Navegador] --> NextJS[Next.js App]
-       NextJS --> Supabase[Supabase API]
-       Supabase --> DB[(PostgreSQL)]
-       Supabase --> Storage[Storage]
-       NextJS --> Resend[Resend API]
-     ```
--->
+<!-- Reemplazar con el diagrama real una vez se cierre el stack. El diagrama siguiente
+     documenta únicamente los flujos de integración ya descritos en el PRD (web ↔ app para
+     autorización biométrica de Préstamo Totalplay), no una arquitectura de sistema completa. -->
 
 ```mermaid
 graph TD
-  A[Reemplaza este diagrama con el real]
+  Visitor[Visitante / Cliente] --> Web[Totalplay Shop - Web Storefront]
+  Web --> Auth[Passkeys / FIDO2]
+  Web --> Contracts[Servicio de contratos - por integrar]
+  Web --> Cart[Carrito unificado multi-seller]
+  Cart --> Checkout[Checkout]
+  Checkout --> CardGateway[Pasarela de pago con tarjeta - por definir]
+  Checkout -->|Préstamo Totalplay| Push[Notificación push]
+  Push --> App[App Totalplay]
+  App -->|autorización biométrica| Checkout
+  Web --> GA[Google Analytics]
 ```
 
 ---
 
 ## Estructura de carpetas
 
-<!-- Documenta la estructura real del proyecto con una línea de descripción por carpeta.
-     Ejemplo:
-     ```
-     src/
-     ├── app/              → Rutas (App Router de Next.js)
-     │   ├── (auth)/       → Rutas protegidas por autenticación
-     │   └── api/          → Route handlers
-     ├── components/
-     │   ├── ui/           → Componentes base (shadcn/ui)
-     │   └── [feature]/    → Componentes específicos de cada feature
-     ├── lib/
-     │   ├── supabase/     → Cliente Supabase y helpers
-     │   └── utils/        → Funciones utilitarias
-     ├── hooks/            → Custom hooks de React
-     └── types/            → Tipos TypeScript compartidos
-     ``` -->
+<!-- Sin decisión de stack, no existe estructura de carpetas real todavía. Documentar aquí en
+     cuanto el proyecto de código arranque. -->
 
 ---
 
 ## Estrategia de autenticación
 
-<!-- Explica cómo funciona la autenticación.
-     Qué proveedor, qué flujo (magic link, OAuth, password), cómo se gestiona la sesión,
-     cómo se protegen las rutas. -->
+- **Mecanismo principal:** Passkeys/FIDO2, tanto en web como en app. Soporta biometría del
+  dispositivo (Face ID, Touch ID, huella u opciones equivalentes) y autenticación desde
+  computadora mediante los mecanismos propios del dispositivo.
+- **Fallback:** autenticación cruzada por QR hacia el celular cuando el dispositivo no tenga
+  biometría disponible.
+- **Recuperación de acceso:** debe existir un flujo de recuperación de contraseña/acceso.
+  Mecanismo de respaldo cuando Passkeys no esté disponible — **por definir**.
+- **Identificación de clientes Totalplay:** inicialmente por número telefónico de 10 dígitos, que
+  se usa para consultar los contratos/cuentas asociados.
+- **Restricción explícita de seguridad:** evitar depender exclusivamente de OTP, por los riesgos
+  de fraude (SIM swapping) señalados por el área de Seguridad de Información. OTP sigue usándose
+  puntualmente para autorizar la vinculación de un usuario secundario a un contrato (ver
+  [FLOW-04] en [user-flows.md](./user-flows.md)).
+- **Autorización biométrica cruzada (Préstamo Totalplay):** el checkout web envía una solicitud a
+  la app vía notificación push; el usuario autoriza en la app (biometría local para montos bajos,
+  validación reforzada para montos mayores a $2,500 — mecanismo exacto por confirmar); el
+  resultado se devuelve al checkout web de forma inequívoca.
 
 ---
 
 ## Integraciones externas
 
-<!-- Lista de servicios de terceros con descripción de para qué se usan y cómo se integran.
-     Ejemplo:
-     - **Resend:** Envío de emails transaccionales. Se llama desde server actions.
-     - **Stripe:** Pagos. Webhooks procesados en /api/webhooks/stripe. -->
+- **Servicio de contratos Totalplay** — consulta contratos/cuentas asociados a un número
+  telefónico. Integración por especificar.
+- **App Totalplay** — recibe la solicitud de autorización biométrica (push) y devuelve el
+  resultado al checkout web. Requiere definir experiencia alternativa cuando el usuario no tenga
+  la app instalada.
+- **Pasarela de pagos** — soporta tarjeta, con posibilidad de plazos fijos y meses sin intereses.
+  Proveedor por acordar.
+- **Einstein (Salesforce)** — recomendaciones de producto, condicionado a que el storefront final
+  sea sobre Salesforce Commerce.
+- **Google Analytics** — instrumentación de todo el embudo (adquisición, navegación, búsqueda,
+  producto, carrito, login, checkout, autorización, compra). Eventos, propiedades, nomenclatura y
+  consentimiento — por definir.
+- **Deep linking / Universal Links (Smart URL)** — continuidad entre campaña, web y app,
+  preservando contexto de producto/carrito/checkout cuando sea técnicamente posible. Tecnología
+  exacta y fallback por plataforma — por definir. *No aplica al prototipo actual.*
 
 ---
 
 ## MCPs del proyecto
 
-<!-- Servidores MCP configurados para trabajar con este proyecto desde el agente de código.
-     Rellenar al configurarlos (ver "Protocolo de MCPs" en CLAUDE.md o el comando /mcp-setup).
-
-     Alcances posibles:
-     - user     → global del usuario, no vive en el repo
-     - project  → definido en .mcp.json, commiteado, lo hereda el equipo
-     - local    → solo para ese usuario y solo en este proyecto
-
-     Ejemplo:
-     | Servidor | Alcance | Para qué se usa | Variables necesarias |
-     |----------|---------|-----------------|----------------------|
-     | supabase | project | Consultar esquema y aplicar migraciones sin salir del editor | SUPABASE_ACCESS_TOKEN |
-     | resend   | project | Enviar emails de prueba y revisar entregas | RESEND_API_KEY |
-     | sentry   | user    | Revisar errores de producción | — (OAuth vía /mcp) |
--->
+<!-- Rellenar al configurar servidores MCP para este proyecto (ver "Protocolo de MCPs" en
+     CLAUDE.md o /mcp-setup). Ninguno configurado todavía. -->
 
 | Servidor | Alcance | Para qué se usa | Variables necesarias |
 |----------|---------|-----------------|----------------------|
 | <!-- --> | <!-- --> | <!-- --> | <!-- --> |
 
-<!-- Recordatorio: las claves reales nunca van en .mcp.json. Se referencian como ${VARIABLE}
-     y el valor vive en .env.local o en el entorno del shell. -->
-
 ---
 
 ## Estrategia de despliegue
 
-<!-- Describe el flujo desde desarrollo hasta producción.
-     Ramas, entornos (local / staging / producción), CI/CD si existe, variables de entorno por entorno.
-
-     Deja escrito también **quién despliega y con qué comando**. El agente no publica por su cuenta
-     (ver "Límites de ejecución" en CLAUDE.md): puede dejarlo todo preparado y explicado, pero el
-     botón lo pulsa una persona. Tener el procedimiento documentado aquí es lo que hace que esa
-     separación no cueste tiempo. -->
+Sin definir. Depende de la decisión de stack (Storefront Next vs. stack sobre AWS) y del
+proveedor de hosting/CDN asociado.
 
 ---
 
 ## Decisiones técnicas relevantes
 
-<!-- Registro de decisiones arquitectónicas importantes con su razonamiento.
-     Útil para no repetir debates ya resueltos.
-     Formato sugerido:
-     
-     ### [Fecha] — [Título de la decisión]
-     **Contexto:** por qué surgió la decisión
-     **Opciones consideradas:** qué alternativas se evaluaron
-     **Decisión:** qué se eligió
-     **Consecuencias:** qué implica a futuro -->
+### [Pendiente] — Storefront: Storefront Next vs. stack propio sobre AWS
+
+**Contexto:** el documento de negocio deja abiertas ambas opciones sin resolver cuál se usará
+para construir Totalplay Shop.
+**Opciones consideradas:** Storefront Next (con Einstein/recomendaciones nativas si el ecosistema
+es Salesforce Commerce); stack propio desplegado en Amazon AWS.
+**Decisión:** pendiente — debe tomarse con el equipo técnico antes de iniciar implementación.
+**Consecuencias:** condiciona catálogo, recomendaciones de producto, integraciones y estrategia de
+despliegue completas de este documento.
