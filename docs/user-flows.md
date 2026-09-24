@@ -131,6 +131,9 @@ flowchart TD
 - Autorización vencida sin respuesta → estado "autorización vencida" con opción de reintentar
   (timeout exacto: por definir).
 - Usuario sin la app instalada → experiencia alternativa, **por definir**.
+- **Pendiente de confirmar con negocio (ver "Preguntas abiertas" en [prd.md](./prd.md)):** si un
+  adeudo Telco vencido reduce o bloquea la elegibilidad evaluada en el paso 2, y si la validación
+  reforzada de montos > $2,500 (paso 5) requiere geolocalización del dispositivo.
 
 ---
 
@@ -235,3 +238,42 @@ flowchart TD
 ### Casos de error
 
 - Tecnología de deep linking / universal links y fallback por plataforma — por definir.
+
+---
+
+## [FLOW-07] — Historial y estado de pedidos
+
+*Flujo añadido en la revisión del PRD que introdujo [M-10] — no viene de un requisito de negocio
+explícito para Web Commerce, sino de un vacío detectado al comparar el PRD contra la matriz de
+accesos de la app y el workshop de Finanzas. Reembolsos/devoluciones quedan fuera hasta que
+negocio confirme si entran al MVP (ver "Preguntas abiertas" en [prd.md](./prd.md)).*
+
+**Actor:** Usuario autenticado con al menos una compra previa.
+**Trigger:** Accede a "Mis pedidos" desde su cuenta.
+**Resultado esperado:** Ve el listado de sus pedidos, con estado y detalle de cada uno,
+desglosado por seller si el pedido tuvo multicaptura.
+
+### Pasos
+
+1. El usuario autenticado accede a "Mis pedidos".
+2. El sistema muestra el listado de pedidos, más reciente primero.
+3. El usuario selecciona un pedido para ver el detalle.
+4. Si el pedido tuvo productos de varios sellers, el detalle muestra el estado de cada parte por
+   separado.
+
+### Diagrama
+
+```mermaid
+flowchart TD
+  A[Accede a Mis pedidos] --> B[Lista de pedidos]
+  B --> C[Selecciona un pedido]
+  C --> D{Multi-seller?}
+  D -->|Sí| E[Estado por seller]
+  D -->|No| F[Estado único del pedido]
+```
+
+### Casos de error
+
+- Pedido con estado "reembolso solicitado" o similar → **sin flujo definido todavía** (ver M-10 en
+  [prd.md](./prd.md)); tratar como bloqueante hasta que negocio confirme el alcance de
+  reembolsos/devoluciones para el MVP.

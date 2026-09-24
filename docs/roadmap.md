@@ -22,6 +22,8 @@ ejecute desde aquí.
 - [ ] [M-07] Autorización biométrica cruzada web → app
 - [ ] [M-08] Vinculación de usuario secundario a contrato existente
 - [ ] [M-09] Instrumentación de analytics del embudo completo
+- [ ] [M-10] Historial y estado de pedidos (añadido en revisión de PRD; sin reembolsos/devoluciones
+  hasta que negocio confirme si entran al MVP — ver "Preguntas abiertas" en [prd.md](./prd.md))
 - [ ] [S-01] Recomendaciones de producto (Einstein, si aplica al storefront elegido)
 - [ ] [S-02] Smart URL / continuidad web-app
 - [ ] [S-03] Recuperación de acceso sin depender exclusivamente de OTP
@@ -32,12 +34,17 @@ elegible) sin cobros duplicados, con el embudo instrumentado y con la aprobació
 Información sobre los flujos de autenticación y pago.
 
 **Decisiones bloqueantes antes de poder ejecutar esta fase con confianza** (ver "por definir" en
-[architecture.md](./architecture.md) y [prd.md](./prd.md)):
+[architecture.md](./architecture.md) y "Preguntas abiertas" en [prd.md](./prd.md)):
 - Stack del storefront (Storefront Next vs. stack propio sobre AWS).
 - Pasarela de pagos con tarjeta.
 - Mecanismo de respaldo cuando Passkeys no está disponible.
 - Manejo de fallas parciales de pago/captura por seller.
-- Reglas de elegibilidad y validación reforzada de Préstamo Totalplay para montos > $2,500.
+- Reglas de elegibilidad y validación reforzada de Préstamo Totalplay para montos > $2,500,
+  incluyendo si un adeudo Telco vencido afecta la elegibilidad (M-06).
+- Si reembolsos/devoluciones entran al MVP de Buen Fin (M-10).
+- Conflicto de fecha entre el lanzamiento de Web Commerce (finales de octubre) y la entrega del
+  sistema de diseño de la app (30 de diciembre) — ver [prd.md](./prd.md#riesgos-y-dependencias-críticas-de-calendario).
+- Si Web Commerce depende de CIAM/CDP del ecosistema (hoy inexistentes) para M-02/M-03.
 
 ---
 
@@ -48,6 +55,8 @@ Información sobre los flujos de autenticación y pago.
 - [ ] Promociones diferenciadas para clientes Totalplay frente a público general (MVP 2.0).
 - [ ] Ratings y reviews de producto, si se priorizan.
 - [ ] Ratings/reviews y campañas dinámicas y avanzadas.
+- [ ] [C-02] Pago con gemas T-Premia — condicionado a que negocio confirme que "Marketplace" en
+  las reglas de T-Premia incluye Web Commerce (ver "Preguntas abiertas" en [prd.md](./prd.md)).
 
 ---
 
