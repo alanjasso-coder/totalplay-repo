@@ -24,6 +24,47 @@ ninguna de las dos.
 
 ---
 
+## Estado del backend compartido del ecosistema (assessment técnico, oct 2025)
+
+Este es contexto de infraestructura **a nivel Totalplay**, no del código de Web Commerce, pero
+condiciona qué es realmente viable en el MVP: si Web Commerce consume los mismos servicios de
+identidad/contratos que la app, hereda estos mismos huecos.
+
+- **No existe BFF (Backend for Frontend) hoy.** Es el punto identificado como más frágil de la
+  arquitectura actual: sin él, la lógica se traslada al front (apps más pesadas), hay
+  acoplamiento front-backend, y se pierde escalabilidad hacia nuevas interfaces.
+- **CIAM (gestión de identidad de cliente) y CDP (Customer Data Platform) no existen** — CIAM está
+  "en definición para desarrollo interno"; CDP requiere integrar una plataforma nueva (se evalúan
+  Segment, Salesforce Data Cloud o desarrollo interno; para CIAM, Salesforce Identity, Auth0/Okta
+  o AWS Cognito — sin proveedor decidido en ninguno de los dos casos). **Esto es directamente
+  relevante para Web Commerce:** M-02/M-03 (login y detección de cliente Totalplay, ver
+  [prd.md](./prd.md)) dependen de que exista una gestión de identidad real.
+- **Data Lake parcial**, alimentado en batch "a día vencido", no en tiempo real.
+- Backend, motor de recomendaciones, feature store y testing A/B están marcados como "desarrollo
+  desde cero" en el assessment.
+- Cinco desafíos técnicos documentados explícitamente: lentitud/riesgo en despliegues, falta de
+  observabilidad, problemas de rendimiento, baja escalabilidad ante picos, vulnerabilidades de
+  seguridad por gestión de identidad inconsistente.
+
+**Stack recomendado para la app móvil** (no aplica directamente al storefront web, pero es el
+contexto de plataforma del resto del ecosistema): **Flutter + KMP** (Kotlin Multiplatform),
+arquitectura de superapp *Shell + microapps*, puntuación más alta (9.05) frente a 100% nativo
+(7.9-9.05 según lectura de la tabla original — hay ambigüedad de columnas en el documento fuente,
+confirmar contra el PDF original antes de citar como definitivo) y 100% Ionic (7.25).
+
+**Roadmap de personalización del ecosistema** (aplica a ambos productos si comparten datos de
+cliente): one-to-many (actual) → one-to-some (segmentos, MVP deseable) → data-driven (scoring,
+propensión, contexto en tiempo real) → orquestación inteligente → agentes de IA autónomos. Motor
+de decisión objetivo: latencia P95 < 200ms.
+
+**Implicación directa para Web Commerce:** antes de comprometerse con fechas de M-03, M-06 y M-07
+(identificación de cliente Totalplay, elegibilidad y autorización biométrica de Préstamo
+Totalplay), confirmar con el equipo técnico si estos flujos dependen de CIAM/CDP aún no
+construidos o si Web Commerce puede consumir un servicio de contratos/identidad ya existente de
+forma independiente.
+
+---
+
 ## Diagrama de componentes
 
 <!-- Reemplazar con el diagrama real una vez se cierre el stack. El diagrama siguiente

@@ -4,6 +4,11 @@
      sino una guía de prioridades.
      Actualizar cuando algo pase de una fase a otra, o cuando se redefinan las prioridades. -->
 
+**Prioridad actual del repo: Web Commerce (Fase 1 abajo).** El roadmap del rediseño de la app
+(sección "Roadmap del ecosistema — app Totalplay" al final de este documento) es contexto para
+entender dependencias compartidas (sistema de diseño, backend, identidad), no trabajo que se
+ejecute desde aquí.
+
 ---
 
 ## Fase 1 — MVP (objetivo: finales de octubre, previo al Buen Fin)
@@ -64,3 +69,27 @@ Información sobre los flujos de autenticación y pago.
 | Pago mediante QR como nuevo desarrollo | Decisión explícita de negocio de no implementarlo por el momento |
 | Ratings y reviews en el MVP | Fuera de alcance salvo que se priorice explícitamente |
 | Promociones diferenciadas por segmento en el MVP | Se consideran para una versión posterior (MVP 2.0), no bloquean el lanzamiento del Buen Fin |
+
+---
+
+## Roadmap del ecosistema — app Totalplay (contexto, no ejecutado desde este repo)
+
+Referencia para entender de qué depende Web Commerce (diseño, backend, identidad) y cuándo. Ver
+detalle completo en [business.md](./business.md#visión-de-ecosistema-hacia-una-super-app).
+
+**Sprints (documento maestro de estrategia, Hibrids):**
+- Sprint 0 (sep-oct): Look & Feel + Home + 1 servicio — **15 octubre**.
+- Sprint 1 (oct-nov): **MVP funcional de la app** — **3 noviembre**.
+- Sprint 2: entrega **20 noviembre**.
+- Sprint 3: entrega **19 diciembre**.
+- **Sistema de diseño completo: 30 diciembre** — Web Commerce depende de esta entrega para tener
+  tokens definitivos (ver [design-system.md](./design-system.md)).
+
+**Bloqueos de MVP de la app señalados por el propio documento:** implementación de CIAM,
+integración de CDP, integración de Parrilla de contenido en backend, categorización de productos
+en Marketplace, vinculación de cuenta Telco, convenios con plataformas de streaming (Netflix,
+Disney, etc.). Varios de estos son compartidos con Web Commerce si consume los mismos servicios
+de identidad/contratos (ver [architecture.md](./architecture.md)).
+
+**Roadmap de personalización (ecosistema):** One-to-Many (actual) → One-to-Some (MVP, segmentos)
+→ One-to-One (evolución, IA).

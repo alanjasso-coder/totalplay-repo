@@ -36,6 +36,14 @@ Web Commerce resuelve esto abriendo un canal de venta público, indexable y opti
 adquisición, que además permite a los clientes Totalplay aprovechar un medio de pago exclusivo
 (Préstamo Totalplay) que hoy no está disponible fuera de la app.
 
+El research del rediseño de app (ver [business.md](./business.md#diagnóstico-de-negocio-research-ago-oct-2025))
+confirma la oportunidad: la app tiene 48.24% de adopción mensual pero solo 7.6% de uso va a
+Marketplace, y su interfaz está "pensada solo para clientes actuales" — la persona de research
+más asociada a Web Commerce (Luis Fernández, "Explorador Digital", ver
+[business.md](./business.md#perfiles-de-usuario-del-ecosistema)) tiene como necesidad explícita
+comparar costos/beneficios y contratar online sin fricción, sin registro obligatorio previo — algo
+que hoy no existe fuera de la app.
+
 ---
 
 ## Usuario objetivo
@@ -51,6 +59,13 @@ Se identifican cuatro segmentos:
 - **Usuario secundario del hogar** — Puede solicitar vincularse a un contrato existente. Requiere
   autorización del titular mediante el flujo ya diseñado para la app (ver
   [FLOW-04] en [user-flows.md](./user-flows.md)).
+
+**Persona de research más representativa del visitante/cliente nuevo:** Luis Fernández,
+"Explorador Digital" (31a, consultor de marketing digital, Guadalajara; usa fintechs, super apps
+de delivery, comparadores). Frustraciones citadas en research: falta de claridad en
+precios/condiciones, interfaz pensada solo para clientes actuales, sin testimonios/diferenciadores
+visibles — directamente accionables como criterios de diseño para M-01 y M-02. Detalle completo de
+personas en [business.md](./business.md#perfiles-de-usuario-del-ecosistema).
 
 ---
 
