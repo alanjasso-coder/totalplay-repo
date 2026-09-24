@@ -30,7 +30,10 @@ como producto operativo de este repo.
   (sprints, fechas, bloqueos), dejando explícito que la prioridad de ejecución de este repo es
   Web Commerce.
 - `docs/prd.md` — se conectó el problema/usuario objetivo con la persona de research real (Luis
-  Fernández, Explorador Digital) y con datos concretos de adopción/uso de Marketplace.
+  Fernández, Explorador Digital), con datos concretos de adopción/uso de Marketplace, y con la
+  matriz de accesos real de la app (`Matriz acceso TP APP - Tipología usuarios.xlsx`, hallada tras
+  el primer barrido de PDFs) que confirma que el Explorador puede navegar y agregar al carrito sin
+  registrarse, validando el orden de pasos de [FLOW-01].
 
 ## Por qué
 

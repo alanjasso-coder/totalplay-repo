@@ -83,6 +83,11 @@ personas en [business.md](./business.md#perfiles-de-usuario-del-ecosistema).
   por categoría y accede a páginas de categoría, producto y tienda/seller.
   *Negativo:* dado un término de búsqueda sin resultados, cuando busca, entonces ve un estado
   vacío explicativo, no un error.
+  *Confirmado por la matriz de accesos de la app* (`Documentación contextual/.../Matriz acceso TP
+  APP - Tipología usuarios.xlsx`): el "Explorador" (visitante sin cuenta) ve catálogo, categorías,
+  buscador, página de producto y puede **agregar al carrito** sin registrarse — el registro se
+  exige solo al intentar comprar, no antes. Esto valida el orden de pasos de [FLOW-01] en
+  [user-flows.md](./user-flows.md): explorar y agregar al carrito primero, autenticarse después.
 
 - **[M-02] Registro e inicio de sesión** — Dado un visitante sin cuenta, cuando se registra o
   inicia sesión con Passkeys/FIDO2 (o el mecanismo de respaldo que se defina), entonces queda
