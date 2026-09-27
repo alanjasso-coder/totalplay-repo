@@ -12,78 +12,115 @@ El sistema de diseño **no se crea desde cero para este proyecto**: la restricci
 negocio es reutilizar el sistema de diseño de la nueva app de Totalplay (Hibrids, gobernado en
 Figma) como base, adaptando componentes, patrones y tokens a una experiencia web responsiva.
 
-Lo que sigue viene de dos entregables de Hibrids — *Guía Estratégica Voz y Tono* y *Propuesta
-Look&Feel TP APP* — extraídos de PDF. Varios valores tienen ambigüedad señalada explícitamente
-abajo (dos blancos, dos negros, dos lecturas del balance de tono): **antes de construir UI final,
-validar contra el archivo Figma fuente**, no solo contra este documento.
+Este documento es la **fuente de verdad única para todo el proyecto** — no está organizado por
+flujo ni por feature. Cualquier parte del producto (login, registro, vinculación, invitaciones,
+perfilado, checkout, etc.) consulta y extiende este mismo documento.
 
-**Link al archivo de Figma:** por añadir.
+**Tokens y colores:** extraídos directamente vía API REST de Figma del archivo
+**`tp-foundations`** (`ecdaaD2VkGjvYb2TuXm5ss`) — son valores reales, no aproximados. Resuelven las
+ambigüedades que venían de los PDFs de marca (ver nota en "Paleta de colores").
+
+**Componentes:** extraídos del archivo **`tp-design-system`** (`J0tvhyTKbjPl4C2H1QDMSo`) — índice
+completo en "Componentes definidos"; detalle a profundidad se añade progresivamente conforme se
+necesita en cualquier parte del proyecto.
+
+**Voz/tono/ilustración** siguen viniendo de los PDFs de marca de Hibrids (*Guía Estratégica Voz y
+Tono*, *Propuesta Look&Feel TP APP*) — esas secciones no tienen archivo Figma equivalente todavía.
+
+**Links a los archivos de Figma:**
+- Fundamentos (tokens): `https://www.figma.com/design/ecdaaD2VkGjvYb2TuXm5ss/tp-foundations`
+- Design System (componentes): `https://www.figma.com/design/J0tvhyTKbjPl4C2H1QDMSo/tp-design-system`
+- Flujos de trabajo: `https://www.figma.com/design/A5b8m755x46FlWW2Qb5YXL/`
 
 ---
 
 ## Paleta de colores
 
 Dark mode es el **modo principal** de la app (decisión estratégica, no solo estética — ver
-"Tono visual" más abajo). Paleta con nombre de token confirmado en el documento fuente:
+"Tono visual" más abajo). Escala completa real, extraída de `tp-foundations` vía API (9 familias
++ neutrales + semánticos):
 
-| Familia (token) | 100 | 500 | 600 | 1000 |
-|---|---|---|---|---|
-| gray | #cfd4df | #6e7e9f | #5b6b89 | #1a1f28 |
-| blue (primary) | #cdf7ff | #14daff | #00caf0 | #005261 |
-| green | #f6fcd9 | #d3f141 | #caee1c | #536207 |
-| yellow | #fffbd0 | #feee1e | #f6e501 | #635c01 |
-| orange | #ffedd2 | #ffa51d | #f79500 | #633c00 |
-| red | #ffd4d1 | #ff291a | #f51000 | #630600 |
-| pink | #ffcde6 | #ff1388 | #ef0076 | #610030 |
-| purple | #eacfff | #9410ff | #8200ec | #350060 |
-| neutrals | #d1d1d1 | #767676 | #5f5f5f | #141414 |
+| Familia | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| gray | #cfd4df | #b6bfcf | #9ea9bf | #8694af | #6e7e9f | #5b6b89 | #4b5871 | #3b4559 | #2b3240 | #1a1f28 |
+| neutral | #d1d1d1 | #bbbbbb | #a4a4a4 | #8d8d8d | #767676 | #5f5f5f | #494949 | #323232 | #1b1b1b | #141414 |
+| blue (primary) | #cdf7ff | #9cf0ff | #6ae8ff | #38e0ff | #14daff | #00caf0 | #00accc | #008ea8 | #007085 | #005261 |
+| green | #f6fcd9 | #edf9b3 | #e5f78d | #dcf467 | #d3f141 | #caee1c | #b1d210 | #92ad0d | #72880a | #536207 |
+| yellow | #fffbd0 | #fff8a1 | #fef472 | #fef143 | #feee1e | #f6e501 | #d1c301 | #aca001 | #887e01 | #635c01 |
+| orange | #ffedd2 | #ffdba5 | #ffc977 | #ffb74a | #ffa51d | #f79500 | #d27e00 | #ad6800 | #885200 | #633c00 |
+| red | #ffd4d1 | #ffa9a3 | #ff7f76 | #ff5448 | #ff291a | #f51000 | #d00e00 | #ac0b00 | #870900 | #630600 |
+| pink | #ffcde6 | #ff9bcd | #ff69b3 | #ff379a | #ff1388 | #ef0076 | #cb0065 | #a80053 | #840041 | #610030 |
+| purple | #eacfff | #d49fff | #bf70ff | #a940ff | #9410ff | #8200ec | #6f00c9 | #5c00a6 | #480083 | #350060 |
 
-Semánticos: `danger-100 #fb3748` / `danger-200 #d00416` · `warning-100 #ffdb43` /
-`warning-200 #dfb400` · `success-100 #84ebb4` / `success-200 #1fc16b`.
+Neutrales adicionales: `neutral-50 #e8e8e8` · **`white #fcfcfc`** (confirmado — no `#ffffff`).
 
-Escala completa (10 escalones por familia) disponible en el changelog de inicialización del
-proyecto / documentación fuente. **Ambigüedad sin resolver en el documento original:**
-- Blanco: aparece `#ffffff` y `#fcfcfc` sin indicar cuál es el oficial.
-- Negro/fondo base de dark mode: aparece `#141414` y `#121212` sin indicar cuál prevalece.
-- Existe un segundo bloque completo de swatches sin nombre de token (candidato a "paleta
-  original" pre-optimización) — no usarlo sin confirmar con el equipo de diseño cuál de los dos
-  bloques es el vigente.
+Semánticos:
+- **danger:** `danger-100 #fb3748` / `danger-200 #d00416`
+- **warning:** `warning-100 #ffdb43` / `warning-200 #dfb400`
+- **success:** `success-100 #84ebb4` / `success-200 #1fc16b`
+
+**Ambigüedades previas (de los PDFs de marca) ya resueltas con datos reales de Figma:**
+- ~~Blanco: #ffffff vs #fcfcfc~~ → **`#fcfcfc` es el oficial.**
+- ~~Negro/fondo base: #141414 vs #121212~~ → **`neutral-1000 #141414` es el oficial**, `#121212`
+  no aparece en `tp-foundations`.
+- El "segundo bloque de swatches sin nombre" de los PDFs de marca no aparece en el archivo real —
+  se descarta, la tabla de arriba es la única vigente.
 
 No hay mapeo documentado de qué hex corresponde a cada "Servicio Totalplay" (Asistente,
-Conexiones, Pagos, Entretenimiento, Shop) aunque el patrón de color-por-servicio sí está descrito
-como principio ("el color actúa como guía cognitiva").
+Conexiones, Pagos, Entretenimiento, Shop) — sigue pendiente, no estaba en `tp-foundations`.
 
-| Rol | Fuente | Valor |
+| Rol | Token | Valor |
 |-----|--------|-------|
-| Primary | blue | #14daff (500) |
-| Background (dark) | neutrals/gray | #141414 o #121212 — confirmar |
-| Text primary | — | por confirmar contra Figma (no dar por hecho blanco puro; el doc recomienda evitar `#FFF` puro) |
-| Error | red / danger | #f51000 (red-600) o #fb3748 (danger-100) — confirmar cuál es semántico |
-| Success | success | #1fc16b (success-200) |
+| Primary | blue-500 | #14daff |
+| Background (dark) | neutral-1000 | #141414 |
+| Superficie/blanco | white | #fcfcfc |
+| Error | danger-100 | #fb3748 |
+| Success | success-200 | #1fc16b |
+| Warning | warning-100 | #ffdb43 |
 
 ---
 
 ## Tipografía
 
-Dos familias nombradas explícitamente, sin asignación heading/body documentada:
+**Corrección importante:** `tp-foundations` confirma **una sola tipografía de producto: Manrope**
+(`type/family/sans`). Montserrat aparecía en el PDF de marca como comparativa/candidata, pero el
+archivo de tokens real del producto no la declara — no usar Montserrat en Web Commerce salvo que
+el equipo de diseño confirme lo contrario.
 
-- **Manrope** — personalidad "cercana, versátil, con un toque urbano; inclusividad, estabilidad y
-  confianza".
-- **Montserrat** — personalidad "técnica y depurada; innovación, modernidad limpia y enfoque
-  digital".
+**Escala de tamaños (`type/size`, px):**
+`xxs` 12 · `xs` 14 · `sm`/`md` 16 · `lg` 18 · `xl` 20 · `2xl` 24 · `3xl` 30 · `4xl` 36 · `5xl` 48 ·
+`6xl` 60 · `7xl` 72 · `8xl` 96 · `9xl` 128.
+*(Nota: `sm` y `md` comparten el mismo valor, 16px, en el archivo fuente — no es error de
+transcripción, así está definido.)*
 
-**No especificado en la fuente:** asignación heading vs. body, pesos (regular/medium/bold),
-tamaños en px/pt, line-height. Confirmar contra Figma antes de implementar.
+**Pesos (`type/weight`):**
+`thin` 100 · `extralight` 200 · `light` 300 · `normal` 400 · `medium` 500 · `semibold` 600 ·
+`bold` 700 · `extrabold` 800 · `black` 900.
+
+**Line-height (`type/lineHeight`, px):**
+`1` 16 · `2` 20 · `3` 24 · `4` 28 · `5` 32 · `6` 36 · `7` 40 · `8` 48 · `9` 64 · `10` 80 · `11` 96 ·
+`12` 128 · `13` 160.
+
+**Sigue sin especificar:** qué combinación exacta de tamaño+peso+line-height forma cada nivel
+semántico (H1, H2, body, caption, etc.) — el archivo da la escala completa de valores posibles,
+pero no un type-ramp con nombres semánticos ya armado. Definir esto es trabajo de la próxima
+sesión que construya componentes de texto.
 
 ---
 
 ## Espaciado y grid
 
-Cobertura mínima requerida: móvil, tablet y escritorio. Breakpoints exactos — por definir. El
-documento fuente confirma que existe un proceso de tokenización iniciado para `font-family`,
-`font-size`, `font-weight`, `margins`, `paddings`, `opacity`, `elevations`, `strokes`, `colors`,
-`border-radius` — pero sin valores numéricos en el texto disponible; los valores reales están solo
-en el archivo Figma.
+**Breakpoints (confirmados con negocio, no vienen de Figma):**
+- `md` — 48rem / 768px — layout de tablet
+- `lg` — 64rem / 1024px — layout de escritorio
+- Ancho máximo de contenedor — 1280px
+
+**Escala de tamaño/espaciado (`sizing`, px, de `tp-foundations`):**
+`0` · `2` · `4` · `8` · `12` · `16` · `20` · `24` · `28`.
+
+`margin`/`padding` en el archivo fuente solo documentan explícitamente el caso `0`
+(`margin/m-0`, `padding/p-0`) — el resto de la escala de spacing usa los mismos valores que
+`sizing` de arriba (no hay una escala de margin/padding separada y distinta documentada en Figma).
 
 ---
 
@@ -102,8 +139,33 @@ componente que se construya, incluida la web):
 Patrón de card recurrente en los mockups: card de "Servicio Totalplay" con etiqueta superior,
 nombre del servicio y CTA "Ver más".
 
-**No especificado:** valores de border-radius, tamaño/blur/offset de sombras, grosor de bordes,
-padding de botones — solo están nombradas como categorías de tokens a definir.
+### Tokens de superficie y forma (valores reales, `tp-foundations`)
+
+**Border radius (px):**
+`none` 0 · `xs` 2 · `sm` 4 · `md` 6 · `lg` 8 · `xl` 12 · `2xl` 16 · `3xl` 24 · `full` 999.
+
+**Border width (px):** `0` · `2` · `4` · `8` · `DEFAULT` 1.
+
+**Opacity (%):** escala completa de 5 en 5 desde `0` hasta `100` (0, 5, 10, 20, 25, 30, 40, 50,
+60, 70, 75, 80, 90, 95, 100).
+
+**Blur (px):** `none` 0 · `sm` 4 · `DEFAULT` 8 · `md` 12 · `lg` 16 · `xl` 24 · `2xl` 40 · `3xl` 64.
+
+**Shadow** (formato `offsetX offsetY blur spread color alpha`, dos capas cuando aplica):
+- `xs`: `0px 1px 2px 0px #000000 5%`
+- `2xs`: `0px 1px 0px 0px #000000 5%`
+- `sm`: capa1 `0px 1px 3px 0px #000000 10%` + capa2 `0px 1px 2px -1px #000000 10%`
+- `DEFAULT`: capa1 `0px 4px 6px -1px #000000 10%` + capa2 `0px 2px 4px -2px #000000 10%`
+- `md`: capa1 `0px 10px 15px -3px #000000 10%` + capa2 `0px 4px 6px -4px #000000 10%`
+- `lg` / `xl`: capa1 `0px 20px 25px -5px #000000 10%` + capa2 `0px 8px 10px -6px #000000 10%`
+  *(nota: `lg` y `xl` tienen exactamente los mismos valores en el archivo fuente)*
+- `2xl`: `0px 25px 50px -12px #000000 25%`
+- `inner`: `0px 2px 4px 0px #000000 5%`
+- `none`: sin sombra
+
+Relevante para decidir el componente de identificación (drawer/modal): con estos valores, un
+drawer o modal elevado debería usar `shadow/lg` o `shadow/xl` (son idénticos) para separarse
+visualmente del contenido de fondo.
 
 ---
 
@@ -156,8 +218,111 @@ storefront genérico desconectado del resto del ecosistema.
 
 ## Componentes definidos
 
-<!-- A medida que se traducen componentes del Figma de la app a código web, documentarlos aquí:
-     nombre, propósito, props principales, cuándo usarlo y cuándo no. -->
+Fuente: archivo `tp-design-system` (`J0tvhyTKbjPl4C2H1QDMSo`). **88 páginas totales, 76 son
+componentes reales** (el resto: introducción, separadores, portada).
+
+### Índice completo (76 componentes)
+
+| Componente | Categoría |
+|---|---|
+| view header | NAVIGATION |
+| block header | NAVIGATION |
+| nav bar | NAVIGATION |
+| smart access | NAVIGATION |
+| ia header | NAVIGATION |
+| wizard footer | NAVIGATION |
+| tabs | NAVIGATION |
+| buttons | DATA ENTRIES |
+| boton carritos | DATA ENTRIES |
+| inline snack | DATA ENTRIES |
+| dialog | DATA ENTRIES |
+| icon buttons | DATA ENTRIES |
+| derivative icon button | DATA ENTRIES |
+| ia textarea | DATA ENTRIES |
+| ia input | DATA ENTRIES |
+| menu items | DATA ENTRIES |
+| list item toggle | DATA ENTRIES |
+| list item counter | DATA ENTRIES |
+| toggle | DATA ENTRIES |
+| checkbox | DATA ENTRIES |
+| texto largo accionable | DATA ENTRIES |
+| input | DATA ENTRIES |
+| input masked | DATA ENTRIES |
+| dropdown | DATA ENTRIES |
+| pop up | DATA ENTRIES |
+| calendar | DATA ENTRIES |
+| header cards | DATA DISPLAYS |
+| header home | DATA DISPLAYS |
+| header tienda | DATA DISPLAYS |
+| header contenido | DATA DISPLAYS |
+| card secundaria | DATA DISPLAYS |
+| card terciaria | DATA DISPLAYS |
+| card recomendaciones ia | DATA DISPLAYS |
+| card primaria | DATA DISPLAYS |
+| card ia [widgets] | DATA DISPLAYS |
+| card shortcuts ia | DATA DISPLAYS |
+| card categoria | DATA DISPLAYS |
+| card grid universo | DATA DISPLAYS |
+| chip perfilamiento | DATA DISPLAYS |
+| chip | DATA DISPLAYS |
+| card multimedia grid | DATA DISPLAYS |
+| notificaciones | DATA DISPLAYS |
+| card multimedia | DATA DISPLAYS |
+| card programa | DATA DISPLAYS |
+| colapsables | DATA DISPLAYS |
+| card opciones | DATA DISPLAYS |
+| card producto | DATA DISPLAYS |
+| full hero | DATA DISPLAYS |
+| card reseña | DATA DISPLAYS |
+| bloque contenido | DATA DISPLAYS |
+| variante producto | DATA DISPLAYS |
+| detalle producto | DATA DISPLAYS |
+| conversacion | DATA DISPLAYS |
+| card menu | DATA DISPLAYS |
+| card permisos | DATA DISPLAYS |
+| card resumen restaurante | DATA DISPLAYS |
+| header restaurante | DATA DISPLAYS |
+| card carrito | DATA DISPLAYS |
+| card servicios | DATA DISPLAYS |
+| card dispositivo | DATA DISPLAYS |
+| card finanzas | DATA DISPLAYS |
+| card entretenimiento | DATA DISPLAYS |
+| canal | DATA DISPLAYS |
+| card resumen finanzas | DATA DISPLAYS |
+| recorrido guiado | DATA DISPLAYS |
+| previerw foto | DATA DISPLAYS |
+| chip TP | FEEDBACK |
+| ia loader | FEEDBACK |
+| stepper | FEEDBACK |
+| snackbar | FEEDBACK |
+| progress bar | FEEDBACK |
+| badge | FEEDBACK |
+| stepper | FEEDBACK |
+| loader | FEEDBACK |
+| keyboard | OS |
+| keyboard_numbers | OS |
+
+### Detalle de componentes documentados
+
+<!-- Se llena progresivamente conforme se necesita en cualquier parte del proyecto — no está
+     acotado a un flujo específico. Cada entrada: props reales, variantes, y qué tokens de la
+     sección "Tokens de superficie y forma" / "Paleta de colores" consume. -->
+
+#### `button`
+
+Componente tipo `COMPONENT_SET` con **36 variantes** (3 × 2 × 3 × 2):
+- `variant`: `primary` · `secondary` · `tertiary`
+- `state`: `default` · `disabled`
+- `tamaño`: `md` · `sm` · `xs`
+- `universo`: `off` · `on`
+
+Estructura interna: icono izquierdo (opcional, instance-swap) + label de texto + icono derecho
+(opcional, instance-swap). Propiedades expuestas: `label` (texto), `show left icon` / `Show right
+icon` (booleanos), `Instance L` / `Instance R` (instance-swap para el ícono).
+
+Confirmado por instancia real: usa **variables** (no valores fijos) para `paddingTop/Bottom`,
+`itemSpacing`, `size`, `rectangleCornerRadii`, `fills` y `strokes` — ligado a los tokens de
+`tp-foundations` de esta misma página, no a valores hardcodeados.
 
 ---
 

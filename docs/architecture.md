@@ -133,17 +133,27 @@ graph TD
 - **Deep linking / Universal Links (Smart URL)** — continuidad entre campaña, web y app,
   preservando contexto de producto/carrito/checkout cuando sea técnicamente posible. Tecnología
   exacta y fallback por plataforma — por definir. *No aplica al prototipo actual.*
+- **Figma API REST** (lectura, no MCP) — usada para consultar `tp-foundations` y
+  `tp-design-system` directamente vía `curl` con un token personal de solo lectura, cuando el MCP
+  de Figma está bloqueado por límite de asiento/plan (ver más abajo). Token en `FIGMA_TOKEN`
+  (`.env.local`, nunca en `.mcp.json`). Scopes necesarios: `file_content:read`,
+  `library_content:read`, `team_library_content:read`. El endpoint de Variables
+  (`/v1/files/:key/variables/local`) requiere el scope `file_variables:read` y probablemente plan
+  Enterprise — no confirmado, sin acceso todavía.
 
 ---
 
 ## MCPs del proyecto
 
-<!-- Rellenar al configurar servidores MCP para este proyecto (ver "Protocolo de MCPs" en
-     CLAUDE.md o /mcp-setup). Ninguno configurado todavía. -->
-
 | Servidor | Alcance | Para qué se usa | Variables necesarias |
 |----------|---------|-----------------|----------------------|
-| <!-- --> | <!-- --> | <!-- --> | <!-- --> |
+| Figma (plugin MCP) | user (OAuth, cuenta personal) | Leer/escribir FigJam y archivos de diseño (`use_figma`, `get_figjam`, `get_metadata`) | — (OAuth) |
+
+**Estado conocido (2026-09):** el MCP de Figma está limitado por **asiento de equipo + tier de
+plan**, no por archivo compartido — un archivo con "puede editar" no basta si el asiento en ese
+equipo es View/Collab (ver tabla de límites en la documentación oficial de Figma). Mientras no se
+resuelva, se usa el **API REST de Figma con token personal** como alternativa de solo lectura —
+ver "Integraciones externas" arriba.
 
 ---
 
