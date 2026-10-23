@@ -88,17 +88,36 @@ El procedimiento completo —comprobar lo ya configurado, elegir alcance (`user`
 
 ## Descripción del proyecto
 
-Totalplay Shop es la tienda web (web commerce) de Totalplay: una plataforma de e-commerce abierta
-tanto a clientes Totalplay como a público general, con catálogo, carrito unificado multi-seller y
-checkout con tarjeta o con Préstamo Totalplay (autorizado por biometría desde la app móvil).
-Usuario objetivo: visitantes públicos, clientes Totalplay nuevos, clientes Totalplay titulares y
-usuarios secundarios del hogar (ver `docs/prd.md`). Es parte del ecosistema digital omnicanal de
-Totalplay (app + web), documentado en `docs/business.md`.
+**Foco actual (desde 2026-10-13): el portal web Marketplace de Totalplay** (Totalplay Shop,
+`totalplayshop.mx`), ya publicado y abierto al público. Lo construyó Sistemas (TI) con IA tomando
+Amazon como modelo. El equipo es de diseño (UX/UI) y no construye código: audita la usabilidad que
+bloquea la compra y entrega a Sistemas fichas de mejora en Notion, concretas y listas para que las
+implemente con IA. Dirección (Anabel) las prioriza en la revisión diaria de las 5 pm. No hay product
+owner desde el 2026-10-13 (Jovani Ruiz ya no está). Prioridades vigentes (revisión del 2026-10-22):
+landing de sellers → categorías/PLP, PDP, tiendas oficiales y checkout → Mi cuenta y login/registro.
+Ver `docs/roadmap.md` (Foco actual) y `Dudas abiertas – Login y registro (web y app).md`.
 
-**Nombre:** Totalplay Shop (Web Commerce)
-**Descripción:** Tienda web de Totalplay con checkout con tarjeta y Préstamo Totalplay vía
-autorización biométrica cruzada web-app.
-**Estado actual:** En desarrollo — MVP en definición, objetivo de lanzamiento a finales de octubre.
+**Rediseño de la app de Totalplay** — fue el foco del 2026-10-05 al 2026-10-13 y **está en pausa**.
+Hibrids (la agencia que lo entregó) ya no participa: el diseño y su design system son del equipo. Sus
+gaps y el perfilamiento progresivo (`docs/gaps-rediseno.md`, `docs/perfilamiento-progresivo.md`) se
+conservan para retomarlo; las historias de usuario de la app se rehacerán con producto. El flujo de
+login de ese rediseño es la base acordada para el login de la web.
+
+**Web Commerce (PRD original)** — la tienda que planteaba `docs/prd.md`, con carrito multi-seller y
+checkout con tarjeta o Préstamo Totalplay (autorizado por biometría desde la app) — **sigue en pausa
+como documento, no descartada**. No describe el portal publicado: ese portal lo hizo Sistemas sin
+seguir el PRD (se entra con teléfono, código por WhatsApp y contraseña, sin Passkeys). Su
+documentación (`docs/prd.md`, `docs/user-flows.md`, `docs/data-model.md`, `docs/architecture.md`)
+se conserva como contexto: varias de sus dudas (identidad, contratos, Préstamo, Passkeys vs OTP)
+siguen vivas en el portal y en la app. Las reglas de "Qué NO hacer" sobre Web Commerce aplican si
+se retoma. Ecosistema omnicanal (app + web): `docs/business.md`.
+
+**Nombre:** Portal web Marketplace / Totalplay Shop (foco) · Rediseño de la app (en pausa) · Web
+Commerce, PRD original (en pausa)
+**Descripción:** Mejorar el portal web publicado para que cualquiera pueda navegar y comprar,
+entregando a Sistemas propuestas de diseño concretas y priorizadas por dirección.
+**Estado actual:** Landing de sellers por cerrar esta semana; después, páginas de navegación y
+checkout. Login/registro y Mi cuenta, diferidos. Rediseño de la app y Web Commerce en pausa.
 
 ---
 
@@ -138,11 +157,24 @@ Todavía no hay código de aplicación (sin stack decidido). Estructura actual d
 producto:
 
 ```
-docs/             → documentación del proyecto (ver sección anterior)
-docs/features/    → fichas de las features acordadas, con su tabla de cobertura
-changelog/        → registro de cambios (ver protocolo más abajo)
-mejoras/          → ideas futuras no implementadas
+docs/                          → documentación del proyecto (ver sección anterior)
+docs/features/                 → fichas de las features acordadas, con su tabla de cobertura
+changelog/                     → registro de cambios (ver protocolo más abajo)
+mejoras/                       → ideas futuras no implementadas
+Documentación contextual/      → fuentes originales (PDFs, xlsx, docx de Hibrids y workshops)
+sesion-workshop/               → clasificación del backlog de 135 items y preguntas para Rafa
+flows figma/                   → prompts y flujos exportados de Figma
+portal-web/                    → material del portal web; recomendaciones-visuales/ son las
+                                 pantallas de referencia que acompañan las fichas de mejora
+transcripciones web/           → transcripciones de las sesiones del portal web (desde el 13 oct)
+transcripciones_sesiones/      → transcripciones de las sesiones del rediseño de la app (28 sep – 12 oct)
+reports/, research_notes/      → investigación de perfilamiento progresivo y fricción UX
+repositorio-maestro-borrador/  → estructura vacía del repo maestro del equipo; sin versionar,
+                                 pensada para moverse a su propio repositorio (no es este repo)
 ```
+
+En la raíz, `Dudas abiertas – Login y registro (web y app).md` reúne las dudas de login y registro
+para Sistemas y DSI, con las respuestas que ya llegaron.
 
 Se documentará la estructura de `src/` (o equivalente) en cuanto arranque la implementación y se
 actualizará `docs/architecture.md` en la misma sesión.
