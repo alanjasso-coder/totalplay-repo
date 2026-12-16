@@ -13,6 +13,7 @@ en [`../archivo/`](../archivo/README.md). La lógica completa del orden está en
 |---|---|---|
 | [`estructura-del-repo.md`](./estructura-del-repo.md) | Cómo está ordenado el repo, dónde va lo nuevo y a dónde fue cada carpeta antigua | vigente |
 | [`roadmap.md`](./roadmap.md) | Foco actual, prioridades, quién decide, forma de trabajo y frentes de cada persona | vigente |
+| [`figjam-scratchpad-mapa.md`](./figjam-scratchpad-mapa.md) | Mapa del FigJam «Scratchpad del sprint»: a qué zona iría cada una de sus 65 secciones y con qué nombre. Propuesta sin aplicar | vigente |
 | [`sellers.md`](./sellers.md) | Alta de sellers: reglas de negocio, decisiones, propuestas rechazadas y pendientes | vigente |
 | [`gaps-rediseno.md`](./gaps-rediseno.md) | Registro de gaps técnicos (T-), de negocio (N-) y de diseño (D-), con quién cierra cada uno. Nació en el rediseño de la app, pero login y registro del portal lo siguen citando | vigente |
 | [`business.md`](./business.md) | Contexto de negocio del ecosistema: propósito de la célula, research, perfiles y monetización | referencia |
