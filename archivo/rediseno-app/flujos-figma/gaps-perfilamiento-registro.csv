@@ -1,0 +1,16 @@
+﻿ID,Gap,Fuente,Quién cierra,Estado
+N-15,"No hay una fuente única de tipos de usuario: conviven la tipología de cinco tipos, la matriz de accesos, un borrador de tres dimensiones y la ""matriz de perfiles"" del líder. Conflictos: Club WiFi, el niño (¿tipo o ajuste?) y el nombre del registrado sin contrato.",Matriz de accesos; borrador; sesión 6 oct,Negocio + líder (Iván),Abierto
+N-14,Trigger del perfilamiento: hoy es una página aparte en Figma y no se sabe en qué momento del registro se activa.,Sesión 28 sep,Diseño + negocio,Abierto
+D-06,"Falta documentar cómo se pasa de un perfil al siguiente y qué datos se piden en cada etapa (perfil ""registrado"").",Sesión 5 oct,Alan,En curso
+D-08,"Flujo partido en páginas separadas: login, registro, vinculación, perfilamiento, invitaciones y Kids Link. Falta una página única con todo conectado.",Sesión 28 sep,Alan,En curso
+N-13,Nombre y narrativa de las dos cuentas (cuenta Totalplay frente a cuenta digital). Los nombres finales y la transición del usuario no están definidos.,Sesiones 28 sep y 7 oct,Líder (Iván) + negocio,Abierto
+N-16,"Momento del registro para comprar, inconsistente en la matriz: Supermercado, Restaurante y Carrito piden registro; Tienda no lo indica.",Matriz de accesos; sesión 2 oct,Negocio,Abierto
+N-18,Copy por tipo de usuario: ¿un mismo flujo con copy claro para todos o textos distintos según el tipo?,Sesión 28 sep,Diseño + negocio,Abierto
+N-01,Autenticación: el negocio pide solo OTP; la beta web usa teléfono + OTP + contraseña; la estrategia pide Passkeys.,Backlog (USR-FR-05); sesión 2 oct,Negocio + Seguridad,Abierto
+T-09,Identificador del usuario: el diseño usa el teléfono; en web podría ser el correo. ¿Solo web o también app? ¿Temporal o definitivo?,Sesión 28 sep,Técnica (Rafa),Abierto
+T-11,Usuario ya registrado: la beta web dejó correr el registro en lugar de enviarlo a iniciar sesión.,Sesión 2 oct,Técnica + diseño,Abierto
+T-12,"Teléfono distinto al registrado: ¿cómo vincula su contrato quien cambió de teléfono, si el teléfono es la clave?",Sesión 28 sep,Técnica + negocio,Abierto
+T-10,Vinculación errónea: la beta web vinculó el contrato de otra persona por correo. Se desconoce la causa.,Sesión 2 oct,Técnica,Abierto
+D-09,Validación de identidad (reconocimiento facial): no se sabe en qué parte del Figma está ni en qué momento ocurre.,Sesiones 28 sep y 2 oct,Diseño + líder,Abierto
+N-17,Límite de gasto del invitado: el borrador dice que no hay límite; el backlog pide uno (INV-FR-06).,Borrador; backlog,Negocio,Abierto
+T-02,"CIAM (identidad de cliente) no existe: condiciona login, vinculación de contratos y sesiones.",architecture.md,Técnica,Abierto

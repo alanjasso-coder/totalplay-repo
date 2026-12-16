@@ -8,13 +8,16 @@
 
 ## Alcance de este documento
 
-Este repositorio prioriza en este momento **Web Commerce (Totalplay Shop)** — ver
-[prd.md](./prd.md) para su alcance funcional detallado. Pero Web Commerce no existe aislado: es
-parte de un **ecosistema digital mayor** que Totalplay está construyendo (rediseño de su app
-móvil, liderado por la agencia **Hibrids**), del que hereda sistema de diseño, marca, base de
-research y varios objetivos de negocio compartidos. Este documento cubre ambos niveles: el
-contexto de ecosistema (necesario para entender restricciones y decisiones de Web Commerce) y el
-modelo de negocio específico de Web Commerce.
+**Actualización 2026-10-05:** el foco de este repositorio es **implementar el rediseño de la app de
+Totalplay**, detectando gaps de negocio y de viabilidad técnica ([gaps-rediseno.md](./gaps-rediseno.md)).
+**Web Commerce (Totalplay Shop) está en pausa** — ver [prd.md](./prd.md). La agencia **Hibrids**,
+que hizo el research, la estrategia y el design system, **ya no participa**: el diseño es del
+equipo, y no hay PO/PM ni roadmap todavía. Los datos de research y la visión de "Super App"
+siguen siendo la base de negocio del rediseño; lo que dice de Web Commerce se conserva como
+contexto.
+
+Este documento cubre el contexto de ecosistema (que sustenta el rediseño) y el modelo de negocio
+específico de Web Commerce.
 
 ---
 
@@ -41,7 +44,7 @@ sin fricciones.
 Base: 6 focus groups (46 clientes, +450 min, CDMX, NSE medio-alto), datos reales de Google
 Analytics (extracción sep-2025), evaluación heurística de usabilidad y benchmark de 32+14 fuentes
 de mercado (McKinsey, Conviva, Sensor Tower, INEGI, Nielsen, Kantar). Metodología y hallazgos
-completos en `changelog/` y en la carpeta `Documentación contextual/` (no se transcribe todo aquí
+completos en `changelog/` y en la carpeta `fuentes/documentacion-contextual/` (no se transcribe todo aquí
 para no duplicar la fuente).
 
 **Adopción real (Analytics):** de 5,067,257 cuentas Totalplay, 2,444,359 usan la app al menos una

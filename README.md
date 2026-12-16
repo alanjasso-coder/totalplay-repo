@@ -24,9 +24,21 @@ prioriza en la revisión diaria. Prioridades y forma de trabajo: [`docs/roadmap.
   No describe el portal publicado, que Sistemas construyó sin seguir el PRD. Contexto del
   ecosistema: [`docs/business.md`](./docs/business.md).
 
-**Estado actual:** la landing de sellers se cierra esta semana; después vienen categorías/PLP, PDP,
-tiendas oficiales y checkout, y al final login/registro y Mi cuenta. Las campañas de pago arrancan
-hacia el 2 de noviembre. No hay product owner. Este repositorio no contiene código de aplicación.
+**Estado actual (9 de diciembre):**
+
+- **Páginas de categoría:** hay plantilla predeterminada y ejemplos por categoría. La entrega a UX y
+  TI va por Jira.
+- **Siguiente:** los responsivos de la PLP.
+- **En paralelo:**
+  - login y registro, que se retomó;
+  - el discovery del Préstamo Totalplay;
+  - el taller de servicios de salud.
+- **Sellers:** la landing y los correos están entregados a TI. El seguimiento está en
+  [`docs/sellers.md`](./docs/sellers.md).
+- **Contexto:** no hay product owner. Jorge Castillo organiza el plan semanal del equipo, y el front
+  de la web es del equipo de UX de Totalplay. Detalle en [`docs/roadmap.md`](./docs/roadmap.md).
+
+Este repositorio no contiene código de aplicación.
 
 ---
 
@@ -47,8 +59,10 @@ Antes de tocar código, lee `docs/`. Este repositorio sigue el protocolo definid
 
 | Documento | Contenido |
 |-----------|-----------|
+| [`docs/estructura-del-repo.md`](./docs/estructura-del-repo.md) | **Léelo primero si eres nuevo:** la lógica del orden del repo, las reglas de nombres y a dónde fue cada carpeta antigua |
 | [`docs/roadmap.md`](./docs/roadmap.md) | **Foco actual:** prioridades del portal web y forma de trabajo; después, lo que está en pausa |
-| [Dudas abiertas – Login y registro (web y app)](<./Dudas abiertas – Login y registro (web y app).md>) | **Foco actual:** dudas de login y registro para Sistemas y DSI, con las respuestas que ya llegaron |
+| [`docs/sellers.md`](./docs/sellers.md) | **Foco actual:** alta de sellers: reglas de negocio, decisiones, propuestas rechazadas, pendientes y dónde vive cada pieza |
+| [Dudas abiertas – Login y registro (web y app)](./portal-web/30-acceso-y-cuenta/dudas-abiertas-login-registro.md) | **Foco actual:** dudas de login y registro para Sistemas y DSI: 18 de 21 con respuesta, más las de Cristina del 7 dic |
 | [`docs/gaps-rediseno.md`](./docs/gaps-rediseno.md) | (Rediseño de la app, en pausa) Gaps técnicos, de negocio y de diseño, con quién cierra cada uno |
 | [`docs/perfilamiento-progresivo.md`](./docs/perfilamiento-progresivo.md) | (Rediseño de la app, en pausa) Seguimiento de la tarea de perfiles y registro progresivo |
 | [`docs/prd.md`](./docs/prd.md) | (Web Commerce, en pausa) Qué se construye, funcionalidades MoSCoW con criterios de aceptación, alcance y fuera de alcance |
@@ -90,17 +104,35 @@ decidido.)*
 
 ## Estructura
 
+El repo se ordena por **qué es cada cosa** y, dentro del trabajo de diseño, por **etapa del recorrido
+de compra**. Si buscas algo, empieza por la tabla; las reglas completas están en
+[`docs/estructura-del-repo.md`](./docs/estructura-del-repo.md).
+
+| Si buscas… | Ve a |
+|---|---|
+| El estado, las prioridades y quién decide | [`docs/roadmap.md`](./docs/roadmap.md) |
+| Qué hace cada documento y si está vigente o en pausa | [`docs/README.md`](./docs/README.md) |
+| El trabajo de diseño del portal, por etapa | [`portal-web/`](./portal-web/README.md) |
+| Una sesión grabada (transcripción) | [`fuentes/transcripciones/`](./fuentes/transcripciones/_indice.md) |
+| Los PDFs y Excel de los workshops y de Hibrids | [`fuentes/documentacion-contextual/`](./fuentes/documentacion-contextual/) |
+| El rediseño de la app o Web Commerce (en pausa) | [`archivo/`](./archivo/README.md) y `docs/prd.md` |
+| El video y las slides de la reunión de líderes | [`Presentación líderes 2026/`](<./Presentación líderes 2026/README.md>) |
+| Qué se hizo y cuándo | [`changelog/`](./changelog/) (los nombres empiezan por fecha) |
+
 ```
-docs/                       → Documentación viva del producto (leer antes de tocar código)
-docs/features/              → Fichas de features acordadas, con su tabla de cobertura de tests
-changelog/                  → Registro de cambios importantes
-mejoras/                    → Backlog de ideas fuera del alcance actual
-portal-web/                 → Pantallas de referencia que acompañan las fichas de mejora del portal
-transcripciones web/        → Sesiones del portal web (desde el 13 oct)
-transcripciones_sesiones/   → Sesiones del rediseño de la app (28 sep – 12 oct)
-.claude/                    → Configuración de Claude Code (permisos, slash commands, skills)
-scripts/                    → Verificación de que cada requisito tenga su test prometido
-.github/                    → Plantillas de PR/issues y workflow de verificación en CI
+docs/                        → síntesis y referencia (estado por documento en docs/README.md)
+portal-web/                  → el trabajo de diseño del portal, una carpeta por etapa
+  10-catalogo-y-categorias/  → páginas de categoría (CLP), PLP, imágenes del Shop
+  30-acceso-y-cuenta/        → login, registro, Mi cuenta, direcciones
+  40-checkout-y-pago/        → checkout, Préstamo Totalplay, plazos fijos
+  50-footer-y-ayuda/         → footer y páginas de ayuda (empieza por su README)
+  60-sellers/                → registro y onboarding de sellers
+  70-experiencias-y-salud/   → Experiencias (Sportium) y taller de salud
+fuentes/                     → material de entrada, solo lectura (transcripciones, workshops)
+archivo/                     → en pausa: rediseño de la app y repo maestro borrador
+changelog/  mejoras/         → registro de cambios y backlog de ideas
+scripts/  .github/  .claude/ → verificación de cobertura, plantillas de PR/issues, comandos y skills
+Presentación líderes 2026/   → video y slides de la reunión de líderes (se queda en la raíz a propósito)
 ```
 
 ---

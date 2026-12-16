@@ -4,6 +4,12 @@
      o cualquier decisión técnica relevante.
      Los cambios deben registrarse también en changelog/. -->
 
+> **Nota 2026-10-05:** el foco pasó a implementar el rediseño de la app y Web Commerce está en
+> pausa. La sección "Estado del backend compartido" (sin BFF, CIAM ni CDP) es la más relevante
+> ahora: sus huecos son gaps técnicos del rediseño (T-01 a T-08 en
+> [gaps-rediseno.md](./gaps-rediseno.md)). La recomendación Flutter + KMP la hizo Hibrids, que ya
+> no participa: **no está decidida**. El resto de este documento es de Web Commerce y queda en pausa.
+
 ---
 
 ## Stack seleccionado

@@ -7,7 +7,8 @@ Lee este archivo completo antes de hacer cualquier cambio.
 
 Antes de hacer cualquier cosa, comprueba el estado del repositorio:
 
-1. Lee todos los archivos de `docs/`.
+1. Lee todos los archivos de `docs/`. Si no sabes dónde vive algo, `docs/estructura-del-repo.md`
+   explica cómo está ordenado el repo y a dónde fue cada carpeta antigua.
 2. Varios documentos siguen con secciones marcadas "por definir" — son decisiones pendientes con
    negocio/técnica (stack de storefront, pasarela de pago, mecanismos de respaldo, etc.), no
    documentos incompletos por descuido. Antes de construir sobre uno de esos puntos, confirma la
@@ -92,10 +93,33 @@ El procedimiento completo —comprobar lo ya configurado, elegir alcance (`user`
 `totalplayshop.mx`), ya publicado y abierto al público. Lo construyó Sistemas (TI) con IA tomando
 Amazon como modelo. El equipo es de diseño (UX/UI) y no construye código: audita la usabilidad que
 bloquea la compra y entrega a Sistemas fichas de mejora en Notion, concretas y listas para que las
-implemente con IA. Dirección (Anabel) las prioriza en la revisión diaria de las 5 pm. No hay product
-owner desde el 2026-10-13 (Jovani Ruiz ya no está). Prioridades vigentes (revisión del 2026-10-22):
-landing de sellers → categorías/PLP, PDP, tiendas oficiales y checkout → Mi cuenta y login/registro.
-Ver `docs/roadmap.md` (Foco actual) y `Dudas abiertas – Login y registro (web y app).md`.
+implemente con IA. Dirección (Anabel) las prioriza en la revisión diaria de las 5 pm. Desde
+diciembre la entrega va por Jira y Figma: ver `docs/roadmap.md` → «Cambios desde el 2026-11-24».
+
+**Quién decide hoy:**
+- No hay product owner desde el 2026-10-13, cuando salió Jovani Ruiz.
+- Iván López no participa desde el 2026-11-03.
+- Alex (Alejandro Serrano, producto Totalplay) conduce las revisiones y decide qué se le pide a TI.
+- Jorge Castillo organiza el plan semanal del equipo de diseño desde finales de noviembre. Su cargo
+  no consta por escrito.
+- El front de la web es del equipo de UX de Totalplay (Ana Ceci Meza, gerente de la web de
+  Marketplace). Su librería es el núcleo del design system.
+- TI tiene la última palabra técnica.
+
+**Prioridades vigentes** (revisión del 2026-10-22):
+1. Sellers.
+2. Categorías/PLP, PDP, tiendas oficiales y checkout.
+3. Mi cuenta y login/registro.
+
+En diciembre no hay una priorización formal nueva: el foco de diseño es la PLP, y Anabel puso como
+prioridad mejorar los componentes de crédito (daily del 7 dic).
+
+**Sellers:** la landing está cerrada y entregada a TI, y el registro y el onboarding siguen el
+portal que ya construyó TI. Todo lo decidido y lo rechazado está en `docs/sellers.md`.
+
+**Paso de dirección del registro:** se atiende ya, porque bloquea la compra.
+
+Ver `docs/roadmap.md` (Foco actual) y `portal-web/30-acceso-y-cuenta/dudas-abiertas-login-registro.md`.
 
 **Rediseño de la app de Totalplay** — fue el foco del 2026-10-05 al 2026-10-13 y **está en pausa**.
 Hibrids (la agencia que lo entregó) ya no participa: el diseño y su design system son del equipo. Sus
@@ -116,8 +140,37 @@ se retoma. Ecosistema omnicanal (app + web): `docs/business.md`.
 Commerce, PRD original (en pausa)
 **Descripción:** Mejorar el portal web publicado para que cualquiera pueda navegar y comprar,
 entregando a Sistemas propuestas de diseño concretas y priorizadas por dirección.
-**Estado actual:** Landing de sellers por cerrar esta semana; después, páginas de navegación y
-checkout. Login/registro y Mi cuenta, diferidos. Rediseño de la app y Web Commerce en pausa.
+**Estado actual (2026-12-09):**
+- **Páginas de categoría (CLP):** hay plantilla predeterminada y ejemplos por categoría: Moda, de
+  Jessica, y Belleza, Bebés, Tecnología y TV y Video, de Alan. La entrega a UX y TI va por Jira.
+  Falta decidir los 8 filtros de las secciones de referencia.
+- **Lo siguiente:** los responsivos de la PLP, cuando Beto termine de curar los componentes.
+- **Login y registro:** retomado. El resultado de la presentación A/B del 25 nov no está documentado.
+  La web no mide login ni registro.
+- **Crédito (Préstamo Totalplay):** discovery de Alan. El 7 dic la web dejó comprar con préstamo sin
+  biometría.
+- **Salud:** taller de diseño de servicios del 8 dic. Alan tiene un borrador del mapa de actores.
+- **Experiencias (antes Servicios):** prototipo de escritorio Experiencias › Deportes › tienda
+  Sportium (10 dic), en Navegabilidad, frame «Sportium» (`1179:32799`), debajo del board de TV y
+  Video. Está armado sobre ese board y la plantilla de tienda, sin tocar los componentes de la
+  librería. Termina en la tienda. Sportium solo se lee en su tienda y en la primera card de «Lo más vendido» del nivel 1 (excepción del 11 dic). Lleva las
+  imágenes reales del Shop. El nivel 1 sigue la estructura de Tecnología (banner con mensaje,
+  tarjetas de subcategoría, marcas, promo exclusiva y «Top de ventas»). Desde el 11 dic va en la
+  línea navideña roja y dorada del Shop. Las imágenes del banner, las tarjetas y las mini cards
+  están generadas con IA, y los productos llevan su foto del Shop. Las versiones navideñas de los
+  productos están en el frame «Banco de imágenes · Navidad (IA)». El nivel 2 sigue la estructura del
+  CLP de Tecnología (introducción, chips, Imperdibles, carrusel, tiendas y marcas) con productos
+  reales, imágenes generadas sin repetirse y la primera tarjeta como «Superpromo». La tarjeta de apoyo del carrusel copia el estilo navideño del nivel 1 y las
+  tiendas oficiales llevan la foto del banner real y solo el logo oficial de cada tienda. El 11 dic se
+  rediseñó la tienda de Sportium sobre la plantilla de tienda para explicar el club: hero, áreas,
+  clases, banner de inscripción con los 3 pasos, mosaico, productos con la imagen de su nivel 2 y los
+  10 clubes (los que vende el Shop), con imágenes generadas con IA. Comunica el descuento con la
+  etiqueta «N meses sin costo» de cada producto y 8 tarjetas de promociones; no hay porcentaje ni
+  precio anterior porque el Shop no los trae. Faltan las ligas del prototipo.
+- **Sellers:** la landing y los correos están entregados a TI, y el paso 3 del registro (Documentos)
+  está en alta fidelidad.
+- **Footer:** espera la validación de Cristina.
+- **En pausa:** el rediseño de la app y Web Commerce.
 
 ---
 
@@ -153,28 +206,49 @@ opciones al escribir código o instrucciones: confirma con el usuario primero.
 
 ## Estructura de carpetas
 
-Todavía no hay código de aplicación (sin stack decidido). Estructura actual del repositorio de
-producto:
+Todavía no hay código de aplicación (sin stack decidido). El repo se ordena por **qué es cada
+cosa** (síntesis, trabajo, fuentes, archivo) y, dentro del trabajo, por **etapa del recorrido de
+compra**. La lógica completa, las reglas de nombres y el mapa de las rutas antiguas están en
+[`docs/estructura-del-repo.md`](docs/estructura-del-repo.md): léelo antes de crear, mover o
+renombrar carpetas.
 
 ```
-docs/                          → documentación del proyecto (ver sección anterior)
+docs/                          → síntesis y referencia; estado de cada documento en docs/README.md
 docs/features/                 → fichas de las features acordadas, con su tabla de cobertura
+portal-web/                    → EL FOCO: el trabajo de diseño del portal, una carpeta por etapa del
+                                 recorrido de compra (numeradas de 10 en 10, en orden)
+  10-catalogo-y-categorias/    → páginas de categoría (CLP) y PLP: árbol de categorías, imágenes del
+                                 Shop para Page Designer, manual de medidas y revisión de preprod
+  30-acceso-y-cuenta/          → login, registro, Mi cuenta y direcciones: dudas abiertas, discovery
+                                 de login y crédito, wireframes
+  40-checkout-y-pago/          → checkout, Préstamo Totalplay y plazos fijos: fichas, wireframes y
+                                 capturas de la demo de plazos fijos
+  50-footer-y-ayuda/           → proyecto del footer y las páginas de ayuda (empieza por su README)
+  60-sellers/                  → registro y onboarding de sellers: flujo de afiliación, correos,
+                                 inventario del portal de Dev (seguimiento en docs/sellers.md)
+  70-experiencias-y-salud/     → Experiencias (antes Servicios; prototipo Sportium) y taller de salud
+fuentes/                       → material de entrada, solo lectura
+  transcripciones/             → todas las sesiones, una por archivo (AAAA-MM-DD_tema.txt), con
+                                 _indice.md por fecha, frente y nombre original
+  documentacion-contextual/    → PDFs, xlsx y docx de Hibrids y de los workshops
+archivo/                       → en pausa, conservado como contexto
+  rediseno-app/                → backlog de 135 items y preguntas para Rafa, investigación de
+                                 perfilamiento progresivo y fricción UX, flujos exportados de Figma
+  repositorio-maestro-borrador/→ estructura vacía del repo maestro del equipo; pensada para moverse
+                                 a su propio repositorio (no es este repo)
 changelog/                     → registro de cambios (ver protocolo más abajo)
 mejoras/                       → ideas futuras no implementadas
-Documentación contextual/      → fuentes originales (PDFs, xlsx, docx de Hibrids y workshops)
-sesion-workshop/               → clasificación del backlog de 135 items y preguntas para Rafa
-flows figma/                   → prompts y flujos exportados de Figma
-portal-web/                    → material del portal web; recomendaciones-visuales/ son las
-                                 pantallas de referencia que acompañan las fichas de mejora
-transcripciones web/           → transcripciones de las sesiones del portal web (desde el 13 oct)
-transcripciones_sesiones/      → transcripciones de las sesiones del rediseño de la app (28 sep – 12 oct)
-reports/, research_notes/      → investigación de perfilamiento progresivo y fricción UX
-repositorio-maestro-borrador/  → estructura vacía del repo maestro del equipo; sin versionar,
-                                 pensada para moverse a su propio repositorio (no es este repo)
+scripts/                       → verificación de cobertura de requisitos
+Presentación líderes 2026/     → video y slides de Marketplace para la reunión de líderes 2026
+                                 (README, encargo con storyboard). Se queda en la raíz a propósito:
+                                 sus scripts de render usan rutas absolutas y se siguen ejecutando
 ```
 
-En la raíz, `Dudas abiertas – Login y registro (web y app).md` reúne las dudas de login y registro
-para Sistemas y DSI, con las respuestas que ya llegaron.
+Las dudas de login y registro para Sistemas y DSI están en
+`portal-web/30-acceso-y-cuenta/dudas-abiertas-login-registro.md`: 21 preguntas, 18 con respuesta
+registrada. Siguen abiertas las dos de fondo (quién define los requerimientos y si se diseña sobre
+lo que hay o el flujo ideal) y el tope de cuentas por persona. Al final están las respuestas de
+Cristina del 7 dic.
 
 Se documentará la estructura de `src/` (o equivalente) en cuanto arranque la implementación y se
 actualizará `docs/architecture.md` en la misma sesión.

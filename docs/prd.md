@@ -6,6 +6,12 @@
 
 ---
 
+> **EN PAUSA (2026-10-05).** Este PRD es de **Web Commerce**, que dejó de ser la prioridad: el foco
+> es implementar el rediseño de la app (ver [roadmap.md](./roadmap.md) y
+> [gaps-rediseno.md](./gaps-rediseno.md)). Se conserva sin cambios de alcance. La fecha de "finales
+> de octubre" que aparece abajo **ya no rige**. Sus preguntas abiertas (M-06, M-07, M-10, C-02,
+> catálogo) siguen vigentes como gaps del rediseño.
+
 ## Resumen ejecutivo
 
 Totalplay Shop es la tienda web (web commerce) de Totalplay, abierta tanto a clientes Totalplay
@@ -83,7 +89,7 @@ personas en [business.md](./business.md#perfiles-de-usuario-del-ecosistema).
   por categoría y accede a páginas de categoría, producto y tienda/seller.
   *Negativo:* dado un término de búsqueda sin resultados, cuando busca, entonces ve un estado
   vacío explicativo, no un error.
-  *Confirmado por la matriz de accesos de la app* (`Documentación contextual/.../Matriz acceso TP
+  *Confirmado por la matriz de accesos de la app* (`fuentes/documentacion-contextual/.../Matriz acceso TP
   APP - Tipología usuarios.xlsx`): el "Explorador" (visitante sin cuenta) ve catálogo, categorías,
   buscador, página de producto y puede **agregar al carrito** sin registrarse — el registro se
   exige solo al intentar comprar, no antes. Esto valida el orden de pasos de [FLOW-01] en
