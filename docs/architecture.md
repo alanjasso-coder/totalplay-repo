@@ -36,6 +36,9 @@ Este es contexto de infraestructura **a nivel Totalplay**, no del código de Web
 condiciona qué es realmente viable en el MVP: si Web Commerce consume los mismos servicios de
 identidad/contratos que la app, hereda estos mismos huecos.
 
+El assessment es un entregable de Hibrids (60 páginas) y no está en el repo por su peso (más de 100 MB): se
+consulta en el Drive, con el enlace en [`fuentes/documentacion-contextual/_indice.md`](../fuentes/documentacion-contextual/_indice.md).
+
 - **No existe BFF (Backend for Frontend) hoy.** Es el punto identificado como más frágil de la
   arquitectura actual: sin él, la lógica se traslada al front (apps más pesadas), hay
   acoplamiento front-backend, y se pierde escalabilidad hacia nuevas interfaces.

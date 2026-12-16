@@ -97,11 +97,16 @@ implemente con IA. Dirección (Anabel) las prioriza en la revisión diaria de la
 diciembre la entrega va por Jira y Figma: ver `docs/roadmap.md` → «Cambios desde el 2026-11-24».
 
 **Quién decide hoy:**
-- No hay product owner desde el 2026-10-13, cuando salió Jovani Ruiz.
+- **Jorge Castillo (Jorge Hashley Castillo Pérez) es el product owner de la célula de diseño desde
+  el 2026-11-24.** Es el primer punto de contacto de lo que el negocio le pide al equipo: recibe la
+  solicitud, la aterriza, la canaliza y organiza el plan semanal. Su rol consta en las
+  transcripciones del 24 nov y del 15 dic, no en un nombramiento escrito. La lógica completa, con
+  sus fuentes, está en `docs/roadmap.md` → «Cambios desde el 2026-11-24» → «Quién coordina».
+- Entre el 2026-10-13 (salió Jovani Ruiz, el PO anterior) y el 2026-11-24 la célula no tuvo PO.
 - Iván López no participa desde el 2026-11-03.
 - Alex (Alejandro Serrano, producto Totalplay) conduce las revisiones y decide qué se le pide a TI.
-- Jorge Castillo organiza el plan semanal del equipo de diseño desde finales de noviembre. Su cargo
-  no consta por escrito.
+- Odilia («Odi») está del lado de producto de Totalplay: historias de usuario, reglas de negocio,
+  casos de uso e impacto en sistemas. Jorge y ella son dos roles distintos.
 - El front de la web es del equipo de UX de Totalplay (Ana Ceci Meza, gerente de la web de
   Marketplace). Su librería es el núcleo del design system.
 - TI tiene la última palabra técnica.
@@ -230,7 +235,8 @@ portal-web/                    → EL FOCO: el trabajo de diseño del portal, un
 fuentes/                       → material de entrada, solo lectura
   transcripciones/             → todas las sesiones, una por archivo (AAAA-MM-DD_tema.txt), con
                                  _indice.md por fecha, frente y nombre original
-  documentacion-contextual/    → PDFs, xlsx y docx de Hibrids y de los workshops
+  documentacion-contextual/    → PDFs, xlsx y docx de Hibrids y de los workshops (4 PDFs de Hibrids de
+                                 más de 100 MB no están en el repo: se consultan en el Drive, ver su _indice.md)
 archivo/                       → en pausa, conservado como contexto
   rediseno-app/                → backlog de 135 items y preguntas para Rafa, investigación de
                                  perfilamiento progresivo y fricción UX, flujos exportados de Figma

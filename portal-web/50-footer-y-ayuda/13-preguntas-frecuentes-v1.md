@@ -1,4 +1,4 @@
-# 12 · Preguntas frecuentes, propuesta v1
+# 13 · Preguntas frecuentes, propuesta v1
 
 **Estado (2026-11-19):** primera versión en Figma, solo en escritorio, revisada con capturas.
 **Dónde está:** archivo marketplace-UX-UI-refinement (`C3CXTEKITTvZQWXsqnwSg9`), página nueva
@@ -14,11 +14,11 @@ con todo el contenido**, y las píldoras de arriba son **atajos**: cada una llev
 «Scroll to» en el prototipo. La píldora negra marca el grupo que está en pantalla. Se borraron los
 frames 2 y 3.
 
-**Contenido:** el del PDF, literal ([11-preguntas-frecuentes-texto-pdf.md](./11-preguntas-frecuentes-texto-pdf.md)).
+**Contenido:** el del PDF, literal ([12-preguntas-frecuentes-texto-pdf.md](12-preguntas-frecuentes-texto-pdf.md)).
 
 **Migas de pan (19 nov, tarde):** perdieron el nivel «Servicio al cliente», aunque el componente estaba
 bien. Se cambiaron por una instancia nueva de `mp/breadcrumb-v2` (`3823:7457`). El detalle está en
-[14-facturacion-v1.md](./14-facturacion-v1.md).
+[15-facturacion-v1.md](15-facturacion-v1.md).
 
 ## Lo que decidió Alan (19 nov)
 
@@ -93,7 +93,7 @@ Están en el archivo `aXlxq4hu8Uh657I8jMao3l`, página «02-preguntas-frecuentes
 - **Móvil 440:** `59:1626`.
 
 Siguen los mismos cortes que Métodos de pago v6 y las páginas de Beto (ver
-[16-metodos-de-pago-v6.md](./16-metodos-de-pago-v6.md)):
+[11-metodos-de-pago-v6.md](11-metodos-de-pago-v6.md)):
 - navbar y footer en su variante de dispositivo;
 - márgenes de 119 y 24 px;
 - fila de lectura en dos renglones;

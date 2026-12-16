@@ -27,12 +27,12 @@ dejó 4 decisiones por tomar.
     «Logos de los medios de pago»).
   - **Falta:** revisar con Beto y negocio, y hacer el prototipo y la ficha para TI.
 - **Preguntas frecuentes** (19 nov, solo escritorio): v1 en la página 10, una sola página con atajos
-  y anotaciones fuera ([12-preguntas-frecuentes-v1.md](./12-preguntas-frecuentes-v1.md)).
+  y anotaciones fuera ([13-preguntas-frecuentes-v1.md](13-preguntas-frecuentes-v1.md)).
 - **Facturación** (19 nov, solo escritorio), en la página 12:
-  - **v1:** con tarjetas de cabecera morada ([14-facturacion-v1.md](./14-facturacion-v1.md)). Ya
+  - **v1:** con tarjetas de cabecera morada ([15-facturacion-v1.md](15-facturacion-v1.md)). Ya
     no está en la página; desapareció la tarde del 19 nov.
   - **v2:** sin tarjetas, con los títulos de sección de Preguntas frecuentes, porque Alan pensó que
-    las tarjetas no correspondían a esta sección ([15-facturacion-v2.md](./15-facturacion-v2.md)).
+    las tarjetas no correspondían a esta sección ([16-facturacion-v2.md](16-facturacion-v2.md)).
 - **Reparto de los PDF (19 nov, de Alan):**
 
   | Sección | Responsable de diseño |
@@ -56,9 +56,9 @@ dejó 4 decisiones por tomar.
   - **Soluciones para negocios** ya tiene página: es de Beto, con escritorio en dos pestañas, tablet y
     móvil.
   - **Tablet 744 y móvil 440:** las tienen Envíos, Cambios y devoluciones y Soluciones para negocios,
-    y desde el 24 nov también Métodos de pago v6 ([16-metodos-de-pago-v6.md](./16-metodos-de-pago-v6.md)),
-    Preguntas frecuentes ([12](./12-preguntas-frecuentes-v1.md)) y Facturación v2
-    ([15](./15-facturacion-v2.md)). **Las seis secciones ya tienen escritorio, tablet y móvil.**
+    y desde el 24 nov también Métodos de pago v6 ([11-metodos-de-pago-v6.md](11-metodos-de-pago-v6.md)),
+    Preguntas frecuentes ([13](13-preguntas-frecuentes-v1.md)) y Facturación v2
+    ([16](16-facturacion-v2.md)). **Las seis secciones ya tienen escritorio, tablet y móvil.**
 - **Cobertura en Figma (revisada el 19 nov a las 17:30):** se revisó marketplace-UX-UI-refinement.
   Cinco de los seis PDF tienen página.
 
@@ -66,7 +66,7 @@ dejó 4 decisiones por tomar.
   |---|---|---|---|---|
   | Preguntas frecuentes | Alan | 10 | v1: las 17 preguntas literales, 16 anotaciones y atajos con prototipo | Escritorio |
   | Envíos | Beto | 11, «Tipos de envío» | v1: envío estándar y exprés literales, 1 nota (45 frente a 90 min) | Escritorio, tablet 744 y móvil 440 |
-  | Métodos de pago | Alan | 09 | v4 (solo el PDF), v5 (tarjetas con el kit), el frame «escritorio 1281» (versión ampliada que no hizo esta sesión) y, desde la tarde del 19 nov, la **v6 con el patrón común** ([16-metodos-de-pago-v6.md](./16-metodos-de-pago-v6.md)) | Escritorio |
+  | Métodos de pago | Alan | 09 | v4 (solo el PDF), v5 (tarjetas con el kit), el frame «escritorio 1281» (versión ampliada que no hizo esta sesión) y, desde la tarde del 19 nov, la **v6 con el patrón común** ([11-metodos-de-pago-v6.md](11-metodos-de-pago-v6.md)) | Escritorio |
   | Cambios y Devoluciones | Beto | 13 | v1: los 2 apartados literales, 3 notas para Legal | Escritorio, tablet 744 y móvil 440 |
   | Facturación | Alan | 12 | v2 sin tarjetas: texto literal y 10 anotaciones | Escritorio |
   | Soluciones para Negocios | Beto | Ninguna | Según el alcance, va a la landing de sellers. La landing ya tiene las comisiones (15 % y 25 %), pero no los integradores del PDF | — |
@@ -141,6 +141,8 @@ Si este repo y Notion no coinciden, la fuente es este repo; hay que actualizar l
 
 Si llegas nuevo, lee este README y [03-hallazgos.md](./03-hallazgos.md). El resto es soporte.
 
+Los archivos van agrupados por tema y en orden: **01–05** contexto y hallazgos, **06–11** métodos de pago (v1 a v6), **12–13** preguntas frecuentes, **14–16** facturación.
+
 | Archivo | Responde a |
 |---|---|
 | [01-inventario.md](./01-inventario.md) | ¿Qué tiene hoy el footer y a dónde lleva cada enlace? |
@@ -150,15 +152,15 @@ Si llegas nuevo, lee este README y [03-hallazgos.md](./03-hallazgos.md). El rest
 | [05-ui-kit.md](./05-ui-kit.md) | ¿Alcanza Shop — Components para hacer Métodos de pago? Qué existe, qué está publicado y qué falta (revisado el 17 nov) |
 | [06-propuesta-metodos-de-pago.md](./06-propuesta-metodos-de-pago.md) | Propuesta v1 de Métodos de pago: decisiones de base, qué tenía la página y de dónde sale cada pieza |
 | [07-metodos-de-pago-v2.md](./07-metodos-de-pago-v2.md) | Propuesta v2 de Métodos de pago: qué se hizo en cada punto de la auditoría (MP-01 a MP-13), nodos, piezas nuevas, notas y cómo sacar la versión para TI |
-| [11-preguntas-frecuentes-texto-pdf.md](./11-preguntas-frecuentes-texto-pdf.md) | Texto literal del PDF de Preguntas frecuentes (3 grupos y 17 preguntas, leído el 19 nov), con lo que el diseño tiene que resolver: escrito para la app, huecos, contradicciones y erratas |
-| [13-facturacion-texto-pdf.md](./13-facturacion-texto-pdf.md) | Texto literal del PDF de Facturación (imagen, transcrita el 19 nov), con lo que el diseño tiene que resolver: quién emite la factura, el correo, WhatsApp, datos para el CFDI y la solicitud en línea |
-| [12-preguntas-frecuentes-v1.md](./12-preguntas-frecuentes-v1.md) | Propuesta v1 de Preguntas frecuentes: una sola página con atajos a los 3 grupos del PDF, encabezado de Términos, las 17 preguntas abiertas y las anotaciones fuera de la página |
-| [14-facturacion-v1.md](./14-facturacion-v1.md) | Propuesta v1 de Facturación: dos tarjetas y un aviso con el texto del PDF, canales de teléfono y WhatsApp con botones del kit, y 10 anotaciones fuera de la página |
-| [15-facturacion-v2.md](./15-facturacion-v2.md) | Propuesta v2 de Facturación: sin tarjetas, 3 apartados con los títulos de sección de Preguntas frecuentes, y las mismas anotaciones |
-| [16-metodos-de-pago-v6.md](./16-metodos-de-pago-v6.md) | Propuesta v6 de Métodos de pago: el patrón común de Preguntas frecuentes y Facturación v2, texto literal del PDF y 9 anotaciones con la auditoría |
 | [08-metodos-de-pago-v3.md](./08-metodos-de-pago-v3.md) | Propuesta v3 de Métodos de pago: texto del PDF con la forma de la auditoría, cómo leer las marcas, los cuatro choques PDF frente a auditoría y qué es propuesta |
 | [09-metodos-de-pago-v4.md](./09-metodos-de-pago-v4.md) | Propuesta v4 de Métodos de pago: patrón de Legales y, desde el 18 nov, solo el contenido del PDF |
 | [10-metodos-de-pago-v5.md](./10-metodos-de-pago-v5.md) | Propuesta v5 de Métodos de pago: una tarjeta por método con el kit, recomendaciones aplicadas, contraste y copias locales |
+| [11-metodos-de-pago-v6.md](11-metodos-de-pago-v6.md) | Propuesta v6 de Métodos de pago: el patrón común de Preguntas frecuentes y Facturación v2, texto literal del PDF y 9 anotaciones con la auditoría |
+| [12-preguntas-frecuentes-texto-pdf.md](12-preguntas-frecuentes-texto-pdf.md) | Texto literal del PDF de Preguntas frecuentes (3 grupos y 17 preguntas, leído el 19 nov), con lo que el diseño tiene que resolver: escrito para la app, huecos, contradicciones y erratas |
+| [13-preguntas-frecuentes-v1.md](13-preguntas-frecuentes-v1.md) | Propuesta v1 de Preguntas frecuentes: una sola página con atajos a los 3 grupos del PDF, encabezado de Términos, las 17 preguntas abiertas y las anotaciones fuera de la página |
+| [14-facturacion-texto-pdf.md](14-facturacion-texto-pdf.md) | Texto literal del PDF de Facturación (imagen, transcrita el 19 nov), con lo que el diseño tiene que resolver: quién emite la factura, el correo, WhatsApp, datos para el CFDI y la solicitud en línea |
+| [15-facturacion-v1.md](15-facturacion-v1.md) | Propuesta v1 de Facturación: dos tarjetas y un aviso con el texto del PDF, canales de teléfono y WhatsApp con botones del kit, y 10 anotaciones fuera de la página |
+| [16-facturacion-v2.md](16-facturacion-v2.md) | Propuesta v2 de Facturación: sin tarjetas, 3 apartados con los títulos de sección de Preguntas frecuentes, y las mismas anotaciones |
 | [capturas/](./capturas/) | Evidencia: el footer en escritorio y móvil, el modal de la app y los PDF |
 
 ---

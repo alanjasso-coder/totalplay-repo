@@ -1,4 +1,4 @@
-# 16 · Métodos de pago, propuesta v6 (patrón común)
+# 11 · Métodos de pago, propuesta v6 (patrón común)
 
 **Estado (2026-11-19):** en Figma, solo en escritorio, revisada con capturas.
 **Por qué existe:** Alan la pidió para que se note la consistencia con las demás páginas del footer:

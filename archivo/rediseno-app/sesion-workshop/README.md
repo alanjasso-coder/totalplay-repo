@@ -39,9 +39,9 @@ un tablero FigJam, y con Notion como registro final.
 
 ## 4. Fuentes
 
-- `fuentes/documentacion-contextual/Backlog Retroalimentación TP APP – Workshops Negoc b804aaed271c821fa50a81e08f059d16.csv`
+- `fuentes/documentacion-contextual/backlog-retroalimentacion-tp-app-workshops-negocio.csv`
   — export del Notion (mismo ID que el enlace `b804aaed…`). **135 filas.**
-- `fuentes/documentacion-contextual/Documentos Workshhops Negocio/` — 15 PDFs: 14 de retroalimentación
+- `fuentes/documentacion-contextual/workshops-negocio/` — 15 PDFs: 14 de retroalimentación
   consolidada y 1 de Acuerdos de Conectividad (14/04/2026). El CSV coincide con ellos y añade 4
   filas: `INV-FR-06`, `INV-FR-07`, `INV-NR-01`, `USR-NR-06`.
 - Contexto: `docs/prd.md`, `docs/architecture.md`, `docs/user-flows.md`, `docs/business.md`.

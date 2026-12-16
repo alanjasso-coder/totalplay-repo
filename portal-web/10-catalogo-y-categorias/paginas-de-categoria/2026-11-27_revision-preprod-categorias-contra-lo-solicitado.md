@@ -2,7 +2,7 @@
 
 **Fecha:** 2026-11-27 · **Pedido por:** Alex, vía Jorge Castillo (entrega antes de las 17:30)
 **Sitio revisado:** `preprod.dmhbuqgejs35v.amplifyapp.com` (solo lectura)
-**Detalle completo:** [`revision-preprod-2026-11-27.csv`](revision-preprod-2026-11-27.csv), una fila por cada categoría del Excel.
+**Detalle completo:** [`2026-11-27_revision-preprod-categorias.csv`](2026-11-27_revision-preprod-categorias.csv), una fila por cada categoría del Excel.
 
 ## Qué se pidió revisar
 
@@ -14,7 +14,7 @@
 No se tuvo a la vista la solicitud original que recibió TI. Jorge dice que no tiene trazabilidad y no se encontró
 ninguna ficha en Notion de la barra secundaria de las páginas de categoría. Se usó como referencia lo que sí existe:
 
-- **El Excel del árbol** (`Categorías Shop - Nalle.xlsx`, 3,459 categorías).
+- **El Excel del árbol** (`categorias-shop-nalle.xlsx`, 3,459 categorías).
 - **El diseño de Jess** (tableros de Moda, niveles 1 a 4, escritorio).
 - **Lo acordado en la sesión del 27 nov** (transcripción y notas de Read AI).
 - **Producción** (`totalplayshop.mx`), como línea base de lo que ya existía. Se leyeron unas 95 páginas públicas.

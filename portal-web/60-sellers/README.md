@@ -11,8 +11,8 @@ están en [`../../docs/sellers.md`](../../docs/sellers.md): empieza por ahí.
 | Comparación del portal construido por TI (Dev) contra la propuesta v2 | [`comparacion-dev-vs-v2.md`](./comparacion-dev-vs-v2.md) |
 | Inventario de componentes del portal de Dev (74 capturas), insumo del UI kit | [`inventario-componentes-dev.md`](./inventario-componentes-dev.md) |
 | Investigación del onboarding de Mirakl | [`investigacion-mirakl-onboarding.md`](./investigacion-mirakl-onboarding.md) |
-| Los flujos de afiliación V1 y V2 y los correos que mandó Odilia | [`doc sellers/`](<./doc sellers/>) |
-| Capturas de los correos al seller (Figma Make del equipo) | [`capturas pantalla de maillings/`](<./capturas pantalla de maillings/>) |
+| Los flujos de afiliación V1 y V2 y los correos que mandó Odilia | [`documentos-de-afiliacion/`](documentos-de-afiliacion/) |
+| Capturas de los correos al seller (Figma Make del equipo). 19 de las 20 tienen como nombre el identificador de exportación; por ahora se reconocen abriéndolas | [`capturas-correos/`](capturas-correos/) |
 
 ## Relacionado
 

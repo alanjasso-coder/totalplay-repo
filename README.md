@@ -35,8 +35,9 @@ prioriza en la revisión diaria. Prioridades y forma de trabajo: [`docs/roadmap.
   - el taller de servicios de salud.
 - **Sellers:** la landing y los correos están entregados a TI. El seguimiento está en
   [`docs/sellers.md`](./docs/sellers.md).
-- **Contexto:** no hay product owner. Jorge Castillo organiza el plan semanal del equipo, y el front
-  de la web es del equipo de UX de Totalplay. Detalle en [`docs/roadmap.md`](./docs/roadmap.md).
+- **Contexto:** Jorge Castillo es el product owner de la célula de diseño desde el 24 nov: recibe lo
+  que pide el negocio y organiza el plan semanal. El front de la web es del equipo de UX de
+  Totalplay. Detalle en [`docs/roadmap.md`](./docs/roadmap.md) → «Quién coordina».
 
 Este repositorio no contiene código de aplicación.
 

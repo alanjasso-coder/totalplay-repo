@@ -10,8 +10,8 @@ Dos frentes de categorías que todavía no existen como tal en el Shop:
 
 | Qué | Dónde |
 |---|---|
-| Excel del taller de servicios de septiembre | [`SERVICIOS -WORKSHOP SEPTIEMBRE 2026.xlsx`](<./SERVICIOS -WORKSHOP SEPTIEMBRE 2026.xlsx>) |
-| Copia del árbol de categorías del Shop (la original está en `../10-catalogo-y-categorias/paginas-de-categoria/`) | [`Categorías Shop - Nalle.xlsx`](<./Categorías Shop - Nalle.xlsx>) |
+| Excel del taller de servicios de septiembre | [`2026-09_servicios-workshop.xlsx`](2026-09_servicios-workshop.xlsx) |
+| Árbol de categorías del Shop (un solo archivo, que vive en `../10-catalogo-y-categorias/paginas-de-categoria/`) | [`categorias-shop-nalle.xlsx`](../10-catalogo-y-categorias/paginas-de-categoria/categorias-shop-nalle.xlsx) |
 | Oferta de Sportium por club (validada el 11 dic contra las páginas de los 10 clubes) | [`sportium_oferta-por-club.md`](./sportium_oferta-por-club.md) |
 | Imágenes del prototipo de Experiencias: reales del Shop y generadas con IA, incluidas las de Deportes, la tienda de Sportium y la línea navideña | [`imagenes/`](./imagenes/) |
 

@@ -34,9 +34,31 @@ ver «Cambios desde el 2026-11-24».
 **Cambios desde el 2026-11-24 (estado al 2026-12-09):**
 
 - **Quién coordina.**
-  - Jorge Castillo organiza el plan semanal del equipo de diseño y las sesiones con Totalplay desde
-    finales de noviembre. Su cargo no consta por escrito.
-  - Alex sigue decidiendo qué se le pide a TI.
+  - **Jorge Castillo (Jorge Hashley Castillo Pérez) es el product owner de la célula de diseño.**
+    Aparece en el equipo desde el daily del 24 nov. Ese día Jessica lo planteó como «nuestro
+    product owner de la célula» y primer punto de contacto, porque «nacimos sin un product owner»:
+    las solicitudes de Rafa, Cris y Anabel llegan a él y no a Beto, Jessica o Alan, y él las
+    aterriza y las canaliza antes de que lleguen al equipo. Él aceptó ese papel en la misma sesión.
+    El 15 dic se presentó con ese rol ante Alex y Odilia (sesión «Flujo de trabajo | Brief PLP»), y
+    en la transcripción nadie lo objeta.
+  - **Qué le toca**, según el flujo de trabajo que propuso el 15 dic (propuesta en revisión, no
+    proceso aprobado):
+    - levantar el requerimiento cuando el negocio expresa una necesidad;
+    - armar el backlog ya estructurado, la estrategia, el mapeo de actores y el cronograma;
+    - hacer el brief del proyecto;
+    - revisar y consolidar el prototipo;
+    - dar seguimiento al desarrollo una vez que se suben los tickets a Jira.
+    - Además organiza el plan semanal del equipo y las sesiones con Totalplay.
+  - **Qué no le toca.**
+    - Alex sigue decidiendo qué se le pide a TI.
+    - La aprobación del diseño es de Anabel (Alex lo dijo el 15 dic).
+    - Odilia, de producto Totalplay, hace las historias de usuario, las reglas de negocio, los casos
+      de uso y el mapeo del impacto en sistemas, y sube los tickets a Jira. Jessica la describió el
+      24 nov como Product Owner y a Adrián como su PMO («si no me equivoco»): no está confirmado.
+    - Jorge y Odilia son dos roles distintos. Jorge es PO de la célula (el equipo de diseño) y
+      Odilia es de producto del lado de Totalplay.
+  - **Lo que no consta:** un nombramiento por escrito, su cargo formal y a quién reporta.
+    Ver «Lo que NO se sabe».
   - En la revisión de páginas de categoría del 8 dic participó Adrián (Gerardo Adrián Pulgarín
     Cantú, de Totalplay). Pidió homologar la experiencia de la web y de la app.
 - **Cómo se entrega.** Las fichas de Notion ya no son la vía principal:
@@ -146,7 +168,7 @@ es la PLP.
   - **Preprod (27 nov):** la única diferencia visible con producción es la barra secundaria de
     categorías, que muestra las hermanas y no el nivel 2 del árbol. Es la incidencia 1 del doc
     «Incidencias preprod TotalplayShop». Detalle en
-    `portal-web/10-catalogo-y-categorias/paginas-de-categoria/Revisión de preprod - categorías contra lo solicitado (27 nov).md`.
+    `portal-web/10-catalogo-y-categorias/paginas-de-categoria/2026-11-27_revision-preprod-categorias-contra-lo-solicitado.md`.
 - **PLP.** Es el siguiente foco.
   - Primero se homologa la nomenclatura: PLP, SLP (resultados de búsqueda) y página de tienda.
   - **Orden:** Jessica actualiza la matriz de componentes (home → CLP → PLP), Beto cura los
@@ -309,9 +331,11 @@ es la PLP.
 
 **Lo que NO se sabe (no inventar):**
 
-- **Product owner y requerimientos.** No hay product owner desde el 2026-10-13. Alex estaba
-  entrevistando candidatos, y al 9 dic no consta que se haya nombrado a nadie. No está claro quién
-  define los requerimientos de cada flujo. Tampoco consta el cargo de Jorge ni el de Adrián.
+- **Product owner y requerimientos.** Jorge Castillo actúa como product owner de la célula de
+  diseño desde el 24 nov (ver «Quién coordina»), pero no consta un nombramiento por escrito, su
+  cargo formal ni a quién reporta. Alex entrevistaba candidatos a PO desde el 4 nov; no consta que
+  haya nombrado a Jorge de forma explícita. Tampoco está claro quién define los requerimientos de
+  cada flujo del lado del negocio y de TI, ni el cargo de Adrián.
 - **Resultados de dos presentaciones:** la de login y registro A/B a negocio (25 nov) y la de páginas
   de categoría a Anabel (2 dic).
 - **El bug del préstamo sin biometría (7 dic):** si se reportó a TI y si ya se corrigió.

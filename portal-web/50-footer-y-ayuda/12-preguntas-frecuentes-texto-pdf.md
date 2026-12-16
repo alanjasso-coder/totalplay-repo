@@ -1,4 +1,4 @@
-# 11 · Preguntas frecuentes: texto literal del PDF
+# 12 · Preguntas frecuentes: texto literal del PDF
 
 **Fuente:** `https://www.totalplayshop.mx/documentos/preguntas-frecuentes.pdf`. Se leyó el
 2026-11-19 desde el navegador, sin descargar el archivo.

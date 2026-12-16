@@ -1,9 +1,9 @@
-# 15 · Facturación, propuesta v2 (sin tarjetas)
+# 16 · Facturación, propuesta v2 (sin tarjetas)
 
 **Estado (2026-11-19):** en Figma, solo en escritorio, revisada con capturas.
 **Por qué existe:** Alan vio la v1 y le parecieron bien las tarjetas, pero pensó que no correspondían a
 esta sección. Pidió quitarlas y hacer una propuesta nueva. La v1 se queda como está
-([14-facturacion-v1.md](./14-facturacion-v1.md)).
+([15-facturacion-v1.md](15-facturacion-v1.md)).
 **Dónde está:** archivo marketplace-UX-UI-refinement (`C3CXTEKITTvZQWXsqnwSg9`), página
 «12-facturacion (propuesta)» (`3818:6116`), sección «Facturación · propuesta v2 · sin tarjetas (19 nov
 2026)» (`3825:549`), a la derecha de la v1.
@@ -15,7 +15,7 @@ esta sección. Pidió quitarlas y hacer una propuesta nueva. La v1 se queda como
 
 **La v1 ya no está en la página 12.** Su sección desapareció la tarde del 19 nov, después de que se armó
 la v2. No la quitó esta sesión y no se repuso; su descripción queda en
-[14-facturacion-v1.md](./14-facturacion-v1.md).
+[15-facturacion-v1.md](15-facturacion-v1.md).
 
 ## Qué cambió frente a la v1
 
@@ -70,7 +70,7 @@ junto al escritorio (`1:7254`):
 - **Móvil 440:** `60:1505`.
 
 Siguen los mismos cortes que Métodos de pago v6 y las páginas de Beto (ver
-[16-metodos-de-pago-v6.md](./16-metodos-de-pago-v6.md)).
+[11-metodos-de-pago-v6.md](11-metodos-de-pago-v6.md)).
 
 **Lo propio de esta página:**
 - **Los 6 datos** pasan a **una columna**, en tablet y en móvil. A 506 px, dos columnas dejarían

@@ -292,10 +292,10 @@ de `tp-web-sprint-04`, con el flujo consolidado de la app.
 
 **En el repositorio:**
 - [gaps-rediseno.md](./gaps-rediseno.md): registro de gaps.
-- [Matriz de accesos de Hibrids](<../fuentes/documentacion-contextual/Documentos estratégicos/Visión Estratégica/Hibrids I Entregable I Matriz acceso TP APP - Tipologia usuarios.xlsx>):
+- [Matriz de accesos de Hibrids](../fuentes/documentacion-contextual/documentos-estrategicos/vision-estrategica/hibrids_entregable_matriz-acceso-tp-app-tipologia-usuarios.xlsx):
   qué ve y hace cada perfil.
-- [Diagrama web del equipo de producto](<../fuentes/documentacion-contextual/Log in Marketplace WEB_20260907_v2 (pre-revisado ILG).pdf>).
-- [Informe «Perfilamiento progresivo y fricción UX»](<../archivo/rediseno-app/reports/Perfilamiento progresivo y fricción UX.md>)
+- [Diagrama web del equipo de producto](../fuentes/documentacion-contextual/2026-09-07_log-in-marketplace-web_v2-pre-revisado-ilg.pdf).
+- [Informe «Perfilamiento progresivo y fricción UX»](../archivo/rediseno-app/reports/perfilamiento-progresivo-y-friccion-ux.md)
   (todavía sin versionar).
 - `fuentes/transcripciones/`: transcripciones de las sesiones. Son locales, no se versionan porque
   contienen conversaciones internas.

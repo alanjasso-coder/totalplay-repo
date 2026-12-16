@@ -39,7 +39,7 @@ Fotografía · TV y video · Videojuegos
 
 ### 1. Excel (hoja 1, columnas «Id categoría», «Nivel 1» y «Nivel 2»)
 
-Archivo: `Categorías Shop - Nalle.xlsx`. Filas de Tecnología en el nivel 1 y el nivel 2:
+Archivo: `categorias-shop-nalle.xlsx`. Filas de Tecnología en el nivel 1 y el nivel 2:
 
 | Fila | Id categoría | Nivel 1 | Nivel 2 |
 |---:|---|---|---|
@@ -82,7 +82,7 @@ La liga de cada una es `https://preprod.dmhbuqgejs35v.amplifyapp.com/categoria/S
 
 ### 4. Revisión completa
 
-Archivo `revision-preprod-2026-11-27.csv`: una fila por cada categoría del Excel (3,459), con su estado en
+Archivo `2026-11-27_revision-preprod-categorias.csv`: una fila por cada categoría del Excel (3,459), con su estado en
 preprod, sus productos y la barra que muestra.
 
 ## Cómo comprobar que quedó bien

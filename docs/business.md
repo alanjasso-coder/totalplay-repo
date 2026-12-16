@@ -12,7 +12,8 @@
 Totalplay**, detectando gaps de negocio y de viabilidad técnica ([gaps-rediseno.md](./gaps-rediseno.md)).
 **Web Commerce (Totalplay Shop) está en pausa** — ver [prd.md](./prd.md). La agencia **Hibrids**,
 que hizo el research, la estrategia y el design system, **ya no participa**: el diseño es del
-equipo, y no hay PO/PM ni roadmap todavía. Los datos de research y la visión de "Super App"
+equipo, y no había PO/PM ni roadmap (desde el 24 nov, Jorge Castillo es el PO de la célula; ver
+[roadmap.md](./roadmap.md)). Los datos de research y la visión de "Super App"
 siguen siendo la base de negocio del rediseño; lo que dice de Web Commerce se conserva como
 contexto.
 

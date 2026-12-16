@@ -69,3 +69,10 @@ fuentes/transcripciones/*.txt
 fuentes/transcripciones/_duplicados/**
 !fuentes/transcripciones/_duplicados/
 !fuentes/transcripciones/_duplicados/README.md
+
+# Entregables de Hibrids de más de 100 MB (el límite de archivo de GitHub). Se consultan en el Drive;
+# ver fuentes/documentacion-contextual/_indice.md. Van con su ruta exacta para no ignorar los demás.
+fuentes/documentacion-contextual/documentos-estrategicos/vision-estrategica/hibrids_entregable_look-and-feel-tp-app.pdf
+fuentes/documentacion-contextual/documentos-estrategicos/vision-estrategica/hibrids_entregable_guia-estrategica-voz-y-tono.pdf
+fuentes/documentacion-contextual/documentos-estrategicos/tech-y-personalizacion/hibrids_entregable_assessment-tecnico-totalplay-00-presentacion-tech-data-ai-15.10.2025.pdf
+fuentes/documentacion-contextual/documentos-estrategicos/tech-y-personalizacion/hibrids_entregable_totalplay-tech-data-ai-15.10.2025.pdf

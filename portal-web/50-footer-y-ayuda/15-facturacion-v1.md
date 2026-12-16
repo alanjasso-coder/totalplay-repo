@@ -1,8 +1,8 @@
-# 14 · Facturación, propuesta v1
+# 15 · Facturación, propuesta v1
 
 **Estado (2026-11-19):** primera versión en Figma, solo en escritorio, revisada con capturas.
 **Ya no está en Figma:** su sección desapareció de la página 12 la tarde del 19 nov, después de que
-Alan pidió quitar las tarjetas. La sustituye la v2 ([15-facturacion-v2.md](./15-facturacion-v2.md)).
+Alan pidió quitar las tarjetas. La sustituye la v2 ([16-facturacion-v2.md](16-facturacion-v2.md)).
 Los nodos de abajo son los que tenía.
 **Dónde está:** archivo marketplace-UX-UI-refinement (`C3CXTEKITTvZQWXsqnwSg9`), página nueva
 «12-facturacion (propuesta)» (`3818:6116`), sección «Facturación · propuesta v1 (19 nov 2026)»
@@ -13,7 +13,7 @@ Los nodos de abajo son los que tenía.
 | Facturación · escritorio 1280 | `3818:6118` | La página: header de Jessica, franja, navegación del documento, fila de lectura, 2 tarjetas, el aviso «Información importante», «Volver arriba» y el footer de Jessica. Mide 2,648 px de alto |
 | anotaciones (fuera de la página) | `3820:616` | 10 anotaciones, cada una con su línea y su punto |
 
-**Contenido:** el del PDF, literal ([13-facturacion-texto-pdf.md](./13-facturacion-texto-pdf.md)).
+**Contenido:** el del PDF, literal ([14-facturacion-texto-pdf.md](14-facturacion-texto-pdf.md)).
 El PDF es la imagen de un modal; aquí pasa a ser una página.
 
 ## Cómo está armada (consistente con Términos, Métodos de pago v5 y Preguntas frecuentes)

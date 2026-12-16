@@ -197,8 +197,8 @@ No se vuelve a proponer sin un hecho nuevo.
   - «Alta de Sellers · Inventario de componentes de Dev (UI kit)».
 - **Portal de Dev:** `portal-sellers-dev.totalplay.com.mx`.
 - **Este repositorio:**
-  - `portal-web/60-sellers/doc sellers/`: los flujos V1 y V2 de Marilú y los correos que mandó Odilia.
-  - `portal-web/60-sellers/capturas pantalla de maillings/`: 19 correos del Figma Make del equipo.
+  - `portal-web/60-sellers/documentos-de-afiliacion/`: los flujos V1 y V2 de Marilú y los correos que mandó Odilia.
+  - `portal-web/60-sellers/capturas-correos/`: 19 correos del Figma Make del equipo.
   - [investigacion-mirakl-onboarding.md](../portal-web/60-sellers/investigacion-mirakl-onboarding.md): la
     investigación de Mirakl (27 oct).
   - [comparacion-dev-vs-v2.md](../portal-web/60-sellers/comparacion-dev-vs-v2.md): la comparación del 28 oct, en

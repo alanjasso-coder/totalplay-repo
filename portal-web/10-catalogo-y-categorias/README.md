@@ -20,4 +20,5 @@ filtros y las imágenes con las que se arman.
 
 ## Ojo
 
-`paginas-de-categoria/` guarda `.zip` de carpetas que ya están descomprimidas a su lado (por ejemplo `Banner-generico-Tecnologia.zip`). Trabaja con las carpetas; los `.zip` son candidatos a limpieza (ver [`../../docs/estructura-del-repo.md`](../../docs/estructura-del-repo.md) → «Pendientes de orden»).
+- `paginas-de-categoria/` tiene tres paquetes de imágenes con el nombre con el que se entregaron a TI (`Banner-generico-Tecnologia/`, `Imagenes-Page-Designer_Tecnologia/` y `Tiendas-oficiales-385x209/`), y a su lado el `.zip` con el mismo contenido. **Trabaja con las carpetas**; los `.zip` son lo que se mandó. Esos nombres no se normalizaron a propósito: son los que TI conoce.
+- [`_duplicados/`](./_duplicados/README.md) guarda copias que sobraban (una carpeta de banners y dos `.zip` «2», más una copia del Excel de categorías). No se borran hasta que alguien confirme; ver [`../../docs/estructura-del-repo.md`](../../docs/estructura-del-repo.md) → «Pendientes de orden».

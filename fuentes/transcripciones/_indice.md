@@ -1,6 +1,6 @@
 # Índice de transcripciones
 
-Todas las sesiones grabadas del equipo (28 sep – 15 dic 2026), en **una sola carpeta**, una por archivo.
+Todas las sesiones grabadas del equipo (28 sep – 16 dic 2026), en **una sola carpeta**, una por archivo.
 Esta carpeta es **fuente de entrada: solo lectura**. Las conclusiones de cada sesión viven en
 [`docs/`](../../docs/README.md) y en las carpetas de [`portal-web/`](../../portal-web/README.md); aquí está lo dicho,
 sin interpretar.
@@ -21,7 +21,7 @@ Así el orden alfabético es el orden cronológico.
   el [changelog](../../changelog/) y en notas viejas.
 - En las transcripciones Alan aparece a veces como «Jeremy» o «Alan Jeremy Jasso Vargas»; Beto, como «Jose Alberto Montoya Santander».
 
-## Sesiones (55)
+## Sesiones (57)
 
 | Fecha | Sesión | Frente | Archivo | Nombre original |
 |---|---|---|---|---|
@@ -80,6 +80,8 @@ Así el orden alfabético es el orden cronológico.
 | 2026-12-15 | Ajustes CLP | 10 Catálogo y categorías | [`2026-12-15_ajustes-clp.txt`](./2026-12-15_ajustes-clp.txt) | `Ajustes CLP Transcript 15dic26.txt` |
 | 2026-12-15 | Daily - Product Team | Equipo · dailys y planeación · 30 Acceso y cuenta | [`2026-12-15_daily-product-team.txt`](./2026-12-15_daily-product-team.txt) | `Daily - Product Team Transcript15dec26.txt` |
 | 2026-12-15 | Flujo de trabajo | Brief PLP | 10 Catálogo y categorías · proceso de trabajo | [`2026-12-15_flujo-de-trabajo-brief-plp.txt`](./2026-12-15_flujo-de-trabajo-brief-plp.txt) | `Flujo de trabajo _ Brief PLP Transcript 15dic26.txt` |
+| 2026-12-16 | Financiamiento y experiencia de compra (Cris y Roberto) | 40 Checkout y pago · 30 Acceso y cuenta | [`2026-12-16_financiamiento-y-experiencia-de-compra.txt`](./2026-12-16_financiamiento-y-experiencia-de-compra.txt) | `Financiamiento y experiencia de compra Transcript.txt` |
+| 2026-12-16 | Sistema de diseño y componentes de categoría (Alineación CLP maestra) | 10 Catálogo y categorías · sistema de diseño | [`2026-12-16_sistema-de-diseno-y-componentes-de-categoria.txt`](./2026-12-16_sistema-de-diseno-y-componentes-de-categoria.txt) | `Sistema de diseño y componentes de cate_ Transcript.txt` |
 
 ## Dos sesiones que viven fuera de esta carpeta
 

@@ -1,7 +1,7 @@
 # Preguntas para Rafa — viabilidad técnica para Web
 
 Sesión técnica sobre los 24 ítems del backlog (Fase 1 de Usuario, Invitar usuarios y Perfilamiento) y
-el diagrama deseado de Marketplace (`Log in Marketplace WEB_20260907_v2 (pre-revisado ILG).pdf`).
+el diagrama deseado de Marketplace (`2026-09-07_log-in-marketplace-web_v2-pre-revisado-ilg.pdf`).
 Objetivo: saber qué es viable para **web**, qué depende de otros sistemas y cuánto pesa.
 
 **Cómo registrar cada respuesta** (columna "Técnicamente viable?" del FigJam):

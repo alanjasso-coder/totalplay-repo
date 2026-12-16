@@ -26,6 +26,8 @@ necesita en cualquier parte del proyecto.
 
 **Voz/tono/ilustración** siguen viniendo de los PDFs de marca de Hibrids (*Guía Estratégica Voz y
 Tono*, *Propuesta Look&Feel TP APP*) — esas secciones no tienen archivo Figma equivalente todavía.
+Los dos PDFs son entregables de Hibrids y no están en el repo por su peso (más de 100 MB): se consultan en
+el Drive, con enlaces en [`fuentes/documentacion-contextual/_indice.md`](../fuentes/documentacion-contextual/_indice.md).
 
 **Links a los archivos de Figma:**
 - Fundamentos (tokens): `https://www.figma.com/design/ecdaaD2VkGjvYb2TuXm5ss/tp-foundations`
