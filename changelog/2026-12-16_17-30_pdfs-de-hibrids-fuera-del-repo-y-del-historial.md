@@ -31,6 +31,16 @@ Drive.
   a nadie más.
 - Sin tocar: los PDFs en disco, `fuentes/transcripciones/` y el ref `refs/codex/turn-diffs/…`.
 
+## Verificación
+
+- 37 commits antes y 37 después, con las mismas fechas y los mismos mensajes. En cada commit, lo único que difiere entre el
+  historial viejo y el nuevo son las rutas de los cuatro PDFs.
+- El árbol del último commit es idéntico antes y después (mismo hash de árbol): no se perdió ni cambió ningún otro archivo.
+- Desde `main` ya no es alcanzable ningún archivo de más de 50 MiB. Un `git push origin main` enviaría unos 390 MiB comprimidos.
+- Los cuatro PDFs siguen en el disco, ignorados por Git. Nada de esto se subió a ningún remoto: no hay remoto todavía.
+- Un primer intento de la reescritura no quitó nada, por un error mío en el formato de `git cat-file` (lista de blobs vacía). Dejó
+  el contenido igual y los hashes cambiados; se repitió con la lista correcta, y el resultado verificado es el de arriba.
+
 ## Por qué
 
 GitHub rechaza archivos de más de 100 MB. Los PDFs son entregables de la agencia del rediseño de la app, que está en pausa, y no del

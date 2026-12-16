@@ -52,7 +52,7 @@ era difícil saber cuál era el archivo bueno y se perdía la lógica que se hab
 
 ## Verificación
 
-- Los 100 archivos movidos se compararon por sha256 antes y después: 100 idénticos. Contra el commit `54f58dc`: 100 renombres, 12 modificados,
+- Los 100 archivos movidos se compararon por sha256 antes y después: 100 idénticos. Contra el commit de las 10:46 (`bc1a2ed`; era `54f58dc` antes de reescribir el historial, ver la entrada de las 17:30): 100 renombres, 12 modificados,
   3 altas (las de arriba) y 0 bajas sin pareja.
 - 376 enlaces relativos revisados en los `.md` (sin changelog ni la carpeta de video): 0 rotos.
-- No se hizo commit de esta pasada.
+- Esta pasada se commiteó el mismo día, junto con las entradas de las 16:45 y las 17:30.
