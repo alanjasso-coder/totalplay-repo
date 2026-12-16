@@ -157,8 +157,8 @@ Si una nota, un changelog o un mensaje menciona una ruta anterior al 16 dic 2026
 
 Quedan fuera porque no son de acomodo sino decisiones o riesgos que conviene resolver con el equipo:
 
-1. **Versionado y respaldo.** El último commit es del 23 oct. Casi todo el trabajo posterior, incluido este reordenamiento, está sin versionar, y el repo no tiene remoto: hoy solo existe en una máquina.
-2. **Peso de `.git`.** Ocupa unos 13 GB, casi todo en objetos sueltos que no están en el historial. No se tocó; se revisa antes con `git fsck --unreachable`.
+1. **Respaldo remoto.** El reordenamiento y el trabajo del 23 oct al 16 dic ya están en un commit local, pero el repo no tiene remoto: hoy solo existe en una máquina. Además, cuatro PDFs de más de 100 MB en `fuentes/documentacion-contextual/Documentos estratégicos/` ya estaban en el historial y GitHub rechaza archivos de ese tamaño: antes de subirlo hace falta Git LFS o reescribir el historial.
+2. **Peso de `.git`.** Ocupa unos 13 GB, casi todo en objetos sueltos (videos que se agregaron con `git add` el 14 y 15 dic) que no están en el historial. No se tocó; se revisa antes con `git fsck --unreachable`.
 3. **`fuentes/transcripciones/_duplicados/`.** Son 19 copias idénticas. Se borran de una vez cuando alguien confirme.
 4. **Zips repetidos.** `portal-web/10-catalogo-y-categorias/paginas-de-categoria/` guarda los `.zip` de carpetas que ya están descomprimidas a su lado.
 5. **`portal-web/hallazgos.csv`.** La skill `experto-marketplace` lo nombra como registro de respaldo, pero no existe; se crea con el primer hallazgo.

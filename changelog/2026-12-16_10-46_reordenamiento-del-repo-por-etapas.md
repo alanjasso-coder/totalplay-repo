@@ -48,5 +48,6 @@ quien da seguimiento a las actividades de Alan encuentra cada frente en una carp
 - Los 13.423 archivos del inventario previo existen en su ubicación nueva (0 faltantes); no se borró contenido.
 - 371 enlaces relativos revisados en los `.md` (sin changelog ni la carpeta de video): 0 rotos.
 - `node scripts/verificar-cobertura.mjs`: «Sin fichas de feature todavía: nada que verificar».
-- **No se hizo commit** ni se tocó `.gitignore`. Los movimientos quedaron sin versionar; ver «Pendientes de orden» en
-  `docs/estructura-del-repo.md` (último commit del 23 oct, sin remoto, `.git` de unos 13 GB).
+- Se hizo un commit local con todo (732 archivos). El `.gitignore` ahora deja fuera los videos, audio y frames de
+  `Presentación líderes 2026/` y las transcripciones (conversaciones internas). Siguen pendientes, en «Pendientes de orden» de
+  `docs/estructura-del-repo.md`: sin remoto, `.git` de unos 13 GB y cuatro PDFs de más de 100 MB ya en el historial.
