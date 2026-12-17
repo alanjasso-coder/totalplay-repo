@@ -45,20 +45,29 @@ Alan ajustó el tablero por su cuenta y pidió revisarlo antes del commit. Se le
 - **Los 36 conectores estirados ya no existen** y no queda ninguno largo (salvo los 2 normales de DU v3), así que el problema visual quedó resuelto.
 - Ninguna de las 59 secciones que conservan su ID cambió de nombre.
 
-## Qué queda por arreglar
+## Arreglos aplicados después (noche)
 
-- **Dos secciones de 60** («Onboarding Sellers» e «Inventario de información a solicitar», con 2 stickies y 2 conectores) **quedaron sueltas fuera del contenedor**, en x ≈ 151 mil.
-- **Tres copias duplicadas:** «Login/LEGACY» (una dentro de 30 con nombre «90 ·»), «hallazgos · rendimiento» (30 y 80) y «Check out» (40 y 90).
-- **«Lo que recordamos»** (`676:13954`, una tira de 280 px de alto) tiene 121 hijos directos frente a 22 del original: absorbió 34 elementos de «sesión dev 6/11/26» y 47 de «v5». Los IDs se conservan y se ve bien, pero mover o borrar esa tira arrastra contenido de otras secciones.
-- **Enlaces con ID viejo** fuera del repo (Jira, Notion, Figma) ya no abren. Dentro del repo se corrigieron dos: `docs/perfilamiento-progresivo.md` y `docs/roadmap.md`.
-- **No se avisó a Jess**, y **no se guardó una versión con nombre** del archivo (`save_file_version` no funciona con FigJam): quedan el historial de FigJam y el respaldo del repo.
+Alan pidió aplicar el plan para dejar lo anterior limpio. Se hizo sin borrar nada y conservando los IDs:
+
+- **Seis piezas devueltas a 60:** «Onboarding Sellers», «Inventario de información a solicitar», 2 stickies y 2 conectores, a la derecha de v5 y sin solapes. Los conectores no se estiraron.
+- **99 elementos devueltos a su sección:** 34 a «sesión dev 6/11/26», 47 a «v5 · diagrama de sellers» y 18 a «Paso 3 · Documentos». Posición absoluta intacta (0 desviaciones de más de 1 px). «Lo que recordamos» vuelve a sus 22 hijos.
+- **Tres copias apartadas en DU** como «DU · … (copia)»: «Login/LEGACY» (la de 30), «hallazgos · rendimiento» (la de 80) y «Check out» (la de 90). Se quedaron las de 90, 30 y 40 respectivamente. DU se ensanchó de 36,300 a 46,647 px.
+- **Índice 00:** la línea de 70 apunta al contenedor nuevo (`1019:18506`; antes apuntaba a uno que ya no existía) y los conteos de 30, DU y 90 quedaron en 8, 7 y 26.
+
+**Verificación:** 11 elementos de primer nivel, 67 secciones (1 · 2 · 8 · 4 · 5 · 1 · 9 · 4 · 7 · 26), ningún solape entre contenedores y ningún conector largo salvo los 2 normales de DU v3. Captura final revisada.
+
+## Qué queda pendiente
+
+- **Enlaces con ID viejo fuera del repo** (Jira, Notion, Figma): ya no abren. Dentro del repo se corrigieron dos: `docs/perfilamiento-progresivo.md` y `docs/roadmap.md`.
+- **Avisar a Jess**, y **guardar una versión con nombre** desde FigJam (`save_file_version` no funciona con FigJam): quedan el historial de FigJam y el respaldo del repo.
+- **Decidir si se borran** las tres copias de DU y las versiones anteriores.
 
 ## Qué se modificó
 
 - `docs/perfilamiento-progresivo.md` y `docs/roadmap.md`: un ID de FigJam actualizado en cada uno (`77:4761`→`1019:15227`, `972:14826`→`1019:18509`).
-- `docs/figjam-scratchpad-mapa.md`: pasa de propuesta a **aplicado**: qué se hizo, qué cambió Alan después, qué queda por arreglar, el mapa de las 67
+- `docs/figjam-scratchpad-mapa.md`: pasa de propuesta a **aplicado**: qué se hizo, qué cambió Alan después, los arreglos aplicados, lo pendiente, el mapa de las 67
   secciones con nombre de antes y de ahora, decisiones por confirmar y cómo se deshace.
-- `docs/figjam-scratchpad-layout-original.json` (nuevo): respaldo del estado original, con la tabla de IDs re-creados y los cambios de Alan.
+- `docs/figjam-scratchpad-layout-original.json` (nuevo): respaldo del estado original, con la tabla de IDs re-creados, los cambios de Alan y los IDs de los arreglos aplicados.
 - `docs/README.md`: fila del mapa actualizada y fila nueva para el respaldo.
 - El FigJam: ver arriba.
 

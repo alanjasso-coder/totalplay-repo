@@ -1,0 +1,1161 @@
+{
+ "tablero": "xdXZPedLkF2EelrSyUwPVK",
+ "fecha": "2026-12-17",
+ "que_es": "Respaldo de cómo se ajustaron al contenido los marcos de las secciones del FigJam «Scratchpad del sprint» (contenido a la esquina superior izquierda, margen de 80 px). Tamaños en px.",
+ "regla": "Si el contenido empezaba a más de 120 px del borde izquierdo o superior, se movió todo el contenido (nodos directos de la sección; las flechas se reacomodan solas) para que quede a 80 px; si estaba a menos de 24 px (o fuera del marco) se metió a 80 px. Después el marco se ajustó al contenido con 80 px de margen a la derecha y abajo, sin mover la esquina superior izquierda del marco. Si mover el contenido cambiaba la forma de alguna flecha, se hizo solo el recorte por la derecha y abajo. Si agrandar el marco chocaba con otro elemento de la zona, no se tocó. Las tarjetas de lectura que estaban a la derecha o debajo de su sección se acercaron lo mismo que se encogió el marco; las que están encima o a la izquierda no se movieron.",
+ "como_deshacer": "Por cada sección con contenido_movido distinto de cero: restar dx y dy a la x e y de cada hijo directo que no sea flecha (el padre es la sección) y devolver el marco a tamano_antes con resizeWithoutConstraints (sin mover la esquina superior izquierda). Si tarjeta_movida no es cero, restar su dx y dy a la x e y del grupo «FICHA · <id>». Con la historia de versiones de FigJam también se puede volver al estado anterior.",
+ "resumen": {
+  "movidas_y_ajustadas": 43,
+  "solo_recortadas": 7,
+  "ya_ajustadas_sin_tocar": 12,
+  "sin_tocar_por_chocar_al_agrandar": 3,
+  "sin_tocar_por_flechas": 2
+ },
+ "secciones": [
+  {
+   "seccion": "131:9658",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    18160,
+    8600
+   ],
+   "tamano_despues": [
+    15216,
+    8680
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 80
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "2:3138",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    16720,
+    12992
+   ],
+   "tamano_despues": [
+    15013,
+    12728
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "2:1714",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5776,
+    4400
+   ],
+   "tamano_despues": [
+    5740,
+    4155
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:52",
+   "que_se_hizo": "nada: para envolver todo su contenido habría que agrandarla y chocaría con 1:812 Con el equipo de",
+   "tamano": [
+    3472,
+    2064
+   ],
+   "tamano_que_pedia_su_contenido": [
+    3600,
+    2112
+   ]
+  },
+  {
+   "seccion": "1:78",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    3664,
+    2640
+   ],
+   "tamano_despues": [
+    3554,
+    2565
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:88",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5264,
+    1200
+   ],
+   "tamano_despues": [
+    5104,
+    1280
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:110",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    4288,
+    2341
+   ]
+  },
+  {
+   "seccion": "1:170",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    600,
+    242
+   ]
+  },
+  {
+   "seccion": "1:175",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    7712,
+    7600
+   ],
+   "tamano_despues": [
+    7104,
+    7568
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:401",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    2848,
+    4752
+   ],
+   "tamano_despues": [
+    2637,
+    4496
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:446",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    4736,
+    2296
+   ],
+   "tamano_despues": [
+    1120,
+    900
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:669",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    14848,
+    6368
+   ],
+   "tamano_despues": [
+    14080,
+    5762
+   ],
+   "contenido_movido": {
+    "dx": 80,
+    "dy": -64
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:733",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    4064,
+    4688
+   ],
+   "tamano_despues": [
+    3248,
+    4240
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": -64
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": -448
+   }
+  },
+  {
+   "seccion": "6:2119",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    2300
+   ],
+   "tamano_despues": [
+    6558,
+    2160
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "9:2362",
+   "que_se_hizo": "nada: moverla cambiaba la forma de una flecha (conector 9:2753 cambia de forma)"
+  },
+  {
+   "seccion": "10:2831",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    1770
+   ],
+   "tamano_despues": [
+    6340,
+    1730
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "12:3082",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    2801
+   ],
+   "tamano_despues": [
+    6440,
+    2681
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "13:3302",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    2102
+   ],
+   "tamano_despues": [
+    6600,
+    1982
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "14:3460",
+   "que_se_hizo": "nada: para envolver todo su contenido habría que agrandarla y chocaría con 15:3557 90 · Flujo ajust",
+   "tamano": [
+    4720,
+    1740
+   ],
+   "tamano_que_pedia_su_contenido": [
+    6440,
+    1595
+   ]
+  },
+  {
+   "seccion": "15:3557",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    1740
+   ],
+   "tamano_despues": [
+    6740,
+    1665
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "15:3739",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    1740
+   ],
+   "tamano_despues": [
+    6440,
+    1645
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "15:3941",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6900,
+    1740
+   ],
+   "tamano_despues": [
+    6440,
+    1595
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "81:7200",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    12896,
+    2928
+   ],
+   "tamano_despues": [
+    12674,
+    2625
+   ],
+   "contenido_movido": {
+    "dx": -78,
+    "dy": -64
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "173:12383",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    4240,
+    5976
+   ],
+   "tamano_despues": [
+    4500,
+    3935
+   ],
+   "contenido_movido": {
+    "dx": 260,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1019:16855",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    4816,
+    3264
+   ],
+   "tamano_despues": [
+    4619,
+    3264
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1019:16973",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5872,
+    2688
+   ],
+   "tamano_despues": [
+    5768,
+    2576
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "564:21979",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    33300,
+    3680
+   ]
+  },
+  {
+   "seccion": "542:20932",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    29160,
+    4816
+   ],
+   "tamano_despues": [
+    22840,
+    4120
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1019:15227",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    7090,
+    6324
+   ],
+   "tamano_despues": [
+    7090,
+    5953
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": -288
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1019:15243",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    7090,
+    7600
+   ]
+  },
+  {
+   "seccion": "1019:17623",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    23136,
+    3400
+   ],
+   "tamano_despues": [
+    18352,
+    2725
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1019:17438",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5872,
+    2688
+   ],
+   "tamano_despues": [
+    5768,
+    2576
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1019:17615",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5696,
+    1088
+   ],
+   "tamano_despues": [
+    5489,
+    641
+   ],
+   "contenido_movido": {
+    "dx": -141,
+    "dy": -151
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "255:10469",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    9248,
+    736
+   ],
+   "tamano_despues": [
+    8210,
+    687
+   ],
+   "contenido_movido": {
+    "dx": -240,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "246:10243",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    9664,
+    2363
+   ],
+   "tamano_despues": [
+    5721,
+    641
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": -48
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:27",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    3392,
+    1616
+   ],
+   "tamano_despues": [
+    3235,
+    1296
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:631",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6576,
+    4352
+   ],
+   "tamano_despues": [
+    2416,
+    1280
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "370:11339",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    7392,
+    2688
+   ],
+   "tamano_despues": [
+    6656,
+    1743
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "369:10976",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    8536,
+    1136
+   ],
+   "tamano_despues": [
+    7917,
+    640
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": -128
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "356:10330",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    7600,
+    4912
+   ],
+   "tamano_despues": [
+    7392,
+    4352
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "368:10693",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    672,
+    800
+   ]
+  },
+  {
+   "seccion": "368:10703",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    672,
+    454
+   ]
+  },
+  {
+   "seccion": "368:10709",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    640,
+    416
+   ]
+  },
+  {
+   "seccion": "368:10721",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    896,
+    224
+   ]
+  },
+  {
+   "seccion": "368:10727",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    768,
+    416
+   ],
+   "tamano_despues": [
+    672,
+    448
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "368:10733",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    1232,
+    2432
+   ]
+  },
+  {
+   "seccion": "524:20843",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    49744,
+    28576
+   ],
+   "tamano_despues": [
+    47040,
+    25072
+   ],
+   "contenido_movido": {
+    "dx": -1040,
+    "dy": -1520
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "706:15316",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    36260,
+    6676
+   ],
+   "tamano_despues": [
+    21248,
+    6554
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "676:13929",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    36260,
+    3680
+   ]
+  },
+  {
+   "seccion": "439:11113",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    4496,
+    2760
+   ],
+   "tamano_despues": [
+    3181,
+    2706
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "564:21755",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    6496,
+    2016
+   ],
+   "tamano_despues": [
+    6496,
+    1703
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": -120
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1012:15035",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    4208,
+    2064
+   ],
+   "tamano_despues": [
+    2576,
+    1328
+   ],
+   "contenido_movido": {
+    "dx": 80,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "418:12467",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    20688,
+    6672
+   ],
+   "tamano_despues": [
+    16397,
+    6312
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "397:11633",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    23136,
+    3400
+   ],
+   "tamano_despues": [
+    18352,
+    2725
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "318:8795",
+   "que_se_hizo": "nada: mover su contenido cambiaba la forma de una flecha (conector 341:9177) y recortar casi no ganaba espacio",
+   "tamano": [
+    23136,
+    3400
+   ]
+  },
+  {
+   "seccion": "962:14898",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    9904,
+    1648
+   ],
+   "tamano_despues": [
+    4518,
+    641
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "246:10244",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5680,
+    2224
+   ],
+   "tamano_despues": [
+    5615,
+    2180
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "232:10072",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5152,
+    1840
+   ],
+   "tamano_despues": [
+    4655,
+    1450
+   ],
+   "contenido_movido": {
+    "dx": -144,
+    "dy": -352
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "228:9111",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    1392,
+    1840
+   ],
+   "tamano_despues": [
+    671,
+    944
+   ],
+   "contenido_movido": {
+    "dx": -160,
+    "dy": -359
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "228:9110",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5472,
+    1920
+   ],
+   "tamano_despues": [
+    4944,
+    1657
+   ],
+   "contenido_movido": {
+    "dx": -80,
+    "dy": -267
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "228:9109",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    5696,
+    1088
+   ],
+   "tamano_despues": [
+    5489,
+    641
+   ],
+   "contenido_movido": {
+    "dx": -141,
+    "dy": -151
+   },
+   "tarjeta_movida": {
+    "dx": -207,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "228:9108",
+   "que_se_hizo": "solo se recortó el marco por la derecha y abajo; no se movió nada (mover el contenido habría cambiado la forma de sus flechas)",
+   "tamano_antes": [
+    6640,
+    1840
+   ],
+   "tamano_despues": [
+    6412,
+    1440
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1:313",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    7587,
+    6144
+   ],
+   "tamano_despues": [
+    7040,
+    5460
+   ],
+   "contenido_movido": {
+    "dx": 0,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": 0,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "1004:15030",
+   "que_se_hizo": "contenido movido a la esquina superior izquierda y marco ajustado al contenido",
+   "tamano_antes": [
+    1696,
+    976
+   ],
+   "tamano_despues": [
+    400,
+    352
+   ],
+   "contenido_movido": {
+    "dx": 64,
+    "dy": 0
+   },
+   "tarjeta_movida": {
+    "dx": -1296,
+    "dy": 0
+   }
+  },
+  {
+   "seccion": "926:14763",
+   "que_se_hizo": "nada: para envolver todo su contenido habría que agrandarla y chocaría con 975:14852 Adrian: importan",
+   "tamano": [
+    6368,
+    2608
+   ],
+   "tamano_que_pedia_su_contenido": [
+    6759,
+    2051
+   ]
+  },
+  {
+   "seccion": "936:14775",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    3640,
+    1648
+   ]
+  },
+  {
+   "seccion": "1019:18509",
+   "que_se_hizo": "nada: ya estaba ajustada a su contenido",
+   "tamano": [
+    4728,
+    4138
+   ]
+  }
+ ],
+ "no_incluido": "Los 11 contenedores de zona no se tocaron. Dentro de cada zona las secciones siguen en el mismo sitio, así que los huecos entre ellas ahora son mayores."
+}

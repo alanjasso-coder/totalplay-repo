@@ -1,0 +1,677 @@
+{
+ "tablero": "xdXZPedLkF2EelrSyUwPVK",
+ "creado": "2026-12-17",
+ "estado": "BORRADOR (las tarjetas dicen «BORRADOR · ficha de lectura» hasta que Alan responda las preguntas)",
+ "que_es": "Dónde quedó cada ficha de lectura en el FigJam «Scratchpad del sprint». Cada tarjeta es un grupo llamado «FICHA · <id de la sección>» dentro del mismo contenedor de zona que su sección, con la etiqueta compartida totalplay.fichas/ficha = id de la sección.",
+ "como_actualizar": "El texto de verdad está en docs/figjam-scratchpad-fichas.md. Para cambiar una tarjeta: localizar el grupo por su ID (campo tarjeta), cambiar el texto del TEXT hijo y, si cambia el estado, el color y la banda; no mover la sección. Para quitarlas todas: borrar los grupos «FICHA · …», los 10 avisos de zona, el aviso del 00 y la sección «00 · ÍNDICE POR PREGUNTAS» (IDs abajo).",
+ "tarjetas_total": 67,
+ "fuera_de_encima": [
+  {
+   "seccion": "1004:15030",
+   "nombre": "10 · correcciones CLP",
+   "tarjeta": "1041:15952",
+   "zona": "10",
+   "lugar": "derecha",
+   "color": "ambar"
+  },
+  {
+   "seccion": "228:9108",
+   "nombre": "30 · hallazgos · naming",
+   "tarjeta": "1041:15992",
+   "zona": "30",
+   "lugar": "izquierda",
+   "color": "ambar"
+  },
+  {
+   "seccion": "228:9109",
+   "nombre": "30 · hallazgos · rendimiento",
+   "tarjeta": "1041:16022",
+   "zona": "30",
+   "lugar": "derecha",
+   "color": "ambar"
+  },
+  {
+   "seccion": "1019:18509",
+   "nombre": "70 · Mapa de actores · Salud",
+   "tarjeta": "1042:16004",
+   "zona": "70",
+   "lugar": "debajo",
+   "color": "ambar"
+  },
+  {
+   "seccion": "368:10703",
+   "nombre": "80 · Mi Totalplay hoy (mitotalplay.com.mx)",
+   "tarjeta": "1044:16340",
+   "zona": "80",
+   "lugar": "debajo",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10727",
+   "nombre": "80 · Totalplay Shop · comprar",
+   "tarjeta": "1044:16350",
+   "zona": "80",
+   "lugar": "izquierda",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10721",
+   "nombre": "80 · totalplay.com.mx · conocer y contratar",
+   "tarjeta": "1043:16070",
+   "zona": "80",
+   "lugar": "izquierda",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:733",
+   "nombre": "90 · Perfiles",
+   "tarjeta": "1044:16080",
+   "zona": "90",
+   "lugar": "debajo",
+   "color": "gris"
+  }
+ ],
+ "tarjetas": [
+  {
+   "seccion": "936:14775",
+   "nombre": "01 · week 7 a 11",
+   "tarjeta": "1041:15932",
+   "zona": "01",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1004:15030",
+   "nombre": "10 · correcciones CLP",
+   "tarjeta": "1041:15952",
+   "zona": "10",
+   "lugar": "derecha",
+   "color": "ambar"
+  },
+  {
+   "seccion": "926:14763",
+   "nombre": "10 · page designer/sesion Nalle",
+   "tarjeta": "1041:15942",
+   "zona": "10",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "962:14898",
+   "nombre": "30 · Auditoria DIC 2026",
+   "tarjeta": "1041:16032",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "1:313",
+   "nombre": "30 · diagrama \"deseado\" WEB",
+   "tarjeta": "1041:15972",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "228:9110",
+   "nombre": "30 · hallazgos · login",
+   "tarjeta": "1041:16012",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "246:10244",
+   "nombre": "30 · hallazgos · login/registro",
+   "tarjeta": "1041:15962",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "228:9108",
+   "nombre": "30 · hallazgos · naming",
+   "tarjeta": "1041:15992",
+   "zona": "30",
+   "lugar": "izquierda",
+   "color": "ambar"
+  },
+  {
+   "seccion": "232:10072",
+   "nombre": "30 · hallazgos · registro",
+   "tarjeta": "1041:15982",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "228:9109",
+   "nombre": "30 · hallazgos · rendimiento",
+   "tarjeta": "1041:16022",
+   "zona": "30",
+   "lugar": "derecha",
+   "color": "ambar"
+  },
+  {
+   "seccion": "228:9111",
+   "nombre": "30 · hallazgos · selección",
+   "tarjeta": "1041:16002",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "397:11633",
+   "nombre": "40 · Check out",
+   "tarjeta": "1041:16062",
+   "zona": "40",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "1012:15035",
+   "nombre": "40 · prestamo totalplay",
+   "tarjeta": "1041:16072",
+   "zona": "40",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "418:12467",
+   "nombre": "40 · prueba de compra TPGO San Jerónimo · cliente Telco",
+   "tarjeta": "1041:16052",
+   "zona": "40",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "318:8795",
+   "nombre": "40 · prueba de compra TPGO San Jerónimo · nuevo cliente",
+   "tarjeta": "1041:16042",
+   "zona": "40",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "564:21755",
+   "nombre": "60 · Inventario de información a solicitar",
+   "tarjeta": "1041:16092",
+   "zona": "60",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "439:11113",
+   "nombre": "60 · Onboarding Sellers",
+   "tarjeta": "1040:15934",
+   "zona": "60",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "524:20843",
+   "nombre": "60 · project sellers",
+   "tarjeta": "1041:16082",
+   "zona": "60",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "706:15316",
+   "nombre": "60 · sesión dev 6/11/26",
+   "tarjeta": "1041:16102",
+   "zona": "60",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "676:13929",
+   "nombre": "60 · v5 · diagrama de sellers",
+   "tarjeta": "1040:15944",
+   "zona": "60",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "1019:18509",
+   "nombre": "70 · Mapa de actores · Salud",
+   "tarjeta": "1042:16004",
+   "zona": "70",
+   "lugar": "debajo",
+   "color": "ambar"
+  },
+  {
+   "seccion": "368:10709",
+   "nombre": "80 · App Totalplay rediseñada",
+   "tarjeta": "1043:16050",
+   "zona": "80",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10703",
+   "nombre": "80 · Mi Totalplay hoy (mitotalplay.com.mx)",
+   "tarjeta": "1044:16340",
+   "zona": "80",
+   "lugar": "debajo",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10733",
+   "nombre": "80 · Mi Totalplay · tu espacio de cuenta",
+   "tarjeta": "1043:16038",
+   "zona": "80",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10693",
+   "nombre": "80 · Totalplay Shop hoy",
+   "tarjeta": "1043:16028",
+   "zona": "80",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10727",
+   "nombre": "80 · Totalplay Shop · comprar",
+   "tarjeta": "1044:16350",
+   "zona": "80",
+   "lugar": "izquierda",
+   "color": "gris"
+  },
+  {
+   "seccion": "370:11339",
+   "nombre": "80 · Totalplay app",
+   "tarjeta": "1043:16060",
+   "zona": "80",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "356:10330",
+   "nombre": "80 · mi totalplay",
+   "tarjeta": "1043:16008",
+   "zona": "80",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "369:10976",
+   "nombre": "80 · totalplay shop",
+   "tarjeta": "1043:16018",
+   "zona": "80",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "368:10721",
+   "nombre": "80 · totalplay.com.mx · conocer y contratar",
+   "tarjeta": "1043:16070",
+   "zona": "80",
+   "lugar": "izquierda",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:631",
+   "nombre": "RF · MCP FIGMA/DS",
+   "tarjeta": "1043:16080",
+   "zona": "RF",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "246:10243",
+   "nombre": "RF · moodboard",
+   "tarjeta": "1043:16090",
+   "zona": "RF",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:27",
+   "nombre": "RF · plataforma de gestión centralizada",
+   "tarjeta": "1043:16100",
+   "zona": "RF",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "255:10469",
+   "nombre": "RF · referencia de imágenes de banner",
+   "tarjeta": "1043:16110",
+   "zona": "RF",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1019:17623",
+   "nombre": "DU · Check out (copia)",
+   "tarjeta": "1043:16180",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "rojo"
+  },
+  {
+   "seccion": "1019:17438",
+   "nombre": "DU · Login/LEGACY (copia)",
+   "tarjeta": "1043:16160",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "rojo"
+  },
+  {
+   "seccion": "1019:15227",
+   "nombre": "DU · Matriz perfiles × momentos V1",
+   "tarjeta": "1043:16120",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1019:15243",
+   "nombre": "DU · NOTION backlog (copia)",
+   "tarjeta": "1043:16130",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "rojo"
+  },
+  {
+   "seccion": "1019:17615",
+   "nombre": "DU · hallazgos · rendimiento (copia)",
+   "tarjeta": "1043:16170",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "rojo"
+  },
+  {
+   "seccion": "542:20932",
+   "nombre": "DU · v3 · diagrama de sellers",
+   "tarjeta": "1043:16140",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "564:21979",
+   "nombre": "DU · v4 · diagrama de sellers",
+   "tarjeta": "1043:16150",
+   "zona": "DU",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:170",
+   "nombre": "90 · 1. Decisiones y acceso",
+   "tarjeta": "1044:16140",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "ambar"
+  },
+  {
+   "seccion": "10:2831",
+   "nombre": "90 · Cruce: diagrama de la app frente a diagrama web",
+   "tarjeta": "1044:16260",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "9:2362",
+   "nombre": "90 · Diagrama web del equipo de producto: perfiles y entrada al flujo",
+   "tarjeta": "1044:16250",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "173:12383",
+   "nombre": "90 · Explorador registrado · qué le falta y dónde se le pide",
+   "tarjeta": "1044:16330",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:446",
+   "nombre": "90 · F3 de Web Commerce",
+   "tarjeta": "1044:16120",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "14:3460",
+   "nombre": "90 · Flujo ajustado · Explorador",
+   "tarjeta": "1044:16290",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "15:3941",
+   "nombre": "90 · Flujo ajustado · Préstamo Totalplay",
+   "tarjeta": "1044:16320",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "15:3739",
+   "nombre": "90 · Flujo ajustado · Registrado con contrato",
+   "tarjeta": "1044:16310",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "15:3557",
+   "nombre": "90 · Flujo ajustado · Registrado sin contrato",
+   "tarjeta": "1044:16300",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "2:1714",
+   "nombre": "90 · Flujo base: perfiles y experiencia",
+   "tarjeta": "1044:16170",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "13:3302",
+   "nombre": "90 · Flujo web ajustado: resumen de cambios y job to be done por perfil",
+   "tarjeta": "1044:16280",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:401",
+   "nombre": "90 · IA flow",
+   "tarjeta": "1044:16130",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1019:16973",
+   "nombre": "90 · Login/LEGACY",
+   "tarjeta": "1044:16100",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "6:2119",
+   "nombre": "90 · Mapa de perfiles × etapas",
+   "tarjeta": "1044:16240",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "81:7200",
+   "nombre": "90 · Matriz perfiles × momentos V2",
+   "tarjeta": "1044:16230",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:175",
+   "nombre": "90 · NOTION backlog",
+   "tarjeta": "1044:16150",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:733",
+   "nombre": "90 · Perfiles",
+   "tarjeta": "1044:16080",
+   "zona": "90",
+   "lugar": "debajo",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:78",
+   "nombre": "90 · Perfiles/usuarios",
+   "tarjeta": "1044:16190",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "12:3082",
+   "nombre": "90 · Propuesta de flujo progresivo (borrador para discutir)",
+   "tarjeta": "1044:16270",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "2:3138",
+   "nombre": "90 · Prototipo",
+   "tarjeta": "1044:16180",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:52",
+   "nombre": "90 · REPOSITORIO GITHUB",
+   "tarjeta": "1044:16220",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:669",
+   "nombre": "90 · Sesión Christian",
+   "tarjeta": "1044:16090",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "131:9658",
+   "nombre": "90 · diagramas (perfilamiento progresivo)",
+   "tarjeta": "1044:16210",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1019:16855",
+   "nombre": "90 · login/registro_Cliente nuevo / no Totalplay",
+   "tarjeta": "1044:16110",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:110",
+   "nombre": "90 · plan estrategico",
+   "tarjeta": "1044:16160",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  },
+  {
+   "seccion": "1:88",
+   "nombre": "90 · questions_weekly_planning",
+   "tarjeta": "1044:16200",
+   "zona": "90",
+   "lugar": "encima",
+   "color": "gris"
+  }
+ ],
+ "indice_por_preguntas": {
+  "seccion": "1045:16183",
+  "nombre": "00 · ÍNDICE POR PREGUNTAS",
+  "posicion": "debajo del contenedor 00, x=-55744, y=34200, 30000 x 12286",
+  "aviso_dentro_del_00": "1045:16189",
+  "enlaces": 33
+ },
+ "avisos_de_zona": [
+  {
+   "zona": "01",
+   "contenedor": "1025:15093",
+   "texto": "1045:16190"
+  },
+  {
+   "zona": "10",
+   "contenedor": "1025:15096",
+   "texto": "1045:16191"
+  },
+  {
+   "zona": "30",
+   "contenedor": "1025:15099",
+   "texto": "1045:16192"
+  },
+  {
+   "zona": "40",
+   "contenedor": "1025:15102",
+   "texto": "1045:16193"
+  },
+  {
+   "zona": "60",
+   "contenedor": "1025:15105",
+   "texto": "1045:16194"
+  },
+  {
+   "zona": "70",
+   "contenedor": "1019:18506",
+   "texto": "1045:16195"
+  },
+  {
+   "zona": "80",
+   "contenedor": "1025:15108",
+   "texto": "1045:16196"
+  },
+  {
+   "zona": "RF",
+   "contenedor": "1025:15111",
+   "texto": "1045:16197"
+  },
+  {
+   "zona": "DU",
+   "contenedor": "1025:15114",
+   "texto": "1045:16198"
+  },
+  {
+   "zona": "90",
+   "contenedor": "1025:15117",
+   "texto": "1045:16199"
+  }
+ ],
+ "nota_avisos_de_zona": "Los 10 avisos «Cuándo entrar / Ojo» son textos de primer nivel, 800 px encima de cada contenedor de zona (fuera de él). Con ellos y el índice por preguntas, el tablero pasa de 11 a 22 nodos de primer nivel.",
+ "ajustes_2026-12-17": {
+  "lineas_quitadas_del_tablero": "En las 67 tarjetas se borraron la línea «Mantiene: … · Confianza: …» (66 tarjetas la tenían) y la línea «Por confirmar: …» (39 la tenían). Quedan los «(por confirmar)» que están dentro de «Estado y fecha». Se recortó el espacio en blanco del final y se ajustó el alto de cada tarjeta; las que están encima de su sección conservan su borde inferior.",
+  "tarjetas_acercadas_a_su_seccion": "Tras encoger el marco de las secciones (ver figjam-scratchpad-marcos-ajustados-respaldo.json) se acercaron las tarjetas que están a la derecha o debajo: 1:733 (−448 en y), 228:9109 (−207 en x) y 1004:15030 (−1296 en x).",
+  "ojo": "Si se regeneran las tarjetas desde figjam-scratchpad-fichas.md, no pegar Mantiene, Confianza ni Por confirmar."
+ }
+}

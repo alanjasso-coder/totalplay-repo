@@ -1,0 +1,1298 @@
+{
+ "tablero": "xdXZPedLkF2EelrSyUwPVK",
+ "que_es": "Respaldo de las posiciones de los elementos que se mueven al ordenar el interior de las secciones del FigJam «Scratchpad del sprint». Se guarda ANTES de mover. Para deshacer una sección: poner a cada nodo su x e y de «antes». Las coordenadas son las del padre (la sección), las que da node.x y node.y en el plugin de FigJam.",
+ "secciones": [
+  {
+   "seccion": "439:11113",
+   "nombre": "60 · Onboarding Sellers",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17 (prueba piloto)",
+   "tamano_seccion": [
+    4496,
+    2760
+   ],
+   "origen_absoluto_antes": [
+    100219,
+    35536
+   ],
+   "nodos": [
+    {
+     "id": "439:11366",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 341,
+      "y": 944
+     }
+    },
+    {
+     "id": "439:11373",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 526,
+      "y": 1008
+     },
+     "despues": {
+      "x": 526,
+      "y": 1208
+     }
+    },
+    {
+     "id": "439:11380",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 597,
+      "y": 1120
+     },
+     "despues": {
+      "x": 597,
+      "y": 1472
+     }
+    },
+    {
+     "id": "439:11390",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 713,
+      "y": 1344
+     },
+     "despues": {
+      "x": 713,
+      "y": 1760
+     }
+    },
+    {
+     "id": "439:11397",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 832,
+      "y": 1456
+     },
+     "despues": {
+      "x": 832,
+      "y": 2024
+     }
+    },
+    {
+     "id": "439:11418",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 896,
+      "y": 1584
+     },
+     "despues": {
+      "x": 896,
+      "y": 2288
+     }
+    },
+    {
+     "id": "439:11449",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 1376,
+      "y": 1584
+     }
+    },
+    {
+     "id": "439:11456",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 1440,
+      "y": 1744
+     },
+     "despues": {
+      "x": 1440,
+      "y": 1848
+     }
+    },
+    {
+     "id": "439:11478",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 1984,
+      "y": 1330
+     }
+    },
+    {
+     "id": "439:11500",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 2064,
+      "y": 1504
+     },
+     "despues": {
+      "x": 2064,
+      "y": 1594
+     }
+    },
+    {
+     "id": "439:11507",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 2128,
+      "y": 1616
+     },
+     "despues": {
+      "x": 2128,
+      "y": 1858
+     }
+    },
+    {
+     "id": "439:11537",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 2248,
+      "y": 1792
+     },
+     "despues": {
+      "x": 2248,
+      "y": 2122
+     }
+    },
+    {
+     "id": "439:11553",
+     "tipo": "STICKY",
+     "antes": {
+      "x": 2368,
+      "y": 1936
+     },
+     "despues": {
+      "x": 2368,
+      "y": 2386
+     }
+    },
+    {
+     "id": "439:11460",
+     "tipo": "INSTANCE (adorno)",
+     "antes": {
+      "x": 1904,
+      "y": 1248
+     }
+    },
+    {
+     "id": "439:11511",
+     "tipo": "INSTANCE (adorno)",
+     "antes": {
+      "x": 2336,
+      "y": 1584
+     },
+     "despues": {
+      "x": 2336,
+      "y": 1826
+     }
+    },
+    {
+     "id": "439:11520",
+     "tipo": "SHAPE_WITH_TEXT (adorno)",
+     "antes": {
+      "x": 2128,
+      "y": 1808
+     },
+     "despues": {
+      "x": 2128,
+      "y": 2050
+     }
+    },
+    {
+     "id": "439:11541",
+     "tipo": "INSTANCE (adorno)",
+     "antes": {
+      "x": 2226,
+      "y": 1984
+     },
+     "despues": {
+      "x": 2226,
+      "y": 2314
+     }
+    }
+   ],
+   "que_se_hizo": "Se separaron las tres pilas de stickies que se tapaban unas a otras: solo cambió la y (24 px de espacio entre notas), en su orden de lectura; la x de cada nota no cambió. Los 3 adornos (pin, círculo rojo, alerta) viajaron con su nota. Los otros 4 nodos de la lista no se movieron (el primer sticky de cada pila y la interrogación).",
+   "movidos": 13,
+   "verificacion": "0 stickies que se pisan (antes 10 pares); sin solapes nuevos; nada fuera de la sección; mismos 36 hijos; mismos conectores pegados a los mismos extremos."
+  },
+  {
+   "seccion": "524:20843",
+   "nombre": "60 · project sellers",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "449:18976",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 7420,
+      "y": 6179
+     },
+     "despues": {
+      "x": 7420,
+      "y": 6288
+     }
+    },
+    {
+     "id": "449:18986",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 7484,
+      "y": 6285
+     },
+     "despues": {
+      "x": 7684,
+      "y": 6285
+     }
+    },
+    {
+     "id": "450:19075",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 7852,
+      "y": 6312
+     },
+     "despues": {
+      "x": 7948,
+      "y": 6312
+     }
+    },
+    {
+     "id": "450:19020",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2792,
+      "y": 7544
+     },
+     "despues": {
+      "x": 2948,
+      "y": 7544
+     }
+    },
+    {
+     "id": "450:19030",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 3084,
+      "y": 7498
+     },
+     "despues": {
+      "x": 3212,
+      "y": 7498
+     }
+    },
+    {
+     "id": "450:19037",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 3436,
+      "y": 7496
+     },
+     "despues": {
+      "x": 3476,
+      "y": 7496
+     }
+    },
+    {
+     "id": "559:21668",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5216,
+      "y": 6928
+     },
+     "despues": {
+      "x": 5216,
+      "y": 7016
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "1012:15035",
+   "nombre": "40 · prestamo totalplay",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1012:15064",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 528,
+      "y": 256
+     },
+     "despues": {
+      "x": 528,
+      "y": 392
+     }
+    },
+    {
+     "id": "1012:15131",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1376,
+      "y": 832
+     },
+     "despues": {
+      "x": 1376,
+      "y": 1000
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "1:313",
+   "nombre": "30 · diagrama \"deseado\" WEB",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1:343",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 3008,
+      "y": 1328
+     },
+     "despues": {
+      "x": 3008,
+      "y": 1368
+     }
+    },
+    {
+     "id": "1:344",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 3040,
+      "y": 1408
+     },
+     "despues": {
+      "x": 3040,
+      "y": 1520
+     }
+    },
+    {
+     "id": "1:346",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 4096,
+      "y": 1712
+     },
+     "despues": {
+      "x": 4096,
+      "y": 1800
+     }
+    },
+    {
+     "id": "1:347",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 4144,
+      "y": 1840
+     },
+     "despues": {
+      "x": 4144,
+      "y": 1986.87
+     }
+    },
+    {
+     "id": "1:797",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 208,
+      "y": 896
+     },
+     "despues": {
+      "x": 208,
+      "y": 968
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "1:175",
+   "nombre": "90 · NOTION backlog",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17 (salvo 1:209, devuelto a su sitio original)",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1:198",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5496,
+      "y": 2096
+     },
+     "despues": {
+      "x": 5496,
+      "y": 2144
+     }
+    },
+    {
+     "id": "1:199",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5496,
+      "y": 2544
+     },
+     "despues": {
+      "x": 5496,
+      "y": 2672
+     }
+    },
+    {
+     "id": "1:201",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5496,
+      "y": 3488
+     },
+     "despues": {
+      "x": 5496,
+      "y": 3544
+     }
+    },
+    {
+     "id": "1:202",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5496,
+      "y": 3984
+     },
+     "despues": {
+      "x": 5496,
+      "y": 4120
+     }
+    },
+    {
+     "id": "1:203",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1952,
+      "y": 2160
+     },
+     "despues": {
+      "x": 1952,
+      "y": 2208
+     }
+    },
+    {
+     "id": "1:204",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1952,
+      "y": 2656
+     },
+     "despues": {
+      "x": 1952,
+      "y": 2736
+     }
+    },
+    {
+     "id": "1:205",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1952,
+      "y": 3226
+     },
+     "despues": {
+      "x": 1952,
+      "y": 3304
+     }
+    },
+    {
+     "id": "1:206",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1952,
+      "y": 3733
+     },
+     "despues": {
+      "x": 1952,
+      "y": 3832
+     }
+    },
+    {
+     "id": "1:207",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 2108
+     },
+     "despues": {
+      "x": 176,
+      "y": 2248
+     }
+    },
+    {
+     "id": "1:209",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 2961
+     },
+     "despues": {
+      "x": 8,
+      "y": 3072
+     },
+     "despues_revertido": {
+      "x": 176,
+      "y": 2961
+     }
+    },
+    {
+     "id": "1:211",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 3877
+     },
+     "despues": {
+      "x": 176,
+      "y": 3947
+     }
+    },
+    {
+     "id": "1:212",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 4440
+     },
+     "despues": {
+      "x": 176,
+      "y": 4475
+     }
+    },
+    {
+     "id": "1:213",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 4938
+     },
+     "despues": {
+      "x": 176,
+      "y": 5003
+     }
+    },
+    {
+     "id": "1:216",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 6512
+     },
+     "despues": {
+      "x": 176,
+      "y": 6576
+     }
+    },
+    {
+     "id": "1:217",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 176,
+      "y": 7036
+     },
+     "despues": {
+      "x": 176,
+      "y": 7104
+     }
+    },
+    {
+     "id": "1:218",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 256,
+      "y": 1804
+     },
+     "despues": {
+      "x": 256,
+      "y": 1944
+     }
+    },
+    {
+     "id": "1:221",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2064,
+      "y": 1824
+     },
+     "despues": {
+      "x": 2064,
+      "y": 1944
+     }
+    },
+    {
+     "id": "1:222",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2064,
+      "y": 2304
+     },
+     "despues": {
+      "x": 2064,
+      "y": 2472
+     }
+    },
+    {
+     "id": "1:223",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2064,
+      "y": 2800
+     },
+     "despues": {
+      "x": 2064,
+      "y": 3000
+     }
+    },
+    {
+     "id": "1:224",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2064,
+      "y": 3370
+     },
+     "despues": {
+      "x": 2064,
+      "y": 3568
+     }
+    },
+    {
+     "id": "1:225",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2064,
+      "y": 3877
+     },
+     "despues": {
+      "x": 2216,
+      "y": 3877
+     }
+    },
+    {
+     "id": "1:226",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 2256
+     },
+     "despues": {
+      "x": 440,
+      "y": 2256
+     }
+    },
+    {
+     "id": "1:227",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 2697
+     },
+     "despues": {
+      "x": 272,
+      "y": 2808
+     }
+    },
+    {
+     "id": "1:228",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 3038
+     },
+     "despues": {
+      "x": 272,
+      "y": 3072
+     }
+    },
+    {
+     "id": "1:229",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 3572
+     },
+     "despues": {
+      "x": 272,
+      "y": 3683
+     }
+    },
+    {
+     "id": "1:230",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 4030
+     },
+     "despues": {
+      "x": 272,
+      "y": 4211
+     }
+    },
+    {
+     "id": "1:231",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 4593
+     },
+     "despues": {
+      "x": 272,
+      "y": 4739
+     }
+    },
+    {
+     "id": "1:232",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 5091
+     },
+     "despues": {
+      "x": 440,
+      "y": 5091
+     }
+    },
+    {
+     "id": "1:233",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 5677
+     },
+     "despues": {
+      "x": 272,
+      "y": 5788
+     }
+    },
+    {
+     "id": "1:234",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 6201
+     },
+     "despues": {
+      "x": 272,
+      "y": 6312
+     }
+    },
+    {
+     "id": "1:235",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 6665
+     },
+     "despues": {
+      "x": 272,
+      "y": 6840
+     }
+    },
+    {
+     "id": "1:236",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 272,
+      "y": 7189
+     },
+     "despues": {
+      "x": 440,
+      "y": 7189
+     }
+    },
+    {
+     "id": "1:292",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 3808,
+      "y": 1744
+     },
+     "despues": {
+      "x": 3992,
+      "y": 1744
+     }
+    },
+    {
+     "id": "1:293",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5576,
+      "y": 1744
+     },
+     "despues": {
+      "x": 5576,
+      "y": 1880
+     }
+    },
+    {
+     "id": "1:294",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5576,
+      "y": 2224
+     },
+     "despues": {
+      "x": 5576,
+      "y": 2408
+     }
+    },
+    {
+     "id": "1:295",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5576,
+      "y": 2672
+     },
+     "despues": {
+      "x": 5760,
+      "y": 2672
+     }
+    },
+    {
+     "id": "1:296",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5576,
+      "y": 3120
+     },
+     "despues": {
+      "x": 5576,
+      "y": 3256
+     }
+    },
+    {
+     "id": "1:297",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5576,
+      "y": 3616
+     },
+     "despues": {
+      "x": 5576,
+      "y": 3808
+     }
+    },
+    {
+     "id": "1:298",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5576,
+      "y": 4112
+     },
+     "despues": {
+      "x": 5760,
+      "y": 4112
+     }
+    },
+    {
+     "id": "1:299",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5616,
+      "y": 4368
+     },
+     "despues": {
+      "x": 5616,
+      "y": 4424
+     }
+    },
+    {
+     "id": "1:310",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 5680,
+      "y": 4528
+     },
+     "despues": {
+      "x": 5680,
+      "y": 4688
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos.",
+   "nota": "El sticky 1:209 («Portabilidad solo para…») se devolvió a su sitio original (x 176, y 2961) por indicación de Alan el 2026-12-17, así que vuelve a cruzarse con 1:227 y 1:228 como estaba antes. Su posición «despues» de este archivo ya no aplica a ese sticky."
+  },
+  {
+   "seccion": "1:669",
+   "nombre": "90 · Sesión Christian",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1:714",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2848,
+      "y": 4296
+     },
+     "despues": {
+      "x": 2848,
+      "y": 4392
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "1:88",
+   "nombre": "90 · questions_weekly_planning",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1:92",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 256,
+      "y": 936
+     },
+     "despues": {
+      "x": 376,
+      "y": 936
+     }
+    },
+    {
+     "id": "1:93",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 688,
+      "y": 848
+     },
+     "despues": {
+      "x": 856,
+      "y": 848
+     }
+    },
+    {
+     "id": "1:99",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1520,
+      "y": 272
+     },
+     "despues": {
+      "x": 1520,
+      "y": 392
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "1:631",
+   "nombre": "RF · MCP FIGMA/DS",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1:635",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1072,
+      "y": 176
+     },
+     "despues": {
+      "x": 1072,
+      "y": 312
+     }
+    },
+    {
+     "id": "1:636",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1136,
+      "y": 336
+     },
+     "despues": {
+      "x": 1336,
+      "y": 336
+     }
+    },
+    {
+     "id": "1:638",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1200,
+      "y": 832
+     },
+     "despues": {
+      "x": 1200,
+      "y": 936
+     }
+    },
+    {
+     "id": "1:639",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1248,
+      "y": 960
+     },
+     "despues": {
+      "x": 1464,
+      "y": 960
+     }
+    },
+    {
+     "id": "1:642",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1984,
+      "y": 658
+     },
+     "despues": {
+      "x": 1984,
+      "y": 712
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "1:52",
+   "nombre": "90 · REPOSITORIO GITHUB",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "cada par de stickies que se pisa se separa moviendo el de abajo o el de la derecha lo justo + 24 px; no se acepta un movimiento si el sticky sale de su sección, toca algo nuevo o pierde la captura sobre la que anota",
+   "nodos": [
+    {
+     "id": "1:71",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2816,
+      "y": 1424
+     },
+     "despues": {
+      "x": 2816,
+      "y": 1512
+     }
+    },
+    {
+     "id": "1:72",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2864,
+      "y": 1488
+     },
+     "despues": {
+      "x": 3080,
+      "y": 1488
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "706:15316",
+   "nombre": "60 · sesión dev 6/11/26",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "igual que las demás, pero la sección tuvo que crecer porque los stickies no cabían: se agranda solo hacia abajo o a la derecha, sin mover nada de lo que ya tenía",
+   "tamano_seccion_antes": [
+    36260,
+    5976
+   ],
+   "tamano_seccion_despues": [
+    36260,
+    6676
+   ],
+   "nodos": [
+    {
+     "id": "922:14770",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 19168,
+      "y": 3216
+     },
+     "despues": {
+      "x": 19168,
+      "y": 4472
+     }
+    },
+    {
+     "id": "922:14796",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 16368,
+      "y": 3714
+     },
+     "despues": {
+      "x": 16368,
+      "y": 4474
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "936:14775",
+   "nombre": "01 · week 7 a 11",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "igual que las demás, pero la sección tuvo que crecer porque los stickies no cabían: se agranda solo hacia abajo o a la derecha, sin mover nada de lo que ya tenía",
+   "tamano_seccion_antes": [
+    3440,
+    1648
+   ],
+   "tamano_seccion_despues": [
+    3640,
+    1648
+   ],
+   "nodos": [
+    {
+     "id": "939:14808",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1024,
+      "y": 512
+     },
+     "despues": {
+      "x": 1024,
+      "y": 656
+     }
+    },
+    {
+     "id": "939:14815",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 1072,
+      "y": 632
+     },
+     "despues": {
+      "x": 1288,
+      "y": 632
+     }
+    },
+    {
+     "id": "940:14848",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 3296,
+      "y": 336
+     },
+     "despues": {
+      "x": 3296,
+      "y": 440
+     }
+    },
+    {
+     "id": "965:14993",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2336,
+      "y": 1280
+     },
+     "despues": {
+      "x": 2336,
+      "y": 1375
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  },
+  {
+   "seccion": "2:3138",
+   "nombre": "90 · Prototipo",
+   "fecha": "2026-12-17",
+   "estado": "aplicado el 2026-12-17",
+   "metodo": "igual que las demás; aquí el sticky se movió hacia arriba porque hacia abajo se salía de su sección",
+   "nodos": [
+    {
+     "id": "43:6691",
+     "tipo": "sticky",
+     "autor": "Jeremy",
+     "antes": {
+      "x": 2514,
+      "y": 1376
+     },
+     "despues": {
+      "x": 2514,
+      "y": 1192
+     }
+    }
+   ],
+   "verificacion": "0 stickies que se pisan; sin solapes nuevos; nada fuera de su sección; mismos elementos y mismos conectores unidos a los mismos extremos."
+  }
+ ],
+ "resumen": {
+  "secciones_ordenadas": 12,
+  "nodos_movidos": 86,
+  "no_se_toco": "«DU · NOTION backlog (copia)» (26 pares que se pisan, es copia de la de 90) y los diagramas con flechas, tablas e imágenes."
+ }
+}

@@ -1,6 +1,6 @@
 # Mapa del FigJam «Scratchpad del sprint»
 
-**Estado:** **aplicado** el 2026-12-16 y **ajustado por Alan** ese mismo día (analizado a las 18:40) · **Tablero:** [Scratchpad del sprint](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint) · **Respaldo del orden original:** [`figjam-scratchpad-layout-original.json`](./figjam-scratchpad-layout-original.json)
+**Estado:** **aplicado** el 2026-12-16 y **ajustado por Alan** ese mismo día (analizado a las 18:40) · **pendientes corregidos esa noche** · **Tablero:** [Scratchpad del sprint](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint) · **Respaldo del orden original:** [`figjam-scratchpad-layout-original.json`](./figjam-scratchpad-layout-original.json)
 
 **Para qué sirve:** el tablero juntaba el trabajo de tres épocas en un solo lienzo y era difícil de recorrer. Este documento dice a qué zona quedó cada sección, con qué nombre, qué cambió después y cómo se deshace. Sigue la misma lógica que el repo ([`estructura-del-repo.md`](./estructura-del-repo.md)): primero qué es cada cosa (vigente, histórico, en pausa, referencia) y, dentro de lo vigente, la etapa del recorrido de compra, con los mismos números que `portal-web/`.
 
@@ -16,7 +16,7 @@
 
 Se leyó el tablero otra vez el 2026-12-16 a las 18:40 y se comparó con lo que había dejado Claude:
 
-- **Todo quedó dentro de los contenedores.** De 427 elementos de primer nivel pasaron a **17**: los 11 contenedores y 6 elementos sueltos (ver «Por arreglar»). Las secciones, los stickies y los conectores ya cuelgan de su zona.
+- **Todo quedó dentro de los contenedores.** De 427 elementos de primer nivel pasaron a **17**: los 11 contenedores y 6 elementos sueltos, que esa noche se devolvieron a 60 (ver «Arreglos aplicados»). Las secciones, los stickies y los conectores ya cuelgan de su zona.
 - **Todo el conjunto se corrió 55,744 px a la izquierda** (el índice ya no empieza en x = 0), sin cambiar la disposición, salvo **70 · Experiencias y salud, que pasó de la derecha de la fila superior a debajo de 10**.
 - **Re-creó cinco secciones y el contenedor 70** (copiar y pegar da ID nuevo; los IDs viejos ya no existen):
 
@@ -34,15 +34,68 @@ Se leyó el tablero otra vez el 2026-12-16 a las 18:40 y se comparó con lo que 
 - **Los 36 conectores estirados ya no existen con esos IDs** y no queda ningún conector largo (salvo los 2 de 7.4 mil px de DU v3, que son normales). El problema visual quedó resuelto, pero **desaparecieron también los dos conectores que unían «NOTION backlog» con el diagrama «deseado» WEB** entre zonas.
 - **Ninguna de las 59 secciones que conservan su ID cambió de nombre.**
 
-## Por arreglar
+## Arreglos aplicados después (2026-12-16, noche)
 
-1. **Dos secciones de 60 quedaron fuera del contenedor.** «Onboarding Sellers» (`439:11113`) y «Inventario de información a solicitar» (`564:21755`), con 2 stickies y 2 conectores, siguen sueltas en x ≈ 151 mil, a 95 mil px de su zona. Se ven como un racimo aparte en el borde derecho del lienzo. Hay que arrastrarlas a 60.
-2. **Copias duplicadas** (cada una pudo ser un accidente al pegar; confirmar cuál queda):
-   - `1019:17438` · 90 · Login/LEGACY: Copia de «Login/LEGACY» DENTRO del contenedor 30, pero con nombre «90 ·». Hay otra en 90 (1019:16973): decidir cuál queda.
-   - `1019:17615` · 80 · hallazgos · rendimiento: Copia de «hallazgos · rendimiento» en 80; el original sigue en 30 (228:9109).
-   - `1019:17623` · 90 · Check out: Copia de «Check out» en 90; el original sigue en 40 (397:11633).
-3. **Jerarquía enredada en 60.** La sección «Lo que recordamos» (`676:13954`), una tira de 36,100 × 280 px dentro de «v5 · diagrama de sellers», tiene ahora **121 hijos directos (en el original, 22)**. 34 vienen de «sesión dev 6/11/26», que se quedó con 2 de sus 36, y 47 de «v5», que pasó de 93 a 46. Los IDs se conservan y a la vista la zona se ve bien, pero si alguien mueve o borra esa tira se lleva el contenido de otras secciones. Conviene devolver cada elemento a su sección.
-4. **Enlaces con ID viejo.** Dentro del repo ya se corrigieron dos (`docs/perfilamiento-progresivo.md` y `docs/roadmap.md`). **Los enlaces que estén en Jira, Notion o Figma a `1:449`, `1:569`, `77:4761`, `122:8878` o `972:14826` ya no abren**; hay que reemplazarlos por el ID nuevo de la tabla de arriba.
+Se corrigió lo que había quedado enredado, sin borrar nada y conservando los IDs:
+
+1. **Seis piezas devueltas a 60.** «Onboarding Sellers» (`439:11113`), «Inventario de información a solicitar» (`564:21755`), 2 stickies y 2 conectores estaban sueltos en x ≈ 151 mil. Ahora están dentro del contenedor, a la derecha de v5 y de «sesión dev» (x ≈ 100 mil), Onboarding arriba e Inventario debajo, sin solapes. Los conectores no se estiraron.
+2. **99 elementos devueltos a su sección.** «Lo que recordamos» (`676:13954`) había absorbido 34 de «sesión dev 6/11/26», 47 de «v5 · diagrama de sellers» (incluida la sección «Experiencia del seller») y 18 de «Paso 3 · Documentos». Volvieron a su sección con la posición absoluta intacta (0 desviaciones de más de 1 px). «Lo que recordamos» tiene otra vez sus 22 hijos, «sesión dev» 36 y v5 93.
+3. **Tres copias apartadas en DU** (nada se borró; en DU se decide si se eliminan). Para elegir cuál queda se usó el ID original:
+
+| Duplicado | Se quedó | Se apartó a DU |
+|---|---|---|
+| «Login/LEGACY» | la de 90 (`1019:16973`) | la que estaba en 30 con nombre «90 ·» (`1019:17438`) |
+| «hallazgos · rendimiento» | la de 30 (`228:9109`) | la de 80 (`1019:17615`) |
+| «Check out» | la de 40 (`397:11633`) | la de 90 (`1019:17623`) |
+
+   Para que cupieran, **DU se ensanchó** de 36,300 a 46,647 px hacia la derecha. Las copias se renombraron «DU · … (copia)».
+4. **Índice 00 arreglado.** La línea de 70 apuntaba a un contenedor que ya no existía (`1024:15093`) y ahora apunta al nuevo (`1019:18506`). Los conteos de las líneas de 30, DU y 90 quedaron en 8, 7 y 26, y cada línea sigue siendo un enlace completo.
+
+**Verificación:** quedan **11 elementos de primer nivel** (solo los contenedores), **67 secciones** repartidas como 1 · 2 · 8 · 4 · 5 · 1 · 9 · 4 · 7 · 26, ningún solape entre contenedores y ningún conector largo (salvo los 2 de 7.4 mil px de DU v3). Dos conectores de longitud cero que ya venían del tablero original (`552:12929` y `552:12942`) cuelgan del índice; no tienen efecto.
+
+## Después: fichas de lectura (2026-12-17)
+
+El 17 dic se agregaron sobre este orden las **fichas de lectura** (detalle en [`figjam-scratchpad-fichas.md`](./figjam-scratchpad-fichas.md)). No se movió ninguna sección, pero el tablero tiene ahora **22 elementos de primer nivel** y no 11:
+
+- los 11 contenedores de siempre;
+- una sección nueva, **`00 · ÍNDICE POR PREGUNTAS`**, debajo del 00 (`1045:16183`);
+- 10 textos «ZONA · cuándo entrar · …», uno encima de cada contenedor de zona (IDs en [`figjam-scratchpad-fichas-tarjetas.json`](./figjam-scratchpad-fichas-tarjetas.json)).
+
+Dentro de cada contenedor hay además un grupo `FICHA · <id>` por cada sección (67 en total), contado como hijo del contenedor. Si se revisa con una lista de hijos, esos grupos y el aviso «Aviso · índice por preguntas» del 00 no son secciones: se reconocen por el nombre.
+
+## Orden interior de las secciones (2026-12-17)
+
+Se ordenó el interior de **12 secciones** donde había stickies que se tapaban unos a otros (86 elementos movidos, 24 px de espacio entre notas, en su orden de lectura). No se tocaron flujos con flechas, tablas, imágenes ni la copia «DU · NOTION backlog (copia)». Dos secciones crecieron para que cupieran las notas: «60 · sesión dev» (700 px hacia abajo) y «01 · week 7 a 11» (200 px a la derecha). La posición de cada nodo antes y después, y cómo deshacerlo, está en [`figjam-scratchpad-orden-interno-respaldo.json`](./figjam-scratchpad-orden-interno-respaldo.json). Detalle en `changelog/2026-12-17_10-05_figjam-orden-interno-de-las-secciones.md`.
+
+## Marcos ajustados al contenido (2026-12-17)
+
+Por pedido de Alan («demasiado espacio»), el contenido de cada sección se llevó a la **esquina superior izquierda** y el marco se ajustó a él con 80 px de margen. De las 67 secciones: **43** movidas y ajustadas, **7** solo recortadas por la derecha y abajo (mover su contenido cambiaba la forma de sus flechas), **12** ya estaban ajustadas, **3** sin tocar porque agrandarlas chocaba con otro elemento («90 · REPOSITORIO GITHUB», «90 · Flujo ajustado · Explorador», «10 · page designer/sesion Nalle») y **2** sin tocar por sus flechas («90 · Diagrama web del equipo de producto», «40 · prueba de compra TPGO … nuevo cliente»). En «90 · NOTION backlog» el sticky «Portabilidad solo para…» volvió a su sitio original, así que se cruza otra vez con dos notas. Los contenedores de zona no se tocaron en este paso, por eso los huecos entre secciones quedaron mayores (se cerraron después, ver la sección siguiente). Todo está en [`figjam-scratchpad-marcos-ajustados-respaldo.json`](./figjam-scratchpad-marcos-ajustados-respaldo.json), con cómo deshacerlo.
+
+## Zonas juntadas hacia su esquina superior izquierda (2026-12-17)
+
+Por pedido de Alan, dentro de cada contenedor de zona los **bloques** (una sección con su tarjeta de lectura y las notas, formas e imágenes sueltas que van con ella) se llevaron hacia la esquina superior izquierda, con **1,000 px entre bloques** y 1,500 px de margen, y cada contenedor se achicó a su contenido (1,500 px de margen abajo y a la derecha). Los dos textos de título de cada zona no se movieron; solo se les ajustó el ancho. Ningún bloque pasa por encima de otro: se comprobó elemento por elemento.
+
+| Zona | Tamaño antes (px) | Tamaño después (px) | Bloques movidos |
+|---|---|---|---:|
+| 90 · En pausa | 116,356 × 33,944 | 111,759 × 29,739 | 26 |
+| DU · Duplicados | 46,647 × 25,864 | 40,674 × 25,796 | 7 |
+| RF · Referencia | 25,284 × 15,015 | 23,044 × 11,096 | 6 |
+| 80 · Histórico | 33,636 × 16,092 | 33,636 × 14,710 | 8 |
+| 60 · Sellers | 52,744 × 48,320 | 50,040 × 46,684 | 5 |
+| 40 · Checkout y pago | 33,288 × 26,858 | 32,696 × 24,923 | 5 |
+| 30 · Acceso y cuenta | 30,955 × 30,128 | 25,214 × 23,846 | 14 |
+| 10 · Catálogo y categorías | 12,332 × 12,444 | 12,332 × 10,974 | 2 |
+| 01 · Planeación semanal | 8,696 × 8,752 | sin cambio | 0 |
+| 70 · Experiencias y salud | 7,728 × 10,938 | sin cambio | 1 (167 px hacia arriba) |
+
+Las zonas **80** y **40** se hicieron dos veces: la primera pasada movía los bloques por separado aunque sus rectángulos se montaban, y dejó una sección dentro de otra (80) y cinco notas sobre una tarjeta y una sección (40). Se devolvieron a su sitio de antes y se volvieron a juntar con la regla corregida; el resto de zonas no tuvo cruces nuevos. Las notas y flechas sueltas que estaban lejos de toda sección (más de 1,000 px) se movieron por su cuenta como bloques de una pieza, así que ya no quedan en el mismo sitio respecto a las secciones junto a las que estaban en el lienzo original; su orden interno no cambió. Todo está en [`figjam-scratchpad-zonas-juntadas-respaldo.json`](./figjam-scratchpad-zonas-juntadas-respaldo.json), con cómo deshacerlo. Detalle en `changelog/2026-12-17_09-58_figjam-zonas-juntadas-arriba-izquierda.md`.
+
+## Pendiente
+
+1. **Enlaces con ID viejo fuera del repo.** Dentro del repo ya se corrigieron dos (`docs/perfilamiento-progresivo.md` y `docs/roadmap.md`). Los de Jira, Notion o Figma a `1:449`, `1:569`, `77:4761`, `122:8878` o `972:14826` ya no abren; hay que usar el ID nuevo de la tabla de arriba.
+2. **Avisar a Jess** de que las secciones cambiaron de lugar y que cinco tienen ID nuevo.
+3. **Guardar una versión con nombre** desde FigJam («Orden por zonas · 16 dic»): no se puede por API.
+4. **Decidir si se borran** las tres copias de DU y las versiones anteriores (v3, v4, Matriz V1).
 
 ## Cómo quedó
 
@@ -50,21 +103,21 @@ Tres filas, de izquierda a derecha y de arriba abajo:
 
 1. **Fila superior, lo vigente:** 00 Índice, 01, 10 (con 70 debajo), 30, 40 y 60.
 2. **Fila del medio, lo que ya pasó o está por decidir:** 80 Histórico, RF Referencia y DU Duplicados.
-3. **Fila de abajo:** 90 En pausa, que es lo más grande (27 secciones) y no es lo que se está trabajando.
+3. **Fila de abajo:** 90 En pausa, que es lo más grande (26 secciones) y no es lo que se está trabajando.
 
 | Zona | Qué va | Estado | Secciones |
 |---|---|---|---:|
 | **00 · Índice** | Mapa del tablero con la lista de zonas enlazada y las reglas de nombres. Es el contenedor de arriba a la izquierda. | nueva | 0 |
 | **01 · Planeación semanal** | Una sección por semana: accionables, preguntas y preparación de sesiones. | vigente | 1 |
 | **10 · Catálogo y categorías** | CLP, PLP, Page Designer y correcciones de categorías. | vigente | 2 |
-| **30 · Acceso y cuenta** | Login, registro, Mi cuenta, auditoría de acceso y hallazgos del login. | vigente | 9 |
+| **30 · Acceso y cuenta** | Login, registro, Mi cuenta, auditoría de acceso y hallazgos del login. | vigente | 8 |
 | **40 · Checkout y pago** | Checkout, pruebas de compra, Préstamo Totalplay y plazos fijos. | vigente | 4 |
 | **60 · Sellers** | Registro y onboarding de sellers: flujo vigente (v5), inventario y sesiones con TI. | vigente | 5 |
 | **70 · Experiencias y salud** | Experiencias (antes Servicios) y taller de salud. | vigente | 1 |
-| **80 · Histórico del portal** | Trabajo del portal que ya pasó o se estacionó: análisis del ecosistema. | histórico | 10 |
+| **80 · Histórico del portal** | Trabajo del portal que ya pasó o se estacionó: análisis del ecosistema. | histórico | 9 |
 | **RF · Referencia** | Material de apoyo que no es un entregable: moodboard, banners, herramientas. | referencia | 4 |
-| **DU · Duplicados y versiones anteriores** | Copias y versiones viejas. Nada se borra hasta confirmarlo. | pendiente de decidir | 4 |
-| **90 · En pausa** | Rediseño de la app y Web Commerce: perfiles, flujos progresivos, backlog de workshops. | en pausa | 27 |
+| **DU · Duplicados y versiones anteriores** | Copias y versiones viejas. Nada se borra hasta confirmarlo. | pendiente de decidir | 7 |
+| **90 · En pausa** | Rediseño de la app y Web Commerce: perfiles, flujos progresivos, backlog de workshops. | en pausa | 26 |
 
 Total: **67 secciones** (59 con su ID de origen, 5 re-creadas y 3 nuevas). Color de cada contenedor: amarillo (01), azul (10), violeta (30), naranja (40), verde (60), turquesa (70), gris (80 y RF), rojo claro (DU) y rosa (90).
 
@@ -85,7 +138,7 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [926:14763](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=926-14763) | page designer/sesion Nalle | 10 · page designer/sesion Nalle | 2 stickies, 1 figura, 9 anidadas | 72, 102 | Alta | Sesión sobre Page Designer y el front de TI. |
 | [1004:15030](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1004-15030) | correcciones CLP | 10 · correcciones CLP | 1 sticky | 86, 108 | Alta |  |
 
-### 30 · Acceso y cuenta (9)
+### 30 · Acceso y cuenta (8)
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
@@ -97,7 +150,6 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [228:9110](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=228-9110) | login | 30 · hallazgos · login | 9 stickies, 24 figuras | 95, 11 | Media | Hallazgos del login (captura automática del código, contraseña, copys de identificación). |
 | [228:9109](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=228-9109) | rendimiento | 30 · hallazgos · rendimiento | 6 figuras | 101, 11 | Baja | Sin texto: no se sabe qué hay en ella. El nombre dice «rendimiento». |
 | [962:14898](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=962-14898) | Auditoria DIC 2026 | 30 · Auditoria DIC 2026 | 8 figuras | 77, 105 | Baja | Sin texto: solo 8 figuras vacías. Por el nombre y la posición (junto a «prestamo totalplay» y «week 7 a 11») es la auditoría de diciembre; se asume que es la del login. |
-| [1019:17438](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-17438) | (copia nueva) | 90 · Login/LEGACY | 6 stickies, 27 figuras | — | Baja | Copia de «Login/LEGACY» DENTRO del contenedor 30, pero con nombre «90 ·». Hay otra en 90 (1019:16973): decidir cuál queda. |
 
 ### 40 · Checkout y pago (4)
 
@@ -112,9 +164,9 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
-| [439:11113](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=439-11113) | Onboarding Sellers | 60 · Onboarding Sellers | 20 stickies, 7 figuras | 115, 37 | Alta | **Quedó FUERA del contenedor 60**, suelta en x≈151 mil: se quedó atrás al mover la zona. |
+| [439:11113](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=439-11113) | Onboarding Sellers | 60 · Onboarding Sellers | 20 stickies, 7 figuras | 115, 37 | Alta | Estaba suelta fuera del contenedor, en x≈151 mil; el 16 dic se devolvió a 60, a la derecha de v5. |
 | [524:20843](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=524-20843) | project sellers | 60 · project sellers | 149 stickies, 354 figuras, 14 anidadas | 77, 46 | Alta | La más grande del tablero: contiene 14 secciones anidadas. |
-| [564:21755](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=564-21755) | Inventario de información a solicitar | 60 · Inventario de información a solicitar | 71 figuras | 77, 81 | Media | **Quedó FUERA del contenedor 60**, suelta en x≈151 mil: se quedó atrás al mover la zona. |
+| [564:21755](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=564-21755) | Inventario de información a solicitar | 60 · Inventario de información a solicitar | 71 figuras | 77, 81 | Media | Estaba suelta fuera del contenedor, en x≈151 mil; el 16 dic se devolvió a 60, a la derecha de v5. |
 | [676:13929](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=676-13929) | v5 | 60 · v5 · diagrama de sellers | 198 figuras, 6 anidadas | 77, 90 | Alta | Versión vigente del diagrama de sellers (5 nov). |
 | [706:15316](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=706-15316) | sesión dev 6/11/26 | 60 · sesión dev 6/11/26 | 16 stickies, 17 figuras | 77, 95 | Alta |  |
 
@@ -124,7 +176,7 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 |---|---|---|---|---|---|---|
 | [1019:18509](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-18509) | Mapa de actores · Salud | 70 · Mapa de actores · Salud | 38 stickies, 1 figura | 77, 107 | Media | Re-creada junto con su contenedor 70: ID nuevo, antes 972:14826. |
 
-### 80 · Histórico del portal (10)
+### 80 · Histórico del portal (9)
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
@@ -137,7 +189,6 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [368:10709](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=368-10709) | App Totalplay rediseñada | 80 · App Totalplay rediseñada | 3 figuras | 88, 39 | Media | Ídem. |
 | [370:11339](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=370-11339) | Totalplay app | 80 · Totalplay app | 3 stickies, 17 figuras | 104, 39 | Media | Parte del análisis del ecosistema que dirección estacionó el 22 oct. |
 | [368:10721](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=368-10721) | totalplay.com.mx · conocer y contratar | 80 · totalplay.com.mx · conocer y contratar | 3 figuras | 90, 40 | Media | Ídem. |
-| [1019:17615](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-17615) | (copia nueva) | 80 · hallazgos · rendimiento | 6 figuras | — | Baja | Copia de «hallazgos · rendimiento» en 80; el original sigue en 30 (228:9109). |
 
 ### RF · Referencia (4)
 
@@ -148,7 +199,7 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [1:27](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1-27) | plataforma de genstióm centralizada | RF · plataforma de gestión centralizada | 2 stickies, 43 tablas, 17 figuras | 5, 12 | Media | Comparativo de herramientas de gestión (Trello, Leantime, Plane). |
 | [255:10469](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=255-10469) | referecnia img banner totalplay | RF · referencia de imágenes de banner | 7 figuras | 107, 14 | Media | Nombre con errata. |
 
-### DU · Duplicados y versiones anteriores (4)
+### DU · Duplicados y versiones anteriores (7)
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
@@ -156,8 +207,11 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [1019:15243](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-15243) | NOTION backlog | DU · NOTION backlog (copia) | 53 stickies, 47 figuras, 3 anidadas | 48, 13 | Media | Confirmar cuál de las dos copias se conserva. Re-creada: ID nuevo, antes 122:8878. |
 | [542:20932](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=542-20932) | v3 | DU · v3 · diagrama de sellers | 5 stickies, 159 figuras, 9 anidadas | 77, 76 | Media | Versión anterior del diagrama de sellers; la vigente es v5. |
 | [564:21979](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=564-21979) | v4 | DU · v4 · diagrama de sellers | 146 figuras, 6 anidadas | 77, 86 | Media | Versión anterior del diagrama de sellers; la vigente es v5. |
+| [1019:17438](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-17438) | (copia nueva) | DU · Login/LEGACY (copia) | 6 stickies, 27 figuras | — | Baja | Copia de «Login/LEGACY» que estaba dentro de 30 con nombre «90 ·». Alan dejó la de 90 (1019:16973); esta se apartó aquí el 16 dic para decidir si se borra. |
+| [1019:17615](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-17615) | (copia nueva) | DU · hallazgos · rendimiento (copia) | 6 figuras | — | Baja | Copia que estaba en 80; el original sigue en 30 (228:9109). Apartada aquí para decidir si se borra. |
+| [1019:17623](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-17623) | (copia nueva) | DU · Check out (copia) | 418 tablas, 10 anidadas | — | Baja | Copia que estaba en 90; el original sigue en 40 (397:11633). Apartada aquí para decidir si se borra. |
 
-### 90 · En pausa (27)
+### 90 · En pausa (26)
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
@@ -187,7 +241,6 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [15:3739](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=15-3739) | Flujo ajustado · Registrado con contrato | 90 · Flujo ajustado · Registrado con contrato | 25 figuras | 18, 33 | Alta |  |
 | [15:3941](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=15-3941) | Flujo ajustado · Préstamo Totalplay | 90 · Flujo ajustado · Préstamo Totalplay | 26 figuras | 18, 35 | Alta |  |
 | [173:12383](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=173-12383) | Explorador registrado · qué le falta y dónde se le pide | 90 · Explorador registrado · qué le falta y dónde se le pide | 74 figuras | 64, 67 | Media |  |
-| [1019:17623](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1019-17623) | (copia nueva) | 90 · Check out | 418 tablas, 10 anidadas | — | Baja | Copia de «Check out» en 90; el original sigue en 40 (397:11633). |
 
 ## Límites conocidos
 
@@ -201,8 +254,8 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 1. **Préstamo Totalplay (40 o 30).** El discovery de crédito vive en `30-acceso-y-cuenta` y plazos fijos en `40-checkout-y-pago`. Quedó en 40.
 2. **Auditoria DIC 2026 (30).** Son 8 figuras vacías, sin texto. Por el nombre y la posición se asumió que es la auditoría del login.
 3. **NOTION backlog.** Hay dos copias: una en 90 y otra en DU con «(copia)». ¿Cuál se conserva?
-4. **«hallazgos · rendimiento»** está sin texto y ahora duplicada (30 y 80). ¿Se borra?
-5. **Versiones anteriores en DU** (v3 y v4 de sellers, Matriz V1): ¿se quedan o se archivan fuera del tablero?
+4. **«hallazgos · rendimiento»** (30) está sin texto, y su copia quedó apartada en DU. ¿Se borran las dos?
+5. **Versiones anteriores y copias en DU** (v3 y v4 de sellers, Matriz V1 y las 3 copias): ¿se quedan o se archivan fuera del tablero?
 6. **«RF · MCP FIGMA/DS»:** son notas de una sesión sobre Claude Code y el MCP de Figma. ¿Son referencia o van con otro tema?
 7. **Planeación semanal (01):** solo existe la semana del 7 al 11 dic. Falta la del 14 al 18.
 
@@ -210,7 +263,9 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 
 1. El respaldo `figjam-scratchpad-layout-original.json` guarda, de cada uno de los 416 elementos de primer nivel originales, su posición y nombre, más las unidades que se movieron. Esas posiciones son **absolutas del lienzo original**: hoy el lienzo está corrido 55,744 px a la izquierda y los elementos cuelgan de los contenedores.
 2. Por script solo sirve para las secciones que conservan su ID. Las cinco re-creadas y los elementos que cuelgan de ellas tienen ID nuevo; el JSON lleva la tabla de equivalencias.
-3. La alternativa más simple es el **historial de versiones de FigJam**, que permite volver a un punto anterior al 2026-12-16 (se pierde lo que se haya editado después).
+3. Los arreglos de la noche solo cambian **de qué sección cuelgan** los elementos (la posición absoluta no cambió) y dónde están las 6 piezas y las 3 copias. El respaldo lista los IDs de cada grupo en `arreglos_aplicados`.
+4. Los pasos del 17 dic (orden interior, tarjetas y marcos, zonas juntadas) tienen cada uno su respaldo con cómo deshacerlo; se deshacen en orden inverso: primero las zonas juntadas, luego los marcos y al final el orden interior.
+5. La alternativa más simple es el **historial de versiones de FigJam**, que permite volver a un punto anterior al 2026-12-16 (se pierde lo que se haya editado después).
 
 ## Cómo mantenerlo
 

@@ -188,8 +188,9 @@ es la PLP.
     aviso de Seguridad de la Información de no depender solo del OTP. Detalle en
     [Dudas abiertas – Login y registro (web y app)](../portal-web/30-acceso-y-cuenta/dudas-abiertas-login-registro.md).
   - **Pruebas de cliente nuevo:** hace falta borrar los teléfonos de prueba (Sheila).
-- **Préstamo Totalplay (discovery de crédito).** Es un encargo de Alan. El dueño del tema es
-  Roberto, no Cristina (daily del 7 dic). Reglas que dio Cristina el 7 dic:
+- **Préstamo Totalplay (discovery de crédito).** Es un encargo de Alan. Lo lleva toda un área de
+  crédito de Totalplay. Roberto no es su dueño: ve los plazos fijos y la relación con los bancos
+  (Alex, daily del 15 dic; el 7 dic se había dicho que sí era Roberto). Reglas que dio Cristina el 7 dic:
   - Es solo por invitación, para clientes Telco con al menos 6 meses. El monto preaprobado va de
     2,000 a 40,000 pesos, con excepciones.
   - Se activa en la app, con INE y reconocimiento facial.
@@ -197,6 +198,25 @@ es la PLP.
   - **Bug:** el 7 dic la web dejó a Cristina comprar con préstamo sin pedir biometría. Ella lo
     calificó de error. No consta que se haya reportado a TI.
   - **Cuentas de prueba:** Jorge pidió no buscarlas todavía con QA (9 dic).
+  - **Sesión con Cris y Roberto (16 dic, «Financiamiento y experiencia de compra»).** Lo dicho,
+    sin interpretar, está en
+    [`fuentes/transcripciones/2026-12-16_financiamiento-y-experiencia-de-compra.txt`](../fuentes/transcripciones/2026-12-16_financiamiento-y-experiencia-de-compra.txt)
+    (solo en la máquina de Alan: las transcripciones no se versionan). Lo que cambia para el diseño:
+    - **Prioridad de los medios de pago:** al cliente con préstamo se le muestra primero el Préstamo
+      Totalplay. El botón de Banco Azteca va en segunda posición y solo sale en el checkout, nunca
+      en la PLP, la CLP ni la PDP (según la grabación, que confunde el nombre del banco). Los pagos
+      fijos con tarjeta son para cualquiera. Al que no es cliente Telco solo se le ofrecen los pagos
+      fijos: ofrecerle préstamo ni está planteado.
+    - **Plazo por defecto:** el más alto al que tenga acceso el producto o el pedido. El préstamo solo
+      tiene 3, 5 y 7 plazos.
+    - **Onboarding:** el biométrico facial, la INE y el contrato no se pueden quitar (regulación). El
+      orden y el cómo se pueden proponer, y el área de crédito los valida. En la app no se pide
+      biométrico por debajo de 2,000 pesos; la web no tiene proveedor de biométrico y manda a la app.
+    - **Lo que Cris espera la semana siguiente:** el journey completo de cómo se muestran pagos fijos
+      y préstamo, del home al checkout, para Telco y no Telco, antes que mejorar la activación.
+    - El resto (cifras que dio Cris de memoria, oferta que se retira, quién sabe qué, cuentas de
+      prueba, y los plazos fijos con tarjeta) está en
+      [`discovery-login-registro-y-credito.md`](../portal-web/30-acceso-y-cuenta/discovery-login-registro-y-credito.md).
 - **Servicios y salud.**
   - **Servicios → Experiencias:** en el taller del 2 dic se presentó el benchmark en FigJam. Anabel lo
     puso como prioridad secundaria. La categoría pasará a llamarse «Experiencias», y el dueño de
