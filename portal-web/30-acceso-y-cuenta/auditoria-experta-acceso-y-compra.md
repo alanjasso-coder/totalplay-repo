@@ -16,7 +16,8 @@ sitio cambió (ver «Qué cambió desde noviembre»).
   [`capturas-auditoria-2026-12-17/`](./capturas-auditoria-2026-12-17/) y en el FigJam
   [«Auditoría experta · acceso y compra en producción · 17 dic 2026»](https://www.figma.com/board/eH03dJnjau0Jwc2WFo0AfA),
   con cada pantalla en orden y sus notas encima. El nombre de cada captura empieza por su flujo: F1 login, F2 compra,
-  F3 registro, F4 celular.
+  F3 registro, F4 celular. El tablero también está en el FigJam «Scratchpad del sprint», zona 30
+  ([«30 · Auditoria Login/registro/checkout Dic 26»](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1058-16957)).
 - **Formato:** fichas de la skill `experto-marketplace`. Se omite «Instrucción para la IA de TI»
   porque esto es insumo de rediseño, no entrega a TI: se escribe cuando se apruebe el rediseño.
 

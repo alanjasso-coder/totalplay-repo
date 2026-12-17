@@ -90,6 +90,21 @@ Por pedido de Alan, dentro de cada contenedor de zona los **bloques** (una secci
 
 Las zonas **80** y **40** se hicieron dos veces: la primera pasada movía los bloques por separado aunque sus rectángulos se montaban, y dejó una sección dentro de otra (80) y cinco notas sobre una tarjeta y una sección (40). Se devolvieron a su sitio de antes y se volvieron a juntar con la regla corregida; el resto de zonas no tuvo cruces nuevos. Las notas y flechas sueltas que estaban lejos de toda sección (más de 1,000 px) se movieron por su cuenta como bloques de una pieza, así que ya no quedan en el mismo sitio respecto a las secciones junto a las que estaban en el lienzo original; su orden interno no cambió. Todo está en [`figjam-scratchpad-zonas-juntadas-respaldo.json`](./figjam-scratchpad-zonas-juntadas-respaldo.json), con cómo deshacerlo. Detalle en `changelog/2026-12-17_09-58_figjam-zonas-juntadas-arriba-izquierda.md`.
 
+## Dos secciones nuevas (2026-12-17, tarde)
+
+Alan creó en el tablero el board «Auditoria Login/registro/checkout Dic 26» y pidió una sección para la sesión del 16 dic sobre financiamiento. Las dos recibieron el mismo tratamiento que las demás (prefijo de zona, lugar en su contenedor, tarjeta de lectura, enlace en el índice por preguntas y mención en el «cuándo entrar»). El tablero pasa de 67 a **69 secciones** y de 67 a 69 tarjetas; los elementos de primer nivel siguen siendo 23 (el board de Alan estaba suelto y ahora cuelga de la zona 30).
+
+| Sección | Zona | Dónde quedó | Tamaño | Tarjeta |
+|---|---|---|---|---|
+| [1058:16957](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1058-16957) · 30 · Auditoria Login/registro/checkout Dic 26 | 30 · Acceso y cuenta | movida desde el nivel de la página (56,016 · 51,328) a la zona 30, debajo de todo lo demás | 27,824 × 18,816 (sin cambio; 8 secciones y 374 elementos) | verde, 4,200 px, encima |
+| [1086:16701](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1086-16701) · 40 · financiamiento y experiencia de compra · 16 dic | 40 · Checkout y pago | nueva, debajo de «40 · prestamo totalplay» | 1,696 × 2,094 (13 stickies, tres encabezados, título, leyenda y fuente) | ámbar, 2,400 px, encima |
+
+- La zona **30** creció de 25,214 × 23,846 a **30,824 × 45,004 px** para alojar el board; la 40 no cambió de tamaño (32,696 × 24,923).
+- No se movió ningún elemento existente: se comprobó, nodo por nodo, que las posiciones de todo lo que ya estaba en las zonas 30 y 40 son las mismas, y que lo nuevo no se cruza con nada (300 px de holgura).
+- Los dos avisos «cuándo entrar» de las zonas 30 y 40 cambiaron de texto y quedaron alineados por abajo, con alto automático.
+- El contenido interior del board de la auditoría no se tocó.
+- Respaldo con IDs y cómo deshacerlo: [`figjam-scratchpad-auditoria-y-financiamiento-respaldo.json`](./figjam-scratchpad-auditoria-y-financiamiento-respaldo.json).
+
 ## Pendiente
 
 1. **Enlaces con ID viejo fuera del repo.** Dentro del repo ya se corrigieron dos (`docs/perfilamiento-progresivo.md` y `docs/roadmap.md`). Los de Jira, Notion o Figma a `1:449`, `1:569`, `77:4761`, `122:8878` o `972:14826` ya no abren; hay que usar el ID nuevo de la tabla de arriba.
@@ -119,7 +134,7 @@ Tres filas, de izquierda a derecha y de arriba abajo:
 | **DU · Duplicados y versiones anteriores** | Copias y versiones viejas. Nada se borra hasta confirmarlo. | pendiente de decidir | 7 |
 | **90 · En pausa** | Rediseño de la app y Web Commerce: perfiles, flujos progresivos, backlog de workshops. | en pausa | 26 |
 
-Total: **67 secciones** (59 con su ID de origen, 5 re-creadas y 3 nuevas). Color de cada contenedor: amarillo (01), azul (10), violeta (30), naranja (40), verde (60), turquesa (70), gris (80 y RF), rojo claro (DU) y rosa (90).
+Total: **67 secciones** (59 con su ID de origen, 5 re-creadas y 3 nuevas) hasta el 17 dic por la mañana; desde la tarde son **69** (ver «Dos secciones nuevas»). Color de cada contenedor: amarillo (01), azul (10), violeta (30), naranja (40), verde (60), turquesa (70), gris (80 y RF), rojo claro (DU) y rosa (90).
 
 ## Mapa sección por sección
 
@@ -138,7 +153,7 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [926:14763](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=926-14763) | page designer/sesion Nalle | 10 · page designer/sesion Nalle | 2 stickies, 1 figura, 9 anidadas | 72, 102 | Alta | Sesión sobre Page Designer y el front de TI. |
 | [1004:15030](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1004-15030) | correcciones CLP | 10 · correcciones CLP | 1 sticky | 86, 108 | Alta |  |
 
-### 30 · Acceso y cuenta (8)
+### 30 · Acceso y cuenta (9)
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
@@ -150,8 +165,9 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [228:9110](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=228-9110) | login | 30 · hallazgos · login | 9 stickies, 24 figuras | 95, 11 | Media | Hallazgos del login (captura automática del código, contraseña, copys de identificación). |
 | [228:9109](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=228-9109) | rendimiento | 30 · hallazgos · rendimiento | 6 figuras | 101, 11 | Baja | Sin texto: no se sabe qué hay en ella. El nombre dice «rendimiento». |
 | [962:14898](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=962-14898) | Auditoria DIC 2026 | 30 · Auditoria DIC 2026 | 8 figuras | 77, 105 | Baja | Sin texto: solo 8 figuras vacías. Por el nombre y la posición (junto a «prestamo totalplay» y «week 7 a 11») es la auditoría de diciembre; se asume que es la del login. |
+| [1058:16957](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1058-16957) | Auditoria Login/registro/checkout Dic 26 | 30 · Auditoria Login/registro/checkout Dic 26 | 8 secciones, 374 elementos | nivel de la página, 56,016 · 51,328 | Alta | Auditoría experta del 17 dic: login, compra, registro hasta el formulario y celular; 20 hallazgos y 42 capturas. Creada por Alan; solo se le añadió el prefijo. |
 
-### 40 · Checkout y pago (4)
+### 40 · Checkout y pago (5)
 
 | ID | Nombre antes | Nombre ahora | Qué contiene | Antes | Conf. | Nota |
 |---|---|---|---|---|---|---|
@@ -159,6 +175,7 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 | [418:12467](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=418-12467) | prueba de compra TPGO san jeronimo. cliente telco | 40 · prueba de compra TPGO San Jerónimo · cliente Telco | 20 stickies, 76 figuras, 1 anidada | 96, 24 | Alta | No es copia de la otra prueba: es otro perfil (cliente Telco). |
 | [397:11633](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=397-11633) | Check out | 40 · Check out | 418 tablas, 10 anidadas | 96, 33 | Alta | Plan de checkout (418 tablas). |
 | [1012:15035](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1012-15035) | prestamo totalplay | 40 · prestamo totalplay | 15 stickies | 90, 105 | Media | Decidir: el discovery de crédito vive en 30 en el repo y plazos fijos en 40. Aquí se propone 40 porque habla de pagos y financiamiento. |
+| [1086:16701](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1086-16701) | (nueva) | 40 · financiamiento y experiencia de compra · 16 dic | 13 stickies en 3 columnas | (nueva) | Media | Resumen de la sesión del 16 dic con Cris y Roberto, redactado a partir de la transcripción; en revisión. |
 
 ### 60 · Sellers (5)
 
@@ -265,7 +282,8 @@ Columnas: **ID** (enlaza a la sección) · **Nombre antes** · **Nombre ahora** 
 2. Por script solo sirve para las secciones que conservan su ID. Las cinco re-creadas y los elementos que cuelgan de ellas tienen ID nuevo; el JSON lleva la tabla de equivalencias.
 3. Los arreglos de la noche solo cambian **de qué sección cuelgan** los elementos (la posición absoluta no cambió) y dónde están las 6 piezas y las 3 copias. El respaldo lista los IDs de cada grupo en `arreglos_aplicados`.
 4. Los pasos del 17 dic (orden interior, tarjetas y marcos, zonas juntadas) tienen cada uno su respaldo con cómo deshacerlo; se deshacen en orden inverso: primero las zonas juntadas, luego los marcos y al final el orden interior.
-5. La alternativa más simple es el **historial de versiones de FigJam**, que permite volver a un punto anterior al 2026-12-16 (se pierde lo que se haya editado después).
+5. El paso de la tarde del 17 dic (dos secciones nuevas) tiene su respaldo `figjam-scratchpad-auditoria-y-financiamiento-respaldo.json` y se deshace **primero**: sacar el board de la zona 30 y devolverlo al nivel de la página, encoger la zona 30 y borrar la sección y la tarjeta de financiamiento.
+6. La alternativa más simple es el **historial de versiones de FigJam**, que permite volver a un punto anterior al 2026-12-16 (se pierde lo que se haya editado después).
 
 ## Cómo mantenerlo
 

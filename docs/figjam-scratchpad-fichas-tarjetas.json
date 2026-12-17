@@ -4,7 +4,7 @@
  "estado": "BORRADOR (las tarjetas dicen «BORRADOR · ficha de lectura» hasta que Alan responda las preguntas)",
  "que_es": "Dónde quedó cada ficha de lectura en el FigJam «Scratchpad del sprint». Cada tarjeta es un grupo llamado «FICHA · <id de la sección>» dentro del mismo contenedor de zona que su sección, con la etiqueta compartida totalplay.fichas/ficha = id de la sección.",
  "como_actualizar": "El texto de verdad está en docs/figjam-scratchpad-fichas.md. Para cambiar una tarjeta: localizar el grupo por su ID (campo tarjeta), cambiar el texto del TEXT hijo y, si cambia el estado, el color y la banda; no mover la sección. Para quitarlas todas: borrar los grupos «FICHA · …», los 10 avisos de zona, el aviso del 00 y la sección «00 · ÍNDICE POR PREGUNTAS» (IDs abajo).",
- "tarjetas_total": 67,
+ "tarjetas_total": 69,
  "fuera_de_encima": [
   {
    "seccion": "1004:15030",
@@ -607,6 +607,22 @@
    "zona": "90",
    "lugar": "encima",
    "color": "gris"
+  },
+  {
+   "seccion": "1058:16957",
+   "nombre": "30 · Auditoria Login/registro/checkout Dic 26",
+   "tarjeta": "1087:16765",
+   "zona": "30",
+   "lugar": "encima",
+   "color": "verde"
+  },
+  {
+   "seccion": "1086:16701",
+   "nombre": "40 · financiamiento y experiencia de compra · 16 dic",
+   "tarjeta": "1086:16711",
+   "zona": "40",
+   "lugar": "encima",
+   "color": "ambar"
   }
  ],
  "indice_por_preguntas": {
@@ -614,7 +630,7 @@
   "nombre": "00 · ÍNDICE POR PREGUNTAS",
   "posicion": "debajo del contenedor 00, x=-55744, y=34200, 30000 x 12286",
   "aviso_dentro_del_00": "1045:16189",
-  "enlaces": 33
+  "enlaces": 35
  },
  "avisos_de_zona": [
   {
@@ -673,5 +689,11 @@
   "lineas_quitadas_del_tablero": "En las 67 tarjetas se borraron la línea «Mantiene: … · Confianza: …» (66 tarjetas la tenían) y la línea «Por confirmar: …» (39 la tenían). Quedan los «(por confirmar)» que están dentro de «Estado y fecha». Se recortó el espacio en blanco del final y se ajustó el alto de cada tarjeta; las que están encima de su sección conservan su borde inferior.",
   "tarjetas_acercadas_a_su_seccion": "Tras encoger el marco de las secciones (ver figjam-scratchpad-marcos-ajustados-respaldo.json) se acercaron las tarjetas que están a la derecha o debajo: 1:733 (−448 en y), 228:9109 (−207 en x) y 1004:15030 (−1296 en x).",
   "ojo": "Si se regeneran las tarjetas desde figjam-scratchpad-fichas.md, no pegar Mantiene, Confianza ni Por confirmar."
+ },
+ "ajustes_2026-12-17_tarde": {
+  "dos_secciones_nuevas": "Se añadieron «30 · Auditoria Login/registro/checkout Dic 26» (1058:16957, creada por Alan, movida a la zona 30) y «40 · financiamiento y experiencia de compra · 16 dic» (1086:16701, nueva, en la zona 40), con sus tarjetas 1087:16765 y 1086:16711.",
+  "indice_por_preguntas": "Dos enlaces nuevos (33 → 35) en las columnas 1 y 2 del índice: «¿Qué se encontró en la auditoría de diciembre?» y «¿Qué se sabe del Préstamo Totalplay?».",
+  "avisos_de_zona": "Cambió el texto de los avisos 1045:16192 (zona 30) y 1045:16193 (zona 40); pasaron a alto automático y siguen alineados por abajo (el borde inferior no se movió).",
+  "respaldo": "figjam-scratchpad-auditoria-y-financiamiento-respaldo.json"
  }
 }

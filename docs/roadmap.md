@@ -194,7 +194,8 @@ es la PLP.
     contraseña**: entra solo con el código por WhatsApp. Se sigue eligiendo cuenta aun con una sola.
     El registro no se completó por falta de un número de prueba. Detalle en
     [Auditoría experta · acceso y compra](../portal-web/30-acceso-y-cuenta/auditoria-experta-acceso-y-compra.md)
-    y en el FigJam «Auditoría experta · acceso y compra en producción» (`eH03dJnjau0Jwc2WFo0AfA`).
+    y en el FigJam «Auditoría experta · acceso y compra en producción» (`eH03dJnjau0Jwc2WFo0AfA`); el tablero también está
+    en el «Scratchpad del sprint», zona 30.
 - **Préstamo Totalplay (discovery de crédito).** Es un encargo de Alan. Lo lleva toda un área de
   crédito de Totalplay. Roberto no es su dueño: ve los plazos fijos y la relación con los bancos
   (Alex, daily del 15 dic; el 7 dic se había dicho que sí era Roberto). Reglas que dio Cristina el 7 dic:

@@ -1,0 +1,302 @@
+{
+ "tablero": "xdXZPedLkF2EelrSyUwPVK",
+ "creado": "2026-12-17 (tarde)",
+ "que_es": "Respaldo de las dos secciones que se sumaron al FigJam «Scratchpad del sprint» el 17 dic por la tarde: el board de la auditoría experta (creado por Alan, movido a la zona 30) y la sección de la sesión de financiamiento (nueva, en la zona 40). Con los IDs, la posición antes y después, los textos que cambiaron en el índice y en los avisos de zona, y cómo deshacerlo.",
+ "nota_coordenadas": "Las posiciones «rel» son relativas a la esquina superior izquierda de la zona que las contiene. Las «abs» son del lienzo tal como está hoy (corrido 55,744 px a la izquierda respecto al original, ver figjam-scratchpad-mapa.md).",
+ "financiamiento": {
+  "seccion": {
+   "id": "1086:16701",
+   "nombre": "40 · financiamiento y experiencia de compra · 16 dic",
+   "zona": "1025:15102",
+   "rel": [
+    18897,
+    19180
+   ],
+   "tamano": [
+    1696,
+    2094
+   ],
+   "relleno": "blanco"
+  },
+  "tarjeta": {
+   "id": "1086:16711",
+   "estado": "EN REVISIÓN · BORRADOR",
+   "rel": [
+    18897,
+    17732
+   ],
+   "tamano": [
+    2400,
+    1148
+   ],
+   "zona": "1025:15102"
+  },
+  "encabezados_de_columna": [
+   {
+    "id": "1086:16714",
+    "texto": "Prioridad y plazo",
+    "color": "verde #B3EFBD"
+   },
+   {
+    "id": "1086:16734",
+    "texto": "Onboarding y pruebas",
+    "color": "azul #A8DAFF"
+   },
+   {
+    "id": "1086:16754",
+    "texto": "Por validar",
+    "color": "amarillo #FFE299",
+    "nota": "se creó como «Por validar y lo que sigue» y se acortó porque se cortaba en el rótulo"
+   }
+  ],
+  "textos": {
+   "titulo": "1086:16712",
+   "leyenda": "1086:16713",
+   "fuente": "1086:16778"
+  },
+  "stickies": [
+   {
+    "id": "1086:16718",
+    "columna": "Prioridad y plazo",
+    "texto": "Al cliente con préstamo se le muestra primero el Préstamo Totalplay: en las cards de producto y en el checkout."
+   },
+   {
+    "id": "1086:16722",
+    "columna": "Prioridad y plazo",
+    "texto": "El botón del banco Azteca va en segundo lugar y solo en el checkout: nunca en PLP, CLP ni PDP. La grabación confunde el nombre del banco."
+   },
+   {
+    "id": "1086:16726",
+    "columna": "Prioridad y plazo",
+    "texto": "Pagos fijos con tarjeta: para cualquiera. Al que no es Telco solo se le ofrecen esos; ofrecerle préstamo ni está planteado."
+   },
+   {
+    "id": "1086:16730",
+    "columna": "Prioridad y plazo",
+    "texto": "Plazo por defecto: el más alto al que tenga acceso el producto o el pedido. El préstamo solo tiene 3, 5 y 7 plazos."
+   },
+   {
+    "id": "1086:16738",
+    "columna": "Onboarding y pruebas",
+    "texto": "Biométrico facial, INE y contrato no se pueden quitar (regulación). El orden y el cómo sí se pueden proponer; crédito los valida."
+   },
+   {
+    "id": "1086:16742",
+    "columna": "Onboarding y pruebas",
+    "texto": "En la app no se pide biométrico por debajo de 2,000 pesos."
+   },
+   {
+    "id": "1086:16746",
+    "columna": "Onboarding y pruebas",
+    "texto": "La web no tiene proveedor de biométrico y manda a la app. Cris ve riesgo de fraude: hoy la web no valida nada."
+   },
+   {
+    "id": "1086:16750",
+    "columna": "Onboarding y pruebas",
+    "texto": "Pruebas: no se activa una cuenta real. Pedir a QA que preste una con préstamo activo (la grabación dice «NAPT»); cancelan el pedido."
+   },
+   {
+    "id": "1086:16758",
+    "columna": "Por validar",
+    "texto": "Cris espera la próxima semana el journey de pagos fijos y préstamo, del home al checkout, para Telco y no Telco."
+   },
+   {
+    "id": "1086:16762",
+    "columna": "Por validar",
+    "texto": "El banner «Utiliza tu préstamo» sale a todos los que tienen oferta, aunque ya la activaron. Cris propone un aviso en el checkout."
+   },
+   {
+    "id": "1086:16766",
+    "columna": "Por validar",
+    "texto": "La oferta se retira si no se usa en cierto tiempo y se vuelve a ofrecer pasado un periodo. Julio sabe cuánto."
+   },
+   {
+    "id": "1086:16770",
+    "columna": "Por validar",
+    "texto": "El préstamo lo lleva un área de crédito; Roberto lleva los plazos fijos con bancos. Preguntar a Adrián (producto) y a Julio."
+   },
+   {
+    "id": "1086:16774",
+    "columna": "Por validar",
+    "texto": "Cifras de Cris, de memoria y sin fuente: ~94 % compra con préstamo; ticket ~1,000 en la app y ~4,000 en la web."
+   }
+  ],
+  "sticky_formato": "anchos (416 px), 240 px de alto, autor visible; colores de la paleta de FigJam",
+  "fuente_de_los_datos": "fuentes/transcripciones/2026-12-16_financiamiento-y-experiencia-de-compra.txt (solo en la máquina de Alan). Cada nota se comprobó contra la transcripción y contra docs/roadmap.md y el discovery."
+ },
+ "auditoria": {
+  "seccion": "1058:16957",
+  "nombre_antes": "Auditoria Login/registro/checkout Dic 26",
+  "nombre_ahora": "30 · Auditoria Login/registro/checkout Dic 26",
+  "antes": {
+   "nivel": "página (primer nivel)",
+   "abs": [
+    56016,
+    51328
+   ],
+   "tamano": [
+    27824,
+    18816
+   ]
+  },
+  "ahora": {
+   "zona": "1025:15099",
+   "rel": [
+    1500,
+    24688
+   ],
+   "tamano": [
+    27824,
+    18816
+   ]
+  },
+  "zona_30_tamano": {
+   "antes": [
+    25214,
+    23846
+   ],
+   "despues": [
+    30824,
+    45004
+   ]
+  },
+  "tarjeta": {
+   "id": "1087:16765",
+   "estado": "VIGENTE · BORRADOR",
+   "rel": [
+    1500,
+    23346
+   ],
+   "tamano": [
+    4200,
+    1042
+   ],
+   "zona": "1025:15099"
+  },
+  "subsecciones": [
+   {
+    "id": "1058:16187",
+    "nombre": "Portada"
+   },
+   {
+    "id": "1058:16204",
+    "nombre": "Hallazgos priorizados"
+   },
+   {
+    "id": "1058:16208",
+    "nombre": "Qué cambió desde nov"
+   },
+   {
+    "id": "1058:16213",
+    "nombre": "Para TI y por validar"
+   },
+   {
+    "id": "1058:16218",
+    "nombre": "F1 · Login escritorio"
+   },
+   {
+    "id": "1058:16298",
+    "nombre": "F2 · Compra escritorio"
+   },
+   {
+    "id": "1058:16360",
+    "nombre": "F3 · Registro"
+   },
+   {
+    "id": "1058:16379",
+    "nombre": "F4 · Celular"
+   }
+  ],
+  "descendientes": 374,
+  "contenido_interior": "sin tocar"
+ },
+ "indice_por_preguntas": {
+  "seccion": "1045:16183",
+  "columna_1": {
+   "texto": "1045:16186",
+   "anadido": "  ·  30 · Auditoria Login/registro/checkout Dic 26",
+   "despues_de": "30 · Auditoria DIC 2026",
+   "enlace": "1058:16957",
+   "alto": {
+    "antes": 7986,
+    "despues": 8349
+   }
+  },
+  "columna_2": {
+   "texto": "1045:16187",
+   "anadido": "  ·  40 · financiamiento y experiencia de compra · 16 dic",
+   "despues_de": "40 · prestamo totalplay",
+   "enlace": "1086:16701",
+   "alto": {
+    "antes": 7623,
+    "despues": 7986
+   }
+  },
+  "nota": "el enlace nuevo incluye el salto de línea final, igual que los enlaces ya existentes"
+ },
+ "avisos_de_zona": {
+  "1045:16192": {
+   "zona": "30",
+   "antes": "Cuándo entrar: Entra para login y registro: la auditoría del portal, el diagrama que pidió producto y la auditoría de dic.\nOjo: La mayoría son hallazgos de octubre; los wireframes viven en el repo.",
+   "despues": "Cuándo entrar: Entra para login y registro: la auditoría del portal, el diagrama que pidió producto y las auditorías de dic, con la experta del 17 dic.\nOjo: La mayoría son hallazgos de octubre; los wireframes viven en el repo.",
+   "caja": {
+    "antes": {
+     "y_abs": -2640,
+     "alto": 1840,
+     "ajuste": "alto fijo"
+    },
+    "despues": {
+     "y_abs": -3100,
+     "alto": 2300,
+     "ajuste": "alto automático"
+    }
+   }
+  },
+  "1045:16193": {
+   "zona": "40",
+   "antes": "Cuándo entrar: Entra para las pruebas de compra, el plan de checkout y el Préstamo Totalplay.\nOjo: Las pruebas de compra son la evidencia; el plan de checkout es la propuesta.",
+   "despues": "Cuándo entrar: Entra para las pruebas de compra, el plan de checkout, el Préstamo Totalplay y la sesión de financiamiento del 16 dic.\nOjo: Las pruebas de compra son la evidencia; el plan de checkout es la propuesta.",
+   "caja": {
+    "antes": {
+     "y_abs": -2640,
+     "alto": 1840,
+     "ajuste": "alto fijo"
+    },
+    "despues": {
+     "y_abs": -3100,
+     "alto": 2300,
+     "ajuste": "alto automático"
+    }
+   }
+  },
+  "nota": "el borde inferior de las dos cajas sigue en y = -800"
+ },
+ "verificacion": {
+  "nodos_existentes_movidos": 0,
+  "cruces_nuevos": 0,
+  "holgura_exigida_px": 300,
+  "secciones_en_zonas": 69,
+  "tarjetas": 69,
+  "tarjetas_sin_seccion": 0,
+  "nodos_de_primer_nivel": 23,
+  "capturas_revisadas": [
+   "sección de financiamiento",
+   "su tarjeta",
+   "zona 30",
+   "tarjeta de la auditoría",
+   "zona 40",
+   "índice por preguntas"
+  ]
+ },
+ "como_deshacer": [
+  "1. Índice: en las columnas 1045:16186 y 1045:16187, borrar el fragmento «anadido» (con su separador); el enlace antiguo no se tocó.",
+  "2. Avisos de zona: volver a poner el texto «antes» en 1045:16192 y 1045:16193, ponerles alto fijo y devolverlos a y = -2640 con alto 1840.",
+  "3. Financiamiento: borrar la sección 1086:16701 (arrastra sus 13 stickies, encabezados y textos) y el grupo de la tarjeta 1086:16711. No hay nada más que revertir en la zona 40.",
+  "4. Auditoría: sacar 1058:16957 de la zona 30 y devolverla al nivel de la página en abs (56016, 51328); renombrarla a «Auditoria Login/registro/checkout Dic 26»; borrar el grupo de la tarjeta 1087:16765; devolver la zona 30 a 25,214 × 23,846 (solo encoger: sus hijos no se mueven).",
+  "5. Orden: se deshace antes que los pasos de la mañana (zonas juntadas, marcos, orden interior); ver figjam-scratchpad-mapa.md.",
+  "6. Alternativa: el historial de versiones de FigJam, a un punto anterior a las dos secciones (se pierde lo que se haya editado después)."
+ ],
+ "no_incluido": [
+  "El rectángulo «image 537» (1058:16183) que apareció en el tablero durante la sesión no es de este paso y no se tocó."
+ ]
+}

@@ -36,10 +36,10 @@ Cada sección del tablero tiene una **tarjeta de lectura** a su lado (casi siemp
 | ¿Cómo va el trabajo de categorías o de Page Designer? | 10 · Catálogo y categorías | [10 · page designer/sesion Nalle](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=926-14763) · [10 · correcciones CLP](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1004-15030) |
 | ¿Qué falló en el login y el registro del portal? | 30 · Acceso y cuenta | [30 · hallazgos · login/registro](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=246-10244) · [30 · hallazgos · login](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=228-9110) · [30 · hallazgos · registro](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=232-10072) |
 | ¿Qué pidió producto para el login y la compra web? | 30 · Acceso y cuenta | [30 · diagrama "deseado" WEB](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1-313) |
-| ¿Qué se encontró en la auditoría de diciembre? | 30 · Acceso y cuenta | [30 · Auditoria DIC 2026](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=962-14898) |
+| ¿Qué se encontró en la auditoría de diciembre? | 30 · Acceso y cuenta | [30 · Auditoria DIC 2026](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=962-14898) · [30 · Auditoria Login/registro/checkout Dic 26](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1058-16957) |
 | ¿Qué le pasa a alguien que compra por primera vez? | 40 · Checkout y pago | [40 · prueba de compra TPGO San Jerónimo · nuevo cliente](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=318-8795) · [40 · prueba de compra TPGO San Jerónimo · cliente Telco](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=418-12467) |
 | ¿Qué se propuso para el checkout? | 40 · Checkout y pago | [40 · Check out](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=397-11633) |
-| ¿Qué se sabe del Préstamo Totalplay? | 40 · Checkout y pago | [40 · prestamo totalplay](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1012-15035) |
+| ¿Qué se sabe del Préstamo Totalplay? | 40 · Checkout y pago | [40 · prestamo totalplay](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1012-15035) · [40 · financiamiento y experiencia de compra · 16 dic](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1086-16701) |
 | ¿Cuál es el flujo vigente de sellers? | 60 · Sellers | [60 · v5 · diagrama de sellers](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=676-13929) |
 | ¿Qué dijo TI de los sellers? | 60 · Sellers | [60 · sesión dev 6/11/26](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=706-15316) |
 | ¿Qué datos y documentos se le piden a un seller? | 60 · Sellers | [60 · Inventario de información a solicitar](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=564-21755) |
@@ -59,8 +59,8 @@ Cada sección del tablero tiene una **tarjeta de lectura** a su lado (casi siemp
 |---|---|---|
 | **01 · Planeación semanal** | Entra para saber qué se planeó para una semana y con quién. | Hoy solo hay la semana del 7 al 11 dic; falta la del 14 al 18. |
 | **10 · Catálogo y categorías** | Entra para el trabajo de las páginas de categoría y de Page Designer. | Un guion de sesión y una nota de correcciones. |
-| **30 · Acceso y cuenta** | Entra para login y registro: la auditoría del portal, el diagrama que pidió producto y la auditoría de dic. | La mayoría son hallazgos de octubre; los wireframes viven en el repo. |
-| **40 · Checkout y pago** | Entra para las pruebas de compra, el plan de checkout y el Préstamo Totalplay. | Las pruebas de compra son la evidencia; el plan de checkout es la propuesta. |
+| **30 · Acceso y cuenta** | Entra para login y registro: la auditoría del portal, el diagrama que pidió producto y las auditorías de dic, con la experta del 17 dic. | La mayoría son hallazgos de octubre; los wireframes viven en el repo. |
+| **40 · Checkout y pago** | Entra para las pruebas de compra, el plan de checkout, el Préstamo Totalplay y la sesión de financiamiento del 16 dic. | Las pruebas de compra son la evidencia; el plan de checkout es la propuesta. |
 | **60 · Sellers** | Entra para el flujo de registro y onboarding de sellers. El vigente es «v5». | Lo demás es evidencia: la sesión con Dev, el inventario de datos y el trabajo base. |
 | **70 · Experiencias y salud** | Entra para el taller de salud. Aquí cabrá lo que salga de Experiencias. | Hoy solo el mapa de actores de salud, en borrador. |
 | **80 · Histórico del portal** | Entra solo si necesitas contexto de cómo era el ecosistema (app, Shop, Mi Totalplay). | Dirección estacionó este análisis el 22 oct. Es para leer, no para trabajar. |
@@ -68,7 +68,7 @@ Cada sección del tablero tiene una **tarjeta de lectura** a su lado (casi siemp
 | **DU · Duplicados y versiones anteriores** | No trabajes aquí. Sirve para comparar versiones o recuperar algo. | Alan decide qué se borra; nada se borró. |
 | **90 · En pausa** | Entra solo si se retoma el rediseño de la app o Web Commerce. | Se conserva para retomarlo. |
 
-## Las 67 fichas
+## Las 69 fichas
 
 ### 01 · Planeación semanal (1)
 
@@ -107,7 +107,7 @@ Cada sección del tablero tiene una **tarjeta de lectura** a su lado (casi siemp
 - **Mantiene:** Alan
 - **Confianza:** Media · **Por completar:** ¿Ya se corrigió el navbar secundario? ¿Es la misma revisión de preprod del 27 nov? Fecha de la nota.
 
-### 30 · Acceso y cuenta (8)
+### 30 · Acceso y cuenta (9)
 
 #### 🟡 30 · hallazgos · login/registro
 
@@ -197,7 +197,18 @@ Cada sección del tablero tiene una **tarjeta de lectura** a su lado (casi siemp
 - **Mantiene:** Alan
 - **Confianza:** Baja · **Por completar:** ¿Qué auditó, dónde y qué encontró? ¿Los hallazgos están en Notion/Jira? Agregar anotaciones o un texto de resumen.
 
-### 40 · Checkout y pago (4)
+#### 🟢 30 · Auditoria Login/registro/checkout Dic 26
+
+- **ID:** [1058:16957](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1058-16957)
+- **Qué es:** Auditoría experta de totalplayshop.mx en producción, la del 17 dic: login, compra con login (hasta el pago, sin pagar), registro hasta el formulario y el mismo recorrido en celular. 20 hallazgos priorizados, 42 capturas con los datos personales difuminados y lo que cambió desde noviembre (el login ya no pide contraseña). Son 8 secciones y 374 elementos.
+- **Cómo se lee:** Arriba, la portada con el método y la leyenda, la tabla de hallazgos, qué cambió desde noviembre y lo que es para TI. Abajo, una fila por flujo (F1 login escritorio, F2 compra escritorio, F3 registro, F4 celular), con una pantalla por columna y sus notas encima.
+- **Estado y fecha:** Vigente · 17 dic 2026 (recorrido real en producción)
+- **Úsalo para:** Partir de aquí para rediseñar el login, el registro y la compra que depende de ellos, y saber qué ya cambió desde noviembre.
+- **Relacionado:** [`portal-web/30-acceso-y-cuenta/auditoria-experta-acceso-y-compra.md`](../portal-web/30-acceso-y-cuenta/auditoria-experta-acceso-y-compra.md) (fichas completas) · sustituye, donde el sitio cambió, a las auditorías de oct y nov (30 · hallazgos · login/registro, login y registro)
+- **Mantiene:** Alan
+- **Confianza:** Alta · **Por completar:** Alan lo creó en el tablero el 17 dic con el nombre «Auditoria Login/registro/checkout Dic 26»; solo se le añadió el prefijo 30. Falta el registro completo (no hay número de prueba).
+
+### 40 · Checkout y pago (5)
 
 #### 🟢 40 · prueba de compra TPGO San Jerónimo · nuevo cliente
 
@@ -242,6 +253,17 @@ Cada sección del tablero tiene una **tarjeta de lectura** a su lado (casi siemp
 - **Relacionado:** [`portal-web/30-acceso-y-cuenta/discovery-login-registro-y-credito.md`](../portal-web/30-acceso-y-cuenta/discovery-login-registro-y-credito.md) · [`docs/roadmap.md`](../docs/roadmap.md)
 - **Mantiene:** Alan
 - **Confianza:** Media · **Por completar:** El Préstamo no es lo mismo que los plazos fijos (Roberto). Confirmar la fecha de las notas.
+
+#### 🟡 40 · financiamiento y experiencia de compra · 16 dic
+
+- **ID:** [1086:16701](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK/Scratchpad-del-sprint?node-id=1086-16701)
+- **Qué es:** Resumen de la sesión del 16 dic con Cris y Roberto, en 13 notas y tres columnas (verde: prioridad de los medios de pago y plazo por defecto; azul: reglas del onboarding y cómo conseguir cuentas de prueba; amarillo: por validar y lo que sigue). Está debajo de «40 · prestamo totalplay», que son las notas de Alan.
+- **Cómo se lee:** Cada nota es una sola idea. Las cifras de Cris van marcadas como de memoria y sin fuente.
+- **Estado y fecha:** En revisión · 16 dic 2026 (sesión con Cris y Roberto)
+- **Úsalo para:** Diseñar cómo se muestran pagos fijos y préstamo del home al checkout, para clientes Telco y no Telco: es lo que Cris espera la semana siguiente.
+- **Relacionado:** [`docs/roadmap.md`](../docs/roadmap.md) (Préstamo Totalplay) · [`portal-web/30-acceso-y-cuenta/discovery-login-registro-y-credito.md`](../portal-web/30-acceso-y-cuenta/discovery-login-registro-y-credito.md) · 40 · prestamo totalplay
+- **Mantiene:** Alan
+- **Confianza:** Media · **Por completar:** Es un resumen redactado a partir de la transcripción: confirmar que las 13 notas son las que se quieren conservar. La grabación confunde el nombre del banco del botón de pago.
 
 ### 60 · Sellers (5)
 
@@ -902,6 +924,11 @@ Lo que no pude saber leyendo el tablero, agrupado por zona. Con tus respuestas s
 - 90 · Explorador registrado · qué le falta y dónde se le pide — Hay una subsección con el mismo nombre dentro de «diagramas»; el ID 173 es posterior al 131, así que probablemente es la versión más reciente.
 
 
+**Las dos secciones nuevas (17 dic)**
+
+- 30 · Auditoria Login/registro/checkout Dic 26 — ¿Es copia del FigJam «Auditoría experta · acceso y compra en producción» (`eH03dJnjau0Jwc2WFo0AfA`)? Si lo es, ¿cuál de los dos se mantiene?
+- 40 · financiamiento y experiencia de compra · 16 dic — ¿Las 13 notas son las que quieres conservar? ¿Se suben a Jira como insumo del journey que espera Cris?
+
 ## Dónde quedó cada cosa en el tablero
 
 Colocado el 2026-12-17. Los IDs de cada tarjeta están en [`figjam-scratchpad-fichas-tarjetas.json`](./figjam-scratchpad-fichas-tarjetas.json).
@@ -925,10 +952,12 @@ Colocado el 2026-12-17. Los IDs de cada tarjeta están en [`figjam-scratchpad-fi
 - **Cuándo entrar:** 10 textos «Cuándo entrar / Ojo», uno **800 px encima** de cada contenedor de zona. Son elementos de primer nivel sueltos (no cuelgan del contenedor), por eso el tablero pasó de 11 a 22 nodos de primer nivel: los 11 contenedores, la sección del índice y los 10 avisos.
 - **No se movió ni se borró nada de lo que ya había.** Se verificó que las 67 secciones y todos sus hijos siguen en su contenedor, que ninguna tarjeta tapa otro elemento y que todas quedan dentro de su contenedor.
 
+- **Dos secciones nuevas, 69 tarjetas (17 dic, tarde).** Alan creó el board «Auditoria Login/registro/checkout Dic 26» y se pidió una sección para la sesión del 16 dic. Las dos recibieron lo mismo que las demás: prefijo de zona, lugar dentro de su contenedor, tarjeta de lectura encima (verde la auditoría, ámbar el financiamiento), enlace en el índice por preguntas y mención en el «cuándo entrar» de su zona. La auditoría se movió a la zona 30, debajo de todo lo demás, y la zona 30 creció a 30,824 × 45,004 px. El financiamiento se creó en la zona 40, debajo de «40 · prestamo totalplay». Detalle y cómo deshacerlo: [`figjam-scratchpad-auditoria-y-financiamiento-respaldo.json`](./figjam-scratchpad-auditoria-y-financiamiento-respaldo.json).
+
 ## Cómo actualizar o quitar las tarjetas
 
 - **Actualizar:** el texto vive en este archivo. Para cambiar una tarjeta, se busca su grupo por el ID del JSON, se edita el texto y, si cambia el estado, el color de la tarjeta y de su banda (verde vigente, ámbar en revisión, gris histórico o en pausa, rojo copia). Cuando Alan confirme una ficha, la banda debe dejar de decir «BORRADOR».
-- **Quitar todo:** borrar los 67 grupos `FICHA · …`, los 10 avisos «ZONA · cuándo entrar · …», el aviso «Aviso · índice por preguntas» del 00 y la sección `00 · ÍNDICE POR PREGUNTAS`. Sus IDs están en el JSON. No toca ninguna sección.
+- **Quitar todo:** borrar los 69 grupos `FICHA · …`, los 10 avisos «ZONA · cuándo entrar · …», el aviso «Aviso · índice por preguntas» del 00 y la sección `00 · ÍNDICE POR PREGUNTAS`. Sus IDs están en el JSON. No toca ninguna sección.
 - **Sección nueva en el tablero:** hay que añadirle su ficha aquí y su tarjeta, y revisar si va en el índice por preguntas.
 
 ## Lo que dejo fuera a propósito
