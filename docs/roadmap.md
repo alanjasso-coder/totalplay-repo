@@ -296,7 +296,7 @@ es la PLP.
       la nota debajo de cada pantalla.
   - **Salud:** taller de diseño de servicios del 8 dic, en el que Multiplica facilita y Totalplay
     propone. El objetivo real es el financiamiento. Alan armó un borrador del mapa de actores en el
-    FigJam «Scratchpad del sprint» (`xdXZPedLkF2EelrSyUwPVK`, sección `972:14826`).
+    FigJam «Scratchpad del sprint» (`xdXZPedLkF2EelrSyUwPVK`, sección `1019:18509`).
 - **Footer.** Desde el 27 nov lo llevan Beto y Cristina, según el correo de Jorge. Al 9 dic seguía
   sin la validación de Cristina. Las páginas de Alan (Métodos de pago, Preguntas frecuentes y
   Facturación) están en el Figma «Marketplace páginas del footer». Detalle en

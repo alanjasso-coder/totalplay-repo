@@ -284,7 +284,7 @@ Las marcadas como «nueva» todavía no están registradas en [gaps-rediseno.md]
 | Flujo ajustado por perfil: explorador, sin contrato, con contrato y préstamo | [14:3460](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=14-3460), [15:3557](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=15-3557), [15:3739](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=15-3739), [15:3941](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=15-3941) |
 | Slide para Producto | [33:4007](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=33-4007) |
 | Flujo fiel al Visio web: registrado con contrato | [44:4409](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=44-4409) |
-| Matriz perfiles × momentos | [77:4761](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=77-4761) |
+| Matriz perfiles × momentos | [1019:15227](https://www.figma.com/board/xdXZPedLkF2EelrSyUwPVK?node-id=1019-15227) |
 
 **Figma del rediseño:** página
 [Base-flow](https://www.figma.com/design/5OjCjUutYclXyc7PZ5DZKn/tp-web-sprint-04?node-id=73-6921)
