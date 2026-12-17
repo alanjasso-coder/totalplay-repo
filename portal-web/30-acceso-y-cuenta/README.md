@@ -8,6 +8,7 @@ Login, registro, Mi cuenta y direcciones: todo lo que pasa entre «quiero compra
 |---|---|
 | Dudas de login y registro para Sistemas y DSI (21 preguntas, con las respuestas registradas y las de Cristina del 7 dic) | [`dudas-abiertas-login-registro.md`](./dudas-abiertas-login-registro.md) |
 | Auditoría de login y registro y discovery de crédito: índice de las sesiones por tema (login, registro, Préstamo Totalplay, plazos fijos, registro escalonado) y lo que dicen | [`discovery-login-registro-y-credito.md`](./discovery-login-registro-y-credito.md) |
+| Auditoría experta en producción (17 dic): login, compra con login, registro hasta el formulario y Mi cuenta, en escritorio y celular. 20 hallazgos con su propuesta y 42 capturas con los datos personales difuminados. Tablero en el FigJam `eH03dJnjau0Jwc2WFo0AfA` | [`auditoria-experta-acceso-y-compra.md`](./auditoria-experta-acceso-y-compra.md) y [`capturas-auditoria-2026-12-17/`](./capturas-auditoria-2026-12-17/) |
 | Wireframes de referencia: registro (corregir teléfono, usuario ya existe, indicador de pasos), código de verificación, contraseña, header con la sesión, geolocalización sin bloqueo, Mi cuenta con footer separado y los tres pasos de la dirección del registro | [`wireframes/`](./wireframes/) |
 
 ## Relacionado

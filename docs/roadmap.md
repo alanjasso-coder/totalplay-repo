@@ -188,6 +188,13 @@ es la PLP.
     aviso de Seguridad de la Información de no depender solo del OTP. Detalle en
     [Dudas abiertas – Login y registro (web y app)](../portal-web/30-acceso-y-cuenta/dudas-abiertas-login-registro.md).
   - **Pruebas de cliente nuevo:** hace falta borrar los teléfonos de prueba (Sheila).
+  - **Auditoría en producción (17 dic).** No llegó la telemetría y se volvió a recorrer el flujo en
+    producción: login, compra con login, registro hasta el formulario y Mi cuenta, en escritorio y
+    celular. 20 hallazgos, 1 🔴: el límite de 3 códigos al día deja sin salida. El login **ya no pide
+    contraseña**: entra solo con el código por WhatsApp. Se sigue eligiendo cuenta aun con una sola.
+    El registro no se completó por falta de un número de prueba. Detalle en
+    [Auditoría experta · acceso y compra](../portal-web/30-acceso-y-cuenta/auditoria-experta-acceso-y-compra.md)
+    y en el FigJam «Auditoría experta · acceso y compra en producción» (`eH03dJnjau0Jwc2WFo0AfA`).
 - **Préstamo Totalplay (discovery de crédito).** Es un encargo de Alan. Lo lleva toda un área de
   crédito de Totalplay. Roberto no es su dueño: ve los plazos fijos y la relación con los bancos
   (Alex, daily del 15 dic; el 7 dic se había dicho que sí era Roberto). Reglas que dio Cristina el 7 dic:
