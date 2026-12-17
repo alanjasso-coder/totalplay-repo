@@ -1,105 +1,53 @@
-<h1 align="center">Totalplay Shop</h1>
+<h1 align="center">Totalplay · trabajo de Jeremy Jasso</h1>
 
 <p align="center">
-  Trabajo del equipo de diseño sobre el ecosistema digital de Totalplay.<br>
-  Foco actual: mejorar el portal web Marketplace (Totalplay Shop), ya publicado.
+  Histórico de trabajo de Jeremy Jasso, product designer de Multiplica para Totalplay, desde septiembre de 2026.<br>
+  Cada frente que tomó, qué entregó, en qué estado quedó y dónde está el material.
 </p>
 
 ---
 
-## ¿Qué es esto?
+## Qué es esto
 
-Este repositorio documenta el trabajo del equipo de diseño sobre el ecosistema digital de
-Totalplay. **El foco actual (desde 2026-10-13) es el portal web Marketplace** (Totalplay Shop,
-`totalplayshop.mx`), ya publicado y abierto al público. Lo construyó Sistemas con IA; el equipo
-audita la usabilidad que bloquea la compra y le entrega fichas de mejora concretas, que dirección
-prioriza en la revisión diaria. Prioridades y forma de trabajo: [`docs/roadmap.md`](./docs/roadmap.md).
+Aquí está todo el trabajo de diseño de Jeremy Jasso en Totalplay, desde que entró en septiembre de 2026
+hasta hoy: login, registro, financiamiento, checkout, sellers, categorías, footer, Experiencias, el
+rediseño de la app y los videos. Sirve para dos cosas:
 
-**En pausa, conservados como contexto:**
+- **Al equipo de diseño**, para retomar o continuar cualquier tarea sin reconstruir el contexto.
+- **A la gente de Totalplay**, para consultar qué se decidió, qué se entregó y qué sigue pendiente.
 
-- El **rediseño de la app** (foco del 5 al 13 de octubre): gaps en
-  [`docs/gaps-rediseno.md`](./docs/gaps-rediseno.md) y perfilamiento en
-  [`docs/perfilamiento-progresivo.md`](./docs/perfilamiento-progresivo.md).
-- **Web Commerce**, la tienda que planteaba el PRD, con checkout con tarjeta y Préstamo Totalplay.
-  No describe el portal publicado, que Sistemas construyó sin seguir el PRD. Contexto del
-  ecosistema: [`docs/business.md`](./docs/business.md).
+No hay código de aplicación: son documentos, fichas de mejora, capturas y la liga a cada archivo de
+Figma. El foco desde el 13 oct es el portal web Marketplace (Totalplay Shop, `totalplayshop.mx`), que
+construyó Sistemas (TI) con IA. Diseño audita lo que bloquea la compra y le entrega propuestas
+concretas.
 
-**Estado actual (9 de diciembre):**
-
-- **Páginas de categoría:** hay plantilla predeterminada y ejemplos por categoría. La entrega a UX y
-  TI va por Jira.
-- **Siguiente:** los responsivos de la PLP.
-- **En paralelo:**
-  - login y registro, que se retomó;
-  - el discovery del Préstamo Totalplay;
-  - el taller de servicios de salud.
-- **Sellers:** la landing y los correos están entregados a TI. El seguimiento está en
-  [`docs/sellers.md`](./docs/sellers.md).
-- **Contexto:** Jorge Castillo es el product owner de la célula de diseño desde el 24 nov: recibe lo
-  que pide el negocio y organiza el plan semanal. El front de la web es del equipo de UX de
-  Totalplay. Detalle en [`docs/roadmap.md`](./docs/roadmap.md) → «Quién coordina».
-
-Este repositorio no contiene código de aplicación.
+**Cómo leerlo:** empieza por la tabla de frentes. Cada fila lleva a su carpeta, y cada carpeta tiene un
+`README.md` que explica qué hay dentro. Las prioridades y quién decide están en
+[`docs/roadmap.md`](./docs/roadmap.md). Qué se hizo y cuándo, en [`changelog/`](./changelog/).
 
 ---
 
-## Qué problema resuelve
+## Frentes de trabajo
 
-El portal web ya está publicado, pero tiene problemas de usabilidad y fallos que impiden navegar y
-comprar (registros y pagos que no se completan, datos que se piden varias veces). Tiene que
-convertir antes de que lleguen las campañas de pago. A más largo plazo, la web abre a Totalplay un
-canal público e indexable para captar clientes, más allá de una app que hoy es solo para clientes.
-Planteamiento original en [`docs/prd.md`](./docs/prd.md).
+Estado al 17 de diciembre de 2026.
 
----
+| Frente | Qué se hizo | Estado | Dónde |
+|---|---|---|---|
+| **Login y registro** (web) | Dudas para Sistemas y DSI (21 preguntas), prototipos A y B en Figma (25 nov) y auditoría experta en producción con 20 hallazgos (17 dic). | **En curso.** El resultado de la presentación A/B no está documentado. Falta auditar el registro completo: hace falta un número de prueba de TI. | [`portal-web/30-acceso-y-cuenta/`](./portal-web/30-acceso-y-cuenta/README.md) |
+| **Financiamiento en Totalplay Shop** (Préstamo Totalplay) | Discovery de crédito y sesión «Financiamiento y experiencia de compra» con Cris y Roberto (16 dic). | **En curso.** Cris espera el journey completo de pagos fijos y préstamo, de la home al checkout, para clientes Telco y no Telco. | [Discovery de crédito](./portal-web/30-acceso-y-cuenta/discovery-login-registro-y-credito.md) y [`docs/roadmap.md`](./docs/roadmap.md) |
+| **Checkout y plazos fijos** | Fichas de mejora del checkout de cliente nuevo, wireframes para precargar datos y pago, y capturas de la demo de plazos fijos (10 dic). | **En curso**, junto con financiamiento. | [`portal-web/40-checkout-y-pago/`](./portal-web/40-checkout-y-pago/README.md) |
+| **Sellers** | Flujo de afiliación, wireframes, landing, correos al seller y el paso 3 del registro (Documentos) en alta fidelidad. | **Entregado a TI** (landing y correos). El registro sigue el portal que construyó TI. | [`docs/sellers.md`](./docs/sellers.md) y [`portal-web/60-sellers/`](./portal-web/60-sellers/README.md) |
+| **Categorías (CLP) y PLP** | Plantilla predeterminada de categoría; Belleza y Bebés en escritorio, tablet y móvil; Tecnología y TV y Video en escritorio; imágenes para Page Designer. | **Entregado por Jira.** Faltan los 8 filtros de las secciones de referencia. Lo siguiente son los responsivos de la PLP, cuando Beto termine de curar los componentes. | [`portal-web/10-catalogo-y-categorias/`](./portal-web/10-catalogo-y-categorias/) |
+| **Experiencias y salud** | Benchmark de servicios, prototipo Experiencias › Deportes › Sportium (nivel 1, nivel 2 y tienda) y taller de diseño de servicios de salud (8 dic). | **En curso.** Faltan las ligas del prototipo; el mapa de actores de salud está en borrador. | [`portal-web/70-experiencias-y-salud/`](./portal-web/70-experiencias-y-salud/) |
+| **Footer y páginas de ayuda** | Levantamiento, 16 hallazgos y propuestas de Métodos de pago, FAQ y Facturación. | **Esperando la validación de Cristina.** Desde el 27 nov lo llevan Beto y Cristina. | [`portal-web/50-footer-y-ayuda/`](./portal-web/50-footer-y-ayuda/README.md) |
+| **Videos** | Video de Marketplace para la reunión de líderes (v12 en 4K, 16 nov) y video de logros para la fiesta de fin de año. | **El de líderes está cerrado.** El de logros sigue en revisión (última versión del 15 dic). | [`Presentación líderes 2026/`](<./Presentación líderes 2026/README.md>) |
+| **Rediseño de la app** | Backlog de 135 items, gaps técnicos y de negocio, perfilamiento progresivo y flujo base de la app. | **En pausa desde el 13 oct.** Hibrids ya no participa; el diseño y su design system son del equipo. | [`archivo/rediseno-app/`](./archivo/rediseno-app/), [`docs/gaps-rediseno.md`](./docs/gaps-rediseno.md) y [`docs/perfilamiento-progresivo.md`](./docs/perfilamiento-progresivo.md) |
+| **Web Commerce** (PRD original) | PRD con carrito multi-seller y checkout con tarjeta o Préstamo Totalplay, flujos y modelo de datos. | **En pausa como documento.** No describe el portal publicado. | [`docs/prd.md`](./docs/prd.md) y [`archivo/`](./archivo/README.md) |
 
-## Documentación del proyecto
-
-Antes de tocar código, lee `docs/`. Este repositorio sigue el protocolo definido en
-[`CLAUDE.md`](./CLAUDE.md): cualquier sesión de trabajo (humana o con agente) empieza por ahí.
-
-| Documento | Contenido |
-|-----------|-----------|
-| [`docs/estructura-del-repo.md`](./docs/estructura-del-repo.md) | **Léelo primero si eres nuevo:** la lógica del orden del repo, las reglas de nombres y a dónde fue cada carpeta antigua |
-| [`docs/roadmap.md`](./docs/roadmap.md) | **Foco actual:** prioridades del portal web y forma de trabajo; después, lo que está en pausa |
-| [`docs/sellers.md`](./docs/sellers.md) | **Foco actual:** alta de sellers: reglas de negocio, decisiones, propuestas rechazadas, pendientes y dónde vive cada pieza |
-| [Dudas abiertas – Login y registro (web y app)](./portal-web/30-acceso-y-cuenta/dudas-abiertas-login-registro.md) | **Foco actual:** dudas de login y registro para Sistemas y DSI: 18 de 21 con respuesta, más las de Cristina del 7 dic |
-| [`docs/gaps-rediseno.md`](./docs/gaps-rediseno.md) | (Rediseño de la app, en pausa) Gaps técnicos, de negocio y de diseño, con quién cierra cada uno |
-| [`docs/perfilamiento-progresivo.md`](./docs/perfilamiento-progresivo.md) | (Rediseño de la app, en pausa) Seguimiento de la tarea de perfiles y registro progresivo |
-| [`docs/prd.md`](./docs/prd.md) | (Web Commerce, en pausa) Qué se construye, funcionalidades MoSCoW con criterios de aceptación, alcance y fuera de alcance |
-| [`docs/business.md`](./docs/business.md) | Contexto de negocio, propósito/misión de la célula, monetización, riesgos y restricciones |
-| [`docs/architecture.md`](./docs/architecture.md) | Stack técnico (pendiente de decisión), integraciones, estrategia de autenticación |
-| [`docs/data-model.md`](./docs/data-model.md) | Entidades conceptuales del dominio (usuario, contrato, carrito, pedido, autorización de pago) |
-| [`docs/design-system.md`](./docs/design-system.md) | Sistema de diseño (reutilizado del Figma de la app), estados requeridos en todo flujo |
-| [`docs/user-flows.md`](./docs/user-flows.md) | Flujos detallados: compra, identificación de cliente, Préstamo Totalplay, vinculación de contrato |
-| [`docs/testing.md`](./docs/testing.md) | Filosofía de testing y qué se prueba con prioridad |
-| [`docs/features/`](./docs/features/) | Fichas de features acordadas antes de construirlas (vacía por ahora) |
-
----
-
-## Requisitos
-
-- **pnpm v11**
-- Stack de aplicación: **por decidir** (ver [`docs/architecture.md`](./docs/architecture.md) —
-  pendiente elegir entre Storefront Next y un stack propio sobre AWS)
-
----
-
-## Variables de entorno
-
-Ver [`.env.example`](./.env.example). Se completará una vez se cierre la decisión de stack,
-pasarela de pago y proveedor de analytics/autenticación.
-
----
-
-## Instalación
-
-```bash
-pnpm install
-```
-
-*(Comandos de desarrollo, build y test se documentarán aquí en cuanto exista código y stack
-decidido.)*
+**Con quién se trabaja:** Jorge Castillo es el product owner de la célula de diseño desde el 24 nov.
+Alex (Alejandro Serrano) conduce las revisiones de producto. Odilia lleva historias de usuario y reglas
+de negocio. El front de la web es del equipo de UX de Totalplay. TI implementa y tiene la última
+palabra técnica. Detalle en [`docs/roadmap.md`](./docs/roadmap.md) → «Quién coordina».
 
 ---
 
@@ -138,20 +86,24 @@ Presentación líderes 2026/   → video y slides de la reunión de líderes (se
 
 ---
 
-## Cómo contribuir
+## Dónde vive y cómo se sube
 
-1. Cualquier feature nueva empieza por su ficha en `docs/features/` (`/feature`), con la tabla de
-   cobertura de requisitos.
-2. Los tests se escriben después de implementar, leyendo el código real (ver
-   [`docs/testing.md`](./docs/testing.md)).
-3. Cada cambio importante se registra en `changelog/` (`/changelog`).
-4. Si el cambio afecta algo documentado, el doc correspondiente se actualiza en la misma sesión.
-5. Antes de mergear a producción, se ejecuta `/security-review` — obligatorio dado que el
-   checkout maneja pagos y autorizaciones biométricas.
-6. El PR se cierra con evidencia real pegada (salida de comandos), no con casillas marcadas.
+- **Repo privado en GitHub:** `alanjasso-coder/totalplay-repo` (cuenta personal de Alan; pendiente decidir
+  si se pasa a la organización de Multiplica). Solo está `main`: los respaldos locales
+  (`refs/original`, `refs/codex/…` y la rama `respaldo-antes-de-quitar-pdfs`, unos 9 GB) **no** se suben.
+- **Subida automática:** cada commit en `main` se sube solo. Lo hace un hook local,
+  `.git/hooks/post-commit`, con una llave de despliegue de ese repo (escritura, sin acceso a nada más).
+  Corre en segundo plano, **nunca fuerza el push** y no bloquea el commit. El resultado de cada intento
+  queda en `.git/subida-github.log`.
+- **Cómo comprobarlo:** `git status -sb` (debe decir `main...origin/main` sin «ahead») y
+  `tail .git/subida-github.log` (debe terminar en `OK`).
+- **Si un push se rechaza** porque el historial cambió (por ejemplo, tras reescribirlo como con los
+  PDFs de Hibrids), no se fuerza solo: lo decide una persona.
+- **El hook no se versiona**, porque vive en `.git/`. En otra copia del repo hay que montarlo de nuevo.
+  Para apagar la subida automática basta con borrar `.git/hooks/post-commit`; para revocar el acceso,
+  borrar la llave en GitHub (Settings → Deploy keys del repo) y `~/.ssh/totalplay_repo*`.
 
-`/doctor` revisa en cualquier momento el estado de documentación, fichas a medias, entorno,
-variables, MCPs y tests.
+---
 
 ---
 
