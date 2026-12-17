@@ -5,6 +5,10 @@
   Cada frente que tomó, qué entregó, en qué estado quedó y dónde está el material.
 </p>
 
+<p align="center">
+  <b>¿Primera vez aquí?</b> 👉 <a href="./COMO-CONSULTAR.md"><b>Cómo consultar el repo y conectar tu IA</b></a>
+</p>
+
 ---
 
 ## Qué es esto
@@ -51,6 +55,25 @@ palabra técnica. Detalle en [`docs/roadmap.md`](./docs/roadmap.md) → «Quién
 
 ---
 
+## Cómo consultarlo
+
+La guía paso a paso, para personas y para su IA, está en
+**[`COMO-CONSULTAR.md`](./COMO-CONSULTAR.md)**. En corto:
+
+1. **Acepta la invitación** que te llegó por correo de GitHub. El repo es privado: sin aceptarla,
+   GitHub dice que no existe.
+2. **Para leer en el navegador**, la tabla de frentes lleva a cada carpeta. Con la tecla `.` se abre
+   con buscador.
+3. **Para que tu IA lo consulte**, pégale el texto que trae la guía. Clona el repo y responde solo
+   leyendo. Claude toma sus reglas de [`CLAUDE.md`](./CLAUDE.md), y Codex, Cursor y la mayoría de las
+   demás de [`AGENTS.md`](./AGENTS.md).
+4. **Para tener tu copia**, usa GitHub Desktop, VS Code o `gh repo clone alanjasso-coder/totalplay-repo`.
+
+**Si vas a cambiar algo:** avísale a Jeremy, trabaja en una rama propia y abre un pull request. No
+subas directo a `main`.
+
+---
+
 ## Estructura
 
 El repo se ordena por **qué es cada cosa** y, dentro del trabajo de diseño, por **etapa del recorrido
@@ -62,7 +85,7 @@ de compra**. Si buscas algo, empieza por la tabla; las reglas completas están e
 | El estado, las prioridades y quién decide | [`docs/roadmap.md`](./docs/roadmap.md) |
 | Qué hace cada documento y si está vigente o en pausa | [`docs/README.md`](./docs/README.md) |
 | El trabajo de diseño del portal, por etapa | [`portal-web/`](./portal-web/README.md) |
-| Una sesión grabada (transcripción) | [`fuentes/transcripciones/`](./fuentes/transcripciones/_indice.md) |
+| Una sesión grabada (transcripción) | [`fuentes/transcripciones/`](./fuentes/transcripciones/_indice.md) (en GitHub solo está el índice; los textos no se suben) |
 | Los PDFs y Excel de los workshops y de Hibrids | [`fuentes/documentacion-contextual/`](./fuentes/documentacion-contextual/) |
 | El rediseño de la app o Web Commerce (en pausa) | [`archivo/`](./archivo/README.md) y `docs/prd.md` |
 | El video y las slides de la reunión de líderes | [`Presentación líderes 2026/`](<./Presentación líderes 2026/README.md>) |
@@ -102,8 +125,6 @@ Presentación líderes 2026/   → video y slides de la reunión de líderes (se
 - **El hook no se versiona**, porque vive en `.git/`. En otra copia del repo hay que montarlo de nuevo.
   Para apagar la subida automática basta con borrar `.git/hooks/post-commit`; para revocar el acceso,
   borrar la llave en GitHub (Settings → Deploy keys del repo) y `~/.ssh/totalplay_repo*`.
-
----
 
 ---
 

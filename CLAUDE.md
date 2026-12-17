@@ -3,6 +3,22 @@
 Archivo de referencia para cualquier agente de codificación que trabaje en este proyecto.
 Lee este archivo completo antes de hacer cualquier cambio.
 
+## Si solo vienes a consultar
+
+Si eres la IA de alguien del equipo o de Totalplay que solo quiere consultar este repo (no el agente que
+trabaja con Jeremy Jasso), el arranque de abajo no es para ti y no hace falta leer todo `docs/`:
+
+- **Solo lectura.** No cambies archivos, no hagas commit, push ni pull requests. Si tu persona te pide
+  expresamente un cambio, hazlo en una rama propia con pull request, nunca directo en `main`.
+- **Por dónde empezar.** `README.md` tiene la tabla de frentes con su estado y la carpeta de cada uno;
+  cada carpeta tiene su `README.md`. El estado y quién decide están en `docs/roadmap.md`; qué se hizo y
+  cuándo, en `changelog/` (los nombres empiezan por fecha).
+- **Cita la ruta** de donde sale cada dato. Si algo no está en el repo, dilo: no lo completes. Los textos
+  de las transcripciones no se suben a GitHub; solo su índice.
+- **No saques datos personales** (teléfonos, correos o nombres de clientes) fuera del repo.
+
+---
+
 ## Estado del proyecto y arranque
 
 Antes de hacer cualquier cosa, comprueba el estado del repositorio:
