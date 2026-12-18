@@ -82,7 +82,8 @@ acepta la contraseña de la cuenta. Inicia sesión antes con `gh auth login`.
 
 ## Qué no vas a encontrar
 
-- **Los videos pesados** de `Presentación líderes 2026/`.
+- **Los videos pesados** de `Presentación líderes 2026/`. Los 3 vigentes están en el
+  [release «Videos vigentes»](https://github.com/alanjasso-coder/totalplay-repo/releases/tag/videos-2026-12-17), en la pestaña Releases del repo; las versiones intermedias no se subieron.
 - **Los PDFs de Hibrids de más de 100 MB.** Están en el Drive; el índice dice cuáles son:
   [`fuentes/documentacion-contextual/_indice.md`](./fuentes/documentacion-contextual/_indice.md).
 - **Los diseños.** Viven en Figma; el repo guarda las notas, fichas, capturas y la liga a cada archivo.

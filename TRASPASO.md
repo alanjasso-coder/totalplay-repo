@@ -128,12 +128,12 @@ El detalle y las fuentes de cada rol están en [`docs/roadmap.md`](./docs/roadma
 
 - **Video de líderes:** cerrado, en la v12 (16 nov).
 - **Video de logros (fiesta de fin de año, encargo de Rafa):**
-  - **Estado:** la versión vigente es la **v8k**, de 125 s (15 dic), con música A. Hay un corte en 4K con IA.
+  - **Estado:** la versión vigente es la **v8k**, de 125 s (15 dic), con música A. En 4K: el plan cita `cine_v2_v8k_completo_A_4K_IA.mp4`, pero ese archivo no existe en la carpeta. Sí hay `cine-v2/mezcla/video_cena_fin_de_año4K.mp4` (4K, 125 s, del 14 dic) y `video-corto-40s/loop_video_cena_vozF_4K.mp4` (4K, 66.5 s); no consta que sean la v8k y el teaser v4.
   - **Qué sigue:** que Rafa la valide y una revisión a oído. No consta su validación.
   - **Dueño:** Jeremy. Por asignar.
   - **Aparte:** Jorge bloqueó el video de «bloopers» que pidió Anabel, porque no tiene idea ni material.
 - **Dónde:** [`Presentación líderes 2026/`](<./Presentación líderes 2026/README.md>) · [plan para el 4K](<./Presentación líderes 2026/Fin de año/cine-v2/Plan 4K (traspaso para otro agente).md>)
-- **Ojo:** los videos, audios y frames (~15 GB) **no están en GitHub**. Ver la sección 5.
+- **Videos:** los 3 vigentes (líderes v12 en 4K, cine v2 v8k en 1080p y teaser v4) están en el [release «Videos vigentes»](https://github.com/alanjasso-coder/totalplay-repo/releases/tag/videos-2026-12-17), privado, en la pestaña Releases del repo. Los demás (más de 120 versiones intermedias, audios y frames, ~14 GB) no están en GitHub. Ver la sección 5.
 
 ### Rediseño de la app y Web Commerce
 
@@ -191,7 +191,7 @@ Hasta hoy estaban solo en las transcripciones. Lo dicho, sin interpretar, está 
 | Qué | Situación | Qué hace falta |
 |---|---|---|
 | **Este repo** | Vive en la cuenta personal de GitHub de Jeremy (`alanjasso-coder`). La subida automática de cada commit corre en su laptop, con una llave y un hook que no viajan con el repo. Al irse, nadie más sube cambios solo. | Transferirlo a la cuenta de Jorge o a una de Multiplica o Totalplay, y revocar la llave de despliegue. Mientras tanto, quien cambie algo trabaja en una rama propia y abre un pull request (ver [`COMO-CONSULTAR.md`](./COMO-CONSULTAR.md)). |
-| **Videos y material pesado** | Los videos, audios y frames de `Presentación líderes 2026/` (~15 GB) y los 4 PDFs grandes de Hibrids no están en GitHub. Los de líderes y logros solo existen en la laptop de Jeremy. | Copiarlos a un Drive compartido antes de que devuelva el equipo. Los PDFs de Hibrids ya están en el Drive, según [su índice](./fuentes/documentacion-contextual/_indice.md). |
+| **Videos y material pesado** | Los 3 videos vigentes están en el [release «Videos vigentes»](https://github.com/alanjasso-coder/totalplay-repo/releases/tag/videos-2026-12-17). Las más de 120 versiones intermedias, los audios y los frames de `Presentación líderes 2026/` (~14 GB) y los 4 PDFs grandes de Hibrids no están en GitHub; solo existen en la laptop de Jeremy. | Copiar a un Drive compartido lo que se quiera conservar, en especial los videos 4K, antes de que devuelva el equipo; el resto se puede descartar. Los PDFs de Hibrids ya están en el Drive, según [su índice](./fuentes/documentacion-contextual/_indice.md). |
 | **Archivos de Figma** | El repo guarda notas y ligas, no los diseños. | Antes del 18 dic, comprobar que cada archivo de la tabla siguiente está en el espacio del equipo y no en los borradores de Jeremy. |
 | **Notion** | Ya no es la vía de entrega. El plan de pago terminó el 27 nov y la cuenta nueva está a nombre de Alex. | Nada urgente; las fichas viejas están en el repo. |
 | **Jira** | Las entregas van por Jira. Lo sube Odilia, porque Jorge no tiene acceso. | Que Jorge consiga el acceso o acuerde con Odilia quién sube cada ticket. |

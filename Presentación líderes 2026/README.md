@@ -3,6 +3,8 @@
 **Qué es esta carpeta:** el material de la presentación de Marketplace web (Totalplay Shop) para la
 reunión de líderes 2026 de Totalplay, un evento en Vallarta. Es un encargo fuera del plan del portal:
 no es una ficha de mejora para TI, sino comunicación hacia el liderazgo.
+**Videos:** los 3 vigentes (líderes v12 en 4K, cine v2 v8k en 1080p y teaser v4) están en el
+[release «Videos vigentes»](https://github.com/alanjasso-coder/totalplay-repo/releases/tag/videos-2026-12-17) del repo, privado. Aquí solo se versionan los documentos y los scripts.
 **Audiencia:** los directores comerciales de las geografías, que llevan las oficinas de cada región y
 responden por la venta de suscripciones.
 **Quién presenta:** no consta por escrito. El encargo del 11 nov decía que Rafa y Cristina; en la retro

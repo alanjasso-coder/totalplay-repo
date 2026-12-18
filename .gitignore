@@ -55,6 +55,7 @@ pnpm-debug.log*
 # ─── Medios pesados y material interno (añadido 2026-12-16) ───────────────────
 # Video de líderes y de fin de año: solo se versionan los documentos (.md) y los scripts (.py, .sh).
 # Los videos, audio, frames y paquetes (~15 GB) se quedan en la máquina de quien los genera.
+# Los 3 videos vigentes se subieron aparte, como release de GitHub (tag videos-2026-12-17).
 Presentación líderes 2026/**
 !Presentación líderes 2026/**/
 !Presentación líderes 2026/**/*.md
