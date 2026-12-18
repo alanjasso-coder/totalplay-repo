@@ -1,0 +1,406 @@
+Daily temporary
+Fri, Dec 4, 2026
+
+0:05 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Ya te torcimos, te acabas de esta me bañé recién madrugué buenos días amigo pues eh arranquemos para no no extendernos tanto que hay varias cosillas por por atender este antes de de revisar Validar cómo vamos con lo de CLP. Digo, se me han mantenido atentos, ¿no? O sea, más bien tengo dudas de las inconsistencias que identificaste, Vítor. ¿Cuál es el nivel de avance para homologar estos datos? Había buenas decisiones que tomar, ¿no?
+
+
+
+1:18 - Unidentified Speaker
+Para alinearlas.
+
+1:19 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Y todas están mapeadas de aquí al lunes.
+
+1:22 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Sí. Para presentar a Ceci. Ahorita lo ideal es que, bueno, yo lo pienso así. De otra forma, platiquémoslo. Yo creo que ahorita no es correcto que toquemos el diseño que Anastasia nos está compartiendo. Más bien identifiqué los puntos en donde veo muchas inconsistencias. Le platicaba a Jorge y no sé si pudieron ver el documento. Por ejemplo, en los filtros en mobile y tablet, en los facets aparece un buscador.
+
+ O sea, no hace sentido que haya un buscador dentro de los facets.
+
+1:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+no, no, que no. Y ya de ahí nos damos componentes. Exactamente.
+
+2:27 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Me quiero esperar hasta lunes que tenemos nuestro. Ahorita, o sea, hoy no hay ninguno que mover.
+
+2:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No.
+
+2:32 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+O sea, yo prefiero no mover nada de lo que nos compartió para justo decirle, oye, Ana, fíjate que encontramos estos componentes. Por ejemplo, hay un cart de productos en lo que nos compartió esta Ana Ceci, que está rarísimo. Se me hace algo respantoso porque viene el cart y en la parte de abajo dice ver precio. O sea, tienes que darle clic a la cart. Para ver el precio.
+
+2:54 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Para entrar al PDP, para ver el precio.
+
+2:57 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+No, eso no lo va a gustar a uno, porque ya lo tengamos mapeado.
+
+3:03 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Es un obstáculo horrible.
+
+3:05 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+O sea, ¿cómo pretendes que en un Marketplace tengas que dar varios clics para entrar a PDP y ver el precio?
+
+3:13 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Bien. ¿Cómo se ve? Más a Inbox. ¿Cómo? Pero así. Inbox para el precio.
+
+3:19 - Unidentified Speaker
+Ah, clásicamente.
+
+3:20 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Pues sí, hay que mirar esos componentes, ya sabemos qué criterios necesitamos de este lado y hay cosas que sí tenemos que decir, como que sí o sí venga el precio.
+
+3:34 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Sí, pero documenté con lo que nos compartió Ana, o sea, sí ajusté lo que ya había documentado. Lo que habíamos hecho nosotros está más planchado en cuestión de los componentes.
+
+3:48 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Con razón, bueno, ahí había varias cosas que me generaban duda, que son detallitos. O sea, había unos componentes que decía que, por ejemplo, la barra de chips, que no se recomendaba poner un botón, pero sí está permitido. No debemos prohibir ya.
+
+4:05 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Sí, cuando aparezcan menos de dos, lo ideal, desde mi punto de vista, bueno, para que no se pongan los chips. O sea, pero ella sí pudo. La sesión, si decían si hay que poner solamente un chip, dejemos uno. O sea, si son cosas que quiero.
+
+4:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que pasa que S1 hay categorías en el N3, S4, aplicaría.
+
+4:28 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Que usan. No, pero te puede pasar también en un N2.
+
+4:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Que usan simplemente como, y ahí está mal hecho el uso, por eso va a ser bueno ahorita entender qué onda con los facets. Porque usan como si fuera un un filtro. Sí, o sea, de momento creo que más bien. Es claro, en el sentido que lo puedo usar en negocio.
+
+4:53 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Pero, pero la recomendación es no lo uses. Si quieren, ahí está.
+
+4:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Yo lo documenté con un solo caso.
+
+5:00 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Busqué. Bueno, ahí está. Si quieren solo uno, ahí está.
+
+5:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y al ser también como solo por esa situación, pero si es un punto de. Es que no le han necesitado más que ahí.
+
+5:13 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+con Odi, pero lo que me platicaron es que cuando pasa eso sí se puede hacer un salto, o sea, como que te saltas del N2 al N4, por ejemplo. Sí, y eso está bien.
+
+5:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ajá. O sea, pero esos chiquitos, en específico, dicen que los usan como para infiltrar, o como dicen en el marketing, los usan como si fueran filtros. Ajá. Cuando quiero, cuando quiero vender a digito en específico, yo meten ahí aunque sea un hito. Ajá. Ok. O sea, sí está bien. Lo que dices de nuestra en algún punto de decir, no, mínimo, tienen que ser dos, y tienen que ser justamente categorías, no pasas.
+
+ Pero entendamos ahorita por qué, o sea, con las facets en allí, que justo, pues, ya se han orillado a usar ciertas cosas de esa manera.
+
+5:58 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Sí, entonces, nos bloqueamos esta área para averiguar mejor las reglas de negocio. Sí, sí, sí. Impulgué eso en otra iteración, ¿Verdad? OK. Faltaron todos en el mismo acuerdo. Entonces, esa, bueno, Dejé el comentario, pero ya tengo más contexto. Nos falta como la mitad de los componentes. Dejarte listo, eso. Y la otra duda que tengo sobre el CDP es cómo va a ser el handoff. O sea, ¿va a ser el primer handoff que me toca?
+
+
+
+6:31 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Nos han preguntado por todos lados.
+
+6:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Es el primero de nosotros también.
+
+6:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Nuestro notion. Sí, se puede ir a una junta. Y en las juntas, yo creo que con la mejor intención de dar un buen handoff, porque no está presentando el producto y todo. Ah, sí, sí, sí. ¿Está en Figma? Sí. ¿Está en Ticket? Sí. Ah, OK. Ya, no tenemos dudas. O sea, no existe el handoff. No.
+
+6:57 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Porque el handoff, lo ideal es que lo entreguemos a sistemas, a negocio. No le tenemos que entregar nada. Ellos solamente validan que lo que está pidiendo esté contemplado en Figma. Después, la capa de Handoff es directo con sistemas, cosa que...
+
+7:13 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Y aparte ahí interviene...
+
+7:14 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Y ahora con el otro grupo, ya no sé cómo va a quedar el Handoff.
+
+7:20 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Por lo que entiendo, va a ser nuestro Handoff, son historias de usuario. Entonces, tal cual lo que te documenté, se pasa al JIRA y de ahí está Anastasia y revisa, ve que esté todo correcto y lo pasa a sistemas. El Handoff lo hace ella.
+
+7:38 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Ok, pero necesitamos un paso intermedio con Odin, ¿no? Para que haga las historias usuales. Sí. Bueno, entonces hoy checo eso y decirle que ya al menos se lo compartimos. Sí. Este, lo ideal es que ella suba el ticket, porque yo no tengo usuario de Chica, estoy usando el de Alex. Pero si algo con el de Alex registrado como de Alex, pero aparte no le van a hacer caso.
+
+8:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Trae ahí el tema dorado.
+
+8:16 - Unidentified Speaker
+Sí.
+
+8:17 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Entonces, este sí, bueno, voy a buscar a Odi para para preparar eso. Este. Ahora de lo de Figma, eso ya quedó ayer, ¿no? Ya todos están operando normalmente y con el número de créditos que necesitamos. Exacto. Jeremy, ya nada más.
+
+8:45 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Sí, por ahí sí pudiste lanzar, ¿verdad?
+
+8:49 - Alan Jeremy Jasso Vargas
+Cambios desde tu IE.
+
+8:52 - Unidentified Speaker
+Ajá.
+
+8:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, sí.
+
+8:53 - Unidentified Speaker
+Bien, todos.
+
+8:54 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Va buenísimo. Este, súper. Ahora, cosas que vienen las... Bueno, ahorita tenemos las dudas con Nayeli. Con Nayeli, sí. Este, ya tenemos mapeado qué queremos averiguar. O sea, nos interesa varias cosas del Page Designer, ¿no? Sí. Y sobre todo, o sea, plantearle esto de que queremos definir las reglas con las que va... No sé cómo plantearlo. A ver. O sea, ¿qué vamos a plantear? ¿Los parámetros?
+
+9:29 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Definir las reglas, las fases. Pero queremos entender hoy ella considera un filtro. ¿Qué es filtro? ¿Qué es categoría?
+
+9:36 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+¿Y cómo va con lo del árbol? Ajá. ¿Y lo del page designer? Lo que te avisaba.
+
+9:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y cómo van a generar las páginas. O sea, de eso que le entregan a ella. ¿Cómo vistió, por ejemplo, ahorita las ayuntas que tuvo Y si se fue como que en la marcha y vaya a llegar lo que en efecto ya existen esos contenedores o cosas así. Ajá, exacto, sí. Sí. O sea, pero ya está a qué nivel realmente si pueden o no pueden.
+
+10:08 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Y qué tanto le conviene personalizar y qué tanto mantener ya más estático.
+
+10:16 - Alan Jeremy Jasso Vargas
+De mi parte, de mi parte a mí me gustaría saber cómo son estas solicitudes de personalización. O sea, por ejemplo, Ana Ceci. Bueno, entre todos proponemos que los banners sean como flexibles. Bueno, dos medidas, ¿no? El pequeño y el grande. Pero me interesaría saber quién hace eso. O sea, ¿quién hace el cambio? ¿Dentro de Page Designer existen esos parámetros? ¿O es como configurarlo, un desarrollador entra a Page Designer y modifica esas características?
+
+ Entonces, de mi parte, eso me gustaría descubrir, ¿no? Vale.
+
+11:01 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Entonces, ¿qué te parece?
+
+11:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Eso está técnico de saber si entra desarrollo o no.
+
+11:08 - Unidentified Speaker
+Pero sí como entender el límite.
+
+11:11 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Ah. Sí. Sí, entonces, tú traes de este tema la reunión con Daniel, este truco de componentes de diseño que afectan al page designer y la flexibilidad que estamos pensando. Y contigo, Jose, lo del árbol de categorías y poder distinguir facets y cómo los darán armando. Este, entonces así cada uno como que mapea un tema. Sí. Ah, espérate. Eh, eh, OK. Luego, yo tengo varios pendientes, o sea, seguimos con lo de Notion.
+
+ Este, pausa. Alex va a tener una reunión con Ana el lunes, donde van a revisar justo cómo se asignaron licencias de Notion y ver ahí si nos pueden abrir un espacio. Sí. Si no se soluciona el lunes, me va a canalizar más con también ya estoy por ese lado tratando de resolver, pero digo, sé que les había dicho que esta semana, pero sí ha estado muy complicado. Ya lo vieron también con el tema de los FIGMA, con los correos.
+
+ Ayer Jose estuvo intentando con Alexa activar su correo de TotalPay y no se logró. Este, fue solo un paso el que lograron avanzar de varios.
+
+12:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí. Entonces. Levantar el correo. ¿No? Ya no es un paso.
+
+12:29 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, no tiene sentido de. Y yo se lo dije a Jose Monizero, no, porque eso va a adelantar muchísimo la página. Y no quisiera eso. Corren muchas cosas al mismo tiempo. Por sus cuestiones de seguridad. Entonces, nos va a romper ya la página.
+
+12:46 - Alan Jeremy Jasso Vargas
+Entonces, este.
+
+12:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+A mí me gustaría mencionar algo.
+
+12:49 - Alan Jeremy Jasso Vargas
+Ay, perdón. Bueno. Lo de Notion. Yo recuerdo la vez pasada que tuvimos problema con Iván, ¿Recuerdan? Que ahí metió su tarjeta y todo eso. Recuerdo que Anabel mencionó algo así como, bueno, pues si necesitamos esa herramienta, pues que la compre y multiplica, ¿No? O sea, como que en la mente de Anabel es como, ah, pues pagamos, no importa, que lo compre la consultora. Entonces, pues nada más quería mencionar eso para ver si podemos agilizar, ¿No?
+
+ Eso. Creo que a Anabel no le interesa tanto que lo compre Total Play, sino dentro del ticket, tal vez de multiplicar, multiplicar se podría estar haciendo cargo. Yo recuerdo esa vez eso, ¿no?
+
+13:39 - Alan Jeremy Jasso Vargas
+Entonces, para a lo mejor agilizar todo, eso nos podría ayudar.
+
+13:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, yo también.
+
+13:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, más bien creo que ahorita puedo Yo solamente como comentario, también yo recuerdo mucho eso, pero ¿sabes qué?
+
+13:56 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Me apura que otra vez tengamos tema porque no estamos registrando Notion con cuentas de TotalPlay. El único de ahí afuera, pues sí, yo también soy de la idea de que si Jorge ya está en miras con todo, multiplica, pues ya para salir.
+
+14:15 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Hay una regla importante que nos puede estar permitiendo es que, al parecer, las licencias que nos provee Multiplica se las compra Total Play. Entonces, es como un poco el mismo bucle. Pero, por ejemplo, les pedí la de Read AI antes de saber esa regla y creo que ya lo tengo activo, entonces. Árale. Entonces, este.
+
+14:38 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+De hecho, podemos ver algo, justo tengo yo una duda, porque yo ya inicié mi Read AI, pero es que yo no tengo Yo no lo tengo pagado. Entonces, por ejemplo, ahorita, según yo, estoy yo grabando la conversación. Pero cuando necesito ver la transmisión, me bloquea. Pero entonces, si tú ya lo tienes, ¿puedes revisar que tú estés grabando nada más para entender cómo funciona? Sí. A ver, voy a intentar. Es que yo también se supone que lo estoy grabando.
+
+
+
+15:05 - Alan Jeremy Jasso Vargas
+Ah, sí, sí.
+
+15:06 - Alan Jeremy Jasso Vargas
+Ah, sí.
+
+15:07 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Y tú también lo estás grabando ahorita. Sí, pero, por ejemplo, lo que graba Jeremy, yo no tenía acceso a esos resúmenes y los creo días que lo usé, pero estaba bueno porque podía interactuar y agrupar información. Entonces eso me ayuda un buen a dar letras, habilidades, sobre todo al GM. Entonces, digo, está bueno que lo tenga, pero también me hacía falta de este lado darle el seguimiento y también no sirve, ¿no?
+
+ Pero sí. Entonces, pues está detenido con Multiplica esta compra, porque no entiendo si sí le van a cobrar total previo esa licenciada. Y de todas formas, este del ownership, ¿no? O sea, lo ideal es que lo tengan en total play, pero si no se puede solucionar así, pues tampoco quiero que nos detengamos. OK. Ahora, habíamos acordado una reunión con Ana o mencionó que iba, sí, ¿verdad? Para revisar prioridades.
+
+ Sí.
+
+16:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero fue hace una semana, ¿no? Sí, era en uno de los martes, pero creo que es cada setenta y cinco.
+
+16:11 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Bueno, entonces eso lo cierro hoy y les confirmo cuándo va a quedar. Este. Y bueno, también me gustaría que vayamos preparando entre hoy y el lunes al máximo en el día y el lunes las dudas que queremos revisar con Cris en cuanto a reglas de negocio. Por ejemplo, con Jeremy tengo mapeado que para el login queremos rastrear Lo indiferenciado, o sea, ¿qué datos se necesitan básicos para el alta de una persona?
+
+ ¿En qué condiciones hay para que pueda hacer este registro progresivo de qué habla? Pero yo recuerdo que tenemos eso. Tengo varios temas en el radar que ya los tomé. De hecho, los puse en el evento de Google Calendar. Es uno sobre la documentación de Miracle y cómo se relaciona al usuario, a creador y comercio. Si si no se creo que eso nos nos está de nuestro lado no tanto verdad entonces este confirmar que mantenemos el esquema actual de especificaciones del seller y los datos que se muestran en el pdp si los filtros operan únicamente con los campos de nadie o si va a haber nuevas categorías, validar la incidencia para ocultar un filtro donde se aplique, para ocultar un filtro donde solo exista un producto o menos de los que determinamos.
+
+ No las veo tan críticas. Otra duda importante es el entendimiento sobre la diferencia y la ubicación a los cargosales de tiendas oficiales y marcas. Que justo eso lo estábamos empujando para otra entrega, ¿No?
+
+18:02 - Unidentified Speaker
+Sí.
+
+18:03 - Alan Jeremy Jasso Vargas
+Y cambiar la posición, ¿No?
+
+18:05 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Hasta y ¿Dónde quedaría?
+
+18:07 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+¿Y qué condiciones aplicamos?
+
+18:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Así en ellos. La posición no se va a dar. Pero los criterios. Más bien que considera una tienda que considera una marca. Uh-huh. Y porque más bien es para nosotros poder recomendar. Porque si yo pregunto a ella, ella literalmente mucho es, mételo aquí, mételo acá, mételo allá, mételo aquí. Y por eso creo que tenemos. Exacto, sí, sí tienen otras dudas que les interesan, o sea, hay que empezar a registrarlas.
+
+
+
+18:43 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Y el otro tema que sé que le interesa a ella y que vamos a abordar próximamente es el de crédito total. Entonces, digo, con Jeremy que tiene experiencia en fintech, me gustaría que vayas trazando qué cosas estaría bueno empezar a descubrir, o sea, qué será el discovery de esto. O sea, que todavía no lo vamos a empezar, pero tienen que mapear las variables que nos van a impactar, ¿no? Ok. Pero si tienen otra duda, de aquí a lunes en la mañana las podemos ir integrando para, pues, lo más completa con ella.
+
+
+
+19:23 - Alan Jeremy Jasso Vargas
+Sí, que de hecho, la sesión que tengamos con Annabelle también nos va a ayudar a comprender la visión que ella trae, ¿No? Para impulsar eso del crédito. Tal vez ahí yo llegue también con algunas preguntas. A detectar, este, pues qué decisiones y que nos ayuden al, al diseño también. Exacto.
+
+19:41 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Ah, y bueno, en el convento tenemos lo del dogging pendiente todavía. Dijo que hoy lo iban a saber. ¿Lo del footer? Lo del footer, sí, sí, sí. Lo del me footer, dijo este, que hoy lo iba a resolver, pero pues también por el rush del viernes, la verdad, no sé si va a suceder. Y si vamos a tener la sesión con ella, mejor ahí aprovechamos. O sea, prepara la pantalla y muéstrale lo que necesita que Sí, exacto.
+
+ Si hoy no sucede nada, ya algunas aprovechamos esta... Esa sesión. A ver, ¿qué más tengo mapeado por acá para la siguiente semana? Yo tengo una que no sé si está pasando, pero déjame hacer, si no nos ha confirmado la hora para...
+
+20:26 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+es un horario, pero después leí en WhatsApp que estaba proponiendo en la tarde. No tengo temas si es en la tarde. Entonces, ya nada más cuadrar con el día.
+
+20:38 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Si fuera a la tarde, tendría que ser después de las 5. OK. Porque tenemos el bi-weekly con multi-weekly.
+
+20:46 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+OK. Ya nada más hacer el reminder y sugerirle el horario para ver si se adapta también ella a ese horario.
+
+20:53 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Sí. Ayúdame a darle ese seguimiento. De qué hora era?
+
+20:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Después de las 5.
+
+20:59 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Estoy viendo que el lunes va a estar un poco complicado. Si Anabel nos da sesión en la mañana, interfiere con, digo, pensando en el bloque de nueve a dos, puede interferir con la sesión que tenemos con Cris a las doce. Ok. Pero de pronto también las puede, o sea, puede ser una misma sesión, ¿No? Este, ahorita checo eso con Alex, a ver si nos ayuda a apartar un espacio con Anabel y confirmar el horario, le doy a estas ventanas de tiempo y ya les confirmamos cuando quede listo.
+
+ Y bueno, lo que sigue que tenemos que atacar también es la PDP, ¿no?
+
+21:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, PDP ya está avanzando.
+
+21:39 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Esta ya es con una matriz que ayer me compartió. Esa matriz está buenísima porque está mapeando componentes. Entonces, a mí me está llevando con ella de lo que está levantando y ahorita no he revisado nada a detalle, pero creo que está avanzando bastante bien para avanzar con esa parte.
+
+21:59 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Bueno, entonces los tres juntos pueden avanzar con lo que tenemos como lugar, con las naces y las observaciones que nos compartiste y con la matriz de componentes que está preparando Jose. Creo que ahorita sí, o tienes algo más de sistema de diseño pendiente hoy? Es que por lo de Notion no te conviene tanto avanzar, ¿verdad?
+
+22:20 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+Pues por todos mis frentes estoy bloqueado, porque no me conviene avanzar con mis componentes porque, bueno, podría avanzar con ellos, para tener, por lo menos, el registro de lo que nosotros hemos construido y la comparación que aparezca ya, que ya está implantado.
+
+22:35 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Para mí te puedes apoyar mucho con la matriz que está preparada.
+
+22:39 - Conference Room (Jose Alberto Montoya Santander) - Jose Alberto Montoya Santander
+La matriz es para el futuro, pero sí, lo que sí tengo pendiente hay que resolver hoy. Lo que sí tengo que resolver hoy es la comparación entre su sistema, mi sistema, entender qué tiene ella, qué no tiene ella y ver en qué estamos alineados.
+
+22:55 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Ah, buenísimo. Entonces, búsquense un espacio para alinear esa partition. Y ahora que recuerdo de la tabla de componentes en CDP, la que surgiste a la documentación que revisamos ayer, teníamos la duda con Naye, ¿no?, también de cuáles son los componentes personalizables por diseño y que decidimos que todos esos componentes sean personalizables. Mhm. Este, I got the algorithm. Todo eso literalmente.
+
+
+
+23:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+que pide es que ella pueda vestirnos, que ella pueda decidir si aparece o no aparece. Entonces, este es un radar. Sí, por ejemplo. Esa es el, porque ella dice que ella pueda cambiar de ropa y demás.
+
+23:38 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Hay que mostrarle esa matriz. Y recuerdo que había una duda también con el hero banner, ¿no? Porque el título del hero banner, o sea, si estaba renderizado dentro de la imagen. No se iban a personalizar.
+
+23:52 - Unidentified Speaker
+En tu documento.
+
+23:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, ahí van a escribir que no iban a personalizar, pero si no iban a estar en posición en otra cosa, ¿se vale? Ahí la realidad, y por lo que sí puedo decir, no es necesario ni titulo, ni descripción a primer nivel, es porque justo decidiste entrar a la categoría, se ve en negrita esa categoría, y eso fue marcada en general. Entonces, ¿Qué recomendaciones le manen? Si tienes una promo más importante y no puedes traer imagen, normalmente cuando es una promo, toda la categoría es 50% de descuento en toda tecnología, graves ofertas en moda, ¿no?
+
+ Se van como muy general y termina presentando la categoría. Entonces, yo decía, si en efecto eso se cumple, si no se cumple. Exacto, sí. Eso es lo que tenemos que validar.
+
+24:40 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+O sea, si lo que estamos conceptualizando sí funciona así y como, o sea, tenemos que ajustar, o qué cosas se tienen que ajustar del lado de ella a como lo estamos pensando. O sea, al final el objetivo es que lo que propongamos sea lo que se refleja en la parte operativa, ¿no?
+
+24:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero eso sí es con ella, porque ella realmente viste la decisión de cómo se viste. Tiene el marketing. Y esa decisión que gira muchas veces es Cris. O sea, el proceso cuando piden imágenes es, pasa al equipo de diseño. El equipo de marketing, o la parte operativa de ventas, pasa a quien necesita y se trabaja. No es una decisión per se de nadie.
+
+25:23 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Ah, eso. Entonces, con Ale, validamos cómo opera. Y el lunes, con Cris, validamos estas decisiones y reglas. ¿Te late? Sí, es de hoy. Este, ok. Reglas para... Bueno. Este, ay, y a ti, Jeremy, te debo que cuadremos una sesión con Diego para solicitar la barra que te va a ayudar a lo de hoy. Ok. Mandé un correo de lo que me acabas de mandar hacer a ti, Este, o sea, hay que ser muy claros con él de qué datos necesitamos analizar, si marketplace en el portal web o app o los dos.
+
+ Y este lo del flujo y dónde está dejando la gente a la mitad o dónde abandona el registro. Si nos puede ayudar a identificar eso o si tiene registrado. No, eso ya lo podemos hacer en onda, o sea, meter a analizar en ella, pero malpensos sean comentarios.
+
+26:25 - Alan Jeremy Jasso Vargas
+Sí, que hay, hay lo que puede revisar en producción.
+
+26:30 - Alan Jeremy Jasso Vargas
+Por ejemplo, en el Marketplace solamente se está trackeando el proceso de compra con Google Analytics. Está implementada otra herramienta que mide por pantallas, o sea la interacción por pantallas, pero no es Google Analytics, es otra ¿Dónde lo estás checando y ya tienes acceso a Analytics? No, pues lo que hice fue darle a Copilot la URL de Total Play Shop y le dije que por el back, bueno por el código, revisara si existen alguna etiqueta sobre herramientas de telemetría de analítica.
+
+ Entonces detectó que solamente se está trackeando con Google Analytics el flujo de compra. Login y registro si se está analizando, pero con otra herramienta que yo no la conozco. Pero no es Google Analytics, es otra herramienta.
+
+27:32 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Entonces. ¿Esta herramienta qué te interesa conocer? Para, o sea, que. El Amazon. Ajá. Si lo está midiendo o es algo específico. O sea, depende de la herramienta, el resultado que tú buscas.
+
+27:47 - Alan Jeremy Jasso Vargas
+Yo solamente experiencia con Google Analytics y con otras, pero esta específicamente no sé qué está, qué estamos consiguiendo. De hecho, o sea, no conozco esa herramienta. Se llama Datadog. ¿Alguien sabe sobre esa? ¿Datadog? No. Ah, no la he escuchado, pero sí, no la he conocido. Yo no sé, pero esa es la que está midiendo. Registra las pantallas que se ven, los los clics, los errores y la velocidad.
+
+ Posiblemente esta está analizando el login y registro, pero lo que sí Google Analytics no está, bueno, de acuerdo a esta análisis de Cloud, no está midiendo el flujo de login y registro, solamente está midiendo el flujo de compra. Pero pues solamente sería, es una hipótesis, ¿no?
+
+28:39 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Sí, hay que ver si se está midiendo eso y si no se está midiendo a lo mejor por qué lado podemos hacerlo.
+
+28:48 - Alan Jeremy Jasso Vargas
+Bueno, de eso, sí, no tenía en el radar eso que me dijiste sobre si podemos obtener información de la aplicación o justo nada más del marketplace. Entonces, yo creo que sí nos podría ayudar qué es lo que se está midiendo en la aplicación y a lo mejor reforzar los hallazgos. Yo creo que sí, si se mide, la aplicación si se mide, pero por el Marketplace, por lo poco tiempo que existe en producción, a lo mejor por eso no se está midiendo el Login y Registro.
+
+ Bueno, retomando eso, ayer le mandé un mensaje a Chris para que me ayudara a eliminar algunos teléfonos para hacer el registro nuevo, de usuarios nuevos. Le compartí los números y me dijo que el contacto con Sheila para que... Cristian. Cristian, sí, Cristian. Se iba a poner en contacto con Sheila para eliminar esos números. Si uno de ustedes quiere eliminar su número, pues nada más me lo comparte.
+
+ Y pues ya, eso...
+
+30:01 - Unidentified Speaker
+¿Me dijo que sí se puede?
+
+30:03 - Alan Jeremy Jasso Vargas
+Sí. Ajá. Sí, ayer, ya casi al final me mandó un mensaje y me dijo que sí. Esto con TI, ¿no? Con Sheila o Alberto del equipo de TI. Y entonces me dijo, compárteme los los teléfonos, y pues ya, ellos lo eliminan. Yo me yo me pongo en contacto con ellos, y pues ya, es como él nos va a ayudar, ¿no? Con Sheila, ni con Alberto. Yo me llevo, bueno, para compartirte qué es lo que yo tengo en el radar de mis actividades.
+
+ Me estoy llevando las preguntas de este, que nos van a ayudar a detectar qué onda con lo del crédito Total Play, con Anabel, con Cris y también las preguntas de login y registro para esta sesión con Cris. Pues se me ocurre volverte a compartir el correo con estas, este refinamiento de la analítica, ¿no? De incluir app y marketplace. Sí, agradezco la sesión con Diego.
+
+31:12 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+O sea, ya sea que yo me una o que sea por videollamada tú y él. Pero hoy te confirmo si sí hay chance que sea hoy o se va hasta el lunes.
+
+31:26 - Alan Jeremy Jasso Vargas
+Hasta el lunes, va. Sí, yo sigo con lo de la auditoría, de login y registro. Esperamos que... Se resuelva lo del borrado de estos usuarios para hacer el flujo de usuario nuevo. Para continuar con eso. Pues eso es lo que tengo. Ah, y lo del video. Me acaba de escribir Rafa, me dice que posiblemente hoy nos mande información, más información acerca de lo del video. No sé si se haya acercado contigo.
+
+
+
+32:02 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Sí, sí, o sea, dile, diles, o sea, que me contacte para que vayamos organizándolo. Y también mande like, De todas formas, Alex ya está al tanto y pues yo no hubo actualización al respecto de ayer para hoy. O sea, sigue abierta esa posibilidad, pero pues sí que nos provean de lo que se necesita para que puedas arrancar. Sí, sí, sí, se va a hacer este y con el tiempo su ¿No? O sea, por ahora no, no hay ok para, para tener.
+
+ Pero sí, ¿Va?
+
+32:35 - Alan Jeremy Jasso Vargas
+Sí. Pues nada más les comparto. Lo único que, que sabemos es que Rafa o el equipo quiere proyectar 6.6 métricas sobre pues qué se ha conseguido este año de Total Play Go o de Tepego Autónomos. Eso es lo único, ¿No? Seis, seis puntos, seis, seis números, ¿No? Y eso es lo único, pero pues hoy me mandó mensaje, me dice que tal vez hoy me mande más información, pero pues entonces a su vez, le respondo, ¿No?
+
+ Que toque base contigo. Sí, por favor.
+
+33:12 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Y si te llega algo y sabes que no me, o sea, si te llega algo, búscame para saber si estamos alineados y si no, yo me acerco directamente. Va.
+
+33:24 - Unidentified Speaker
+Sí.
+
+33:24 - Alan Jeremy Jasso Vargas
+Y creo que nada más eso es lo que tengo.
+
+33:29 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+¿Va? ¿Hay algo más que quieran agregar?
+
+33:32 - Alan Jeremy Jasso Vargas
+No, de mi parte creo que no. Ah, pues igual y si se resuelve lo de la sesión con Annabelle la siguiente semana, pues me avisas.
+
+33:45 - Conference Room (Jose Alberto Montoya Santander) - Jorge Hashley Castillo Perez
+Sí. Les confirmo a todos. Y por lo pronto, la sesión con Nayeli de ahorita, va a ser en esta misma sala a las 12. Nada más que no la ubico, ¿me ayudan a traerla? Sí. Super. Entonces, pues ahorita nos vemos. Vale. Le voy siguiendo dando la revisión a tu documentación y acuadrar estas reuniones. Vale. Gracias.

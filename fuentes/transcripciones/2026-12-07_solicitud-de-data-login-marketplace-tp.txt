@@ -1,0 +1,140 @@
+Solicitud de data | Login Marketplace TP
+Mon, Dec 7, 2026
+
+0:00 - Unidentified Speaker
+Gracias, buenos días.
+
+0:01 - Jorge Hashley Castillo Perez
+Hola, buen día. ¿Cómo están? ¿Qué tal, Jorge? Buen día.
+
+0:05 - Diego Díaz
+Bien, bien. Qué bueno.
+
+0:07 - Jorge Hashley Castillo Perez
+También todo bien por acá. Oye, Diego, pues vamos súper rápido. Realmente esta llamada es súper concisa y es para hacer una solicitud de datos para una auditoría que estamos haciendo sobre cómo mejorar el tiempo de registro en el Marketplace. Jeremy, ¿ya tienen mapeado algunas métricas que le interesa analizar para empezar a generar esta auditoría y eventualmente hacer la propuesta de navegación mejorada y con, pues, un flujo más sintetizado.
+
+ Entonces, pues bueno, ya con esta intro dejo a Jeremy para que nos platiquen más al respecto.
+
+0:46 - Alan Jeremy Jasso Vargas
+Sí, gracias Jorge. Pues sí, justo el objetivo yo creo que de la sesión, Diego, es entender cómo Total Play, como ustedes, analizan el flujo de login y registro actualmente en el Marketplace, en TotalPlayShop en web. Y también puedes entender cómo están mapeando el flujo dentro de la aplicación de login y registro. Lo que yo pude revisar en un poquito en código, en el backend, es que me parece que en TotalPlayShop.com No existe la analítica dentro del flujo de login y registro con Google Analytics.
+
+ Entonces, quisiéramos entender cómo es que se analiza. Porque ese insumo sería importante para nosotros para reforzar el rediseño que nosotros nos encargaron, el rediseño de login y registro, Diego. Entonces pues básicamente la primer pregunta sería esa ¿Cómo están midiendo el login y registro? ¿En cuanto a qué herramienta implementan? O a lo mejor no se tiene todavía esa implementación.
+
+2:04 - Diego Díaz
+Hablando del sitio web, bueno en los dos casos, tanto en app como en sitio web, vamos a ver primero por sitio web. El sitio web creo que todavía no lo tienen. Ahorita yo no me he metido mucho a esa parte del tagging de Google Analytics con el sitio web. Quien lo está revisando es Rafa.
+
+2:28 - Alan Jeremy Jasso Vargas
+Si quieren a ver déjenme un minuto y déjale pregunto si tienen taggeo de login. Ok. ¿Sitio web nos referimos a Totalplay.com o sitio web si nos referimos a pues el Marketplace, a Totalplay, a Totalplay Shop?
+
+2:47 - Diego Díaz
+Totalplay Shop, porque Totalplay como tal total play nosotros no lo vemos porque al final ahí digamos que no existe un login porque solamente es una página de productos. Entonces me refiero más al de shop, total play shop. Vale. Justo ahí lo único que tenemos ahorita es que si alguien se registra si cae en un, cae en un sistema que en este caso es Salesforce donde nos vemos los datos o nos pasan los datos de la persona, el correo y el teléfono, ¿no?
+
+ De los que se va registrando. Pero como tal, creo que un taggeo sí no se tiene del login. No sabemos, como bien mencionas, no sabemos el tráfico. ¿Cuántos iniciaron sesión? ¿Cuántos intentaron y no tuvieron éxito? O tan solo en el momento de registrarse, ¿no? ¿Cuántos iniciaron el registro y no lo terminaron? ¿O algo pasó en el flujo del registro? Sí, justo. Eso sí lo entiendo, pero creo que al parecer no lo tenemos.
+
+ Ahorita tenemos un tema también porque Google Analytics, bueno no Google Analytics, Google nos había bloqueado la cuenta, entonces parece que tienen limitadas varias cosas. Porque pensaban que era como, como una, como alguien fraudulento porque se les hacía raro que existiera Total Play y luego Total Play Shop, ¿no? Y por otro lado también al parecer creo que están esperando a una agencia o un equipo que especialmente se enfoque a todo este tema del sitio web.
+
+ Porque también quieren ver el SEO y otras cosas, el geo y otras cositas más. Y todo el tema del shopping que se hace con Google. Ok. Ok.
+
+4:27 - Alan Jeremy Jasso Vargas
+Entonces, pero tú nos puedes ayudar a confirmar si sí o no con Rafa, ¿verdad? Sí. Igual esa si quieres, Jorge, te busco porque creo que Rafa no me ha leído.
+
+4:39 - Diego Díaz
+Entonces igual nada más te confirmo de si se tiene o no se tiene. Lo más correcto es que no se tenga, porque si ya lo revisaste tú, este Alan, si ya te metiste a Google Analytics y no detectaste nada, probablemente no se tiene. Yo sabía que ahorita se estaban enfocando más a detectar un flujo más de conversión. Si vio alguien un producto, si agregó a carrito y si se convirtió, ¿no?
+
+5:06 - Alan Jeremy Jasso Vargas
+Sí, exacto. Ese flujo sí lo está mapeando Analytics. El flujo de checado, ¿no? Toda la compra. Pero lo que también veo por detrás, en código, es que está implementada una plataforma que se llama DataDog. Creo que esa sí está mapeando el login y registro. Entonces posiblemente Rafa haya implementado esa herramienta y nos pueda compartir pues alguna información importante. Ajá. Entonces nos platicas que dentro de Total Play Shop, ¿no?
+
+ En web, ¿no? Y en la aplicación tampoco yo.
+
+5:41 - Diego Díaz
+Si tampoco, o sea, no me he metido posiblemente ahí si exista. Si quieres, mira lo de DataDog, esto lo implementó sistemas. ¿Por qué? Porque ellos implementan esta herramienta para monitorear sus servicios. Pues al parecer están leyendo todo, que no lo veo mal. Pero está enfocado más para monitorear servicios o alguna inconstancia. Que también DataDog funciona como Google Analytics. Ese deja veo con sistemas si nos pueden compartir la data o si ya la tienen en algún lado y rastreo si existe algo de login, si tengo acceso a esa data, ¿no?
+
+
+
+6:17 - Jorge Hashley Castillo Perez
+Ok. Ah, perfecto. Si existiera esa información, nos lo confirma, pues ya sea a mí por mensaje o por correo, ¿no?
+
+6:24 - Diego Díaz
+Sí, tengo que verlo con grafo, porque al final les llevo el proyecto. Lo que sí sé es que sistema sí metió DataDoc para monitorear todo el tema de servicios. Entonces, ya me que me confirme Rafa y vemos con quién conseguimos la data y te aviso Jorge, va.
+
+6:41 - Jorge Hashley Castillo Perez
+Va buenísimo, de acuerdo. Entonces, ¿El app? ¿Sí?
+
+6:44 - Diego Díaz
+¿El app? Este, dejen reviso, porque sí se tenía un taggeo. Ahí funciona diferente. El equipo de IPTV, porque se separa, ¿No? El sitio web lo está viendo Sistemas y la parte del app la lleva el equipo de IPTV. Para la parte del app, este, Todo el taggeo que vas a encontrar, Alan, o todo lo que te paguen, pasemos de información, no se está pegando a la estructura o a las prácticas de Google Analytics.
+
+ Ellos decidieron hacer un taggeo muy diferente. Prácticamente fueron eventos personalizados. Y muchos de esos no los tenemos configurados en Google Analytics. Y muchos de esos se rompen porque no están con el estándar, ¿no? Entonces, deja reviso el de login. Yo no recuerdo que en lo que me pasó en la documentación venga algo del login. Viene más después del login, quién entra al home, si se mete al estado de cuenta, si se mete a ver la televisión o si se mete directamente a shop.
+
+
+
+7:47 - Alan Jeremy Jasso Vargas
+Pero deja reviso y te confirmo y de ahí te digo qué data tenemos.
+
+7:52 - Jorge Hashley Castillo Perez
+Ok. Ok. Vale. Igual nos sirve conocer cómo esta estructura y gobernanza para probablemente otras investigaciones más adelante. Pero entendiendo probablemente no tengamos data de registro. Ahí, ¿Cómo ves Jeremy? Si hay algún, algo paralelo que nos pueda ayudar con la investigación. O esperamos a la respuesta de Diego cuando valide.
+
+8:12 - Alan Jeremy Jasso Vargas
+Pues yo continúo, continúo validando de manera manual. No sé, Diego, si tú, en cuanto a números, ¿No? Porque lo que, lo que estoy haciendo yo ahorita es auditar, ¿No? El flujo de logística y todas las actualizaciones que han estado lanzando en Total Play Shop en web. Pero dado el objetivo de esta petición, ¿se te ocurre algún otro insumo que nosotros podamos solicitar que tenga que ver con cómo es actualmente la experiencia que está teniendo el usuario en el login y registro?
+
+ ¿En dónde se está rompiendo? ¿Dónde no estamos cerrando el funnel? ¿Se te ocurre alguna otra tocar base con alguna otra área para solicitar este tipo de insumo?
+
+8:58 - Diego Díaz
+Es que creo que aquí el indicado es Rafa, porque él tiene más contexto de todo lo que, lo que se han hecho en la API. Porque entiendo que en la API hay dos métodos de login, uno es por contraseña y otro está es por rostro. Pero el tema de rostro a veces se rompe por el tema del servicio que escala A veces tiene como inconstancias el servicio, pero creo que eso Rafa tiene más contexto. Además, por ejemplo, hay un flujo de, si eres, digamos, un nuevo usuario de Telco, porque el app solamente entra gente de Telco, no entra nadie más.
+
+ Este, si es primera vez, creo que les pide varios pasos porque al mismo tiempo hacen la prueba de vida porque no en el momento pero después ocupan esa data para una evaluación de crédito de una oferta de crédito entonces creo que el flujo es un poco más tedioso para usuarios nuevos que alguien cuando ya este ya pasó todo eso y su logueo es más sencillo.
+
+10:07 - Alan Jeremy Jasso Vargas
+Bien, pues entonces tocamos va a ser un poquito más con Rafa para solicitar la información, Diego.
+
+10:12 - Diego Díaz
+Sí, igual nada más es cuestión de que él defina, te digo, qué es lo que se podría ocupar. Prácticamente toda la data la tengo yo, pero es armártela, no es como, o sea, te puedo pasar toda la data, pero estamos hablando de millones de registros y no más bien es definir qué te va a servir para que yo te pase ya todo eso filtrado.
+
+10:33 - Jorge Hashley Castillo Perez
+Exactamente, sí. Ok. Oye, Diego, ahorita que mencionaste lo de créditos, de otra vez no lo tenemos en acción, pero en próximas semanas probablemente arranquemos con temas de crédito. Entonces, tal vez te dejamos buscando también. Digo, nos ayuda mucho conocer qué tanta trazabilidad hay en torno a esto, pero me imagino que es más robusta, ¿no? Sí. Yo tengo que escuchar, ¿no?
+
+10:57 - Diego Díaz
+Yo creo que les voy a pasar la documentación que nos pasó el equipo de TBT de todo lo que tiene de todos los, de todos los lujos. De hecho, ahí viene una parte de crédito para que igual este, ahí Alan lo vas mapeando con la investigación que vas haciendo y al mismo tiempo veas que data se está recibiendo. Prácticamente yo lo que haría es pues armarte una muestra o los últimos tres meses de todos los, las interacciones que se armaron del flujo que tú me digas, ¿No?
+
+
+
+11:28 - Unidentified Speaker
+Ok.
+
+11:29 - Jorge Hashley Castillo Perez
+Ok, eso nos serviría muchísimo justo para ya llegar con una solicitud más de tu culturada en próximos puntos de contacto. Sí. Perfecto.
+
+11:37 - Diego Díaz
+Esto es hablando de la, porque digo, el sitio web sí estamos muy, está en pañales el tema de data, eh. Ok.
+
+11:47 - Jorge Hashley Castillo Perez
+Vale. Sí, pues de pronto nos puede servir como referencia, ¿No? También. Sí, justo. Entender el comportamiento, ¿Va? Perfecto. Este, pues, no sé si hay alguna duda adicional, Jeremy.
+
+12:00 - Alan Jeremy Jasso Vargas
+No, eh, ¿Tú nos ayudas a tocar base, Jorge?
+
+12:05 - Alan Jeremy Jasso Vargas
+¿Con Rafa?
+
+12:06 - Jorge Hashley Castillo Perez
+¿Para ver qué tal? Sí. Sí, sí, sí. Y este Diego nos pasa la lista de taggeo para después tenerlo presente y para próximas solicitudes llegar ya con algo más armado.
+
+12:18 - Unidentified Speaker
+Sí.
+
+12:18 - Unidentified Speaker
+Sí, claro.
+
+12:19 - Unidentified Speaker
+Vale.
+
+12:19 - Jorge Hashley Castillo Perez
+Perfecto.
+
+12:20 - Jorge Hashley Castillo Perez
+Pues muchas gracias a ambos. Gracias.
+
+12:22 - Diego Díaz
+De que estén bien.
+
+12:24 - Diego Díaz
+Bye, Jorge. Bye, Diego. Bye, David. Saludos.

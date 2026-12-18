@@ -1,0 +1,266 @@
+Contenido visual y acceso centralizado
+Tue, Nov 24, 2026
+
+0:00 - Jose Alberto Montoya Santander
+Hola Jeremy.
+
+0:01 - Jose Alberto Montoya Santander
+Hola Beto.
+
+0:03 - Alan Jeremy Jasso Vargas
+Ahorita me empezó a explicar Jessica que onda con, cómo está generando las imágenes. Nada más que, pausamos la sesión por Slack porque no te podíamos agregar. Por eso. Muchas gracias. Sí, ahorita se, Ya entendí que le mandas la URL a chatGPT, le mandas las instrucciones y él va generando las imágenes. Y te digo que nada más se limita a decirle, solo cambia el nombre de producto.
+
+0:55 - Jessica Tavira
+y los precios, porque si no se pone loco queriendo cambiarte, digo la etiqueta internacional, la etiqueta de promos por uno y en donde venga lo de super promo. Ahí si dile que ahí conserve los estilos del gradiente o de super promo que no te ajuste más nada. Ajá. Ok.
+
+1:16 - Alan Jeremy Jasso Vargas
+Y ya.
+
+1:17 - Jessica Tavira
+Y de lo que es popular el dato con el catálogo, pues yo le doy el link exacto de el componente de Figma. El Excel ya lo tiene cargado desde antes, entonces ya le digo de esta parte del catálogo hay que popularizarlo y pues básicamente eso. Y lo que te decía Beto, pues irte como de carrusel en carrusel. Lo máximo que sí toma o que ha tomado bien ha sido el grid de los 20 productos. Ahí sí responde, pero todo de a páginas a Sonsa.
+
+ Vale, ok. Y Pucho.
+
+1:54 - Unidentified Speaker
+Ok, va.
+
+1:55 - Jessica Tavira
+Y pues Beto, creo que ahí también no tiene Pianchero. Seguro tiene un proceso similar, sino que nos cuente cuál es.
+
+2:04 - Jose Alberto Montoya Santander
+Yo lo tengo similar. Lo que hice primero fue pedirle a Claude que vistiéramos la página con contenido, que revisara el Excel y que bajara el la estructura general Revisé la estructura, que todo lo que estuviese construyendo estuviese bien, y después le pedí que vistiera, como dice Jessica, sección por sección. O sea, le pasaba el link del hero banner y le dije, igual a lo que está haciendo esta Jessica en el estilo de...
+
+ ¿Cómo se llama esto? El buen mes. Y replica el mismo estilo en este banner, solamente ten en cuenta que aquí estamos en hogar. Y ya literal copió el estilo y lo levantó. Y de ahí en fuera, igual que ellos, le doy el nodo exacto del carrusel, por ejemplo, le doy las indicaciones para el banner, le explico también, le doy el contexto de qué pasa con ese banner y cómo debe de funcionar el card enseguida a su derecha.
+
+ O sea, el banner es para presentar el producto patrocinado que está a la derecha. Entonces, genera el banner y después a la derecha es el producto que estamos patrocinando. Por ejemplo, dos a la cafetera y pone enseguida ese producto y pues nada ya nada más lo único que sí también como que se asombró es que mis imágenes me las puso con fondos grises y con sombras le pedí que lo quitara no lo hizo muy bien pero en general se ve ya todas las imágenes que con fondo blanco vale y te generó las imágenes pero primero sí el contenido para que la imagen vaya alineada al contenido del cart de producto.
+
+
+
+3:46 - Unidentified Speaker
+Ok, va.
+
+3:47 - Jose Alberto Montoya Santander
+Me ha resultado bastante, bastante útil. Es tardado, si se queda un ratito pensando Cloud, pero lo ejecuta bastante bien.
+
+3:56 - Jessica Tavira
+Y te digo, o sea, en mi caso, Seachat ha vestido las imágenes, ha vestido completamente el nombre del producto y ha vestido los precios. Entonces ahí no ha habido como mayor mayor tema ¿No? Yo que sí, eso que te estaba diciendo, pues si le viene esta onda de ¿Cómo se llama? De que no edite de internacional, no edite el label donde viene las promos, porque dice las 11. Pero de todo lo demás, mientras se des contexto de qué tipo de productos quieres ¿No?
+
+ Yo, por ejemplo, en esta primera Como tiene todo el Excel, le digo ok, tienen que ser productos que puedas considerar destacados de toda la categoría de farmacia o de toda la categoría de moda en este caso, no? Llego en este siguiente que es muy acotado a mujer. Ok, tienen que ser productos específicos de moda mujer y aquí muy, muy específico en puede A de calzado y te doy el input de también de esta URL de cómo está el Marketplace de TotalPlay para que solo traigas estos tipos de calzado.
+
+
+
+5:19 - Alan Jeremy Jasso Vargas
+Ok. Vale. Ok, creo que me va a servir mucho. Bueno, vamos a tener una especie de talk from mañana, no? Antes de la sesión.
+
+5:30 - Jose Alberto Montoya Santander
+Sí, yo esperaré que sí, por favor.
+
+5:33 - Alan Jeremy Jasso Vargas
+Yo también. Para ver si estamos alineados a lo que, al detalle que tú nos estás diciendo.
+
+5:41 - Unidentified Speaker
+¿No?
+
+5:42 - Jessica Tavira
+Sí, sí, sí, sí.
+
+5:44 - Jessica Tavira
+Y ya les conseguí también la data que compartía Jose, que preguntaba Jose, de cómo, de los dispositivos. En efecto, si ingresa incluso el agente masa móvil a la web, se los dejo. Entonces con esto podemos comenzar a sostener que guay empezamos a trabajar en mobile en lugar de web.
+
+6:09 - Jose Alberto Montoya Santander
+Pero se los dejo. Ok. Ok.
+
+6:13 - Alan Jeremy Jasso Vargas
+Oigan, yo quiero presentarles algo rápido.
+
+6:16 - Alan Jeremy Jasso Vargas
+No, no, no. Les presento para que. Sobre lo del login.
+
+6:22 - Jessica Tavira
+Ay no Jeremy, si ya lo cerramos.
+
+6:26 - Alan Jeremy Jasso Vargas
+No es cierto. Acá está. Recuerdan que esto se trabajó con, bueno, cuando todavía estaba Iván y el objetivo era integrar, integrar pues los componentes del rediseño de Hybrids. Entonces esto que estamos viendo, los componentes Aquí trata TP Design System. Vale, entonces lo que yo voy a, lo que, lo que estoy planeando para mañana es presentar dos propuestas. Una alineada a pues este cambio drástico de tanto interfaz de usuario como experiencia de usuario.
+
+ Vale. Pero esto, pues funciona así, que ya lo conocen. Primero capturas tu teléfono. El sistema detecta si eres usuario telco o usuario nuevo, o un nuevo usuario. Estructuras de contraseña y te arroja las coincidencias de acuerdo a si eres usuario telco, los contratos, las selecciones y ya entras. Pero como ven, todos los componentes provienen del rediseño. Y bueno, pues existe el flujo B donde el usuario tendría que registrarse, Le solicitamos toda la información.
+
+ Aquí, como ven, viene una opción donde el usuario configura su avatar. Esto va ligado a lo del rediseño de Hybrids. Y pues también captura, configura su contraseña, crea su cuenta. Agrega su dirección y ya entra. Esa es como mi primer propuesta a presentar mañana. Ahora, cuando estaba trabajando esto, la idea, aquí viene algo como muy viajado, muy volado, cuando estaba trabajando esto con Iván, la idea era centralizar un flujo de un un flujo único de registro y de login.
+
+ Porque actualmente esta es la situación de TotalPlay. Existen tres, digamos, tres portales, tres productos en donde el usuario puede iniciar sesión o logearse. Primero mi TotalPlay, después TotalPlay Shop y después la aplicación. Ahí con Iván estaba trabajando una estrategia en donde centralizar todo esto, porque son tres plataformas, tres productos sistemas o que tres generan un impacto en cuanto al negocio para el soporte de cada sistema.
+
+ Entonces la idea era solamente irnos por un crear o centralizar un proceso de registro y de login. Ese proceso de registro y de login lo íbamos a llamar Entonces, es por eso que mi idea es presentar este flujo, ¿no? Que sea como un primer acercamiento a esa centralización de login y registro. Esa es mi idea de primero presentar. Ahora, la segunda propuesta que estaría presentando, que básicamente es como, pues meramente refinamiento del lado de desarrollo, para que se adecue al UIKit de Betho, es este.
+
+ Aquí ya vienen, este es el flujo que existe en Dev, y pues los componentes ya son los de ShopComponents, ya no son los de Hybrids, ¿no? Entonces básicamente es la Esta propuesta es integrar o implementar los componentes de ShopComponent de Beto al flujo y nada más. Por ejemplo, este es un cambio, digamos, entre comillas drástico, porque en esta pantalla el usuario registra su dirección y lo que está sucediendo actualmente es esta vista.
+
+ Donde el usuario configura su dirección. Pero al integrar los componentes, pues estaríamos haciendo este cambio. Y pues eso. Ahora, y por ejemplo en este selector, también hay un cambio más o menos drástico, pero adecuándonos a los componentes de Beto. Entonces, esa es mi idea. Básicamente, presentarles, armar el flujo bien con esas microinteracciones para que nos agarren la onda y que mi idea es que ellos decidan por qué camino irnos.
+
+ Por este que es el más fácil para desarrollo o por este que es mucho más complicado, pero que logra centralizar ese login y registro y pues es como una especie de, pues, de mejora a futuro, ¿no? Para comenzar esa centralización proveniente de la investigación que, pues, por acá hicimos de los tres productos. Entonces, ¿ustedes qué opinan?
+
+12:41 - Jose Alberto Montoya Santander
+Por lo que estoy entendiendo es como una especie de single sign-on para todos los portales, ¿no? Exacto, sí.
+
+12:50 - Alan Jeremy Jasso Vargas
+No me quiero clavar en eso de single sign-on porque el prototipo que yo voy a presentar mañana, no creo lograr que eso, ¿no? Tendría que yo, para que me haga, no sé si internamente están relacionados con ese concepto, y creo que para que nos agarren la onda tendría yo que mapear estas capturas y agregarlas para que me logren entender, para que nos logren entender. De ese registro único, de ese login único.
+
+ Pero sí, en resumen, esa era nuestra idea con Iván, ¿no? Centralizar toda esta experiencia y, de alguna manera, que esto sea un componente reciclable, digámoslo así, que lo manden a llamar en estos tres productos. Pero, pues, ¿ustedes qué opinan? ¿Vale la pena mencionar todo este choro? O pues meramente presentar la navegación que les compartí y hacer esos disclaimers. Este tiene un mayor impacto y pues este básicamente es una tarea bien fácil para desarrollo.
+
+ Que ya hay un avance ¿No? Beto ya compartió los estilos, la librería de estilos por correo a ODI. Y pues esto es así como, pues esto es lo que queremos. Es como el resultado de la integración de los componentes que ya más A ver, yo sí creo que es importante que en la sesión de mañana trates de llevar lo que dejaron abierto tú e Iván con el single sign-on.
+
+14:34 - Jose Alberto Montoya Santander
+Digo también evitar estos, entiendo que quieres evitar como estos nombres técnicos, ¿no? Para que evitemos que se distraigan o que no cachen la idea porque no entienden la palabra.
+
+14:50 - Jose Alberto Montoya Santander
+Sí lo presentaría como una mejora importante.
+
+14:52 - Jose Alberto Montoya Santander
+Y ya nada más la de abajo. Es que la de abajo, pues la realidad es que está bien sencillo, bro.
+
+15:00 - Unidentified Speaker
+Sí.
+
+15:00 - Alan Jeremy Jasso Vargas
+A lo mejor, digo, también estaba pensando en cuando presentemos esto, a lo mejor pues va a haber un punto medio, ¿no? A lo mejor a Anabel como, lo que logro entender es que Anabel es muy, tiene un ojo como que le gusta las cosas bonitas. Entonces, a lo mejor entre la sesión vamos a llegar a un punto en donde nos digan, ah, ¿sabes qué? Pues funciona, ¿no? Tu primera idea con esta, integra el panel izquierdo con las fotografías o las imágenes, quita el panel gris, no sé.
+
+ Creo que eso podríamos determinar ya mañana en el equipo, pero que todos vayan en el entendido, ¿no? Vamos a hacer ese refinamiento, pero pues ya es cuestión de que desarrollo, de que TI sí lo haga. Entonces, pues eso es también lo que, mi idea de presentar estos dos, estas dos opciones.
+
+16:03 - Alan Jeremy Jasso Vargas
+De que a lo mejor salga una tercera.
+
+16:07 - Alan Jeremy Jasso Vargas
+Sí, como una mezcla de ambas. Sí. Sí. ¿Tú qué opinas de eso?
+
+16:19 - Jessica Tavira
+Pues a mí siempre me ha gustado empujar yo a, si vamos a hacer el esfuerzo, que sea el esfuerzo completo, ¿no? Porque creo que lo que hiciste no nada más se arregla visualmente, sino arregla la experiencia. Creo que lo único sería orientarios como a ese lugar. Y pues ya, ¿no? Y creo que, ¿cómo decir yo? Creo que se abriría diciendo, de el camino que tú estabas viendo con Iván en cuestión de prever como este gran futuro y hacia dónde nos perfilamos y hacia dónde sería bueno encaminar el esfuerzo como tal.
+
+ Entonces creo que por ahí podrías hacerlo. La neta es que tienes muy conocido tu producto, ese cachito del producto, entonces llévalos para ese lugar. Yo abriría dando ese contexto de cuál era la visión con Iván, por qué, y por qué de esa visión, ¿no? Y un poco a ver esos beneficios de esa visión en general.
+
+17:29 - Alan Jeremy Jasso Vargas
+¿Vale? Vale. Sí. Bueno, entonces me llevo eso. Yo creo que con tres slides tenemos suficiente. Y ya desde los tres slides pasamos a presentar el flujo.
+
+17:41 - Jessica Tavira
+Sí. También no sé si en algo se, horas o lo que sea de, de los productos o demás, pues nos avisas y cruceamos. Sí. Bueno.
+
+17:51 - Alan Jeremy Jasso Vargas
+Pues eso quería presentarles, sobre todo para que estemos, para que me den su visto bueno y a lo mejor no estaba locando con esto. Porque como ven, en la primera opción, ahí sí no estamos respetando los estilos, los. Y los componentes.
+
+18:07 - Jose Alberto Montoya Santander
+Y eso es lo, lo podemos a segundo plano, no hay que hacer mención de eso. O sea, podemos presentarlo y si le gusta, ya nada más al final hacer el disclaimer de esto se construyó en su momento con los componentes de aplicación. Ahorita ya no empatan con los estilos que estamos manejando. Se va a hacer el ajuste y ya yo me llevo el ajuste de los componentes.
+
+18:32 - Jessica Tavira
+Ok, bueno. Y por dos, porque creo que ninguno de ellos está realmente sensibilizado en las variantes o los multiversos que tenemos de look and feel, ¿no? Eso a lo mejor justo en la sesión que tenemos con el experto, pues sí sensibilizario mucho, ¿no? Para que de ahí surjan decisiones importantes de cómo vamos a empezar a atacar las cosas, ¿no? En qué sistema de diseño te vas a enfocar a estabilizar, a consolidar, a super documentar, ¿no?
+
+ Auditor cuando nosotros generemos algo, porque creo que ahorita el que estemos así es por esa situación, ¿no? Y creo que sí va a ser importante que en esa sesión quede solamente con él sensibilizador y que se lleve mucho esa guía con Anabel, ¿no? Y que entiende todas esas brechas que ya se abrieron a raíz de esto, porque tenemos gaps ahí súper importantes.
+
+19:28 - Jose Alberto Montoya Santander
+Fíjese, eso sí me va a llevar yo a la presentación del zinc, pero la del zinc nada más es con Alex, no?
+
+19:37 - Jessica Tavira
+Sí, pero si hagámosle mucho hincapié a ¿no? Eso Que y sensibilice si mucho pediría, a Anabel de cómo ha estado trabajando en la celda, bajo qué directriz y la importancia que es para nosotros empezar a conocer hacia dónde o con qué prioridad para nosotros poder desahogar correctamente las solicitudes.
+
+19:58 - Jose Alberto Montoya Santander
+De acuerdo con eso, sí, también eso es el foco para mañana de mi lado.
+
+20:05 - Jessica Tavira
+Y que iba a servir mucho este contexto que estás dando ¿No Jeremy? Porque justo nos pone en esa posición de decir pues hoy tenemos dos UI Kits ¿No? Y nuestra visión es comenzar a saber bajo qué línea guiamos los productos para justo nosotros pues de ahí estabilizar, responder más rápido. Creo que ahorita el hecho de tener como más nos está permitiendo hacer esto que estamos haciendo no de vestir conía pero si no hubiéramos llegado a esa resolución no va a pasar y si eventualmente quieren que ese sea el camino por la celeridad del proyecto o por la cuestión de tiempos no que en tu caso pues justo sería importante definirlo para que tú puedas bajar casos de uso no para que si ocupas más componentes o cualquier cosa se integren para si oye si esto va a ser ahí sin design on justamente para take off, para finanzas, para marketplace.
+
+ Que entendamos bien cómo funcionan para poder cubrir todo el espectro y no se queden todos esos gaps que hoy en día hay en desarrollo, porque mucho de esto ha sido happy path, happy path, pero todo lo demás nadie ha visto.
+
+21:25 - Alan Jeremy Jasso Vargas
+Sí, claro.
+
+21:26 - Jessica Tavira
+Y no surge hasta que oye, ya no me funcionó esto. ¿Por qué? Pero tú muy bien. Y qué bueno que lo sensibilices así. Y creo que con esto, Beto, que tú también tienes esa misión de sensibilizar en ese sentido, ¿no? Porque igual cuando ya explicamos también lo de Salesforce o de Marketplace, pues sensibilizarlo, ¿no? Esto se está trabajando con esta librería. Pero queremos entender para dónde vamos.
+
+21:52 - Jose Alberto Montoya Santander
+Y que hay componentes y elementos que ni siquiera están registrados en librería.
+
+21:57 - Jessica Tavira
+Justo. Sí, ese es el foco.
+
+21:59 - Jose Alberto Montoya Santander
+Pero sí, sí, este, pero yo también si presentaría lo del single sign on tratar de ser lo más puntual con los comentarios creo que lo haces muy bien ya nada más el tema es tratar de empujar en tu propuesta creo que eso es lo que tienes que vender más o sea si decir tenemos la opción 2 que esa es la que cumple con lo que se solicita pero no es lo que recomendamos si justo ok me llevo eso y la otra la más importante, cuando estés con nosotros hablas con una seguridad increíble Jeremy y hablas con un tono de voz o lo modulas de una manera muy padre.
+
+
+
+22:39 - Jessica Tavira
+Cuando entras a las otras sesiones y más están a ver, te achicas tantito y bajas tu voz. O sea, no lo hagas. Acuérdate como se lo dije a Beto. El experto eres tú. Ella podrá decir tengo 20 años haciendo e-commerce. Sí, claro que sí. Tienes 20 años haciendo marketplaces. Eso no lo voy a negar. Pero no tienes toda la experiencia de diseño de producto. No tienes toda la experiencia, justamente de experiencia de usuario, de mejores prácticas para UI, para patrones de usabilidad.
+
+ O sea, no la tienes. ¿Por qué no la tienes? Entonces. Así como ves con nosotros, Güey, que con esa seguridad, con ese tono de voz así normal, del coto, de apiática. Que no haya chicas, no haya chicas en esa sesión.
+
+23:30 - Alan Jeremy Jasso Vargas
+Ok, bueno.
+
+23:31 - Jessica Tavira
+Y justo de ahí se agarran para decir pues. Pues yo ya voy a enseñar cómo hacer esas cosas. Así es de. No güey, sí te puedo aprender cómo hacer ciertas cosas, pero diseño de producto, diseño de experiencia, patrones de diseño, usabilidad es mi mero modelo. Y sabes que lo es porque eres un crack en Así, con esa pinche seguridad, quíreme.
+
+23:55 - Alan Jeremy Jasso Vargas
+Ok, bueno.
+
+23:56 - Alan Jeremy Jasso Vargas
+Ustedes me califican, saliendo de la asistencia.
+
+23:59 - Jessica Tavira
+Sí, que no te hagan chiquito, güey. O sea, porque no... Ninguno de ustedes es chiquito. Son unos cracks, ya saben de arriba abajo, güey. Saben un chingo, un chingo de cosas. Créansela. Porque hacen un trabajo bien cabrón para los entregables que entregan, y hay nivel que no entregan. Y les gira cabrón y ardilla.
+
+24:21 - Jessica Tavira
+Créansela.
+
+24:21 - Alan Jeremy Jasso Vargas
+Sí. Bueno, a mí esas palabras las necesito ya mañana. Siempre suman. Sí. Pero sí, bro, lo haces bastante bien.
+
+24:30 - Jose Alberto Montoya Santander
+Sí, eso también coincido con con Jessica. Lo haces bastante bien hasta explicando. Entonces ya nada más es el tema de pues no desenfocarte cuando presentes con Anabel.
+
+24:42 - Alan Jeremy Jasso Vargas
+Ok.
+
+24:42 - Jessica Tavira
+Sí, y también tú puedes poner y arreglar y decir desde un principio, oigan, les quiero exponer primero esto. Esta primera parte, puedo entrar a dudas, preguntas o comentarios. Después voy a entrar a esta parte. Después de esta parte entramos a dudas o comentarios. Pero pone hacia arriba.
+
+25:03 - Alan Jeremy Jasso Vargas
+Es tu cancha Jeremy.
+
+25:05 - Alan Jeremy Jasso Vargas
+Sí, sí.
+
+25:06 - Jessica Tavira
+Va. Y tú conoces mejor que ellos cómo construiste ese single sign on. Y te puedo asegurar que mejor que ellos cómo funciona en TotalPay.
+
+25:16 - Alan Jeremy Jasso Vargas
+Sí.
+
+25:17 - Jessica Tavira
+Te lo prometo. Sí, claro. Entonces tú date. Vale.
+
+25:22 - Alan Jeremy Jasso Vargas
+Pues muchas gracias, chicos.
+
+25:23 - Jessica Tavira
+Quería presentarles esto y creo que me sirve muy bien. Si tú que tú veas, invitas esos helados, eh.
+
+25:31 - Alan Jeremy Jasso Vargas
+Sí, sí. Terminando la recesión, me dicen.
+
+25:33 - Jose Alberto Montoya Santander
+No, nosotros te invitamos el helado, wey.
+
+25:36 - Jessica Tavira
+Es correcto.
+
+25:37 - Jessica Tavira
+Mañana me lleves. Vas a ir mañana, ¿verdad?
+
+25:40 - Alan Jeremy Jasso Vargas
+Sí, pero.
+
+25:41 - Jessica Tavira
+Va, entonces mañana no lleves comida, Santander. No nos hagas la grosería.
+
+25:45 - Jose Alberto Montoya Santander
+Órale. Órale. Gracias. Qué amable. Mañana nos tendremos la comida.
+
+25:49 - Jessica Tavira
+Perfecto.
+
+25:51 - Jessica Tavira
+Hecho. Pues véanse amigos, dense contado. Nos vemos mañana. Cuídense mucho y vamos a romper. Voy. Lo que ha pasado con una vez son pequeños tropiezos y porque creo que es más cómo se maneja ella que nuestras capacidades. Sí, sí, sí, sí

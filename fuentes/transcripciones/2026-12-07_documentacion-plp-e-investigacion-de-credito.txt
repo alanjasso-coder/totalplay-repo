@@ -1,0 +1,118 @@
+Documentación PLP e investigación de crédito
+Mon, Dec 7, 2026
+
+0:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah no, aquí está. O sea, por ejemplo, tenemos... Ah, pues aquí no. A ver, una página general que no sea un componente. No, ¿verdad? Tampoco hay un documento general de, o sea, solo PLP.
+
+0:13 - Unidentified Speaker
+Pues está, por ejemplo, PLP Breadcrumbs, que eso es componente. Pero no hay una de solo PLP.
+
+0:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, que tú vea PLP y entonces toda la lista de componentes que comprenden... Eso es yo lo que sugiero para que tenga Como lo estamos presentando ahorita, la documentación general de SLP que está preparando Jessica, ya tiene una matriz de componentes y en qué capa debe aparecer cada uno. Eso está buenísimo, porque entonces ya nos da entrada con los componentes. Exacto.
+
+0:44 - Unidentified Speaker
+El tema de la documentación de componentes debería de seguir quedando del lado de Notion quizá, ya nada más que tenga trazabilidad del Jira. Es decir, donde pongamos Vento, que el click que te lleve a Notion y ahí en esa ficha de componente venga toda la especificación, anatomía, variantes, etcétera. Sí, correcto. Así nos hemos regalado los componentes con especificación funcional.
+
+1:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+De esta matriz de componentes, ¿cuál es tu porcentaje de avance?
+
+1:22 - Jessica Tavira
+¿De cuál?
+
+1:25 - Jessica Tavira
+de IPDP en un 80 por ciento. Estoy haciendo mucho realmente con lo que veo en el. En el marketplace y las mejores prácticas del mercado.
+
+1:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Va, entonces esa matriz de componentes para hacerle es la que ya está incluida en el documento y ahorita estás con la otra.
+
+1:45 - Jessica Tavira
+Sí, es correcto.
+
+1:46 - Alan Jeremy Jasso Vargas
+Si es extraño.
+
+1:48 - Jessica Tavira
+No hay una matriz, o sea, si eso es a nivel el visual, pero en fic ya me esté. Ahorita te comparto si quieres el archivo en específico. Debe de estar ahí en los recursos como de Research y demás. Están todas esas matrices que estoy generando. Ahí pueden ver el avance que va de de ADP, de fe en específico.
+
+2:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero ahorita este fue en el mes de agosto. Me avisas para. Bueno, había visto esta tabla en en el Google Docs, pero no lo he visto en FigJam.
+
+2:26 - Unidentified Speaker
+¿Me compartes esos accesos?
+
+2:28 - Jessica Tavira
+Sí.
+
+2:29 - Jessica Tavira
+Les dejo ahorita el link aquí a todos para que tengan acceso directo.
+
+2:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero está en el board público y demás. Va. Va de acuerdo. Entonces, bueno, siguientes pasos. Jessica y Jere, bueno. Jessica, vas a continuar. Entonces, con la documentación de componentes para, para compartirnos este link. Jeremy, ¿nos puedes ayudar a coordinar con Nayeli la siguiente sesión donde queríamos ver la vinculación de Page Designer con Salesforce?
+
+3:05 - Alan Jeremy Jasso Vargas
+Sí, con, creamos que con Adri, ¿no?
+
+3:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Nos iba a ayudar a, o no. Ahorita te digo quién era.
+
+3:15 - Unidentified Speaker
+Sí.
+
+3:16 - Alan Jeremy Jasso Vargas
+Como que ella tuvo la iniciativa de que nos conectara con Adri.
+
+3:21 - Alan Jeremy Jasso Vargas
+¿Era Adri?
+
+3:22 - Unidentified Speaker
+Ah, ok.
+
+3:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Por acá tenía el nombre, pero bueno, ahorita lo busco. Pero yo si quieres lo hago con ella. Le mando un mensaje.
+
+3:31 - Alan Jeremy Jasso Vargas
+Ah, sí. Sí, buenísimo.
+
+3:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y si puedes coordinar la llamada con ella, bueno, con ellas dos. Confírmanos el horario. Me gustaría que esté Jessica para que también se ponga al corriente de lo que revisamos. Empezamos en esa sesión y estemos homologados, va. Este con Beto puedes hoy buscar al equipo de Anasesi para confirmar la llamada de hoy. El viernes me encontré, entonces le platiqué que estábamos esperando la confirmación de la sesión.
+
+ Me dijo que podían en la tarde y le confirmé que nuestra disponibilidad es a partir de las cinco de la tarde de hoy. Me dijo que chance cinco y media. Entonces ya está como al corriente, pero si mejor va a buscarla físicamente.
+
+4:13 - Unidentified Speaker
+A ver, sí, sí.
+
+4:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero justo que, pues sí, Alex ha sido tan insistente que estamos como muy sobre las personas para coordinar estas llamadas. También contigo, Jemi, tengo hoy la llamada con Diego de la solicitud de data. Exacto, entonces ahorita, bueno, lo voy a buscar. Llevo la compu y te conecto. Me gustaría que tú guiaras las, pues la información que quieres recopilar y vemos pues la disponibilidad de tiempo a ver cuándo puede darnos un teaser o un compilado de esta información.
+
+ Ok. Y yo tenía hoy lo de las historias de usuario, pero creo que antes de eso voy a hacer base con Alex, buscar la sesión con Odi. O sea, antes, bueno, sea con Odi y Anasessi, pero no me gustaría comerme tiempo de la sesión de hoy de Anasessi con el tema de Gira. Entonces voy a ver qué tanto pudimos vamos a tener que aclarar de este proceso con ODI antes de hacer una junta más grande o comernos tiempo de la sesión que ya tenemos planeada por confirmar este y pues eso este voy a buscar que lo aclaremos internamente y si hay necesidad de una reunión ahí sí los convoco a los tres porque tenemos que estar alineadas todas las partes buenísimo Buscar a Diego te refieres a buscarlo en su hogar.
+
+
+
+5:43 - Jessica Tavira
+No viene a oficina, solo viene los jueves, pero manda el WhatsApp y siempre te contesta.
+
+5:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Aunque ya tenemos la llamada confirmada, entonces mejor me ahorro buscarlo y nos conectamos al link.
+
+5:58 - Alan Jeremy Jasso Vargas
+No, gracias por la aclaración, entonces solo los jueves está por acá. Pues nada más quisiera mencionar las tasks que tengo esta semana en el radar, que es pues esta sesión con Diego para conseguir el insumo de la telemetría o de la analítica de login y registro. También tenemos sesión con Cristina. Mi tarea es abordar un poquito de investigación acerca de login y también lo del crédito, que quiero especializar en el flujo o en en el Marketplace.
+
+ Pues todavía, pues esta semana seguiría con lo de la bajada de información del Login y Registro, la auditoría que hice la semana pasada. Si se logra tener la sesión con Annabel, pues ya tengo ahí en el radar algunas preguntas para alinearnos con la visión que ella tiene sobre potencializar esta parte del crédito. Y pues esto de la sesión con Aye y Adri. Y nada más, eso es lo que tengo esta semana.
+
+ Y pues ya lo del video se cancela o está en stand by. Y pues nada, eso quería mencionar. Sí, justo.
+
+7:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Que por cierto, bueno, tenemos la llamada de reunión más bien con Cristina a las 12. Si traen dudas que tengan que ver con temas de operación de negocio, hay que traerlas. Seguramente va a salir el tema de crédito. Entonces pues está buenísimo que ya planteemos que estamos viendo prácticamente esta parte y pues nada ya dependiendo de lo que surja con Cristina veremos cómo si hay que reprovisar el tema de crédito sobre PLP, si estábamos con PLP ¿verdad?
+
+ Sobre PLP pero ahorita el foco sería PLP y paralelamente pues avanzando con estos De acuerdo. De acuerdo, entonces les mantengo al tanto de lo que me diga Alex sobre la reunión con Odisías.
+
+8:04 - Jessica Tavira
+Hay nada más. Si bien Crisi puede darnos contexto de crédito, el owner no es Cris, el owner es Roberto. Entonces, en todo caso, para que pidas a Alex su correo y busquemos realmente a Roberto, porque aunque Cris te va a dar ciertos insights, Roberto es quien trae todas las realidades que en otra oportunidad y que es completamente su producto.
+
+8:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Va de acuerdo, o sea, digamos, vayamos de lo general a lo específico. Anabel ya puso como prioridad el tema de la mejora en cuanto a componentes de crédito. Ahorita estamos llegando a otro nivel de profundidad con Cristina porque ella ya me buscó y me dijo, a mí me interesa este y este tema, o sea, en particular el del crédito. Me estaba comentando más o menos lo mismo que me con Abel, hay que ocultar que se vea el crédito gigantesco en el FOM, hay que hacer un módulo operativo donde la gente pueda activar el crédito y pueda consultar información detallada, etcétera.
+
+ Y entonces, ya que tengamos los insights de Chris, pasamos con... Recuerda, mi nombre es Roberto. Ya pasamos con Roberto, pero ya con dudas más específicas. Entonces de hoy con Cristina tomamos mucha nota y a detalle de lo que nos comenté respecto a temas de crédito. OK. Super. Pues muchas gracias. Entonces nos volvemos a ver a las 12.
+
+9:40 - Alan Jeremy Jasso Vargas
+OK. Vale. Bye. Bye.

@@ -1,0 +1,315 @@
+TP Design - Daily
+Wed, Oct 7, 2026
+
+0:00 - Iván López
+Muy bien. ¿Cambio de look? ¿Sí? ¿O es mi cámara?
+
+0:04 - Jessica Tavira
+No, ya cambio de look. Se alocó ayer mi cerebro, dijo. Necesitamos ideas frescas, sí.
+
+0:11 - Iván López
+Muy bien. Ah, yo creo que el paciente ha peinado para el producto owner, ¿no?
+
+0:17 - Jessica Tavira
+Bueno, ¿más bien qué?
+
+0:19 - Jose Alberto Montoya Santander
+Te peinaste hoy para ver al producto owner.
+
+0:22 - Jessica Tavira
+O sea, ¿me estás diciendo que nosotros no venía peinada?
+
+0:27 - Iván López
+No, digo, pues, es broma.
+
+0:29 - Jessica Tavira
+¿Cómo me estás dejando en estos momentos? No, pero mira, ves cómo sí. Lo perdonas.
+
+0:36 - Iván López
+Yo me fijo en los cambios de look. Aparte no es que no sea tan notorio, o sea.
+
+0:45 - Jessica Tavira
+Si es un buen look. No, sí se nota.
+
+0:50 - Jose Alberto Montoya Santander
+Desde que llegué también yo se lo dije.
+
+0:54 - Jose Alberto Montoya Santander
+Le dije, órale, ¿qué cambiaste? Gracias.
+
+0:56 - Jessica Tavira
+Bueno, vamos a comenzar con el daily.
+
+1:00 - Iván López
+Como dijimos ayer, eh? Qué pude hacer ayer? Qué voy a hacer hoy y qué me está bloqueando o qué pone en riesgo las actividades que tengo planificadas esta semana? Así que yo creo que ya sí. Empiezas tú. Cambio de look y arranque de sesión.
+
+1:22 - Jessica Tavira
+Pues ahí eres tú. Revisando de la presentación, me metí a tener un poquito más de insights de lo que habíamos visto de los documentos, veo que he estado viendo como de los distintos caminos y demás, entonces ya tengo por ahí una idea de qué onda con la presentación. Beto de hecho me compartió uno de sus bonitos prompts que tiene para para dinear ya, ya estoy ahí haciendo como ese experimento de a ver qué onda, hay cosillas que me gustan todo, entonces te digo, ya le voy a poner bien claro para compartirlo en general con pues con todos y pues ya puntualmente revisaría contigo para que me digas si o no, sobre todo hacer como muy de lo que decía antes, ¿no?
+
+ Limitaría a decir, ah, por esta razón estamos haciendo este experimento, este va a ser el alcance y estos son los beneficios, entonces está yendo mucho por ese lado, ¿verdad? Pero pues fue pues básicamente, ¿vale?
+
+2:16 - Iván López
+Esto lo estaríamos revisando, o sea, ¿cuándo crees que concluirías esta?
+
+2:19 - Jessica Tavira
+Hoy se los mando.
+
+2:21 - Iván López
+hoy es mando de la presentación como tal y hoy si tienes un ratito en la tarde ya te aviso y lo revisamos así como punto por punto vale no sé si voy a poder en la tarde un espacio está bastante saturada pero si quieres mándamela y con y puedo pasar y también sirve que la leo con completa Ah, exacto. Y veo si se entiende lo que quieres contar. Super. Si no, de todos modos, lo que podemos hacer es agendamos un espacio en mañana.
+
+ Está complicado también, pero no está bien.
+
+3:00 - Jessica Tavira
+Si no, vamos a andar con tus comentarios y también se ha comportado a Beto y a Jeremy. Justo que no tienen como sesgo detallar de nada eso y que les pueden dar como buen comentario.
+
+3:13 - Iván López
+Si queréis.
+
+3:14 - Iván López
+Sí, sí. Y si necesito platicar contigo, busco un espacio justo para no borrarte ajena.
+
+3:20 - Jessica Tavira
+Además, y para hoy, cuál sería su actividad?
+
+3:23 - Iván López
+Finalizar esa presentación? Alguna actividad?
+
+3:25 - Jessica Tavira
+Finalizaría presentación y pues no sé si de una vez voy buscando a Cris para algunos de los documentos que te digo. Yo creería que todavía no, hasta que presentamos el contexto. Más bien me gustaría detenerme un poco a revisar como más a detalle a esa pantalla. Y comenzar a hacer las pantallas que voy a ocupar, pues. Y comenzar a hacer como, oye, esto no está saliendo correctamente, o esto, falta esto, para también pasarse a como el Insight a Beto.
+
+ Y que eso va a ser el prototipo.
+
+3:58 - Iván López
+No sé qué opinas. Creo que está faltando una serie de insights que tienen que ver con el comportamiento del usuario. Probablemente deberías hablar con Rafa o con Diego para que te puedan dar visibilidad de cómo es la navegación actual. En la aplicación, si es que tenemos esa información, y entender cómo los roles llegan a las categorías, cómo está funcionando la relación, cuáles son las categorías que están, a qué nivel de profundidad llegan.
+
+ Creo que falta un poquito de insights, no tanto del data existente de la estructura, sino también del comportamiento, y creo que eso no lo estás contemplando por ahora.
+
+4:38 - Jessica Tavira
+Déjame acercar aquí.
+
+4:39 - Jessica Tavira
+Llego y yo voy a buscar a algún bloqueo.
+
+4:44 - Jessica Tavira
+No, pues no, realmente ya tengo los contactos necesarios, los teléfonos o correos necesarios, entonces ya puedo dedicar a este encarguete y a darle con esto.
+
+4:57 - Unidentified Speaker
+Don Gorre.
+
+4:58 - Jessica Tavira
+Vale, ok, perfecto.
+
+5:00 - Jose Alberto Montoya Santander
+Gracias. Es un placer. Quién sigue a ti?
+
+5:04 - Jose Alberto Montoya Santander
+Si gustas yo, venga yo. Ayer escribí formalizando la capa semántica del sistema del diseño. Estuve revisando cómo van a consumir el equipo estos componentes y este estilo de color. Por ahí dejé y voy a empezar a documentar cómo va a ser ese proceso de adopción del sistema de diseño. Justo ayer estuve trabajando eso porque empecé a hacer matrices que se volvían un poco más complejas. Entonces, lo que hice fue decidir minimizar lo más que se pueda, Y pues nada, ya quedó background, surface, text, icon, border, status, todos los elementos de color necesarios.
+
+ Hoy continúo con eso. Por ahí quedaron sueltos el tema de los gradientes. Eso no va a meterse como una variante ni como variable, sino como un estilo de color. Igual también para que puedan compartir. Todavía no he publicado nada de esto, pero el propósito del día de hoy es empezar a hacer la publicación. De estos elementos y compartir con el equipo que ya está listo como primera reglas de gobernanza.
+
+
+
+6:12 - Iván López
+Cuando publiquemos esto, ¿cómo afecta a los componentes existentes?
+
+6:16 - Jose Alberto Montoya Santander
+He tratado de todo lo que existe ahorita. Lo que pasa con la capa semántica es que atrae los primitivos que ya están conectados al sistema y lo que hace el semántico es una capa arriba que conecta con los primitivos. Es decir, cuando empieza a liberar el color, en este caso que estoy trabajando exclusivamente color, va a haber una etapa donde haya una liberación paulatina por sprints para empezar a conectar esos roles semánticos a los componentes para empezar a migrar poco a poco.
+
+ Entonces, de momento no he hecho ninguna publicación para no afectar nada. Estoy revisando antes de hacer cualquier movimiento importante con el sistema. Pero nada, o sea, la idea sí es publicar. De momento, la publicación no va a afectar nada. Lo que va a pasar es que ahora tengo que reconectar esa campa semántica hacia los componentes nuevos. Pero también va a ser una migración paulatina. No va a ser de golpe con todos los componentes.
+
+
+
+7:21 - Iván López
+Eso sí rompería muchos estilos. Vale. Y entonces, la idea a lo mejor con el proceso que está revisitando Jeremy es que tengamos que reaplicar esa capa semántica a todos los componentes de ese proceso, por ejemplo, así flujo.
+
+7:35 - Jose Alberto Montoya Santander
+Sí, pero de verdad es algo muy sencillo. Como ya está todo bineado a los primitivos, ya nada más es darle la instrucción para que esos, esos primitivos se conecten a la capa semántica. Es bastante sencillo. Solamente que no me quiero, no quiero hacer todo de golpe para no romper nada. Primero probaría con dos, tres pantallas. Si funciona correctamente, empezaría por páginas.
+
+7:57 - Iván López
+Ok, de acuerdo. Ahí yo creo que vamos a tener que alinear, Beto. Tengo que trabajar en el roadmap de diseño, o sea, de cómo vamos a ir atacando los diferentes bloques. Hay que ver cómo alinear esta parte con esos bloques, para que según vayamos cerrando esos bloques entregables, ya esté normalizado y depurado todos los componentes de diseño de esos bloques.
+
+8:24 - Jose Alberto Montoya Santander
+Sí, lo tengo bastante en cuenta.
+
+8:31 - Iván López
+¿Alguna actividad más el día de ayer?
+
+8:34 - Jose Alberto Montoya Santander
+Eh, no, estuve también revisando cómo vamos a empezar a ocupar notion. Hoy comparto también la estructura por la tarde con el equipo de cómo deberíamos empezar a ocupar esa documentación.
+
+8:48 - Iván López
+De momento no tengo nada avanzado, entonces empiezo a revisar eso y también.
+
+8:53 - Jose Alberto Montoya Santander
+Ok, vale. Y algún bloqueo?
+
+8:56 - Iván López
+No, del momento nada. Vamos bien. Eh? Es bastante probable que tengan hoy, no sé si ya se los han presentado o no, a... Recuerdo el nombre, Giovanni. Entonces seguramente les roben algún espacio el día para presentarles al producto owner en persona, porque creo que está por allá, seguramente a Beto y a Jose lo presenten hoy en persona. Y a mí me gustaría, Beto, que le digas un ratito para contarle o darle acceso al Design System, ¿vale?
+
+ De momento acceso solo a lectura, porque él realmente no va a intervenir a nivel diseño, él interviene a nivel producto, por lo cual le quita consultarlo, agregar comentarios, pero no va a interferir y no va a diseñar, digamos, el producto. Entonces, seguramente hoy me dedico a que le des acceso a los finales, a los que estoy ya construyendo. Le expliques un poco cómo están estructurados. Yo, de todos modos, le voy a hacer una navegación general para que lo conozca también, pero seguramente necesito que te sientes con él un rato, que le des los accesos, que le expliques dónde está todo, que incluso también le profundices en esa navegación general.
+
+ Así que resérvate un ratito del día para estar con él y poderle preguntar en la plataforma, la aplicación. Va que va. Tenemos.
+
+10:10 - Jose Alberto Montoya Santander
+Sabes dónde está? Porque estamos solos en la isla, solo él y yo. Entonces igual sino para. Imagino que se va a ubicar.
+
+10:17 - Iván López
+Pensé que no sé muy bien todavía. Me tienen que contar bien. O sea, sé que va a estar asignado al a la célula, al POC, que estará en nuestro día a día, pero no sé dónde se va a sentar. No sé si va a sentar con ustedes o se va a sentar con Alejandro y Adrián, que está del otro lado. Entonces, no sé dónde esté ahora, supongo que está en el proceso de onboarding, internet, ya saben cómo es, ya lo han vivido ustedes.
+
+ Yo tengo una sesión con él a las 12, pero seguramente les busque en algún otro momento del día. Y incluso si quieren irse a comer con él, pues fantástico, porque al final va a ser su compañero diario, ¿no? Yo creo que va a estar más con ustedes que con el equipo de producto actual, pero no lo sé. Bastantes dudas yo también. Ok, va.
+
+11:04 - Jose Alberto Montoya Santander
+Pues a ver si y señas particulares, algo extra para poder también ubicarlo si lo veo.
+
+11:10 - Iván López
+Yo no lo conozco todavía, no lo he entrevistado tampoco. No lo he entrevistado yo. Este viene de Alejandro, porque como le reporta a él, digamos, como director de producto, pues no tengo muchas señas todavía. Le voy a conocer un poco al mismo tiempo que ustedes.
+
+11:28 - Jose Alberto Montoya Santander
+Ah, venga pues.
+
+11:30 - Jessica Tavira
+Seguro.
+
+11:31 - Jessica Tavira
+Quiero que le digas tatuaje, corto de cabello, estátura.
+
+11:35 - Iván López
+Pues es Solken, Giovanni Ruiz.
+
+11:37 - Unidentified Speaker
+No sé, ahí ya.
+
+11:39 - Iván López
+Échale un vistazo a gente. Ya está.
+
+11:42 - Jessica Tavira
+Seguro ella ya la ha tocado.
+
+11:45 - Iván López
+Seguro ella ya la ha tocado y por eso hoy se ha hecho un corte de pelo. Ay, ese tenía fin al caso.
+
+11:55 - Jessica Tavira
+Nada que ver, nada que ver.
+
+11:58 - Iván López
+Gracias, Beto.
+
+11:59 - Iván López
+Cualquier cosa nos avisas si tienes algún bloqueo. Adelante, Jeremy.
+
+12:04 - Alan Jeremy Jasso Vargas
+Sí, hola. Bueno, pues yo el día de ayer estuve trabajando con la parte de esta investigación rápida sobre esta herramienta que nos pueda ayudar. Lo que hice fue una especie de benchmark muy rápido en FigJam y pueden consultarlo aquí en nuestro URL. Pues bajé cinco posibles productos o propuestas de código abierto que nos pueda ayudar. Y pues ahí vienen algunas indicaciones. Me parece que podría profundizar un poquito más.
+
+ Por ahí vienen algunas capturas de pantalla sobre qué son. Y pues nada. Como les digo, creo que podría estar profundizando un poquito más para detectar cuál es la que nos podría ayudar y así he mantenido que Iván podría estar integrando esta herramienta, ¿no? Como yo ya no nos platicaba. Es de código abierto, entonces pues puede ayudarnos. También estuve revisando la transcripción de aquella sesión que tuvimos, que tuve con el equipo de producto el día viernes, Lamentablemente nada más se transcribió 30 minutos, pero creo que pues sí nos da bastante información esa transcripción.
+
+ Y esa transcripción la pueden consultar en esta otra URL. Entonces estuve trabajando con eso, con la parte de detectar los perfiles y la interacción. Ayer estuve trabajando más con esta pequeña información y con la de los perfiles. Entonces, pues eso fue mi día de ayer. Me parece que alguno, bueno, tengo varias dudas sobre la tas que me platicabas ayer, Iván, sobre el cambio del concepto cuenta total play a cuenta digital.
+
+ Entonces, pues, esta semana, bueno, a lo mejor al finalizar la semana, tal vez mañana o el viernes, pueda estar dando el seguimiento a esa tarea, y a lo mejor pueda agendar una sesión contigo para que me platiques más sobre esa tarea, porque no la entendí muy bien. Es como nosotros sustentar la decisión del cambio de ese concepto de cuenta TotalPlay por cuenta digital TotalPlay, identificar también en todo el flujo de la interacción del usuario con la aplicación donde se mencionan ese tipo de conceptos, Te resumo muy rápido.
+
+
+
+14:51 - Iván López
+Yo creo que, y si no queda claro, hacemos como bien dices, una sesión específica para revisarlo. Básicamente, yo creo que es necesario hacer primero una comparativa de lo que es, qué es una cuenta Total Play al día de hoy. ¿Vale? ¿A qué te da acceso? ¿Qué te permite? ¿Quién la tiene? ¿Quién no la tiene? ¿Cómo te logueas con esa cuenta? Esa es la cuenta actual de cualquier y tú las de TotalPlay, ¿vale?
+
+ Y eso te da acceso a mi TotalPlay, que es el portal web a la aplicación, y obviamente es sobre la que gestionas tu servicio de Internet y Telefonía o Internet, Telefonía y Televisión. Eso es lo que ahora mismo es la cuenta TotalPlay, y así se entiende. Es mi cuenta TotalPlay, mi TotalPlay, y hay diferentes nombres incluso de nominarla. Ese primer análisis yo creo que hay que estructurar explicando exactamente cómo funciona esa cuenta, qué tiene, qué no tiene, quién excede, etcétera.
+
+ Y hay que contrastarlo con lo que sería, ahora mismo lo estamos llamando cuenta digital TotalPlay, que en realidad está completamente diferenciada de esa. Es más bien un... Mientras que la cuenta TotalPlay está asociada al titular del servicio, es decir, es mi cuenta como titular, titular de un servicio TotalPlay, la nueva cuenta que estamos considerando, configurando, es casi como una cuenta individual.
+
+ Es decir, una cuenta de cada persona, sea o no usuario o titular, y tenga o no TotalPlay. Es decir, es como si habláramos de... No sé cómo ponerte un ejemplo. Mi identidad digital que permanece siempre conmigo independientemente de si tengo o no servicio de TotalPlay. Entonces, esa identidad digital nueva te permite acceder a partir de ahora, te permitirá acceder a la web sin ser cliente de TotalPlay, te permitirá entrar en la aplicación y registrarte sin ser cliente de TotalPlay, te permitirá tener a cada familia, le permitirá a cada usuario tener una cuenta, una identidad propia sin estar vinculada al servicio.
+
+ Entonces, esas diferencias son críticas y hay que dibujarlas claramente en una tabla comparativa de las dos identidades. Y con eso establecer una narrativa. Es decir, ¿cómo le tengo que hablar al titular de cuenta cliente de TotalPlay? ¿Cómo le tengo que hablar al titular o al usuario con identidad propia digital? Porque son ecosistemas diferentes de comunicación. Uno es un cliente, el otro no lo es, y es público en general.
+
+ Uno está orientado al contrato y otro es en cuanto al usuario y a su personalización de la experiencia. Creo que hay muchas diferencias entre las dos cuentas que tenemos que entender muy bien primero. Y ya una vez que tengamos bien entendidas, establecer una narrativa, un nombre incluso para las dos cuentas. Porque incluso en el onboarding, Ahora mismo estamos hablando de tu cuenta TotalPlay, lo cual ya es confuso, porque dices...
+
+ Híjole, pero si mi cuenta TotalPlay es la que ya tengo, entonces, ¿de qué me estás pidiendo crear otra vez mi cuenta TotalPlay? ¿Por qué no me permites logearme con mi cuenta TotalPlay si ya existe? ¿Por qué me piden los datos de nuevo si ya existe en el sistema? Pues esa, como no está claro los nombres de las dos y el sentido de las dos, en el flujo generamos un montón de fricción con el usuario.
+
+ Vale. Esa es la problemática general. Entonces yo te diría primero analizar. Bueno, vale.
+
+18:40 - Jessica Tavira
+Ahorita estaba pensando porque pasa lo mismo cuando Viva lanzó Doters, que justo, o sea, hay gente que llegaba a Doters por Doters, me explico. Y que justamente el tema es este, o era ese, no? Si ya has comprado en Viva, seguramente tienes una cuenta de TSA y cosas así. Entonces creo que se ha resuelto. De manera interesante como que la onda de si bien todos los partners hoy de loyalty terminan ocupando el mismo single sign-on, la misma tecnología y todo, lo interesante es como que cada uno si trae como de alguna manera ¿no?
+
+ El logo como de el negocio o de Doters más con quien están haciendo alianza y entonces todo si estás dentro del ecosistema justamente de doters o vienes por los partners de doters o incluso si vienes no sé de primera plus hacia doters que es el OJT es tu cuenta doters pero viene como muy pimpeado como con aparte de el brand de partner de ahí que estás saliendo y en viva viene mucho a eso, has iniciado la sesión en viva pero recuerda que a tus puntos doters y viene como que adianza entonces podría ser una manera interesante de ver cómo se habla el brand y definir ciertas cosas dependiendo desde dónde vienes, ¿no?
+
+ Y en algún punto también el tema fue unificarles, ¿no? Era de, oye, si ya tienes o has hecho esta compra con Viva o has registrado un correo, simplemente verifica acá y vámonos hacia acá y terminar unificando como quedan las cosas. Entonces, podría ser algo, un ecosistema interesante a revisar y que, pues, vamos, ¿no?
+
+20:31 - Iván López
+O sea, te puede servir igual de algo, Jeremy, ver cómo llevan justamente esa pues es de ese world y no de cuando vienes de uno a otro si hay la problemática que tenemos es un buen ejemplo pero la problemática que tenemos nosotros es que es lo que es que no son dos marcas es todo esto tal play entonces claro no tenemos un total play abierto y un total play cerrado todo es total play y todo el ecosistema es total play lo único que tenemos dos niveles de cuenta una que sería tu servicio total que ya tienes tu cuenta de acceso titular y otra mi total plate.
+
+ Y probablemente tengamos que definir ahí, Jeremy, varios escenarios, porque puede ser que renombremos el tema del titular, tu cuenta de cliente, si quieres verlo así, y luego mi cuenta total plate se queda como la cuenta digital. Pero todo ese proceso, todo ese... Modelo que tenemos que cambiar en la mente del usuario, hay que diseñarlo también. Esa transición del usuario, tenemos que ver cuál es...
+
+ O sea, primero tenemos que entender hacia dónde transita y después diseñar la transición. Pero todavía no tenemos definido hacia dónde. No sabemos realmente qué se queda dónde y cómo se llama cada una. Entonces, esa es la problemática que tenemos ahora mismo. Y la misma confusión que tienes tú metido aquí. Imagínate un usuario en el que vamos a presentarle un montón de... Conectate, regístrate. Pero ¿dónde?
+
+ En Totalplay. Pero ¿en qué parte de Totalplay? ¿En el ecosistema abierto? ¿En el cerrado? Oye, pero yo ya era cliente. ¿Por qué me estás pidiendo? Entonces, esa fricción es la que tenemos que entender muy bien y diferenciar muy bien y definir una estrategia. O diferentes caminos estratégicos para que también validemos con negocio. Sí, ok. De todos modos, si necesitas una sesión, la tenemos. O sea, para aclararte estos puntos, Pero va por ahí un poco la situación.
+
+
+
+22:32 - Iván López
+No sé si la entendiste un poquito mejor.
+
+22:36 - Alan Jeremy Jasso Vargas
+Sí, totalmente. Sí, entendí bien. Y sí, y creo que ahí también conectan objetivos de negocio, porque en la documentación mencionan que uno de los objetivos es, pues, transformar ese, ese cliente, ¿no? Que tiene ese ID, como dices, una identidad digital, pero ya aún tal vez un telco, porque la oferta sería, bueno, sumaría valor al negocio, convertirlo de, digamos, cliente mortal, explorador, a un telco que ya lo tienes amarrado al contrato.
+
+ Entonces, también sería la transformación, localizarle esa transformación, como dices, de un usuario.
+
+23:21 - Iván López
+Y fíjate el ámbito. Ahora mismo, mi cuenta TotalPlay, la actual, solo afecta a cinco millones de clientes. Pero la identidad TotalPlay o el pasaporte TotalPlay, si quieres, afecta a todo el país, a todas las personas, a todos los individuos de México. Ya son no sé cuántos millones. Entonces, claro, hay una diferencia brutal porque uno está acotado a los clientes que tienen un un contrato activo y la otra es abrir el ecosistema a todo el mercado.
+
+ Entonces, claro, hay una diferencia brutal y esto nos pone en una, cómo decirlo, en una problemática de posicionamiento, de marca. ¿Por qué? Porque ahora mismo cuando empecemos a abrir el ecosistema, la web y otros, El cliente no va a entender todavía que Total Play es más que Internet. Es todo un ecosistema de servicios con préstamos, con tienda en línea, con, ¿sabes?, un montón de cosas que vienen del ecosistema de la app.
+
+ Entonces, bueno, yo creo que no es que si... O sea, a ver, nuestra misión no es resolverse el posicionamiento a nivel comunicación, marca, etcétera. Es identificar el problema la fricción, posibles caminos de solución, y luego ya probablemente el equipo de marca y comunicación de Total Play tendrá que ver cómo resolverlo. Pero sí tenemos que dar una línea, una claridad de cómo debería ser la transición y hacia dónde transitan esos usuarios.
+
+ Ese es un poco el análisis que hace falta, independientemente de la solución comunicativa, digamos. La narrativa, cuando hablo de narrativa, en el caso de tu actividad, no hablo de esa narrativa hacia el mercado, sino más bien hago Hablo de esa narrativa en cuanto a qué. Llegan a la aplicación y cómo le aclaro esto dentro de la aplicación. Cómo le hago entender que lo que está entrando ahora mismo es a su cuenta de identidad propia y no a su cuenta TotalPlay cliente.
+
+
+
+25:34 - Alan Jeremy Jasso Vargas
+Esa es la narrativa que tenemos que apalancar muy bien en el flujo de usuario.
+
+25:40 - Iván López
+OK. Bueno. Sí. Vale. Bien. Sí.
+
+25:42 - Unidentified Speaker
+Vale.
+
+25:43 - Unidentified Speaker
+Nada, tío.
+
+25:43 - Alan Jeremy Jasso Vargas
+¿Bloqueos? No. En este momento no. El día de hoy creo que le voy a estar dando más a esta parte de los mapeos y lo del repositorio que se va a estar compartiendo con el team en GitHub.
+
+25:59 - Iván López
+Vale. OK. Insisto, pongamos foco en lo que genera valor al cliente. Ese es nuestro 80%. El 20% puede ser estas otras actividades, como por ejemplo el GitHub, ¿vale? Pero no perdamos la prioridad principal, justamente cerrar este flujo de usuarios, estas matrices, etcétera. Voy a echar un vistazo también, ya me guardé la liga, le he hecho un vistacillo.
+
+26:23 - Alan Jeremy Jasso Vargas
+Bien, si hay cualquier duda, pues ahí me la dejas o me platicas por chat.
+
+26:30 - Unidentified Speaker
+Perfecto.
+
+26:30 - Unidentified Speaker
+¿Alguna duda más, Tim?
+
+26:32 - Alan Jeremy Jasso Vargas
+No, en verdad no.
+
+26:34 - Iván López
+Estoy bien. Vale. Yo creo que sería bueno, Beto, Jess... Bueno, igual si no puede ser hoy, para que presentamos a Jeremy también al Product Owner. Si no, yo creo que le voy a ir involucrando en las sesiones, ¿vale? Entonces, seguramente en los próximos dailies, aunque él no tenga actividades todavía concretas, pero sí le voy a ir sumando a los dailies para que vaya entendiendo dónde estamos, qué hora estamos trabajando, etcétera, etcétera, ¿vale?
+
+ Así que seguramente en el de mañana. Que, por cierto, mañana lo he tenido que mover. Creo que mañana como excepción lo vamos a tener un poquito antes. Eh... Así que tenganlo en su agenda. Creo que son las que no lo puse. Creo que es a las nueve. Entonces, ya sé, perdón, pero es madrugadora. Sí, ahí yo lo puedo poner a las ocho que quieren. No, no, no, no estén conectados y si no da tiempo, pues reportamos vía Black.
+
+ Y si no se conectan desde donde estén, en la medida que se pueda. Listo, pues gracias Tim. Cualquier cosa me avisan y a darle.
+
+27:57 - Unidentified Speaker
+Gracias.
+
+27:58 - Jose Alberto Montoya Santander
+Nos vemos.
+
+27:59 - Jose Alberto Montoya Santander
+Buen día.
+
+28:00 - Iván López
+Nos vemos.
+
+28:01 - Unidentified Speaker
+Buen día.

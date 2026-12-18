@@ -1,0 +1,462 @@
+Daily temporary
+Mon, Dec 14, 2026
+
+0:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Jeremy, ¿cómo estás, Jessica?
+
+0:03 - Jessica Tavira
+Bien.
+
+0:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Estamos temprano.
+
+0:05 - Unidentified Speaker
+¿También bien?
+
+0:06 - Unidentified Speaker
+Se pasó rapidísimo el fin de...
+
+0:09 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, ya está por acá, Jeremy. Hola, Jeremy, buen día. ¿Cómo estás? Hola, buenos días.
+
+0:18 - Alan Jeremy Jasso Vargas
+¿Todos bien, ustedes? También bien por acá.
+
+0:22 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Aquí están Beto y Jessica. Hola, buenos días a todos.
+
+0:27 - Alan Jeremy Jasso Vargas
+Buenos días.
+
+0:29 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Creo que hoy vamos a necesitar extendernos un poquito más, porque hay varios temas en curso. Yo les debo la priorización de todo lo que vamos a revisar, pero hoy mismo quedaba. Sí, para irnos rapidito, hay que arrancar con la retrospectiva. O sea, que nos salió bien la semana anterior y que podemos mejorar. Empiezas tú, Jessica.
+
+0:54 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Yo no salió bien, pues creo que en general. Como hemos llegado a ellas juntas, tratan de empezar por ese principio que se hace más. Creo que también salió bien el taller, porque hubo mucha disposición en general de todos, aunque no estuvieron todos participantes siempre. Al final hubo mucha apertura y recopilamos mucha plata. Entonces eso estuvo bien. Yo creo que con eso vamos a tener mejor visibilidad de todo.
+
+ Y, pues, en general creo que nos ayuden bien a sesiones de autoayuda. Sí, es una realidad. Necesitamos acargar a todos y ver hacia dónde vamos. Sí, sí, sí, sí. O en donde estamos parados todos. Y pues nada. Ay, creo que tenemos audífonos. Ah, sí.
+
+1:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero todavía estás en la llamada. No, pero ya no, ¿verdad?
+
+1:59 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+No, pero déjame los quito, porque están conectados, entonces están...
+
+2:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, nos voy a pasar lo de la vez pasada.
+
+2:05 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, que empezamos a correr. Ah, y también nos salió bien hacer efectos de sonido en vivo.
+
+2:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, ajá. Pero ya, listo.
+
+2:13 - Unidentified Speaker
+Va, súper.
+
+2:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Ve todo? De la semana pasada, ¿estuvo bueno la práctica con Arnace? ¿Sí? Estuvimos avanzando con los componentes. Estuvo trabajando, retrabajando con la CLP. Creo que eso es algo de lo que no salió también, que tenemos todavía pendientes por ahí. Salió también muy bien el tema de lo del footer, que también ya se venía pateando desde hace un par de semanas. Ya nada más. De nuestro lado falta una página que se le va a dar un ratito.
+
+ En general, la semana pasada me gustó cómo se organizaron las sesiones. La sesión que llevó es también para presentar el workshop de servicios. Estuvo bueno. Ahí me llevé varias cosas. Y pues nada, esta semana tenemos varios pendientes con el sistema.
+
+2:58 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, hay un montón. ¿Qué podría hacer mejor?
+
+3:02 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Qué podría hacer mejor?
+
+3:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+La comunicación interna de todo TotalPlay.
+
+3:07 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Y tener acceso a las herramientas para poder avanzar.
+
+3:11 - Unidentified Speaker
+Sí, claro.
+
+3:13 - Unidentified Speaker
+¿Y a mí?
+
+3:15 - Alan Jeremy Jasso Vargas
+Pues que hicimos bien la semana pasada. Pues creo que esta conexión que tenemos, ¿no? Por ejemplo, lo del CLP de servicios. Pues ahí, a pesar de que estamos a distancia, pues Jessica me apoyó mucho a bajar la construcción del CLP de servicios. Ya después, ya comencé yo a trabajarlo para entregarlo el jueves. No, ayer, el viernes, ¿No? Que lo presentamos. Entonces, pues gracias a eso, la retransmitición de lluvia, pues fue positiva.
+
+ Y este, pues creo que yo pude escuchar como que una sorpresa de su parte, ¿No? Cuando ya llegamos a a la descripción del servicio. Y pues nada, eso. Y también lo de, pues el video. Este, pues eso es otro ejemplo, no? Y que pues caen este tipo de requerimientos y como que todos, pues le echamos ahí este, el montón como dicen y lo sacamos. Entonces ahí el, el, de, lo del video, pues también Jessica me ayudó, nos está ayudando a sacarlo también.
+
+ Bajar el script, el guion y pues entregar un adelanto el guion. ¿Y qué podemos comenzar a evitar? Pues creo que yo me tengo que llevar el que todo inicia por a partir de Jorge, ¿no? Pues ahí lo que ocurrió en el levantamiento de requerimiento con Alex. Este, pues creo que yo me tendría que llevar eso, el que poder establecer ese parámetro para que caigan ese tipo de requerimientos. Y este, pues nada, eso, eso podría, podría mencionar sobre que podemos comenzar a evitar.
+
+
+
+5:35 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Va a ir como en lo general y ahorita vamos ya con las acciones que vienen a detalles. Pero lo que estuvo súper bien fueron la sincronización con UX. O sea, creo que va avanzando bien. Me gustaría que fuera un poco más rápido, pero pues depende de que muchas personas podamos estar disponibles. Sin embargo, que esto está super bien. La recuperación de licencias, aunque cada paso que damos nos volvemos a topar con otro bloqueo, pero creo que ha sido bueno, ¿no?
+
+ O sea, que ya empecemos a tener ese control de las licencias y cómo nos estamos vinculando. O sea, obviamente no es tan ideal el escenario que compartamos un mismo user en Jira, etcétera, pero ya estamos del otro lado en cuanto a herramientas mínimas. El taller, o sea, tengo que felicitar a Jessica porque lo llevó muy bien. O sea, me gustó cómo fue el paso a paso y la progresión que se notó en tres sesiones.
+
+ Digo, ahorita los ponemos al corriente de los resultados, pero toda esta evidencia que se generó, toda la data quali que fueron vaciando en el taller, pues fue lo que ayudó a argumentar por qué vamos a definir el MVP como se definió y cuál cosas están fuera de alcance, o sea, se están planteando cosas muy ambiciosas de las que no existe capacidad. Entonces, eso quedó fuera. Pero ahorita entramos a detalles.
+
+ Con Jeremy también me gustó mucho la parte de, bueno, la adaptación del CLP para servicios. O sea, Lluvia sí quedó con una muy buena impresión y esa es la forma en la que podemos darle continuidad a la vertical. O sea, como en paralelo, traer algo aplicado a esta vertical, ¿no? O sea, ahorita no me gustaría proponernos componentes o flujos o así, pero sí irle mostrando estos avances y ya cuando veamos que estamos en una etapa más estabilizada, pues sí ver otros avances, ¿no?
+
+ O sea, respecto al MVP de salud, veo que puede haber cierta compatibilidad entre el componente de salud y de servicios. Entonces es lo mismo, conforme avancemos con la vertical de salud, podemos replicar cosas a servicios y darle esta continuidad, ¿no? Respecto al video, pues no me gustó nada cómo se dio esa situación. O sea, sé que va más allá del alto que tú pusiste, Jeremy, porque fue algo que simplemente se omitió.
+
+ Sí me gustaría que justamente eso mejorara, pero sé que va más allá de lo que tú de lo que tú digas o de lo que internamente digamos en la célula, o sea, tiene que ver con con los procesos, ¿No? Faltantes. Y otra cosa que estuvo muy bien así también como célula, creo que se está rompiendo el hielo con ciertas personas, o sea, con Odi, al principio se sentía mucho este como muchos, pero no hacia la propuesta, ya ha ido avanzando, pues, bien, nos faltan bastantes tickets todavía de parte de ella, pero creo que es otro haciendo las cosas, ahora necesariamente más funcional respecto a cómo opera aquí Total Play.
+
+ Y pues eso, también el mapeo de los procesos que tenemos en curso. O sea, creo que eso va a ser súper clave para acoplarnos a lo que ya existe. ¿Y en cuanto a qué podría mejorar? Pues es que en realidad tengo muy buena impresión de, o sea, en cuanto a nosotros, de la semana pasada. O sea, como que sí la sentí muy crítica, pero lo que podrá mejorar creo que es más hacia afuera, ¿no? O sea, la cohesión entre nosotros la estoy percibiendo muy padre.
+
+ Y hacia afuera, pues es como posicionar estas propuestas que estamos teniendo en cuanto a la lógica, los componentes, el funcionamiento, los flujos, y poder ser más persuasivos hacia cómo estamos buscando implementar estas mejoras. Ahorita estamos todavía topando mucho con, es que siempre ha funcionado así, o es que ya el page designer está configurado de cierta forma, etcétera. Entonces, les digo, pues me gustaría que podamos influir más en cómo estamos proponiendo esto.
+
+ Pero tengo claro que es un proceso gradual. Creo que a medida que el CEL empezó, simplemente. También vamos a ir ganando esta credibilidad de la visión que estamos teniendo. Y pues básicamente eso. No sé si aquí quieren agregar algo. Cerramos este bloque. ¿Bien? Sí. Ok, pues miren, lo que traemos en curso ahorita, yo tengo mapeadas ocho cosas. Este, avísenme si hay algo que se me esté pasando, pero es la propuesta de flujo de trabajo que vamos a revisar hoy más tarde.
+
+ Eso me lo llevo yo para tener un proceso más pulido. Creo que ahí voy a hacer base contigo, Beto, para ver en qué momento entra UX al inicio y al final del proceso. Y Jeremy, ¿te podría pedir ayuda para convertir en infografía el texto final?
+
+10:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Del plan de trabajo?
+
+10:57 - Alan Jeremy Jasso Vargas
+Ajá, del flujo de trabajo.
+
+10:59 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Cuáles son los pasos que estamos teniendo, etcétera. De todas formas, A partir de la sesión que tengamos hoy a las 5, me parece que es, pues ya definiríamos cuáles son los pasos y esto derivaría en que construyamos el trelo con los pasos que ya tenemos identificados. Luego, lo segundo que tengo mapeado, que cerraría hoy, es lo del video. Entiendo que eso quedaría también hoy, ¿no?, al final de la tarde.
+
+
+
+11:27 - Alan Jeremy Jasso Vargas
+Sí. ¿Quieres que te dé como el update eso? Ah, el viernes se entregó una especie de... Ah, no, ya se entregó un avance. Ya ven que les platicaba un teaser, pero quise ir más allá para que validaran como voz en off, música. Entonces se entregó un video de un minuto. Ya me dio retro Rafa, ya el viernes por la noche me dijo que hay que agregar algunos puntos. Hoy ya vio exactamente qué puntos agregar, algunos números ahí.
+
+ No es tan complicado, pero el viernes me habló de hacer otro video más sobre, como un video de bloopers. Creo que fue como algo exprés que se le ocurrió a Anabel, pero hasta este punto ya no me ha dicho si se va a retomar ese video como de bloopers. No tenemos material, lo O sea, yo le dije pues sí, pero pues ¿De dónde? ¿No? Este, yo no tengo videos, no tengo nada. Y entonces hasta este momento ya no me ha dicho nada de eso, de ese otro video.
+
+ Considero que tal vez a la una, antes de la una, antes de salir a comer, ya esté el video con ese refinamiento. Y este, así está. El update del video.
+
+12:57 - Unidentified Speaker
+Ok.
+
+12:58 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y esto me lleva a dos cosas que sí, ya recordé que tenemos que mejorar sí o sí esta semana. Pide evidencia por correo de esta solicitud, o sea, manda estatus de sabes que ya tengo los videos unidos listos y tengo duda sobre, pero eso mándalo al final del día. Y asienta en, o sea, como un pendiente de definir tipo a las 4 o 5 de la tarde. ¿Qué onda con eso de los bloopers? O sea, ya hay mencionando, tenemos insumos como este, pues justo estos videos para armar el collage.
+
+ Y cópiame, pero sí hay que dejarlo asentado por correo. Me parece que está muy fuera de lugar, pero tenemos varias cosas en curso, entonces déjalo.
+
+13:50 - Alan Jeremy Jasso Vargas
+Pero al final, Sí, se me ocurre rescatar el hilo de Jessica y ahí sumar el video y el update.
+
+14:02 - Alan Jeremy Jasso Vargas
+Sí, pero mándalo hasta el final.
+
+14:04 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, cuando mandes el avance y el corte del video, es como, o sea, notifica por, perdón, cuando hago reportes, el avance de estos videos, mándalo por correo y pide video. Bueno, estos insumos por mail, o sea, cópianme, yo voy a responder que si no tenemos insumos a tal hora, o sea, pues no podemos salir. Ok.
+
+14:34 - Alan Jeremy Jasso Vargas
+¿Cuánto tiempo necesitarías para esto de los bloopers? Si es que hubiera insumos. Pues es que, primero, la idea viene aterrizada. Pues, es que no tengo ni, a ver, es que fue un novio dice que es que a Anabel se le ocurrió hacer como un video de estas estos videos que muestra Ricardo en las cenas que son como chuscos y solo eso me dijo déjame ahorita te consigo uno parecido pero no, no me han mandado nada eso fue el viernes por la noche eh pues tal vez pues es que ¿Cómo les puedo decir qué?
+
+ ¿Cuánto me va me va a tardar si no tengo bien la idea, ¿No? Pues no sé, igual y no, no puedo decirte cuánto me puedo tardar si no, no tengo bien la idea.
+
+15:38 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ajá. Sí, no, no, ¿Sabes qué? No, ni lo tomes en del video. Aplázalo lo más posible. O sea, lo vamos a dejar tipo 645. Este, y ahí pon que pues estamos pendientes de cómo acomodar esta última solicitud con el veo de bloopers, este, y que vamos a ver cómo priorizarlo, pero ya, o sea, es como el cierre, ¿no? O sea, dejan la duda abierta. Pues no, no creo que salgan isumos. O sea, yo voy a buscar bloquear eso, porque que sí, me parece súper fuera del lugar.
+
+ Pero sí, déjalo asentado por correo. Entonces, y eso me lleva a las cosas que tenemos que mejorar esta semana, sí o sí. O sea, lo de asentar todo por correo, o sea, reporte, reporte de avances, este levantamiento de requerimientos y copiarnos todos.
+
+16:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Cómo? ¿Cómo cerramos las cosas? Ajá, exacto.
+
+16:40 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, y cuando sea interno entre nosotros, o sea, casi que es un mensaje de WhatsApp, pero por correo de ya quedo listo tal cosa, y eso me va a dar trazabilidad de qué fecha, a qué hora y cuándo estás haciendo todo. Tengo eso a nivel interno, ya cuando sea hacia stakeholders, total play, sí, copiarlos y hacer algo más desarrollado. ¿Cómo?
+
+17:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ya preparamos a de gobierno.
+
+17:04 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ajá, exacto. Pero entre nosotros por correo de listo el video o algo así. Me funciona, pero por mail para que quede la hora y la fecha. Si es necesario incluir links y así, pues ahí metemos también toda esa información. Y es más fácil también filtrar todo esto por correo. Y lo otro que me gustaría mejorar esta semana, pero tiene que ver más con la dinámica de Total Play, es lo del enchinchamiento.
+
+ Ustedes me habían comentado que con Iván como que abordaban cada requerimiento como en grupo y en grupo lo desarrollaban y lo reportaban y como que estaba muy funcional esto de estar en bloques, ¿no? Mi visión es pues fragmentarnos, o sea, tenemos tantos frentes simultáneos que si estoy bien, bueno, yo estoy viendo mucho beneficio de esta fragmentación porque la semana pasada creo que ya se echó a andar bastante bien y eso estuvo mucho con el taller, tú Jeremy nos ayudaste con flujos, con CLPs, Beto con sistema de diseño y también al final pues todas estas tareas son intercambiables o reagrupables según las necesidades.
+
+ Pero lo que estoy notando es que hacia afuera, o sea, bueno, hacia Total Play, de repente sí hace falta llegar en grupo y eso como que desbloquea un poco la atención. O sea, ya sea... Bueno, con Beto me pasó un par de veces, con con Alejandro, este, con Odi, este, con Jessica en cuanto al taller, o sea, bueno, aparte de que lo llevó muy bien, pues, también funcionó mucho, estaban menos dos de nosotros ahí, este, contigo, Yemi, en cuanto a la presentación de CLP, este, o sea, no me gustaría ir así de que mueran o a todas las reuniones y en todo, pero creo que sí podría ser estratégico que nos agrupemos dos o tres de nosotros ante, este, grupos, ¿no?
+
+ O sea, antistakeholders, reuniones, temas donde tengamos que resolver dudas. Pero quiero ver cómo les funciona. O sea, ¿cómo opinan respecto a cómo eran con Iván, donde era todo más en grupo, versus ahora que los estoy fragmentando más?
+
+19:17 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que creo que aunque se vea cosas, el grupo va a repasar. Lo que te decía, a fin de cuentas, siempre fue, iban entrando los proyectos y era cada uno y frente de uno, por llamarlo de alguna manera. En su momento, justo Jeremy traía logins, yo estaba revisando la parte de arquitectura, Beto estaba atendiendo, no me acuerdo qué fue de las páginas, aunque sí colaborábamos a decir, ah bueno, yo estoy de componentes, ¿no?
+
+ En el caso de Beto, yo estoy de arquitectura y demás. Está padre eso de cada quien trae frente de un proyecto en general. Justo, como dices, más que para, a lo mejor podemos ir juntos cuando se levante y todo, cuando se presente, pero sí que tengas ahí súper experto en el proyecto para que esa persona lo lleve y para que esa persona también sea el punto de contacto, incluso con las dudas de Odina, porque eventualmente se salió de control, que en un momento eran dudas que te mandaba a ti, dudas que te mandaba Beto, dudas que te mandaba a mí y no estaban consolidadas.
+
+ Entonces creo que si lo hacemos de esa manera, aunque internamente sea convencional, Beto es quien nos lleva yo les aporto toda esa parte de arquitectura y de decir, ya está raso y todo así asado y demás. Y Jeremy me aporta mucho de la cuestión de cómo vamos automatizando con IA, ello está raso y demás. Creo que sí estaría bueno que nos asignaras así los proyectos. Aunque todos tengamos contexto de todo, porque si alguien eventualmente se enferma, se muere o lo que sea.
+
+ Así lo decían muy feo. Otras vidas, si se mueren ustedes, es a ver el náutico del proyecto. Puede ser ese punto, el iniciativo que quieras, pues, literal, ¿no? Pero si no, yo espero que no haya problemas, pero nada más eso. Y ya está todo. Va, va claro.
+
+21:17 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, pues, es seguir sobre esta línea. A lo mejor no ir todos en grupo, así de los cuatro, pero sí ir en duplas o de a tres, cuando sea necesario y según el proyecto que estén liderando. O sea que eso es lo que he buscado este o sea me quedé con ese pendiente la semana pasada porque me había comentado esto como que estaban agrupando más bien antes atacaban en grupo y como que funcionaba y como que ahorita que los estoy fragmentando siento que si pues eso sea que como aseguremos la continuidad pero estoy de acuerdo o sea si ustedes si ustedes lo ven bien que también para eso les pedí los uno a unos de asociación un par de semanas.
+
+ Me ayudó a conocer mejor sus perfiles y así. Pero bueno, ahí cortamos con lo de mejoras para esta semana y lo del video. Retomando proyectos o pendientes en curso, tenemos los resultados del workshop para el MVP de salud. Ahí le dejo más la palabra a Jessica que nos cuente a grandes rasgos cómo fue el proceso y el resultado del MPP definido.
+
+22:27 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿El proceso para llegar a los MPPs? Ajá. Ah, pues pueden curar y hacer un cross entre lo que hizo Jeremy de actores y todo lo que nos habían dado ya de data a nivel print. Fue primero cruzar eso y eso se va a cruzar con lo que ya teníamos definido de inortigas oportunidades para ver realmente qué sí podemos atractar. Ahorita lo que voy a hacer es, como los viewpoints ya están completamente bajados o demás.
+
+ Número uno, completar ellos, porque no todos están en caída de viewpoints. En algunos casos pusieron el proceso con todo en un post-it y hubo traspasos en otras cosas. Entonces voy a depurar claramente los cuatro y de ahí voy a afinar cómo quedaría la propuesta de los dos servicios. Pero ya los dos son difíciles con muchos warnings o con los warnings, ¿no? ¿De qué pasa si tomas uno u otro? Y que necesita realmente para que no se nos vaya por ningún lugar.
+
+
+
+23:28 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y bueno, para poner corriente a Beto y Jeremy, pues justo a lo largo del proceso, o sea, tuvimos varias dinámicas donde el equipo aportaba sus ideas respecto a esta vertical. Se iban filtrando y agrupando estas ideas por denominación común, o sea, repetición, etcétera, hasta agrupar como las necesidades que queremos atacar, cuáles son los retos, las limitaciones, si hay una perspectiva un poco renuente hacia incluir al área legal.
+
+ Y a la tecnológica. Entonces eso es un reto que es importante que conozcamos. El resultado de la definición del MBTI fue trasladar las partes del catálogo que ya existen en torno a salud, como la parte de servicios de laboratorio, sí, de pruebas médicas y de medicamentos a una vertical independiente de salud, aprovechando toda la infraestructura y el funcionamiento actual, ¿no? Estudiaron de acuerdo en si hay un interés en vender esta parte como de doctoralía, donde puedas reservar una cita, ya sea presencial o en línea.
+
+ Tú que ya tienes cierta experiencia con esto, identificar los componentes y los procesos, creo que estaría buenísimo incluirte en esta parte, pero lo cierto es que no hay capacidades ahorita para operar un componente así de complejo y desde mi punto de vista sí es importante el punto legal, ¿no? Digo eso más del lado de Alejandro, si decide incluirlo o no. Y bueno, el marco normativo también se mencionó ya más a detalle hasta la tercera sesión, Si hay muchas restricciones en cuanto a COFEPRIS, validaciones de cuáles son los consultorios que pueden operar.
+
+ Creo que eso sí va a ser importante que no lo veamos, o sea, que lo empujemos hacia otro lado, no porque en realidad este entorno ya debería estar habilitado para que nosotros veamos el diseño. Pero bueno, por lo pronto el MVP para febrero está pensado en trasladar lo que ya existe en catálogo a una vertical independiente. Por eso les comentaba que encuentro puntos de compatibilidad con servicios, porque ya se tiene, o sea, para los laboratorios, pues sí es necesaria la geolocalización, ¿no?
+
+ ¿Dónde está el laboratorio? ¿De qué estado, en qué ciudad y en qué zona? Incluir un calendario donde puedas hacer las reservaciones, o sea, como que eso sí ya lo conoce, empezar a integrar y replicar también para servicios. De ahí nos falta un plan de trabajo más más detallado, yo creo que eso lo estaríamos abordando esta semana, me gustaría seguir cerrando otras cosas antes de de abordarlo tal cual.
+
+
+
+26:24 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Lo que me parece cerrar bien el MVP con ellos, ¿no?
+
+26:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Exactamente, sí.
+
+26:30 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Alejandro, que el MVP ya esté. Definido. Definido, que digamos correctamente, bueno, no, más que onda con cada MVP para que ellos lo voten, se sensibilicen hacia dónde van y de ahí pues ya atacarla. Pero sí, yo creo que de ahí, una vez que lo cierran y se empiecen el trabajo de nuestro lado, déjennos claro que habrán muchas cosas que, pues, al no estar definidas y demás, pues, por el número, el riesgo del trabajo, cuestiones de ese tipo.
+
+
+
+27:01 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, y hay que tener muy mapeados esos riesgos, o sea, sobre la marca, pero depende de hasta dónde quede definido el MVP. Ya que quede definido el MVP, pues si va a ser nuestra prioridad número uno, porque el tiempo está muy corto, pero ahorita concentremos esfuerzos en cerrar pues lo que queda pendiente. Luego el punto cuatro es la sincronización con el equipo de UX. Tuvimos que mover la sesión de hoy para mañana a las 10 de la mañana.
+
+ Ahí queremos hacer, bueno, aparte nos van a reportar avances de los componentes de pero formalmente todavía no existe la petición. O sea, ellos proactivamente lo están avanzando, lo cual creo que está súper bien. Pero lo están avanzando a nivel de componentes, ¿correcto? Así es. O sea, no están avanzando con la lógica general y cómo se combinan estos componentes, etcétera. Entonces, pues lo tenemos en curso.
+
+ Creo que es un proceso como que ya comparándolo con la versión que nos comparten. Adrián, pues no era el más ideal, pero pues fue sobre la marcha, ¿no? O sea, realmente, ustedes no habían tenido una inclusión en revisar cómo era un proceso aquí, ¿no? No, y que de hecho, yo decía, sobre todo, ¿no?
+
+28:13 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Cuando ella pedía sesión, me decía, es que quiero revisar, por ejemplo, pues el proceso que tienen. Y sé cómo iba, no sé si lo explico, pero pues si lo hubiera explicado, no estaríamos en las madres que estamos. Claro.
+
+28:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Por eso no puedes.
+
+28:27 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+entonces creo que también de ese lado se dieron muchos ellos ya saben sí estamos más perdidos que exacto sí o sea ahorita para PLP pues lo tendríamos que reestructurar pero bueno ese es el avance con con el equipo de UX en cuanto a componente. Nos faltan ocho y el ticket general de SLP. El viernes todavía me compartí un par de dudas por mensaje, pero las resolví. Realmente ya estaban en la documentación.
+
+ O sea, no hubo necesidad de levantar caso de un buzón ni nada.
+
+29:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+No, no.
+
+29:10 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, por ejemplo, lo de los colores por default degradados, eso ya estaba en la documentación. Entonces, nada más lo pasé por mensaje. Creo que estoy viendo que por ahí van a ir las dudas que nos compartes. Ajá, justo. Esa documentación la veo súper útil, porque al final, aunque no la lea la otra parte, pues nosotros internamente lo podemos resolver, ya sea entre nosotros o con otras áreas como UX.
+
+ Entonces, pues lo veo muy bien. O sea, realmente esa es la visión que tengo de la documentación. O sea, que más allá de cumplir con el requerimiento técnico o con una plantilla, que sea una documentación funcional para todos los que tengan que consultarla. O sea, incluyendo UX, ODI, Adrián, nosotros. Y realmente ahí el reto que viene sería empezar a sintetizarla, ¿no? O sea, conforme veamos que estas iteraciones van amarrando y mejorando, pues ver de dónde podemos recortar o cómo podemos para sintetizar la información.
+
+ Pero, pues sí, bueno, era lo que atraer a la plática. Este, son un montón de cosas. Bueno, lo otro es lo de PLP. Este, también ya están surgiendo dudas, ¿no? O sea, con otras partes de cómo vamos a seguir profundizando en la navegación. Sé que ya hay un avance a nivel de Wireframe, que falta homologar con la propuesta de PLP. Ahí lo que les quería proponer es que primero hagamos una ¿Cuáles son los componentes que ya están contemplados para incluirse?
+
+ ¿O según las reglas del negocio que hemos explorado a lo largo de estas semanas, qué cosas nos está haciendo falta integrar? Yo creo que ahí te... ¿Tú ya tienes más o menos mapeado esta parte? No, pero la puedo revisar. La puedes ir empezando, sí. Y yo creo que ahí te pediría coordinarte con Jessica para hacer este cruce, ¿no? Entre los componentes que ya tienes mapeados y cómo integrarlos a la matriz que ya habías generado para CLP.
+
+ Creo que eso nos va a servir como un insumo para un primer taller o una sesión con stakeholders relevantes. Ahí yo estoy previendo que podamos invitar a Cris, a Odi, no sé quién me haría, no sé si a Nayeli. Ustedes, ¿quiénes verían crítico de incluir para PLP?
+
+31:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Yo creo que antes el PLP, a Odi, revisario que ya revisamos con Cris en la sesión pasada. Validario que no estemos diciendo ninguna sandez. Aplicado a qué? Pues tuvimos una sesión la semana pasada cuando estaba Alejandro con Cris. Cris anunció varios importantes cosas que hay que arreglar. Primero, yo creo que antes de arrancarnos a esta sesión con todos, es revisemos con nadie. ¿Qué cosas hay pendientes que amarrar?
+
+ ¿Qué cuestión tiene ella de documentación, casos de uso, etcétera? ¿Sirvan a nosotros para poder hacer correcciones completas? A lo mejor en el inter de correcciones completas o cuando tengamos una PLP bien pulida, presentaría ya con los stakeholders, pero antes de los stakeholders irnos a realizar reglas.
+
+32:23 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, un paso intermedio. ¿Te refieres a PLP? Sí.
+
+32:27 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, lo ideal sería que ya nos briefeen. O sea, el PLP ya debería estar verificado desde el lado de ODI. O sea, ODI ya nos tiene que aclarar como este brief de, a ver chicos, esto es PLP, nosotros estamos incluyendo estos componentes.
+
+32:40 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ya con eso nosotros podemos proponer una mejora o...
+
+32:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ya sé el mapeo.
+
+32:44 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Verifiquemos primero con ODI.
+
+32:45 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, que nos briefee, y ya nosotros.
+
+32:47 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Bien, hoy tenemos la sala A3 a las 5 de la tarde. O sea, si ODI tiene ese espacio... Lo revisamos una vez. Esta ya puede empezar a verificar. Antes de hacer el mapeo y antes de pasar con stakeholders. Me gusta esa idea.
+
+33:00 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, hay que hacerle el comentario primero para que ella ya llegue con algo ya más puedo, porque si llegamos a la sesión y le pedimos brief, va a empezar a balbucear. Y lo que quiero es que ya llegue con un pongo lo operado de información para que nosotros podamos tomar el paso.
+
+33:17 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Va, la voy a buscar igual y la busco personalmente y a ver si tiene disponibilidad hoy. No lo movemos para mañana y aprovechamos para ver dudas de CLP. O sea, ha sido un poquito lenta la documentación, pero también ya entiendo cómo es su proceso y cuáles son las necesidades que quiere atacar. Entonces, pues sí podemos programar una sesión con ella para revisar esto pendiente de CLP y perifear PLP.
+
+ Luego tenemos En cuanto a, bueno, esto es menos urgente. Es en cuanto a las reglas operativas de Page Designer. Ahí yo me perdí un poquito porque ya no pude entrar a las sesiones con Chris y cuando entraron a la sesión con el equipo de Salesforce. Pero me quedé en que, o sea, sí tenemos mapeado, por ejemplo, definir la altura máxima de los Hero Banners, pero toda la semana pasada salieron un par de Hero Banners muy altos.
+
+ Ahí tenemos claridad de en qué el proceso? O sea, ¿Desde qué lado hay que empezar a acotarlo?
+
+34:24 - Alan Jeremy Jasso Vargas
+Sí.
+
+34:25 - Alan Jeremy Jasso Vargas
+Ahí, no sé si recuerdan que una idea que les planteé es tener sesión con el desarrollador de Anasisi, porque hasta donde entendimos, esta persona es la encargada de hacer los ajustes que provienen de Naye. Es decir, esto que mencionan, hacer más pequeñas las imágenes, Entonces, pero porque la persona que nos dio como esta, esta información no es la actual encargada de hacer los ajustes en cuanto a el front que une Salesforce y el Marketplace.
+
+ Entonces no sé si mañana podrá, podrámos tener sesión con, con este, con esta persona.
+
+35:09 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, yo ya para eso pedí, escribí, no sé si por el tema de la Mañana me dijo que va a intentar integrar a Front y a esta persona para poder platicar de cómo se está integrando actualmente su IA. Y, pues, esperamos que nos pueda apoyar con eso. Sí.
+
+35:28 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, de hecho, ahí te pido ayuda con dos cosas. Bueno, recuérdale, porque ya le había mandado un mensaje la semana pasada, pero recuérdale que nos interesa que incluya a su desarrollador, que nos pase su contacto para que yo lo pueda invitar. Y lo que sí, Si o si tienen que quedar hoy es lo de saber si ellos ya tienen Cloud o no. Aquí una pausa. Beto sigue avanzando con el Notion, pero se encontró que no puede vincular el Cloud de Multiplica con el Notion de Total Play.
+
+ Entonces ya estamos bloqueados otra vez por ese lado. Tendríamos que pedir Cloud de Total Play, pero al parecer aquí no lo están usando. Co-pilot. Entonces, como nos postularon la llamada de hoy para mañana con Anasesi, pues justo, o sea, quiero verificar si el equipo de Anasesi ya usa Clouds para ver a dónde nos podemos subir o a quién acercarnos. Y en caso de que no y que usen co-pilot, pues más bien nosotros hacer nuestro proceso paralelo.
+
+ O sea, pues ya rechazar el notion de aquí, usar el de multiplica y loguearlo con el de Entonces, o sea, está siendo un poco bucle, pero pues también ya empiezo a ver la luz al final de este túnel de documentación medio. Pero si no, o sea, que hoy nos diga qué onda. En caso de que sí usen Close, pues ya busca una llamada así súper breve de a ver con quién nos acercamos, qué hay que ayudar, etcétera.
+
+ Pero si te dice que no, pues ya, o sea, para hacer el proceso en paralelo. Sí. Y ya el último punto es lo de plazos, financiamiento y login, que está de tu lado, Jeremy. Y más bien quería preguntarte cuál es el avance de lo que has podido auditar. Sé que no has podido hacerlo como así profundamente porque han salido muchas cosas. Pero ¿cuáles son tus avances o hallazgos hasta el momento? Incluyendo bloqueos, ¿eh?
+
+ Ajá.
+
+37:31 - Alan Jeremy Jasso Vargas
+Sí, lo que he detectado es que básicamente seguimos en la misma No han hecho esta actualización de cambiarlo de la dirección. Todavía sigue en ese mismo punto. Solicita básicamente hasta tres veces la dirección.
+
+37:49 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Durante el registro? Sí, no.
+
+37:52 - Alan Jeremy Jasso Vargas
+Durante el registro y durante la compra.
+
+37:56 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ajá.
+
+37:57 - Alan Jeremy Jasso Vargas
+Y como el checkout, ¿no? Entonces siguen viendo esos, esos puntos. No ha cambiado. Pero pues sí, ha sido como un poquito entorpecido ese, esa task. Me gustaría que, pues después de entregar el video, hacer los ajustes que tengo pendientes del CLP de lluvia. Y pues ya toda la semana dedicarme ya a profundizar, a sacar eso, ese pendiente. Porque pues también no me deja dormir, porque fue también la construcción de Anovel, ¿No?
+
+ Entonces, puede que algún día de esta semana se levante con con ese pendiente y nos diga clave.
+
+38:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+A ver, dame un momentito, ¿Cómo? Necesito ese sentido y reactivar a lo de más allá desde.
+
+38:51 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, ya. No tengo. Ahorita no tienes en curso algo. Bueno, ahorita sería lo de mapear componentes, candidatos Y sí, más bien, pásale a Jessica lo de CLP.
+
+39:06 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y retoma login.
+
+39:08 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ahí también un comentario para Jessica y Beto respecto a CLP aplicado a servicios. Surgió la duda, o sea, Jamie propuso imágenes en rojo navideñas en el CLP. Entonces se veían bien, pero sí nos hizo alusión a Cinemex que había un banner con palomitas y así. Y eso nos llevó a la duda de presentarlo en el alignment de este jueves con Alex, traer a Cris y ver las reglas comerciales. O sea, no está tanto de nuestro lado, pero es un diagnóstico que salió a partir del diseño.
+
+ ¿Qué pasa cuando una campaña por color se asocia a una marca o una experiencia en particular? O sea, ahorita Navidad rojo y con palomitas es muy Cinemax, ¿no? Pero si en otro mes fuera azul, podría ser muy y Cinépolis. Entonces, digo, no nos toca tanto resolverlo. Entiendo que sería más del lado marketing, pero es una duda que surgió. Igual por si se les ocurre alguna idea para llevar el jueves, pero no lo veo como una necesidad de resolver de nuestro lado.
+
+ Y en cuanto a plazos y financiamiento, tú sí estuviste, ¿verdad, Jeremy, en esa sesión? Sí. Realmente ahí todavía no hay como un reporte de exactamente qué necesidad atacar, ¿no? Más que mejorar Este, ¿Lucas, Phil?
+
+40:34 - Alan Jeremy Jasso Vargas
+¿Me preguntas a mí? Sí. Ah, sí. Pues todo también proviene de Annabel, ¿No? Integrar estos, estos puntos en donde mencionarlo del crédito Total Play. De lo que nos mostró Alex, pues si hay mucho campo de oportunidad para poder mejorar el, la etapa del checkout. No sé si ahí, creo que tú, Jorge, nos apuestas a hacer capturas de pantalla, ¿no? Entonces, si me las compartes. Y también recuerdo que Alex nos apoyó.
+
+ Ah, no. Fue Beto, nos apoyó a grabar la sesión. Entonces, eso también me ayudaría a darle seguimiento.
+
+41:19 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Yo por el bloqueo que tengo por parte de Multiplica con el escritorio, no pude grabar nada. Después me abrí la rejilla.
+
+41:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, tengo yo bloqueado el escritorio.
+
+41:33 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Y screenshots o así es un pedo.
+
+41:38 - Unidentified Speaker
+¿A quién?
+
+41:39 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Yo creo que ahí lo que buscaría para avanzar es tener una sesión entre Jeremy, Chris y yo. Ya me había buscado Chris para contarme ciertas necesidades que hay en torno a financiamiento, pero se quedó ahí, ¿no? O sea, hay necesidades en torno a financiamiento. Lo de Alex fue una demo de cómo es la pasarela de pago, pero realmente no hay explícito cuál es la necesidad. O sea, la necesidad identificada es mejorar el flujo, ¿no?
+
+ Y mejorar tal cosa, pero no hay algo a profundidad. Entonces, prefiero que tengamos una sesión con Chris que nos dé sus ideas, o sea, si está visualizando esto como un apartado de mi perfil en el Marketplace donde puedas gestionar la parte de crédito y visualizar. Bueno, a Anabel también le interesaba mostrar el crédito así desde el Home gigantesco, ¿no? Entonces eso se tiene que mover a otro lado donde lo puedas activar, etcétera.
+
+ O sea, hay muchos componentes que, aunque no estoy en esas sesiones, vi que ya los tienen mapeados como la parte de biométricos. Eso al mismo tiempo se enlaza con lo del registro de perfil escalonado. O sea, como que tu registro sea con la información mínima y según los servicios que quieras acceder, vas ahí alimentando con más información. Entonces creo que va a ser más efectivo que, digo Alex ya nos dio la demo, pero mejor acerquémonos con Cris para empezar a identificar exactamente cuáles son las necesidades reales.
+
+
+
+43:18 - Alan Jeremy Jasso Vargas
+Perdón. No sé, también si valga la pena acercarnos con Roberto. Creo que nos dijo Cris y también nos dijo Jessica, que es como la persona encargada de, pues como de esa vertical, ¿no?
+
+43:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok.
+
+43:36 - Alan Jeremy Jasso Vargas
+Sí, ¿verdad Jessica?
+
+43:37 - Unidentified Speaker
+¿Era Roberto? Me late, entonces voy buscando esa sesión.
+
+43:42 - Alan Jeremy Jasso Vargas
+Sí, tal vez él tenga el mayor entendido, ¿no? Yo podría suponerlo. Él sabe más la necesidad y podamos acoplarnos a su, a su visión de esa vértica.
+
+43:55 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+De acuerdo, entonces, bueno, voy a preparar, a pulir esta lista de ocho, de ocho frentes con los responsables y cómo, cuáles son los pasos de cada una. Me falta priorizarla, pero ya con esto que platicamos, ya tengo más claridad de cómo acomodar las cosas. Igual si surge otra cosa, sobre la marcha, pues váyanme contando. Sé que, o sea, sí son muchas cosas en curso, pero creo que ya hay más panorama de por dónde, por dónde vamos a ir avanzando, al menos esta primera mitad de la semana, ¿correcto?
+
+ Sí. Ese tuya, esa parte de estos, creo que es más pequeño, ¿no? Lo que ahorita tienes asignado.
+
+44:36 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí. Pero tienes lo del MVP. Hay que revisar bien, en su momento, con Alejandro, las prioridades, porque Checkout, de lo que ahorita dices, Si vamos a requerir crédito, creo que vale la pena arreglar el chequeo. Si es un chequeo, te acuerda que no nada más es pagos, chequeo es todos los datos, el usuario, el resumen de los productos, cómo se ven los instrumentos, el resumen de las partes pagos, pagos.
+
+ Acordémonos que nada más es esa parte del financiamiento ahorita entra por estar Pero muchas otras veces, revisar qué onda si va a entrar en algún punto con Oxxo, con experiencias por empezar. Revisar bien en esa parte de pagos, no solamente si hay crédito, sino qué onda con toda la pasarela de pago, porque no es el mismo ya que usa mejor el señor BBVA que todos los que entran en Croce. O sea, si es muy choncho checkout, creo que bueno.
+
+ Y si nos vamos a llevar checkout y esta parte de servicios, priorizar bien con Alejandro, cuál va a ser, ¿no?
+
+45:43 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Por dónde vamos a ir?
+
+45:45 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Porque significa entonces que a lo mejor ahorita te voy a dejar en pausa. A lo mejor lo último que tocamos es PDP. Pero meternos a más detalle, por ejemplo, del PDP, tal vez por crédito deberíamos tomarlo. Pero sí entender bien qué toca cada cosa, a qué nivel tan transversal es ese proyecto para poder priorizar con ellos. Porque si no, yo siento que vos Si no llegamos con eso, en el momento en que presentes con nadie, por ejemplo en Checkout, te va a decir, ¿qué pasa con la PDP?
+
+ ¿Qué pasa con el Take Your Page? ¿Cómo se ve eso en los correos? Entonces, amarrar bien una lección, sé si hoy o en general esta semana, ¿qué prioridad tiene cada cosa para poder atacarles por las urnas?
+
+46:29 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Entender cuál es la actividad. Sí, o sea, por un lado me hace Bueno, hay varias cosas. Creo que para mejorar el checkout y también empezar a incluir la parte de crédito, sí se enlaza directamente con lo del login que ya está viendo Jeremy. O sea, ahí incluye estas variantes en tu auditoría, o sea, de cómo está influyendo el login hasta la parte del checkout, ¿no? O sea, si en el login ya te están pidiendo, bueno, en el registro ya te están pidiendo dirección, cómo lo podemos mejorar con MIAS hacia pasos más avanzados, dónde entra lo de los biométricos para la activación del financiamiento.
+
+ O sea, creo que lo que tú traes son como las primeras piezas para el checkout que estamos platicando. Ahora, si la prioridad cambia y nos piden primero atacar PDP, pues también bien, implicaciones como, o sea, sí podemos atacar el PDP, pero ya estamos dejando atrás el PLP, o sea, y al mismo tiempo eso puede tener implicaciones.
+
+47:41 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y creo que más que varios como partes, citas, telefones, reglas, varios como proyectos integrales, en el sentido, ¿qué me implica crédito? Crédito me implica, me implica desde el PDP, me implica checkout, me implica debería tener un dashboard donde ver qué implica cada uno, qué implica, por ejemplo, esta onda que se va desarrollando de servicios a veces de FGHI en lugar de verlo por partecitas. Si desarrollamos así, nos vamos a poner seditos.
+
+ Mejor varios como grandes proyectos en el sentido. Está Great, no? No, no, no, no. ¿Qué implica crédito? ¿Estas servicios o aparte de experiencias? ¿Qué implica todo eso? ¿Estas servicios sociales? ¿Qué implica todo eso? Y entonces ver cómo se cruzan para ver qué hay que atacar y ver si en algún momento, oye, ¿sabes que todos tocam GDP? ¿Cómo se ataca? ¿Cómo se va a mediar GDP? Pero ellos como a ese gran nivel que tocan el bono.
+
+
+
+48:51 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, que ahí, ojo, también. Sí, o sea, todos estos componentes se interrelacionan, pero si estamos atacando diferentes proyectos con diferentes alcances, o sea, me preocupa, por ejemplo, que avancemos con el MVP de salud, pero el CLP no esté estabilizado, o el PLP no esté ni empezado, ¿no? Y al final se va tener que retrabajar.
+
+49:19 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Por eso te digo, varios como grandes proyectos, más que como partes se ponen. Y en algún punto sí hacer como ese, esto que decías de cruzar y decir, a ver, ahorita ya tengo todo este contexto de este proyecto. Este proyecto toca ABCDEFG, esto que tengo listo, ¿qué me falta? Ah, de este ABCDEFG, ta, ta, ta. Y de ahí yo creo que puedo empezar. ¿Sabes qué? A todos les falta PLP. Cerramos PYP en el sentido a lo mejor interno primero y luego llevamos como grandes proyectos armados mecánicos.
+
+
+
+49:55 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, es que al final estos flujos macro son transversales a cada vertical. O sea, no hace sentido trabajar una vertical independiente. En el caso de servicios, sí, porque, o sea, que yo veo es que realmente ahorita estamos ejemplificando cómo va a quedar con la propuesta que estamos buscando implementar. O sea, realmente con Yuvia ahorita mi visión es que le mostremos esa adaptación para empezar a identificar necesidades específicas que aparte van a ser transversales al mismo tiempo con las de salud, como lo del calendario, a lo mejor que te invita a explorar mejor la las categorías, etcétera.
+
+ Pero sí veo bien hacer este mapeo. O sea, es como la matriz de componentes, pero más macro y por proyecto. ¿Tú podrías ayudarme con eso, Jessica? O sea, voy a mapearlo, esto, como ocho proyectos que tenemos en curso, chiquitos a más grande, y ver cuáles son las transversales que cruzan a cada uno de estos proyectos. El de video, pues, está out of scope. Entonces, no aplica. Pero sí, bueno, y aparte tienes lo de MVP, ¿no?
+
+ Sí. Lo de la matriz vuelo como segunda prioridad. O sea, ahorita lo primero es definir MVP, luego el cándido, bueno, lo que te pase, Jeremy, de CLP de servicios, y al final esta matriz de proyectos. Con Beto tenemos la coordinación con UX, seguir levantando Notion y validar lo de Cloud. Para ver si tomamos el camino de close interno o camino de close a través de Microflick. Y contigo, Jeremy, pues la auditoría de login y continuar con lo de crédito.
+
+ O sea, tienes más experiencia en esta parte de FinTech, pero pues el primer punto de partida justo es ver cuál es la información básica con la que tendríamos que iniciar el login. Y te va a buscar la sesión con Chris y con Roberto para que tengamos más detalles de las necesidades específicas de financiamiento. Sí. Bueno.
+
+52:03 - Unidentified Speaker
+Bien.
+
+52:03 - Alan Jeremy Jasso Vargas
+Súper.
+
+52:04 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Este, pues creo que con eso podemos cerrar. No sé si quieren agregar otra cosa.
+
+52:10 - Unidentified Speaker
+Todo ok.
+
+52:11 - Unidentified Speaker
+Va.
+
+52:12 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+En breve les paso esta lista de proyectos y su priorización y responsables. Va. Sí. También me platicas lo del plan de trabajo.
+
+52:22 - Alan Jeremy Jasso Vargas
+Vale. Para apoyarte con la infografía que me dijiste.
+
+52:26 - Unidentified Speaker
+Ah, sí.
+
+52:27 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Del flujo de trabajo. Sí. Exacto. Gracias. Bye.
+
+52:31 - Unidentified Speaker
+Nos vemos.
+
+52:32 - Unidentified Speaker
+Bye.

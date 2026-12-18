@@ -1,0 +1,651 @@
+Entendimiento Facets TotalplayShop
+Fri, Dec 4, 2026
+
+0:01 - Unidentified Speaker
+Hola Chirini, buen día. Hola Anaya, buenos días. ¿Cómo estás?
+
+0:16 - Alan Jeremy Jasso Vargas
+Muy bien, ¿y tú?
+
+0:21 - Nallely Velasco Flores
+Muy bien, también, gracias.
+
+0:28 - Alan Jeremy Jasso Vargas
+sesión dentro de una sala?
+
+0:31 - Nallely Velasco Flores
+No sé si te platicaron los chicos. No, de hecho no, no los he visto. Es la primera vez que voy a hablar con Jorge. Hola, hola. Hola Jorge. ¿Qué tal Nallely?
+
+0:50 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Un gusto.
+
+0:51 - Nallely Velasco Flores
+Mira si estabas tú en la oficina. Oye, no estoy por allá, pero pronto nos conocemos. Creo que te he visto en una sesión nada más. Puede ser. Ni nos presentaron.
+
+1:07 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Bueno, ya estamos coincidiendo. Te vamos a estar dando lata un poquito con dudas que tenemos y así. No, está muy bien.
+
+1:17 - Unidentified Speaker
+Perfecto.
+
+1:17 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Oye, pues quería tener esta sesión contigo porque traemos algunas dudas que queremos reflejar en las propuestas de diseño que estamos trabajando. Ahorita, una de las principales es sobre el comportamiento de los facets, cómo están definidos. Creo que ya estén más claras estas dudas, ¿no? Sí. A ver, por acá traigo unas notas. Sí, pues principalmente es eso, ¿no? O sea, cómo se construyen y cómo operan estos facets, bajo qué reglas, de diseño podemos implementarlas para poder reflejarlo en los diseños reales.
+
+ No sé si quieras platicarnos un poco más de eso y luego ya profundizamos en otras dudas.
+
+2:08 - Nallely Velasco Flores
+Les voy a compartir pantalla para enseñarles un poquito lo que tenemos. Lo que sí les es primero que nada. Los facets es algo que no traíamos en el radar, ni siquiera había como reglas establecidas. Todo lo que ustedes están viendo tanto en web como app es lo mismo y se alimenta al final de atributos que tienen los productos. Al no estar definido, no habían reglas como por ejemplo por categorías. ¿Ya ven mi pantalla?
+
+ El que no estuvieran definidos es, nosotros teníamos una que aplicaba para todos los productos, que es esta, a excepción del de compra a precio. Todos estos atributos, si un seller los llenaba, al final se muestran en web o en app. Algunas categorías ya las intentamos limpiar para que no aparezcan. Por ejemplo, que no aparezca si llenaron sabor en algo de moda que ellos no aparezcan. Pero digamos que éstos eran como nuestros básicos.
+
+ Ahora, ¿qué es la otra cosa que pasaba? Como no estaban definidos, poniéndole ejemplo de moda, nosotros teníamos, por ejemplo, tamaño y talla, que hacían algunos sellers, que su ropa la ponían algunos en talla y otros la ponían en tamaño. Aparecían de los dos lados estos atributos. Esto, aunque es tema de configuración, al final son como temas que tenemos que arreglar internamente, pero visualmente ahorita es como lo van a poder ver, no?
+
+ Cuando entren a categorías van a ver como atributos de este tipo que van a estar repetidos en información o que no coinciden tanto con la categoría que es. Va de acuerdo. Eso como primer punto. Ahora, les decía, ya intentamos hacer la limpieza como en las categorías 1 y las más importantes. Por eso es que ya, por ejemplo, en tecnología Cientran, ya nos va a aparecer marca, el color, la memoria, el tamaño, que es lo que te decía, ¿no?
+
+ Puede que en memoria repitan en almacenamiento la información, porque no estaba tan definido para los ¿Dónde iban a tener que colocar esto? Capacidad, procesador y eran como los básicos, que era la listita que yo les enseñaba aquí. Ahora, ¿qué es lo que hicimos? Y con todo lo que salió de Facet es, la semana pasada le compartimos a sistemas una lista más grande de qué atributos queremos por categoría y atributos extras, igual por categoría, que son todos los de aquí.
+
+ Para que ahora sí ya la información que sube el seller ya sea totalmente pendiente de la categoría a la que van a subir su producto. Pero bueno, esto es nuevo y apenas están creando los atributos para que podamos llenarlo. Y adicional. Bueno, estas son algunas de las reglas que estamos intentando formar como primer paso, que serían, uno, los valores y productos que no se muestren. Al parecer esto ya pasa.
+
+ O sea, no hay algún, hasta ahorita no hemos visto algún producto que, algún valor que esté y que no haya producto. Que no existan estos atributos vacíos. Que las marcas sean duplicadas, marcas y atributos en general, homologarlos, ¿por qué? Lo que les decía, pasa que al final como lo cargaba el seller es como se ve, entonces van a ver el color morado en mayúsculas, minúsculas, repetido, ¿no? Eso es algo que tenemos que trabajar, por eso lo traemos pendiente en cuestiones de catálogo.
+
+ El orden de opciones lo traigo pendiente porque, que ver con Chris y queremos que los valores sean de manera, si tienen una relevancia alfabéticamente o por cantidad de productos o qué es lo que necesita. Hasta ahorita lo definido es que, por ejemplo en marcas, que sean como las marcas más importantes. Esto sí lo puedo hacer para las primeras marcas que se ven aquí. Aquí. De ahí en adelante, me da la opción de que cuando le das ver más, ya sea en orden ascendente o descendente, todas las que aparecen abajo.
+
+ Por ejemplo, en este caso, yo coloqué Samsung, Apple, Hisend y Motorola y Nintendo como marcas visuales, las primeras que aparecen, y esto lo coloqué solo para tecnología. El precio, los precio, estos rangos de precios siempre van a aparecer. Y ese no es un atributo por producto, sino que ya viene definido por Salesforce, que es lo que llevamos como plataforma para filtros. Y sí está apareciendo para todas las categorías.
+
+ Creo que me he dado rojo mucho. Filtros seleccionados, lo tengo pendiente porque, Ayer notaba en la aplicación que como que seleccionabas una marca, se tardaba un poco y te cerraba la selección. Sí te arrojaba los productos, pero te quitaba la selección de la marca o te lo escondía. Entonces, ya no sabes qué es lo que tienes seleccionado. Ya se lo reporté a sistemas, pero bueno, sería algo importante a tomar en cuenta.
+
+ Navegación por categoría, actualizar los filtros de acuerdo disponibles para cada categoría para que por ejemplo en tecnología si te van a aparecer todas las marcas cuando tú te vayas a pantallas pues sólo te aparezcan las pantallas las marcas que están en pantallas esto ya lo tengo por en temas de configuración ayer me lo entregaron pero estoy haciendo pruebas y que se deba permitir combinar diferentes es filtro.
+
+ Si te das cuenta, aquí tengo varias cosas pendientes porque es algo que apenas estamos haciendo, tanto en configuración como sistemas. Incluso apenas está viendo funcionalmente en Salesforce como qué opciones tenemos. Bueno, de acuerdo.
+
+9:27 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, justo nos interesaba hacer base de este tema porque hubo la solicitud de que nuestros mockups de CLP incluyan al menos 8 facets o características de personalización. Sin embargo, al hacer un mapeo de lo que está operando activamente, encontramos que no alcanzábamos a cubrir este requerimiento de 8 características personalizables, ¿No? Sobre eso, tenemos un mapeo de lo que está operando y categorías que estamos sugiriendo, según diferentes flujos de navegación por categoría.
+
+ Este, sin embargo, pues justo no quisimos implementarlo ver qué es lo que está, cuál es el nivel de avance. Justo en esa sesión que coincidimos, que se mencionó que estaba este proceso de depuración y de reorganización de las categorías, entonces pues te pediría que estemos en contacto cercano para poderlo replicar tanto en los diseños como en nuestra documentación. Sé que esto está todavía en una fase temprana, de mejora?
+
+
+
+10:34 - Nallely Velasco Flores
+Sí, justo, hay muchas cosas por definir y muchas cosas por arreglar y sobre todo el catálogo pues si llega a ser un poco ya más tardado con lo que ya tenemos porque estamos hablando de que son un millón de productos que tenemos que ajustar para que se vean correctamente en los facets porque no sólo son los facets sino todo lo que se va a visualizar dentro de ellos. Los 6 ya se va a poder cubrir cuando nos hagan estos campos, porque si te das cuenta, pues ya vamos a tener un poquito más de atributos de lo que teníamos actualmente y ya están definidos por categoría.
+
+ Entonces, eso ya lo podrían cubrir, bueno, tomando en cuenta que serían los atributos y después la fase del llenado de los sellers para que hagan este llenado de información.
+
+11:30 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Va, de acuerdo, sí, o sea, nos interesa estar al tanto de qué es lo que se está implementando para poderlo, justo, ¿no?, retomar. Este, y en ese sentido, bueno, no sé si tengan otras dudas sobre este tema de los facets, si quieran agregar algo más.
+
+11:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Yo sí.
+
+11:50 - Unidentified Speaker
+Ajá, cuéntanos.
+
+11:51 - Alan Jeremy Jasso Vargas
+Una pregunta, ahí está. Una pregunta, Nayib. Oye, esto es lo que yo estoy entendiendo, es que configuración de los facets es dentro de Salesforce, ¿Cierto? Sí, correcto.
+
+12:05 - Unidentified Speaker
+Mira.
+
+12:05 - Alan Jeremy Jasso Vargas
+Y esas adecuaciones que tú estás solicitando, pues el equipo de TI o algún dev entra a Salesforce y hace estas actualizaciones.
+
+12:19 - Nallely Velasco Flores
+Estas actualizaciones, estos facets y estas actualizaciones, ellos solo me van a ser los atributos en Miracle, que es donde hace el llenado el seller. Estos van a viajar a Salesforce y en Salesforce yo voy a definir cuáles queremos que se visualicen en app y web.
+
+12:41 - Alan Jeremy Jasso Vargas
+No sé si ahí respondo tu pregunta. Sí. Ok. Estás mostrando esa configuración. Exacto. Sí, mira.
+
+12:48 - Nallely Velasco Flores
+Este es mi nivel de categoría. Que son autos, bebés, etc. Si yo entro a autos, aquí están todos los atributos. Me van a aparecer todos los demás atributos. Y aquí abajo yo voy a definir cuáles quiero que se vean en esa categoría. Es mucha talacha, por eso les digo que es un poco tardado, tendría que definir primero los a nivel 1 que son 20-21 categorías y después de ahí pues los niveles hacia abajo.
+
+ Seguramente algunos los vamos a dejar como predeterminados para las categorías para que siempre nazcan con alguno por default, pero para definiciones exactas digamos que es así, cómo se van agregando.
+
+13:43 - Alan Jeremy Jasso Vargas
+Oye, a nosotros nos habían compartido un Excel que teníamos el entendido que pues toda la base de datos de los productos y estas categorías. Y de hecho estábamos prototipando con base a ese Excel. ¿Sabes si este Excel que nos compartieron, que no lo tengo a la mano, muestra esta actualización que nos estás compartiendo?
+
+14:07 - Nallely Velasco Flores
+No, seguramente no, porque lo que les acabo de compartir así temas fue, te digo, hace como una semana. Ok. Menos. Entonces, si quieres, pásamelo y te puedo decir ahí qué es lo que está. Porque incluso van a limpiar varios atributos. O sea, hay atributos que no eran funcionales y los van a eliminar. Entonces, se va a reducir en cuestión de atributos como que no nos funcionaban y van a agregar todo lo que les decía por categoría.
+
+
+
+14:41 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+OK. Oye, Nayem, ¿y hay alguna categoría que estén priorizando en este momento sobre la cual tengas más avance. Usualmente a nosotros nos piden ejemplificar los flujos de tecnología y de moda. Entonces, de pronto, si hay una categoría, bueno, si una de estas categorías ya está más pulida, nos podemos alinear para seguir prototipando sobre esa línea.
+
+15:06 - Nallely Velasco Flores
+Sí, seguramente va a ser tecnología. O sea, es casi un 100% de que sí. La funcionalidad de cómo agregar los atributos, me lo pasaron ayer, y los atributos por categoría aún no me lo suben a Miracle, no puedo hacer el llenado aún. Entonces, digamos que hasta que me suban esos atributos y yo pueda hacer el llenado, ya lo voy a poder aquí reflejar en web. Pero con todo lo que tenemos ahorita, sí va a ser como tecnología la que tenga mayor prioridad, viendo como con mayor orden y con todo lo que, lo que van agregando ellos.
+
+
+
+15:48 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Súper, de acuerdo. Entonces para, bueno, cuando tengamos que generar nuevos mockups, ahorita viene el de PLP, pues seguramente te estaremos buscando para validar en qué va esta nueva categorización y depuración de los atributos. Claro. ¿Hay algo más que quieran comentar?
+
+16:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Yo tengo duda con los atributos. Cuando el seller tiene que cargar los productos, ¿los atributos ya vienen por default definidos desde acá de nosotros o los atributos los va creando el seller?
+
+16:25 - Nallely Velasco Flores
+No, nosotros los definimos. Por eso es que antes, digo, siempre los hemos definido, pero antes estaban, Era lo único que estaba definido para todas las categorías. A todas las categorías les aparecía esto. Lo que ahora se hizo es que se negocia como más específico. Entonces, digamos, estos que están en verde van a aparecerle a todos. Estos de tienda le van a aparecer solo a shop. Y estos atributos extra y estos que eran como atributos variante, que son los mismos que aquí están en gris, son los que ya les van a parecer específico para cuando bajen una plantilla de tecnología, de hogar, de moda, etcétera.
+
+
+
+17:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Oye, Naye, y con respecto a cuando hacen el llenado de estos atributos, lo que estaba viendo es que, por ejemplo, vi que en color si ponen azul y se les va una A, ese atributo se carga como un facet independiente, ¿cierto? No hay como un proceso de curación. O sea, no hay alguien que esté revisando que esos facets que está escribiendo el usuario se empaten con los que ya existen?
+
+17:36 - Nallely Velasco Flores
+No, te va a decir ahí, o sea en Miracle vamos a poner ciertas reglas, incluso ya hay algunas en marca, por ejemplo te hacen la transformación en mayúsculas para que justamente al menos estén todas las marcas en mayúsculas, pero no hay una limitante donde tú le digas si marcar un error o no lo voy a asociar como al facet. No, ahí sí el resultado viene de cómo lo agregan ellos. Sí podemos definir ciertas reglas, pero hay muchas cosas que no podemos limitarle al seller.
+
+ Ahora, sí el equipo de catálogo revisa los productos como van llegando, pero como es muy manual, la verdad es que está un poco complicado el el encontrar ese tipo de cosas, ¿no? O sea, ellos, por ejemplo, cuando aceptan un producto, un segundo. De hecho, estábamos ayudando con Chris y podemos meter algo con Nia para que nos ayude un poquito. Y también tuvimos una sesión ayer con Miracle para algunas mejoras que atraen, entonces puede que nos ayuden como en estas cosas.
+
+ Pero ahorita, actualmente, como es manual, es un poco complicado y se te va a arrojar el resultado que ellos pongan. Ok. Es que no señal, pero también con.
+
+19:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Oye, y estos atributos? Son los que tenemos en especificaciones, ¿cierto?
+
+19:23 - Nallely Velasco Flores
+Estos que tenemos, sí. Mira. Estos, por ejemplo, estos son los productos nuevos que tenemos actualmente. Son 213,000 productos nuevos. Cuando ellas aceptan un producto, literal, tienen que entrar al producto que llegó y aquí es donde van a revisando su información. Pero, por ejemplo, en este producto, ¿no? Si la marca no coincide, está un poquito complicado. Puede que se den cuenta, pero sí va a haber como este error manual de que no ubiquen que la marca no se escribe así, pusieron doble A o cosas así.
+
+ Esto es lo que hacen, revisan todos los atributos aquí y ya aceptan el producto si es que ven todo OK. Pero imagínense 213,000 productos. Está un poco complicado. Por eso es que van a ver ahí, les digo, estos resultados que les aparecen en los facet, sí les cuadran un poco. Es parte de la limpieza que debemos de hacer. Tanto con los que ya tenemos, con los nuevos que van llegando. ¿Vale? Súper.
+
+20:41 - Unidentified Speaker
+De acuerdo.
+
+20:42 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Si no tenemos otras dudas sobre los facets, queremos aprovechar esta sesión también para platicar sobre el Page Designer. Detectamos algunas inconsistencias entre, bueno, por un lado, las propuestas de diseño que estábamos pensando versus el manual que nos compartieron con las medidas para compartirte los ejemplos que puedas vestir. Y bueno, y aparte con la biblioteca del sistema de diseño de UX. Ahí les dejo la palabra para que nos vengan a contextualizar con mayor detalle, pero queremos revisar como ciertas dudas puntuales de algunos componentes.
+
+
+
+21:29 - Unidentified Speaker
+Ok, ok.
+
+21:30 - Unidentified Speaker
+¿Quieres que me hice?
+
+21:32 - Alan Jeremy Jasso Vargas
+Ah, bueno, sí.
+
+21:34 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Tú qué hiciste las imágenes y detectaste las diferencias? Cuéntanos más. Sí.
+
+21:41 - Alan Jeremy Jasso Vargas
+Bueno, en la semana me acerqué contigo, Neye, para compartirte un zip que contenía todas las imágenes. Nosotros nos basamos en las dimensiones de un manual que nos hicieron llegar. Cuando tú implementaste estas imágenes, nos dimos cuenta que las medidas de esas imágenes no hacían match con lo de ya tal cual en Total Planeshop. Entonces, después en algunas sesiones, pues nos platicaban que el equipo de T hace ajustes dentro de Page Designer para mejorar las dimensiones de las imágenes.
+
+ Entonces, pues nuestra duda es estas configuraciones de en cuanto a las, a la altura de las imágenes, las dimensiones de las imágenes, ¿tú las haces dentro de Page Designer o cómo, cómo funciona eso? Y si nos podrías compartir el flujo que tú haces para subir estas imágenes dentro de Page Designer para nosotros entender cómo sucede eso y cómo se proyectan ya en producción en Total Play Shop y en el CLP.
+
+
+
+23:00 - Nallely Velasco Flores
+Si quieren les enseño cómo está configurado. ¿Sabes qué pasó? De hecho, ¿te acuerdas que te había dicho que si podíamos tener una sesión? Porque sí había como cosas raras con medidas y todo, pero bueno, la primera respuesta que si hago como algún cambio en cuestiones de medidas dentro del page, no, tal cual subo las medidas, o sea todo lo que tú me pasas yo lo subí, sí había como ciertas cosas que eran de sistema y de hecho actualmente están revisando porque ya no te busqué porque me pasaron las imágenes reales porque ayer tenían una presentación entonces si te das cuenta ya tecnología ya está como armado conforme ya querían que se viera en producción La teoría de lo que creemos que está pasando, porque incluso aún lo siguen revisando en sistemas, es que cuando subimos la imagen justamente ellos están comprimiendo la imagen y están haciendo un cambio de medida y se está haciendo más pesado incluso.
+
+ Porque tú me la habías pasado creo que en formato... ¿En qué formato me la pasaste? Y después me dijeron que querían que fuera en formato web que para que pesara menos pero lo que decía Chris es que cuando bajaba la imagen ya estaba muy pesada y ya no tenía las mismas medidas. Ayer se empezó a alentar mucho mucho la página cuando yo empecé a cargar más banners entonces justo pensaban que era por el peso que nosotros le estábamos dando pero ya cuando vieron y tenía otra medida, justo dijeron a lo mejor si es que ellos están haciendo un cambio.
+
+ Todavía lo están revisando, pero sí, sí hay algo como de su lado de ellos. Las medidas, digamos que nosotros tuvimos, son las que tienen que ser. Esta es mi página de diseño, que es lo que se muestra en tecnología. Yo tengo aquí ya dos espacios uno para web y uno para si te das cuenta ya son dos tamaños distintos porque justo este banner si se ve ahorita en app. Yo pongo una liga hacia donde lo voy a direccionar en este caso a pantalla y el link a donde va a ir ¿No?
+
+ Que este caso es a CLP y ya es digamos todo lo que yo hago para cargar la imagen pasa lo mismo para las otras cartas incluso en esta ajustaron el tamaño en que la cargue porque querían que se vea un poco más pequeño creo que era más alargado el tamaño que tú me pasaste pero Chris y Rafa quería que fueran un poquito más pequeños entonces esos si cambiaron la medida pero de nuestro lado por si ves como hay el cambio ahora en estos recuerdo que en primer momento creo que habían pedido que yo pusiera el texto pero no sé ahí como que después hubo un cambio creo y hicieron que el texto ya venga de la imagen entonces en estos ya viene el texto aquí ya no lo tengo que escribir yo por eso ya no te pedí como más imágenes porque literal eran todas esas que no tenían texto los carruseles de Einstein lo mismo en primer momento yo voy a poner el texto que era este, pero ahorita ya no, ya va a venir de la imagen.
+
+ Entonces este texto está igual, lo mismo. Ahorita, aunque me abrieron los dos espacios, a partir del primer banner que les enseñé para abajo, todos los que se ven solo son para web. ¿Qué otro? Ah, las tiendas aparecían en primer momento con un texto blanco aquí. Lo estaba pintando sistemas por error, ya lo quitaron. Ya ahorita ya solo se ve el texto del banner. ¿Va? Y te digo lo mismo, yo solo cargo los banners y los dirijo.
+
+ Marcas destacadas, creo que de estos no me pasaste, pero bueno, son los logos. Y ya, aquí son puros carruseles de Einstein. Lo mismo, el texto viene en el banner. Cambios que hicieron. Había un espacio enorme aquí entre el banner. Bueno, de hecho ayer ya se veía bien este banner a la medida. Hoy están revisando porque otra vez ya se ve todo grandote. Habían unos espacios aquí, ya los quitaron. ¿Qué más arreglaron?
+
+ Déjame que acuerde. Es que sí arreglaron como varios detallitos. Se veían como muy pegados los facets con toda la información de acá. También ya lo ajustaron un poco.
+
+28:09 - Alan Jeremy Jasso Vargas
+Y... Ya quitaron tiendas, marcas y tiendas, ¿no? Arriba, el carrusel. Tiendas oficiales y marcas creo.
+
+28:18 - Nallely Velasco Flores
+Ajá, este el que te decía que le quitaron como su texto blanco que estaba mal. Sí, estamos bien, estamos juntos. Y creo que ya. ¿Te acuerdas que te pregunté de uno que estaba como pintado en color? Eran como cuatro productos y el fondo estaba como de naranja acá. A ver si lo tengo aquí.
+
+28:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Oye, Naye, por ejemplo, con el tema del banner, si necesitáramos o necesitan del lado de marketing un banner más pequeño, ¿tú tienes la opción de cambiar esas variantes del banner? ¿O viene ya configurado el tamaño y si meten una imagen pequeña queda ese espacio en blanco abajo? ¿o cómo funciona ahí?
+
+29:10 - Nallely Velasco Flores
+Sí, sí es. O sea, si el banner es más pequeño, sí quedan los espacios blancos. O sea, no se ajustan. O sea, por ejemplo, en uno nos pasó.
+
+29:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y, por ejemplo, ¿recuerdas que en Home tenemos un banner más pequeño en medio que es para la sección de streaming y así Sí. Ese banner que estamos colocando, no sé si ahorita esté en productivo, pero es un banner un poco como un cintillo. Ese banner solamente está configurado en tu page designer para que solamente se pueda agregar desde, solo al home. No puedes traer estos banners a otras secciones de las páginas.
+
+
+
+29:56 - Unidentified Speaker
+¿Cuáles, perdón?
+
+29:57 - Nallely Velasco Flores
+Es que no sé si ya lo están implementando.
+
+30:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No, creo que no.
+
+30:02 - Alan Jeremy Jasso Vargas
+Creo que no.
+
+30:03 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Es un banner un poco más delgado y la idea era este banner para no ocupar tanto espacio en la pantalla. A lo que quiero llegar es saber si tú puedes ocupar elementos de otras páginas sobre CLP, por ejemplo.
+
+30:23 - Nallely Velasco Flores
+Ah, ya. No. Normalmente ya están definidos los componentes que puedo usar para cada página.
+
+30:30 - Unidentified Speaker
+Ah, por página.
+
+30:32 - Nallely Velasco Flores
+OK. Porque, por ejemplo, las marcas o las tiendas oficiales, Estas ya estaban diseñadas en primer momento para CLP o para el home, ¿no? Desde aquí. Y aunque ya estaba el componente, yo no lo podía ocupar todavía para los CLPs, o sea, para categorías.
+
+30:50 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ah, ¿te lo tiene que configurar sistemas? Aunque sea el mismo componente, ¿tienen que llevarlo a la configuración?
+
+30:57 - Nallely Velasco Flores
+A la otra página de diseño, sí. Porque yo tengo una página de diseño de CLP, de SLP. De pdp casi no lo ocupo pero si hay una página de diseño para pdp y ya. Por ahora. Tengo obviamente la de web y la de app por separado.
+
+31:21 - Alan Jeremy Jasso Vargas
+Ah, o sea tú manejas los dos productos, aplicación y marketplace.
+
+31:27 - Nallely Velasco Flores
+Sí, o sea por ejemplo yo aquí pongo web y esta página de diseño de web es todo lo de web, todos mis banners de web. Y la de app es otra. Entonces, por eso los componentes los tienen que hacer, aunque los tengan, los tienen que meter a la página de diseño. Esta es mi página de app.
+
+31:53 - Alan Jeremy Jasso Vargas
+Y es que, o sea, no, bueno, yo tenía, tenía el entendido o como que tenía de que Page Designer era una plataforma, pero ya estoy entendiendo que pues tal cual es una página de diseño que te permite configurar el Salesforce, porque Salesforce está integrado al Marketplace, a Total Play Shop y también a la aplicación ¿No?
+
+32:15 - Nallely Velasco Flores
+Correcto.
+
+32:16 - Nallely Velasco Flores
+Por ejemplo, para cada categoría yo tengo que sacar una página por categoría. Esta, por ejemplo, es tecnología. Es mi nivel uno. Todo lo que se muestra de tecnología. Pero a partir de aquí ya es audio, videojuegos, smartphones. Entonces tengo que abrir una página para cada subcategoría.
+
+32:38 - Alan Jeremy Jasso Vargas
+A mí no me queda todavía claro, perdón.
+
+32:42 - Nallely Velasco Flores
+No, ustedes pregunten, es momento. Oye, a ver.
+
+32:47 - Alan Jeremy Jasso Vargas
+¿Qué pasó?
+
+32:48 - Alan Jeremy Jasso Vargas
+Y bueno, o sea, mi pregunta va a ser, ¿Cómo entran los steps aquí? Porque pues es Salesforce y Salesforce supongo que pues hay un punto, es configurable. A ver, en la semana, pues nos dimos cuenta que las medidas no iban hacia el manual. Y tú subiste y pediste una modificación en cuanto a las dimensiones para que se adecuaran. TI ¿Cómo entró aquí a hacer esas adecuaciones? ¿Sabes qué es lo que hizo?
+
+ O sea, entró a Salesforce, movió algunas configuraciones o no tuvo nada que ver Salesforce, sino entró al backend o al frontend de Total Play Shop y ahí hizo esas adecuaciones.
+
+33:45 - Nallely Velasco Flores
+Te mentiría si te conteste esa pregunta. No, la verdad no sé. O sea, sé que, a ver, por ejemplo, ayer que subí con Adri. O sea, sé que ellos hacen adecuaciones en cuestiones de código. No, no he visto que lo hagan dentro de Salesforce. Ok. Y me dijo que hay alguien más de front. Me dijo yo no soy front. Hay alguien más de front que está haciendo estos cambios de medida. Entonces me imagino que sí es en esa parte.
+
+ Aparte de Salesforce. Ajá. Que son las personas que están están haciendo que se compriman las imágenes y que se hagan más pesadas.
+
+34:25 - Alan Jeremy Jasso Vargas
+Obvio que está bien raro, ¿no?
+
+34:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Tú entiendes cómo podría ser eso?
+
+34:32 - Unidentified Speaker
+Necesitas varias mayas, ¿eh?
+
+34:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Yo estoy entendiendo, cada que necesitas configurar una categoría, tú tienes que ir manualmente agregando las imágenes por cada categoría. Si la categoría tiene múltiples niveles y queremos pintar en los múltiples niveles diferentes componentes e imágenes, ¿tú tienes que ir subnivel tras subnivel configurando cada uno?
+
+35:04 - Nallely Velasco Flores
+Sí. Sí. Por ejemplo, si me voy a tecnología o a una más menos conocida, farmacia. Siempre cuando se crea una categoría por default nos va a dar el resultado de los facets como predeterminados que están ahorita y a partir de donde dice ordenar para abajo, una lista de productos. Si yo quiero agregar todo lo demás, carruseles de Einstein, banners, etcétera, tengo que y crear una nueva página de diseño para esa categoría y me aparecería así y entonces ahí subo todo.
+
+ Ese es a ese nivel. Ahora quiero crear en equipo y accesorios médicos otra página de diseño para que dentro de ésta me salgan banners. De hecho miren, ésta por ejemplo no tiene nada, no tengo una página para ésta, entonces por default sólo me da resultado de productos. Si yo quiero aquí agregar todos los componentes, pues tengo que irme a Salesforce y crear la página para equipos y accesorios médicos.
+
+
+
+36:20 - Unidentified Speaker
+OK.
+
+36:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Oye, y con respecto a los facets desde el page designer, ¿tú puedes prender, apagar los facets o esos vienen por default desde Salesforce?
+
+36:33 - Nallely Velasco Flores
+Estos que están aquí ya vienen por default, habíamos como acomodado, pero yo los puedo apagar. O sea, yo puedo apagar, yo podría hacer que no aparezcan todos estos. Actualmente ya tengo la decisión de apagarlos y agregarle más, pero pues ahorita te digo, no tengo atributos para agregar más. Entonces, por eso están los que los que teníamos desde antes.
+
+37:07 - Alan Jeremy Jasso Vargas
+Rango de precio en nuestros documentos no los tenemos, ¿verdad, Beto? No.
+
+37:12 - Unidentified Speaker
+¿Deslizable?
+
+37:12 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Nos lo acaban de actualizar, pero sí estaba fuera de lo que nosotros habíamos levantado.
+
+37:18 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Oye, pero en tu menú lateral ya habías excluido del alcance de esa propuesta ese navegador, ¿no? Exactamente.
+
+37:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y ahorita parece que está ya en productivo. O sea, no había visto esa parte. Ese slide. ¿Lo acaban de agregar?
+
+37:36 - Nallely Velasco Flores
+¿Es nuevo? ¿Cuál, perdón? ¿El de por precio? No, ya estaba.
+
+37:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ese siempre ha estado.
+
+37:43 - Nallely Velasco Flores
+Ahora está más bonito porque como que le dieron otro diseño. Ayer, de hecho, de ayer a hoy. No, de antier a hoy. Pero sí estaba el rango de precio.
+
+37:58 - Alan Jeremy Jasso Vargas
+Oye, ¿y sabes quién hizo esa actualización? Viene como configurado dentro de Salesforce? Es como lo que dices, pues resulta que Salesforce me ofrece este componente y alguien de TI lo activó. O sea, a ver si TI hizo magia y lo implementó dentro de Total Play Shop.
+
+38:19 - Nallely Velasco Flores
+Ese componente ya era un componente que tenían en Salesforce desde que crearon como todos los atributos y lo habían asignado como al nivel principal de categoría por lo tanto lo heredan todas las categorías hacia abajo.
+
+38:36 - Alan Jeremy Jasso Vargas
+¿Y el aspecto?
+
+38:38 - Nallely Velasco Flores
+Lo que les decía, ya lo puedo quitar y poner.
+
+38:44 - Alan Jeremy Jasso Vargas
+Pero mencionaste que ahora está más bonito.
+
+38:48 - Nallely Velasco Flores
+Sí, está más bonito para que yo lo pueda acomodar, pero aún no está acomodado. O sea, por ejemplo. Si yo me meto a Salesforce, digamos que tienda es el nivel 1 de categorías, o sea estructuralmente, luego sigue Total Playmall y luego mis subcategorías. Digamos que todos los atributos que yo les enseñaba en gris están a nivel tienda, o sea nivel 1, por lo tanto los atributos se heredan hacia abajo, todo se hereda hacia abajo, entonces nos van a aparecer todas, categorías y subcategorías.
+
+ Lo que ahora yo tengo que hacer es entrar a cada categoría o subcategoría y definir qué es lo que quiero que se muestre, qué es lo por que ejemplo, les si decía. Yo O aquí sea, quiero que en autos ya no me aparezca, no sé, a ver, voy a entrar a autos, ¿qué es lo que aparece? Aparece marca, comprar por color, por precio y material. Si yo no quisiera que aparezcan por marca, aquí lo bloqueo y deja de aparecer.
+
+ De hecho, antes aparecía peso y size, porque los sellers habían llenado esos atributos, pero aparecían pesos 0.1, talla, cosas que nada que ver, los bloqueo y se apagan y dejan de aparecer. Si yo quiero que ya no aparezca marca, pues la apago aquí y deja de aparecer. Ahora, si quiero que aparezcan más atributos que son los que me van a agregar, que no sé, en autos aparezca el voltaje, no sé ya los tengo que agregar acá abajo estos atributos para que aparezcan en los fases esto por categoría el de por precio aquí está comprar por precio si yo lo bloqueo deja de aparecer para autos y pues así es Digamos que todo lo que yo les mostraba aquí, lo tengo que hacer dentro de Salesforce.
+
+
+
+41:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Oye, Naye, ¿eres la única que puede entrar a hacer estos ajustes o hay más personas que pueden estar haciendo los ajustes?
+
+41:18 - Nallely Velasco Flores
+O sea, TI puede hacer esos ajustes, pero no los hace. OK.
+
+41:23 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Tú eres la responsable de Salesforce. A nivel cara al usuario.
+
+41:29 - Nallely Velasco Flores
+Sí, ya me va a ayudar alguien más, pero sí.
+
+41:34 - Unidentified Speaker
+Qué bueno.
+
+41:35 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No sé si tocaron el tema ahorita que no estuve, pero tengo mapeado que hay categorías que son por temporalidad. Y ya tenemos algunos componentes para la barra de navegación secundaria, chips de categorías, incluso para estos atributos personales. Pero queríamos validar también. Bueno, creo que ahorita ya lo explicaste cómo armas las categorías, pero me parece que esta funcionalidad está implementada ya en el Marketplace o está pendiente.
+
+
+
+42:13 - Nallely Velasco Flores
+Atributos por categoría. Atributos o landing.
+
+42:17 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Más bien son categorías, o sea, como que tenemos mapeadas navidad por decir algo no regalos de navidad y como que hay metas cuáles son los regalos más vendidos en esa temporada o ahorita navidad ese tipo de cosas ya tenemos contempladas por ejemplo en la navegación en la barra de navegación secundaria este poder personalizar el orden de aparición de las categorías y agregar algunas por con las características de personalización, me parece que también ya está, bueno, más bien está contemplado que se pueda ampliar para esto y en los carruseles de categorías, ¿no?
+
+ También hay algunas funciones más personalizables, pero bueno, por un lado entiendo que lo estás armando como nos lo ejemplificaste, pero ahí necesitarías de nuestro lado algún tipo de coordinación para hacer funcionar esta parte?
+
+43:21 - Nallely Velasco Flores
+A ver, es que los landings ya existen. Ah, ok.
+
+43:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Son un poco laboriosos también.
+
+43:29 - Nallely Velasco Flores
+O sea, sí necesitan ahí como mejoras internas de configuración, pero sí funcionan. Por ejemplo, si ahorita yo quisiera hacer un landing de Navidad, yo creo otra categoría aquí que diga Navidad. Y dentro de esa categoría, puedo crear subcategorías que, no sé, celulares o todo lo que yo quiera meter para Navidad o meter todos los productos que yo quiera para Navidad, solo voy y selecciono todos mis productos y lo meto sobre esa categoría.
+
+ Y entonces, esa de Navidad, para mí, que es una categoría que yo pueda arrastrar aquí y que me va a aparecer aquí también. Que es así como lo hemos venido haciendo por temporalidad. Los landing y como es una categoría yo la puedo personalizar ya como una categoría misma a eso me refiero a que puedo poner ya todos los componentes que me van a dar para estos espacios no entonces va a decir navidad y entonces ya puedo agregar un banner aquí cards promocionales e intent si quiero tiendas marcas, todo lo que yo quiera agregar.
+
+
+
+44:46 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, perfecto.
+
+44:47 - Unidentified Speaker
+Entendido.
+
+44:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Naye, con respecto, cuando el seller está haciendo, está mandando los productos, ¿el integrador arroja todos los atributos de los productos?
+
+45:02 - Nallely Velasco Flores
+¿O ahí cómo funciona? Este, arroja los atributos que Ellos tienen, me refiero a que, o sea, no nos llegan sus atributos, vamos. Si ellos tienen un atributo extra que nosotros no tengamos, no lo pueden mandar. Ellos se adaptan a nuestros atributos. Entonces, por ejemplo, si solo coincide el nombre y descripción con lo que ellos tienen, solo nos van a mandar eso.
+
+45:32 - Unidentified Speaker
+OK.
+
+45:32 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Oye, ¿y podemos nosotros solicitar a sistemas algún tipo de filtro para, por ejemplo, estoy en tecnología, estoy viendo tamaño y en la sección de tamaño viene 23.8 pulgadas, 36 piezas, 40, 42 milímetros. ¿Nosotros podemos solicitar algún tipo de filtro para que esas cosas no salgan al productivo?
+
+45:57 - Nallely Velasco Flores
+Es que eso es lo que estamos buscando hacer, porque al final te arroja todo lo que tienen los productos dentro de esa categoría. O sea, yo puedo ocultar tamaño, sin tema, pero no sé. Aquí tamaño, déjame ver qué me da. Un monitor que son, pongo las pulgadas de su pantalla. ¿Cuándo? Ahí te va. ¿Qué es lo que haríamos? Digo, dando como este ejemplo, vamos a agregar nosotros un campo que diga tamaño de pantalla.
+
+ Como estos tamaños no coinciden con lo que queremos que se vea para toda la categoría, yo voy a ocultar tamaño para que ya no se vea y más bien voy a mostrar tamaño de pantalla. ¿Qué es lo que queremos que se vea? Y del lado de catálogo, tenemos que poner una regla para que los tamaños se vayan como que agrupando o una regla para que no se suba de distinta manera. Pero es que todo es tema de configuración.
+
+ Ahorita sistemas como que no puede hacer nada para filtrar. Porque te digo, al final es la información que manda el seller. Lo único que se pueden hacer son reglas. Poquito específicas como lo que te decía de marca que le pusimos que fueran mayúsculas o hay reglas de transformación y reglas limitantes por ejemplo el lean o el ups de los productos que sólo lo puedan mandar a 13 dígitos o a 12 dígitos cosas así son las reglas que ellos pueden hacer para que se agrupen pero algo más no o hasta el momento no han podido hacer si a usted se les ocurre algo más Estaría perfecto.
+
+
+
+47:55 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+O sea, y también dependemos mucho de que el seller llene bien esos atributos. Es decir, si un seller vende puras pantallas y este seller no pone en el atributo de tamaño de pantallas, cuando se haga el filtrado, sus pantallas no van a aparecer, ¿cierto?
+
+48:17 - Nallely Velasco Flores
+Cierto.
+
+48:17 - Unidentified Speaker
+OK.
+
+48:18 - Nallely Velasco Flores
+Por eso los fases han sido un poco complicados.
+
+48:23 - Alan Jeremy Jasso Vargas
+complemento, para complementar la información de los sellers. Para eso existen las otras áreas ¿No? Los otros como actores, el hunter y el dueño de la cuenta ¿No? Que ayudan a completar todas esas, esa información ¿No?
+
+48:40 - Nallely Velasco Flores
+Pues no, de hecho es como que no participan tanto en eso. Realmente Catálogo es quien hace como las observaciones, ¿Te falta este atributo? A ver, les digo, como los fases antes no eran algo importante, los atributos no eran como algo relevante a acomodar o tenerlo agrupado de alguna manera. Antes era si me llega bien tu información y si llenaste tu plantilla y si se puede subir, qué bueno. Se basaban más en los campos obligatorios, que la categoría estuviera correcta, que el título, la imagen, cosas A partir de ahora, obviamente tomando esto en cuenta, pues si ya vamos a tener que poner más reglas sobre los atributos, lo más definidas que se puedan, no?
+
+ Para que justamente se puedan asociar estos atributos y no nos aparezcan aquí en color cinco azules o diez azules o una combinación de cosas que, pues que no, que no deben de ir.
+
+49:42 - Unidentified Speaker
+Ok.
+
+49:42 - Alan Jeremy Jasso Vargas
+Yo tengo otra pregunta más. Cuando tú creas una es nueva página, un CLP. A ver, ¿puedes irte arriba? Sí. A la parte inicial. Pues tú le dices a Salesforce ¿Qué banner incluir? ¿No? Comenzar a configurar todas esas, esos elementos visuales. Sí. También le dices ¿Vuelves a subir el catálogo de productos o Salesforce como que manda llamar esos?
+
+50:18 - Nallely Velasco Flores
+¿Cómo llama los atributos que aparecen sobre el banner? Yo tengo ciertas ligas para dónde va a ir direccionado el banner. Tengo dirección a categoría. A producto, a tienda y a búsqueda.
+
+50:40 - Unidentified Speaker
+Aquí está.
+
+50:41 - Nallely Velasco Flores
+Este banner, por ejemplo, está direccionado a categoría. Digamos que esta es mi estructura para categoría y yo le agrego a la categoría que quiero direccionar. Por lo tanto, me va a jalar el último nivel que es pantalla y yo pues todo lo que tenga en pantalla es lo que va a tomar. ¿Qué ahí cambiaría si yo lo mando a una búsqueda de Samsung, por ejemplo? Le pongo una dirección acá que quiero que sea la búsqueda de Samsung, le pongo Samsung y le doy a search y entonces ya lo que va a hacer el banner es que en vez de ir a la categoría de pantallas, va a ser como si buscara aquí directamente Samsung.
+
+ Y entonces me va a arrojar todo lo que traería en la búsqueda Samsung. Pero el contenido, o sea, los productos que aparecen en la parte de abajo.
+
+51:49 - Alan Jeremy Jasso Vargas
+Los de hasta abajo, hasta abajo. Todos esos, todos esos productos también los ¿Estos? Ajá. Ahí, estos.
+
+51:59 - Nallely Velasco Flores
+No, estos me parece que lo tienen por los más vendidos. Es un componente que agregó, es decir, lo agregó sistemas por default a todas las categorías para que te digo que siempre nazcan con productos y están definidos por lo más vendidos sobre la categoría. Ok. ¿Qué es lo que te arroja aquí? De hecho te arroja a todos. Digamos que nada más el acomodo es con esa relevancia. Pero si le vas dando para abajo, te va a seguir dando ver más y en teoría te arroja toda la búsqueda de todo lo de tecnología.
+
+ Ok. Pero ese componente, te digo, lo trae por default.
+
+52:40 - Nallely Velasco Flores
+Todas, todas las categorías.
+
+52:42 - Alan Jeremy Jasso Vargas
+Ok. Y puedes regresarte a tu Salesforce, al Page Designer. Y puedes ir hacia abajo, navegar hacia abajo, como en el preview. Porque es un preview ¿No? En la parte Sí.
+
+52:54 - Nallely Velasco Flores
+Ah, este sí. Sí, está un poco feo, pero sí. Por ejemplo, aquí solo se ven hasta marcas y ya mis componentes de Einstein, que son estos, si te das cuenta ya no se ven. O sea, no se ven los productos, solo se ve como que existen. Que es mi componente de productos destacados, el que tiene el banner.
+
+53:19 - Nallely Velasco Flores
+Y este igual es de Einstein.
+
+53:22 - Nallely Velasco Flores
+que es lo más buscado en música, que es el que no tiene imagen. Yo ahí defino qué es lo que quiero, por ejemplo. Tengo los que son genéricos.
+
+53:40 - Unidentified Speaker
+Un segundo, sí.
+
+53:42 - Unidentified Speaker
+Sí.
+
+53:43 - Unidentified Speaker
+Por favor.
+
+53:44 - Alan Jeremy Jasso Vargas
+Tal vez en la Pestaña de configuración. Ahí es donde se configura las medidas, ¿no? Hay una pestaña de configuración.
+
+53:57 - Nallely Velasco Flores
+Listo. Gracias. Perdón, ¿le puedes dar clic en tu barra lateral derecha?
+
+54:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Tienes una tab que dice configuración. Solamente, ¿puedo pasar aquí?
+
+54:10 - Unidentified Speaker
+¿Derecha?
+
+54:11 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Más a la derecha? ¿Más derecha? ¿Abajito?
+
+54:15 - Nallely Velasco Flores
+Aquí, aquí.
+
+54:16 - Nallely Velasco Flores
+Aquí realmente lo único que agrego es si quiero nombrar mi componente, por ejemplo, si le quiero poner esto. Si quiero nombrar el componente para mí en Salesforce y me cambia aquí el nombre. Es la única función porque aquí ya no tengo ninguna función adicional. Todas las propiedades que aparecen en web son estas. Anclar mi carrusel, en este caso lo anclé a instrumentos musicales, si quiero que sea, qué orientación quiero que sea, carrusel, grid o lista.
+
+ Este es un componente que agregaron que es completo o simple, que es si quieren que se vea con precio o sin precio. No funciona, lo están arreglando, pero la función es este. Si es simple, se va a ver así. No va a aparecer toda la información, sino que le tienes que dar en ver precio.
+
+55:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Oye, Naye, ese de ver precio, ¿por qué surgió?
+
+55:31 - Unidentified Speaker
+¿Sabes?
+
+55:31 - Nallely Velasco Flores
+O sea, según yo, lo solicitaron en la historia. La verdad, no sé cuál era la finalidad. Tipos de carroceres que va a tener. Por eso tengo esa función.
+
+55:46 - Nallely Velasco Flores
+Oye, te puedo decir...
+
+55:48 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, no, nada, solo para aclaración, justo vamos a atrasar desde donde vino esa decisión, porque nos hace ruido esta opción de ver precio. Queremos transparentar la información y agilizar la experiencia. Justo, no hemos contemplado esta tarjeta con la opción de ver precio.
+
+56:11 - Nallely Velasco Flores
+Ok. Sí, la verdad no desconozco cuál es la finalidad, pero.
+
+56:17 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Tampoco tienes casos de uso que digas concretamente esto me sirve para X función. No, no lo veo.
+
+56:26 - Unidentified Speaker
+Ok.
+
+56:26 - Unidentified Speaker
+De acuerdo.
+
+56:27 - Alan Jeremy Jasso Vargas
+Yu, ¿puedes irte a configuración de la página en ahí? No, en tu barra lateral.
+
+56:35 - Unidentified Speaker
+¿Dónde dice estructura página?
+
+56:38 - Alan Jeremy Jasso Vargas
+Hasta abajo.
+
+56:39 - Nallely Velasco Flores
+Aquí es donde defino a dónde va a estar anclada mi página de diseño. Por ejemplo, esta quiero que sea un CLP y que sea de tecnología. Lo mismo. Y ya es todo lo que, lo que tengo ahí.
+
+57:00 - Alan Jeremy Jasso Vargas
+Ok.
+
+57:01 - Nallely Velasco Flores
+De hecho, si aquí si algo está mal aquí, no se ve en web nada. Es como que define lo que, pues sí, es lo que crea la página hacia web.
+
+57:14 - Unidentified Speaker
+Ok.
+
+57:15 - Alan Jeremy Jasso Vargas
+Bueno. ¿Quieren ver algo más?
+
+57:17 - Nallely Velasco Flores
+Es que creo que no, no habían visto nada, ¿Verdad? De cómo se creaban. No. Sí era muy importante porque si se dan cuenta es muy, todas las funciones que tenemos. Sí, sí.
+
+57:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y estamos proponiendo meter más cosas.
+
+57:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Entonces, ¿eso se traduce en más trabajo para todos? Sí.
+
+57:39 - Nallely Velasco Flores
+Sí, pero te digo, son componentes por, también para que lo contemplen, sí son componentes por página.
+
+57:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Oye, Naya, aprovechando, bueno, no sé si haya una duda de tu lado, Jeremy, extra de SLP.
+
+57:55 - Alan Jeremy Jasso Vargas
+No, pues, solo. Pues creo que aquí lo que está sucediendo es el equipo de TI conecta Salesforce con, con el front del Marketplace, de Total Play Shop. Y para que respeten esas medidas, lo que, lo que trabajan es el front de Total Play Shop, más no configura nada en Salesforce, porque ya no puede mover nada. Eso creo que es lo que está ocurriendo. Y creo que sí. O sea, es que lo que tratamos de entender en IE, y para agilizar justo todos estos cambios, es donde nosotros podríamos aportar valor.
+
+ ¿No? Para que, pues, esto que detectamos sobre las medidas, sobre los componentes, pues, a lo mejor no tocar base tal vez con TI, sino a lo mejor con IA, pues, poder modificar estas dimensiones, ¿No? Los componentes de manera visual dentro del producto, del marketing. Pero mi idea de esta sesión es entender dónde está, dónde meten mano, digamos los de TI, pero hasta donde lo voy a entender no meten mano en Salesforce, sino esta conexión de Salesforce y Marketplace nada más hacen modificaciones en el Marketplace.
+
+ Es como que entablan una comunicación entre Marketplace y Salesforce y nada más le dicen al Marketplace, ah ¿Sabes qué? Pues respeta las medidas que te está mandando Salesforce ¿No? En estos slots de imagen. Creo que eso está sucediendo.
+
+59:54 - Nallely Velasco Flores
+Sí y o sea déjame ver Jeremy y creo que para que, porque si he visto que es como tu principal duda. Si quieres déjame ver si puedo conseguir con alguien de que sepa, o sea, Adriana, por ejemplo, de su equipo, que es quien hace como todos estos, para que puedan, o sea, para que tú puedas entender realmente qué es lo que están haciendo, o sea, qué es lo que pasa, quién es quien hace cada cosa. Y así como ahorita que vieron el Pagesigner, cómo se configura, si no les enseñan ellos, al menos que puedan decirles qué es lo que está pasando detrás de ellos.
+
+ Déjame ver con Adri y le digo que a ver si tiene ahí unos 15, 30 minutos que nos regale. Y pues ya te vas con tus preguntas que necesitas.
+
+1:00:40 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Si nos buscas esta sesión, podría ser el martes, bueno, el martes en adelante.
+
+1:00:46 - Nallely Velasco Flores
+Claro, a partir de a qué hora? Va, déjame ver, porque creo que el martes es la sesión. Ah, sí. Este 10 a 12. Ah, bueno, sí, sí.
+
+1:00:59 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, después de eso nos podemos acomplar ya tenemos casi lleno.
+
+1:01:04 - Nallely Velasco Flores
+Ok, va. Sí, déjame platicar con ellos y ya les aviso si nos dan espacio. Va, de acuerdo. Incluso si no es el martes o el miércoles también nos queda bien.
+
+1:01:16 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Claro, sí.
+
+1:01:17 - Nallely Velasco Flores
+Y si tienen igual alguna otra duda sobre esto o algo no les quedó claro, no duden en buscarme. O sea, creo que sí necesitan saber cómo funciona por detrás. Para lo que ustedes hacen. O sea, porque pues es que aquí está toda la base.
+
+1:01:35 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Claro, si no y nos interesa alinear el proceso tanto que nuestras maquetas y propuestas estén alineadas con cómo opera UX y que esto a su vez está alineado con tu page designer y la forma en la que lo manejas para que sea más ágil en todas las partes interesadas.
+
+1:01:57 - Nallely Velasco Flores
+otra cosa de mí con gusto.
+
+1:02:00 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Perfecto, muchas gracias Nallely. No sé si quieren agregar algo más.
+
+1:02:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Yo sí, pero ya nos salimos del tiempo. Entonces, si hay oportunidad, te busco. Me interesaría saber qué de PDP, qué puedes configurar. Pero, pues, por el tiempo, ya si quieres, lo vemos en otra sesión.
+
+1:02:16 - Unidentified Speaker
+Va.
+
+1:02:17 - Nallely Velasco Flores
+Sí, sí, si tienen agregar algo más, pues, pues, igual podemos organizarnos en otra sesión, igual de una hora.
+
+1:02:23 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, exacto.
+
+1:02:24 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Muchas gracias. Lili, que estés muy bien.
+
+1:02:27 - Nallely Velasco Flores
+Muchas gracias.
+
+1:02:28 - Nallely Velasco Flores
+Igual a ustedes. Nos vemos. Hasta pronto.
+
+1:02:30 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Yemi, ¿puedes unirte al link que te acabo de mandar?
+
+1:02:34 - Unidentified Speaker
+¿O no?
+
+1:02:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Cómo? ¿O no?
+
+1:02:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Nos quedamos en este.
+
+1:02:37 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Es que la nota se va a combinar, ¿no?
+
+1:02:40 - Alan Jeremy Jasso Vargas
+Sí. A ver. La voy para allá.
+
+1:02:43 - Unidentified Speaker
+Sí. Y déjame invitar a.

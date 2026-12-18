@@ -1,0 +1,397 @@
+Sesión UX
+Tue, Dec 8, 2026
+
+0:00 - Francisco Javier Ruiz Guerrero
+para grabar la sesión. Y comenzamos.
+
+0:02 - Unidentified Speaker
+Vale, muchas gracias.
+
+0:04 - Jorge Hashley Castillo Perez
+Bueno, primero gracias por el espacio nuevo. Justo buscamos que estas sesiones sean recurrentes y seguir fortaleciendo este sistema de colaboración que ya habíamos previsto hace unos días. Oigan, quería hacer un paréntesis, separar un poco el objetivo. Digital de esta sesión recurrente, porque ahorita tenemos en curso una solicitud de liberar un CLP. Bueno, necesitamos liberar esta CLP en el transcurso de esta semana.
+
+ La verdad es que el diseño y la documentación que tenemos ya estaba finalizada desde el viernes. Sin embargo, hemos estado mapeando cómo hacer el handoff. Había trazado con mi equipo que ya se habían levantado tickets de Gira con apoyo de ODI, para componentes aislados que se replican en diferentes secciones del marketplace. Sin embargo, esta liberación, que es específicamente del CLP, pues es un flujo más complejo y más amplio.
+
+ Y propusimos un sistema de documentación más robusto. O sea, aparte de las pantallas, tenemos un documento donde se describen los comportamientos y las reglas de negocio que tenemos más Sin embargo, nos comentó Dick que esto está fuera del formato que están subiendo a JIRA. Y además, identifique que de los componentes que están integrados en esta entregable SLP, son 16 componentes. Muchos ya están en desarrollo desde los tickets de JIRA que ya ha cargado recientemente.
+
+ Sin embargo, hay diferencias en la nomenclatura que el sistema es lo que estamos proponiendo. Versus lo que ya había cargado previamente. Entonces, también hay que hacer bases sobre cómo alinear esta terminología y el tema de handbook. Sé que nos habían comentado sobre hacer esta subida a través de Jira. Sin embargo, ayer tuvimos una instrucción diferente que fue pedirles apoyo para canalizar estas solicitudes y el handbook directamente con ustedes a través de los diseños en Figma.
+
+ Entonces, pues bueno, sé que ustedes ya nos habían solicitado lo del GIRA, entonces estamos un poco en bucle en esta parte de Candoc.
+
+2:31 - Jorge Hashley Castillo Perez
+Una propuesta que estábamos explorando...
+
+2:34 - Unidentified Speaker
+¿Sí?
+
+2:34 - Jorge Hashley Castillo Perez
+Sí, dime. No, perdón, termina. Ah, ok. Sí, para sintetizar, una propuesta que estábamos explorando es generar un ticket sintético con la información más consolidada y que esto nos les redirija a los componentes y a la documentación como la estamos planeando. Entonces también nos gustaría explorar esta parte de la documentación y los diseños como los estamos planteando para que digamos, podamos cumplir con la tratabilidad del Jira a través de un ticket sintético, pero que a su vez este nos redirija a la documentación robusta y todas las pantallas y flujos que ya tenemos mapeados.
+
+ Listo.
+
+3:16 - Ana ceci Meza
+Sí, eso me parece buena idea. Digo, al final del día es más que nada para tener como un control del tiempo y de la urgencia y de las prioridades. Entonces, si hay que levantarlo, o sea, si quieren subir ahí un documento en un Google Docs donde explique más a fondo lo que tiene que hacer la HU y poner ahí los links del Pigma, está bien. Sin embargo, si creo que es como medio forzoso, pues levantar la tarea de, oigan, esto que hacer y que lo podamos revisar desde ahí.
+
+
+
+3:49 - Jorge Hashley Castillo Perez
+Ok, este entonces les funcionaría usar justo levantar un ticket único de CLP y que a su vez este se desintegre en los 16 componentes y el flujo completo tratado?
+
+4:02 - Ana ceci Meza
+Sí, estaría perfecto.
+
+4:04 - Jorge Hashley Castillo Perez
+Ah, buenísimo.
+
+4:05 - Jorge Hashley Castillo Perez
+Sí, o sea, eso lo podemos tener listo. Igual, este, les puedo compartir pantalla para explorar dar más a detalle cómo lo tenemos pensado. ¿Me confirman si ya pueden verlo? Sí, ya vemos.
+
+4:20 - Jorge Hashley Castillo Perez
+Buenísimo.
+
+4:21 - Jorge Hashley Castillo Perez
+Mira, tenemos esta carpeta de Drive que justo tiene el CLP y desagrea todos los componentes. También, paralelamente, yo tengo un mapeo de cuáles son los que ustedes ya están desarrollando, pero que encontramos esta diferencia de nomenclatura. Pero sí, aproximadamente, de estos ya están en desarrollo. Y el nivel de comportamiento por componente, ya más adelante lo veremos con Beto, pero tiene la documentación y links que te redireccionan a la pantalla en Sigma que está diseñada.
+
+ Tenemos un resumen de cuál es el componente, cuáles son su composición, el comportamiento. La parte responsiva, para tener de un vistazo toda esta información, También esto ya está recuadrado en Figma. Y los criterios de aceptación. Hay algunas inconsistencias en las que tenemos duda, que principalmente tienen que ver con o con reglas de negocio o con decisiones que todavía no tenemos mapeadas. Entonces, queríamos dejar asentado todo esto para irlo refinando más adelante.
+
+ Y en cuanto a la documentación del CLP, pues justo ya tenemos cuál es el objetivo, alcance del documento, limitaciones. Habíamos notado que en algunas propuestas que se compartieron, se desarrollaron componentes que estaban fuera del alcance de lo que estaba mapeado en ese momento. Entonces, aquí tenemos un desglose de cuáles son esos componentes o esas decisiones que todavía están pendientes y que podemos validar sobre la marcha.
+
+ Y sobre todo, ¿cuál es la diferencia que estamos consiguiendo entre CLP y PLP? Paralelamente, hay una tabla con la arquitectura que estamos pensando para este flujo, que ya está validada con reglas de negocio y una navegación más ágil para el usuario. Y un componente clave, le voy ahorita a explorar un poco más rápido, es este inventario de componente y una matriz de cómo se deben comportar. Es decir, según cada nivel de profundidad de exploración, aparecerán ciertos componentes y algunos no deberían aparecer.
+
+ Ahorita se están replicando. En diferentes capas que no deberían de aparecer, pero justo se debe a que estas solicitudes se han levantado como componentes aislados y no con una big picture del flujo que tenemos mapeado. Como les digo, ya están los links para el redireccionamiento y la consulta del diseño, que ahí justo también quisiera validar a qué nivel les conseja que les compartamos capturas de pantalla.
+
+ Ahí el obstáculo que vemos es este, que en realidad el Figma es el que tiene la versión más actualizada de la referencia. Y bueno, a grandes recursos esta es la documentación. Como les digo, tenemos reglas de navegación y cómo está pensada la interacción con el usuario. Y esto consolida todo el flujo y realmente los componentes están aislados para replicarse según la capa de navegación. Y que además está pensado, como lo habíamos platicado, de replicar estos componentes para otros módulos y para la escalabilidad.
+
+ Me fui un poquito rápido. Bueno, también tenemos casos para validación en QA, casos límites, responsivos y dudas pendientes de documentación que, como les digo, podemos seguir valorando sobre la marcha. Me fui un poquito rápido. Si quieren validar alguna duda, revisar a detalle, alguna parte, estamos abiertos a platicarles.
+
+8:13 - Unidentified Speaker
+Hola, hola.
+
+8:18 - Daniela Fernandez
+Sí, hola, perdón.
+
+8:26 - Daniela Fernandez
+Mira, la parte del Figma está perfecta, me ha ayudado bastante, creo que me ha ayudado más tener el Figma que castellanos de pantalla. Al final de cuentas, al ver las incidencias, pues se linkea directamente con el componente al momento de compartir ese link, entonces es súper práctico. Yo creo que justamente para complementar este componente o esta incidencia, únicamente en un pequeño pequeño pointer, el flujo, ¿no?
+
+ Como lo que me decías de que hay como componentes que se repiten en ciertos flujos que no deberían de estar o que desaparecen cuando ya entramos a otra etapa o a otro trigger. Entonces, sí me gustaría como que hubiera esa pequeña guía, más que nada, para que todo esté bien homologado, unificado y acorde al flujo que tenemos ahorita.
+
+9:20 - Jorge Hashley Castillo Perez
+Pero totalmente. Lo tenemos mapeado en el Figma. De hecho, en los links de cada, bueno, que están referidos en la documentación, ya te puede llevar a la sección que corresponde del diseño y ya están mapeados los flujos. Digo, ahí le dejo más la palabra a Jessica para que te detalle más al respecto. Porque con a Jessica y profundizar Jeremy más vamos en cuanto a temas de flujo de navegación, la experiencia y cómo es el comportamiento.
+
+ Pero bueno, le dejo la palabra a Jessica y nos ayuda para complementar esta idea.
+
+9:54 - Jessica Tavira
+Sí. Justo lo que te comenta Jorge, ¿no? Está muy puntualmente en la documentación el link de a cada parte de Figma, si quieres, digamos, rápida a los links en general y a donde los va a llevar también si les comparto pantalla. Hola, perdón, ¿me preguntaron algo?
+
+10:46 - Jorge Hashley Castillo Perez
+Disculpan, problema técnico para proyectar. Lo que no me di entender, entonces voy a hacer un comentario frontal.
+
+10:54 - Daniela Fernandez
+Cada link que ustedes me pasan, con una incidencia, efectivamente redirige al componente al que quieren que se haga el diseño final, lo que ustedes quieran. Lo que está en duda es que me estás diciendo que hay componentes que se están ¿Quién no? En flujos que no deberían dejar. Entonces, no sé si me podrías como señalar un ejemplo más claro de esto. Ah, ok.
+
+11:22 - Jorge Hashley Castillo Perez
+Pero esto lo comentas a nivel de incidencia, ¿no? O sea, un componente que no debe aparecer en un nivel de profundidad. ¿Podemos ir documentando eso? O sea, y levantar, eso sí, los tickets como como incidencia, pero justo aquí tenemos un ejemplo del Hero Banner. El Hero Banner está pensado solamente para el nivel 1. Sé que ahorita se está replicando al menos en el nivel 2 y ese es uno donde lo deberíamos sacar.
+
+ Luego el nombre de la categoría debería aparecer a partir del nivel 2 al 4. Y esto sustituye al Hero Banner que ya tiene el nombre de la sección o de la categoría. Entonces este es el de reglas que ya tenemos documentadas en este documento robusto que les publiqué. Sin embargo, para este tipo de casos de incidencias sí lo podemos levantar. Bueno, creo que funcionaría mejor levantarlo con testigo de screenshot y cuál es la corrección que esperamos, ¿no?
+
+
+
+12:24 - Daniela Fernandez
+Igual con esa matriz que me estás enseñando queda perfecto y es muchísimo más claro. Entonces, si salmos, ¿la puedes compartir de favor? Claro.
+
+12:35 - Jorge Hashley Castillo Perez
+De hecho, como te digo, esto ya lo tenemos documentado. O sea, creo que más bien lo que tenemos que preparar es este consolidado del ticket que incluye el CLP, todos los componentes y una forma en la que a ustedes les facilite explorarlo. O sea, que sepan qué información hay en cada link, en cada componente y que lo puedan explorar con mayor agilidad. Además, esta matriz de componente, pues justo la que hemos replicado en en próximas propuestas para darles esta transparencia y claridad.
+
+
+
+13:07 - Daniela Fernandez
+Sí, claro, está perfecto. Igual está Matrino allá a nosotros, aquí también ya nuestro producto y como tenemos el Figma acomodado, pues ya esté acordeado a las reglas del producto y que todos tengamos lo mismo, por así decirlo. Que no haya estas inconsistencias entre diseños.
+
+13:28 - Jorge Hashley Castillo Perez
+Exactamente, sí. Sí, totalmente. No sé si sobre esto tengan alguna duda o primero necesiten explorar, bueno, que les levantemos un ticket en Jira y ya poder empezar a explorarlo o lo llevamos paralelo. Les comparto un correo para que empiecen a revisar la info mientras paralelamente hacemos el Jira.
+
+13:51 - Ana ceci Meza
+Yo creo que hay que tener el Jira listo con lo que van a subir de documentación. Y cuando lo suban, nos comparten el correo y ya lo empezamos a trabajar. Nada más para llevar como la documentación a la par, porque si no, en un futuro va a costar trabajo como darle seguimiento a lo que ya se resuelve y lo que no.
+
+14:16 - Jorge Hashley Castillo Perez
+Exacto, me parece bien. Y en cuanto a viabilidad y tiempos, ¿qué posibilidad habría de cerrar esto esta semana o hasta qué alcance se podría cubrir?
+
+14:26 - Ana ceci Meza
+Pues primero tendríamos que ver el girafe y el documento y ya viéndolo les podemos dar un estimado. Pero ahorita digamos que no puedo comprometer una fecha hasta ver realmente lo que contiene.
+
+14:38 - Jorge Hashley Castillo Perez
+Sí, el nivel de complejidad contra lo que ya está operando, ¿no? Este, pero sí, me parece bien ya hoy podemos darle velocidad a esto para tenerlo listo desde la hora de la comida o tipo máximo 4 de la tarde y que puedan empezar a consultarlo. Principalmente Lo que tenemos que hacer, pues, es este ticket consolidado y un mapa para que puedan explorar toda la documentación y cómo se relaciona con los links de Pico.
+
+
+
+15:08 - Unidentified Speaker
+Vale, perfecto.
+
+15:09 - Unidentified Speaker
+Buenísimo.
+
+15:09 - Unidentified Speaker
+Muchas gracias.
+
+15:10 - Jorge Hashley Castillo Perez
+Y, bueno, ya cerrando este tema de la solicitud, pues, ahora sí me gustaría dejarle la palabra a Beto para que empecemos a revisar el sistema de diseño y dudas que podrían estar Gracias, Jorge. Ana, Daniela, ¿pudieron revisar el playbook?
+
+15:28 - Jose Alberto Montoya Santander
+Me gustaría saber qué piensan de él, si lo consideran importante para poder empezar a robustecerlo, que eso es mi tirada. Principalmente, me gustaría tener documentado todos mis componentes para que justo cuando tengamos que empezar a levantar las historias de usuario, toda esta documentación, de la historia de usuario nos lleve hacia la ficha de los componentes y en la ficha de los componentes podamos contener toda la información relevante y especificaciones claras acerca del mismo.
+
+ Pero quiero entender si lo están viendo ustedes de otra forma, si ya tienen algo más trabajado que podamos revisar también para que o yo me adapte o podamos hacer este canal un poco más robusto, como les digo, para poder empezar a apuntar todos los componentes hacia ese canal y dejar claro que ustedes tienen como el core, nosotros consumimos el core y sobre eso vamos levantando la extensión de la librería.
+
+
+
+16:28 - Ana ceci Meza
+¿Sabes cuál fue el tema? Ya lo comuniqué, pero nosotros no tenemos licencias de Notion, entonces digamos que estamos un poco limitados como a lo que podemos o no podemos hacer con el playbook que nos compartiste, porque realmente lo podemos visualizar justo como viewers, pero de repente cuando le picamos dice que ya nos gastamos como los bloques activos de la prueba gratis que tenemos. Entonces, en ese sentido, a veces nos limita.
+
+ Creo que es una muy buena manera de documentar. Ya solicitamos las licencias de Notion, pero no hemos tenido respuesta. Entonces, ahí pues un poco me preocupa.
+
+17:11 - Jose Alberto Montoya Santander
+Sí, estamos pasando por lo mismo. Apenas resolvimos esa parte. Lo que estuvimos haciendo es llevar la documentación a Drive con Google Docs. O sea, no hubo otro camino hasta que nos liberaron este tema de las licencias. Hoy empiezo a hacer la migración de todo este playbook al nuevo espacio de trabajo en Notion para que podamos ya estar manteniendo esta librería. A ver, pienso en voz alta. Creo que lo mejor es que tuviésemos como un acceso a este Notion, ambos canales.
+
+ Pienso en Daniela. Creo que con Daniela puedo llevar esta comunicación de cómo llevar los componentes, tanto que ustedes registren, tanto como los que nosotros registren, y nuestra sesión del SINC los lunes, podemos juntarnos para establecer qué componentes se van al core, qué componentes de lo que nosotros en la extensión estamos levantando. Ustedes sí consideran que debe vivir dentro del core, como les había platicado la semana pasada.
+
+ Sobre ese punto, me gustaría empezar con este tema del playbook, de los componentes sueldos, ¿Saben qué pasa con este tema? El tema es que muchos de esos componentes sueltos se quedaban en archivos locales y se duplicaban. Entonces, ahorita estoy empezando a ver esas inconsistencias más relacionadas con la nomenclatura. Ahorita lo que está pasando es que empezamos ya a bautizar algunos elementos nosotros, pero cuando empezamos a recibir sus diseños y empezar a revisar lo que hay en el Notion, empezamos a ver esta...
+
+ Deshomologación de nomenclatura. Entonces ahí lo que propongo es que tengamos claridad de cómo va a ser esta nomenclatura. Aquí propongo que tengamos un atajo para poder llegar a una nomenclatura clara de ambos canales y tener un registro de todos esos nombres. Todo lo podemos dejar en el Playbook. Les voy a compartir rápido pantalla para también presentarles un pequeño slide que Nada, o sea, como les venía comentando, el tema es, la idea es que podamos avanzar sin preguntar.
+
+ Ahorita pasa que tenemos que preguntar mucho para poder construir. A mí me gustaría que llegáramos a un punto en el que no tengamos que depender de nadie y podamos construir con la base que se está levantando en Notion. Entonces, este tema del cambio, cambios sin rastro también Empiezan a ser un tema porque empecé a revisar lo que nos compartieron en Figma de los CLPs. Hay varias inconsistencias. Todas las inconsistencias las registré en la ficha correspondiente a los componentes para que puedan echarle un ojo.
+
+ Y ahí, si pueden ayudarnos a liberar esas inconsistencias, estaría buenísimo. Empezamos a detectar patrones nuevos en los componentes que yo no tenía registrados. Entonces, hay huecos en esa documentación que podrían ayudarnos ustedes a cerrar eso. O sea, la idea es que compartamos la documentación general del CLP y en esa documentación general viven los componentes y en cada componente dejé el registro.
+
+ No todos los componentes, son tres o cuatro que tienen algún par de inconsistencias que ya registré con LingQ para que puedan revisarlo puntualmente y sobre eso empezar a hacer ajustes. Quería platicarles un poquito acerca de cómo está concebido el Playbook. El playbook, como yo lo veo, es un manual de jugadas del sistema. La idea es que dentro de este playbook vivan cinco piezas. Las cinco piezas es el mapa del sistema.
+
+ En esta sección podemos encontrar todo lo que es referente a dónde encontrar las cosas. El inventario, que es en este inventario donde vamos a ir documentando componente tras componente, cuando se registre que se está ocupando varias veces en diferentes flujos, es cuando entra a ese inventario. Las reglas de construcción, esas sí me gustaría que las pudiéramos platicar ambos. Yo estoy definiendo muchas cosas que cuando me compartieron ese Figma, ustedes están definiendo otras cosas.
+
+ Entonces, las reglas todavía no están cerradas. Como les mencionaba la sesión pasada, la idea es que estas reglas las consuma la IA. No todo lo que estemos documentando en el Notion lo tenemos que leer. Más bien es pensar en el playbook como un consumible de nuestras IAs y que sea géntico este playbook para que cuando Cuando entre la IA a revisar estas reglas, está mucho más rápido disparar cambios.
+
+ Y el chain lock. Ahorita estoy detectando un tema con el chain lock. El chain lock es este espacio donde vamos a registrar todos los cambios que se hicieron en los componentes. Y aquí me quiero detener un poquito. Quiero entender qué pasa con estos componentes que tienen una variante nueva y que en este flujo, por ejemplo, de CLP, nació esta nueva variante. Por ejemplo, el vento. El evento en el comp es un componente donde habitan cards de productos o categorías.
+
+ Ahorita, en esta nueva versión del CLP, tenemos dentro de ese evento un carrusel. Entonces, es una variante. Me gustaría entender muchísimo cómo llevan esos cambios a Jira. Entonces, ahí, Ana, no sé si me puedes platicar un poquito de cómo, cuando ustedes están construyendo y encuentran que, no sé, en el product card ya hay una nueva petición, por ejemplo, resaltar un ¿Cómo registran ustedes eso para poder compartírselo a sistemas?
+
+ Si tienen un sistema para esta parte.
+
+22:37 - Ana ceci Meza
+Pues lo que normalmente pasa es que cuando levantan justo como una incidencia con un nuevo requisito, contestamos la incidencia en Jira con la evidencia de cómo es que se cambió ese componente por un screenshot. Y la idea es que les podamos ir, ya sea, es que está difícil porque no les pudimos dar permisos de edición al Figma, pero que les podamos ir pegando a lo mejor por secciones en su mismo Figma lo que trabajamos de cambios en componentes y ustedes los puedan tener ahí como editables.
+
+
+
+23:16 - Unidentified Speaker
+OK.
+
+23:17 - Jose Alberto Montoya Santander
+O sea, el registro, sí, como acordamos, es un registro, el cord no lo tocamos nosotros, ustedes, el control total del core. Nosotros consumimos ese core y esos componentes nos los compartirían. ¿De qué manera podemos tener trazado que se levantó esta ajuste al card? O sea, ¿llevan algún apartado o quieres que igual esa parte la pueda revisar con calma con esta Daniela para que podamos hacer acuerdos de cómo llevar este change log?
+
+
+
+23:50 - Ana ceci Meza
+Sí, si quieren, pónganse de acuerdo de una vez en esta reunión y vamos viendo cómo lo vamos a trabajar.
+
+23:57 - Jose Alberto Montoya Santander
+Digo, yo estoy ya comprometiendo a Daniela, pero lo digo porque sé que a veces los horarios y los tiempos se dificultan, pero creo yo que un buen punto de contacto sería con Danny y ella es la persona con la que me estaría dirigiendo para llevar a este ching locks de los cambios y que falta publicar.
+
+24:15 - Daniela Fernandez
+Y nada, queda perfecto. No, no te preocupes, Beto. Estoy abierta a que haya esta comunicación entre tú y yo. Y el changelog principal viene de cuando nos levantan una incidencia, una HO con requerimientos y tal, se tiene que comparar lo que nos acaban de levantar con lo que nosotros tenemos ya definido de sistema de diseño. Si las dos son demasiado opuestas o con trayectorias entre una y la otra, se encuentra el punto medio.
+
+ De ahí es que a veces empezamos nuevas variantes, el componente cambia, tipo el componente carrusel de tiendas, que cambió, tenía un diseño principal, después nos llegó una incidencia y dijeron que ya no querían ese diseño, entonces se vuelve a cambiar y nace un nuevo componente, una nueva variante, la cual tenemos que adaptar a veces en tamaño y a veces únicamente en cuestión de estética, pero si principalmente tenemos este registro de que pues viene un pedido de otra área y aquí es donde lo trabajamos.
+
+
+
+25:22 - Jose Alberto Montoya Santander
+De acuerdo, y por ejemplo, tomando eso como referencia, tomando el CLP, si hoy empieza el equipo de sistemas a levantar la CLP y esa nueva incidencia del componente surge en el proceso, ¿cómo hacen ese registro para que sistemas ya en y en los cambios que se están solicitando de la CLP, ya vengan esos nuevos componentes. ¿Se agrega como una extensión de la historia o solamente actualizan la misma historia con un screenshot?
+
+
+
+25:54 - Daniela Fernandez
+Se actualiza la historia con un screenshot y a la persona de sistemas que va a ser encargada de cambiarlo o de llevar a cabo esa implementación, la tallamos en el Figma para poder que se guíe en dónde está el nuevo componente, la nueva página. El nuevo diseño.
+
+26:11 - Ana ceci Meza
+También hemos estado compartiendo un Excel con este tipo de cambios y los links a las partes de Figma con las actualizaciones. Eso ya es más como entre nosotros y desarrollo, pero es así como lo hemos estado registrando. Buenísimo.
+
+26:28 - Jose Alberto Montoya Santander
+Ocupamos ese mismo sistema. Vamos a ocupándolo como lo tienen ya y sobre eso podemos ir escalando poco a Y sobre la revisión semanal, la idea es que los lunes tengamos como ya candadeado este horario para que nos podamos sentar y yo te pueda compartir conmigo.
+
+26:49 - Ana ceci Meza
+No se puede porque nosotros tenemos comité. Normalmente a esta hora estamos saliendo. Entonces no sé si puede ser los lunes por la tarde o martes en tema.
+
+26:59 - Jose Alberto Montoya Santander
+Sí, sin tema que sean los por la tarde para poder revisar esto. Y con respecto a lo que existe en Notion, les quería platicar de cómo es, cómo se ve una ficha, qué es, cómo se usa, cómo está conectada Figma. Este tema de la trazabilidad es importante porque nosotros podemos tener conectado todo el sistema mediante esta trazabilidad que estoy proponiendo y tener claro el historial. El historial es el changelog.
+
+ Ya tengo como claro cómo se va a llevar todos los ajustes. Les había platicado que ocupó mucha IA para poder llevar todo el historial limpio a este esquema de trabajo. Y nada, nada más quería volver a tener como claro esta parte para ver si estamos en la misma línea. Su librería es la base. Nosotros tenemos la extensión que es Shop Components. Si se repite un componente dentro de nuestra extensión, subiría a su librería.
+
+ Y las excepciones visibles, como algún título o cuerpo de texto dentro de las páginas, esas son excepciones que vivirían dentro de los archivos locales. Y la manera en la que va a llegar a JIRA es mediante Jorge, porque nos va a hacer el favor de llevar las historias de usuario a JIRA. Y cada lunes tendremos esta sesión para poder alinear nuestras librerías. Con respecto a la nomenclatura. Lo que yo estoy proponiendo y lo que les propongo es que, a ver, la nomenclatura, es que hay un tema acá de este lado.
+
+ Conocen muchos elementos ya del Marketplace de otra forma. Nosotros tendríamos que generar una matriz, una matriz de referencia, para que esa matriz le sirva al equipo de ODI, que es quien está llevando o llevaba anteriormente la documentación al JIRA. Una matriz que puedan consultar para, si hay un cambio de nombre, puedan revisar. Cuál es la referencia a la que estamos haciendo mención. Entonces, la idea es que tengamos todos los nombres de los componentes en inglés.
+
+ En inglés ocupamos un estilo de nomenclatura que se llama Kebab Case. El Kebab Case es minúsculas, todo en minúsculas, con guiones y sin estados. La idea es que el componente no se nombre desde el estado. Estoy revisando algunos de sus componentes y hay unos que sí están tal cual, así como Hover, Logger, en el nombre del componente. Entonces hoy su librería tiene diferentes estilos de la nomenclatura.
+
+ Ahí la idea es que podamos homologarnos y cuando yo me refiero a Product Card o Vento Box, sepamos en ambos canales a qué nos estamos refiriendo. Entonces, la propuesta va relacionado a esto. ¿Cómo podemos hacerlo? Y que todo esté apuntando en Notion para que se pueda confirmar y corroborar la información que tiene que pertenecer a ese componente. Y para trabajar con todo, yo propongo que su librería sea base.
+
+ El Playbook documenta nuestras extensiones y los componentes. Nosotros tenemos el control de la documentación por componente. Permitan que viva dentro del core y una convención de nombres común para las dos librerías. Lo que les platicaba de la nomenclatura y un canal para avisar cambios sin semanal ya estable. Ya que se estabilice, yo propongo que sea cada 15 días. De momento creo que el canal lo voy a llevar más con con Daniela y pues estar al tanto de la retroalimentación sobre el playbook.
+
+ Si don tan algo que no tiene mucha consistencia o que tiene un proceso de mantenimiento complicado que no se va a poder estar trazando siempre, podamos hacer más corto esa documentación y tener más claro y a la mano todo lo que necesitamos relacionado a los componentes. Entonces, me gustaría saber si agregarían o cambiarían algo.
+
+30:48 - Jorge Hashley Castillo Perez
+Oye, Beto, bueno, Danny tiene la pantalla a la mano también, pero quería hacer un paréntesis respecto al handoff a través de Jira. O sea, les quería transparentar que es un proceso que todavía estamos definiendo de este lado. Y la indicación que tenemos desde Marketplace es que lo llevemos directamente con ustedes con Sigma. O sea, sí me interesa llevar la trazabilidad en Jira y en Notion de los avances y los componentes, etcétera.
+
+ Pero justo esta parte de transparentarlo es porque yo no voy a tener este acceso a Jira para la subida de tickets. Y va a ser a través del apoyo de ODI. Pero también para esto me gustaría que tuviéramos una sesión independiente. Donde tracemos cuál es la documentación mínima necesaria o en qué formato les funciona a ustedes para no tener un documento súper extenso y largo de leer, sino que sea práctico de interpretar de acuerdo a sus necesidades y que esté alineado entre nosotros y ustedes.
+
+ De manera que yo le pueda pasar a Odi una síntesis de esta documentación, un ticket que sea fácil de subir, que les permita la trazabilidad y que nosotros podamos llevar esta comunicación son, pues, paralela, pero documentar correctamente los avances. O sea, sé que está un poco todavía difuso, lo estamos explorando, pero más o menos quería dejar este paréntesis, porque sí la parte del handoff, pues, nos falta definirla de este lado.
+
+ ¿Daniela?
+
+32:29 - Ana ceci Meza
+Sí, o sea, por una parte son los dailies que vamos a tener. Y por otra parte, aunque no te deje subirlo todo en Jira, justo yo creo que los documentos que les digo de Google Docs, que nos permiten a nosotros revisar qué es lo que quieren explicar como a profundidad en el Jira. Y lo podemos ir revisando como paso por paso. Lo que podría hacer Odilia es literal, justo como dices, subir una síntesis de todos los puntos que trata el documento de Google Docs que comparten ahí.
+
+ Y en el mismo pongan los links. Que correspondan a las secciones que estén describiendo.
+
+33:02 - Jorge Hashley Castillo Perez
+Exactamente, me parece muy funcional.
+
+33:04 - Jorge Hashley Castillo Perez
+Pero me gustaría solo definir cuáles son los puntos mínimos que a ustedes les funcionan y requieren, pero lo podemos ir refinando.
+
+33:14 - Ana ceci Meza
+Sí, yo creo que para definirte eso, estaría bien que pudiéramos revisar el documento y ya con alguno de ejemplos te podemos decir, ok, lo que necesitamos son temas ¿Cuántas veces se tiene que cambiar un componente? ¿Cuántos nuevos se crearon? ¿Y en qué sección están esos cambios, por ejemplo? Pero necesitamos revisar uno de los documentos que nos compartan para más o menos ver cómo los están documentando y poderles decir qué nos funciona a ver de primera mano.
+
+
+
+33:51 - Daniela Fernandez
+Perfecto, me parece excelente. ¿Daniela? Vale, perfecto. Perdón, regresándome. Un poquito el tema de la nomenclatura y todo. Este, mira, no hay ningún problema. Mándame la matriz con la nomenclatura que ustedes ya están trabajando y nosotros podemos adaptarnos a eso. O sea, no hay ningún problema. Y a partir de ese momento los componentes que se vayan creando, pues utilizamos lo de minúsculas con guiones bajo.
+
+
+
+34:17 - Jose Alberto Montoya Santander
+Me late. Sí, sí, por favor.
+
+34:19 - Unidentified Speaker
+Para que tengamos trazabilidad de eso también.
+
+34:21 - Jose Alberto Montoya Santander
+Justo.
+
+34:22 - Jose Alberto Montoya Santander
+Perfecto. Con respecto a, La organización del playbook, ¿hay algo que quieran que revisemos a detalle? ¿Quieren que les presente algún apartado en especial que no haya quedado claro? ¿Podemos tomar esto como una fuente para la documentación? ¿O proponen algún otro camino alterno para la documentación de los componentes?
+
+34:41 - Ana ceci Meza
+Yo creo que lo podemos revisar una vez más contigo e iré una vez que Daniela te pregunte cualquier duda. No sé si te has preguntado. Proyectar.
+
+34:52 - Jose Alberto Montoya Santander
+Sí, me late.
+
+34:54 - Jose Alberto Montoya Santander
+Listo, por aquí estoy presentando.
+
+34:59 - Jose Alberto Montoya Santander
+Entonces, como les decía, el playbook se compone de cinco procesos.
+
+35:09 - Daniela Fernandez
+Perdón, no veo tu pantalla.
+
+35:13 - Jose Alberto Montoya Santander
+Sí, todavía no.
+
+35:18 - Jose Alberto Montoya Santander
+pantalla completa. Ahí está. Por ahí deberían de ver mi pantalla. Listo, perfecto.
+
+35:23 - Jose Alberto Montoya Santander
+Quieren que revise algún apartado en especial.
+
+35:26 - Jose Alberto Montoya Santander
+La idea es que dentro de este playbook tengamos, como les comentaba al inicio, cinco piezas importantes. El mapa del sistema, saber dónde vive cada tipo de información. Cuando necesitemos consultar o documentar un componente, tenemos un inventario que vive en esta misma página. La idea es que podamos hacer una documentación por componente en listar las variantes, en listar el propósito, uso, consideraciones.
+
+ Por otra parte, tenemos las reglas y estándares. Estas reglas y estándares es algo que yo he estado trabajando con el equipo interno. Todavía es algo que yo no he revisado con ustedes de cómo yo estoy construyendo y si a ustedes les hace sentido esos estándares que estoy yo proponiendo. Y el changelog, que es justo este apartado donde tenemos claro dónde está haciéndose cambios dentro del sistema, qué cambió y qué falta por publicar.
+
+ Y por último, tengo una revisión semanal del sistema de diseño. Les había platicado anteriormente que es una fotografía semana tras semana que me dice, que me dice qué cambió en lo que fue de esa semana. Revisa rápido el sistema, me dice Beto, se crearon tres componentes nuevos no están registrados en la librería. Y la idea es que evaluemos y entra a la librería a la a mi extensión y posterior con ustedes en los lunes podamos revisar los componentes y determinar si viven en mi extensión o si se pasan a su corte.
+
+
+
+37:04 - Daniela Fernandez
+Así sería como el overview final. Sí, sí, sí, correcto. Este perfecto. Y estándares, si quieres lo podemos chicar, no sé si tengamos disponibilidad en este momento, pero podemos igual agendar una llamada para enfocarnos en esa parte y ver si estamos como de acuerdo, si van las cosas con lo que estamos trabajando. Eso por una parte, por otra parte mapa del sistema y todo lo que estás llevando me parece súper bien, yo creo que con ¿Cuándo tu agente?
+
+ ¿De qué manera? Bueno, yo creo que más bien el agente que ya vayamos a tener cuando levantemos para Total Play Shop va a poder sacar la información de las cards que ya se tienen ahorita viviendo en Sigma, ¿no? Entonces ya de ahí se implementa todo y no hay ningún problema. Y con los cambios semanales, ya si hay algún update y demás, ya se cae en el changelog. Entonces, creo que eso está muy claro.
+
+ Está muy directo. ¿No hay ningún problema o obstáculo por ahí? Sí.
+
+38:09 - Jose Alberto Montoya Santander
+La idea es que cada sesión podamos ir refinando este modelo y que el playbook no solamente sea el que almacena la información, sino que sea el que dicte las reglas del sistema. La idea es que posterior podamos llegar a un toolkit. Un toolkit es una pieza viva en HTML con todos los elementos publicados para que podamos tener más consistencia con los Es decir, que Figma ya no sea solamente la única fuente de verdad visual, sino el toolkit es este...
+
+ Armé este pequeño ejemplo para presentarles, donde podemos ver cómo está configurado el botón, ver los diferentes elementos que contempla. La idea es que una IA entre a consumir toda esta información y dispare sobre un HTML un flujo ya mucho más prototipado, con microinteracciones. O sea, es total. Todavía muy, muy, muy en pañales. Pero la idea es que podamos tener un compilado todos estos componentes, entender de primera instancia cómo están constituidos, qué validaciones hacen falta para cerrar los componentes, tener un dashboard claro de los componentes.
+
+ Pues entonces esto posteriormente lo podemos revisar. Esto lo armé solamente para ejemplificar.
+
+39:26 - Unidentified Speaker
+Por ahí levantaron la mano. No, perdóname.
+
+39:30 - Jose Alberto Montoya Santander
+Y pues nada. La idea es esto, llegar a este punto para que podamos tener más claro cómo va a ser el proceso también con el equipo de sistemas. Ahí yo estoy tomando muchas decisiones como si eso es un esquema, si es un Entonces, llamar, hay etcétera. Cosas que yo todavía no tengo cerradas, que me encanta poder tener este canal de comunicación con ustedes para ir definiendo estas cosas. Pero, mientras tanto, solamente no quería dejar de poner el dedo en el renglón de cómo podemos llevar este sistema y hacia dónde podemos apuntar para que para todos sea más sencillo trabajar.
+
+ No sé si tienen algún comentario extra, algo que quieran que revise.
+
+40:11 - Ana ceci Meza
+No, creo que solo estaría bien definir una hora los lunes en las que vamos a hacer como el barrido de todas las operaciones que ya se trabajaron conforme a lo que van documentando y vamos levantando la Y bueno, no sé si también avisarles, pese a que ya esté conectado al Figma, a nuestro Design System, ¿podría funcionar que les avisáramos también por WhatsApp? Si hiciéramos alguna modificación en algún componente o veámoslo factible en seguir teniendo, no sé, la versión de uno que a lo mejor tuvo que modificar.
+
+ No sé si eso también puede ser como un buen double check para también llevar registro.
+
+41:09 - Unidentified Speaker
+Sí.
+
+41:10 - Jose Alberto Montoya Santander
+Podríamos extender el ChainGlock. El ChainGlock actualmente solamente contempla los componentes de la extensión, que es nuestra librería, pero posterior podemos empezar a conectar este ChainGlock a sus componentes para que también tengamos trazabilidad y no haya necesidad posterior de avisar. De momento, yo creo que sí es necesario Cada que hagan alguna modificación sobre componentes, si nos pueden hacer el favor de compartirlos para que nosotros podamos publicar ese cambio en nuestros archivos, estaría buenísimo.
+
+ Perfecto. Estupendo.
+
+41:53 - Jorge Hashley Castillo Perez
+Buenísimo. ¿Algo adicional? No.
+
+41:55 - Unidentified Speaker
+Técnicamente, sí.
+
+41:56 - Daniela Fernandez
+Sí, por favor, me pueden mandar, les digo, la matriz tanto de incidencias como de nomenclatura, de favor, para irla checando de una vez y que todo empiece ya a tomar más forma.
+
+42:10 - Unidentified Speaker
+Gracias, Daniela.
+
+42:11 - Jose Alberto Montoya Santander
+Sí, te la compartimos. Claro.
+
+42:13 - Jorge Hashley Castillo Perez
+Sí.
+
+42:14 - Jorge Hashley Castillo Perez
+Y, bueno, de nuestro lado, este, sintetizamos este ticket único de FLP. Les compartimos la documentación para que puedan a revisarla, definir una fecha. Y en esta solicitud también voy a incluir en la comparativa de lo que está en gira, en curso, versus lo que ya tenemos documentado para que puedan darle, pues, no sé si sea cerrar los tickets que corresponden a estos formatos actualizados o darle la actualización necesaria, pero les hacemos llegar hoy toda esta información también.
+
+
+
+42:47 - Unidentified Speaker
+Gracias. Perfecto.
+
+42:50 - Jorge Hashley Castillo Perez
+Buenísimo, pues muchas gracias a todas y todos.
+
+42:53 - Ana ceci Meza
+¿Ya tienen los correos de todos? ¿Tienen el de Daniela? Si no, para de una vez compartírselo.
+
+43:00 - Jose Alberto Montoya Santander
+No, eh. Ah, no sé si este no es el de Daniela.
+
+43:04 - Jorge Hashley Castillo Perez
+¿Ha sido el que le pasó el correo?
+
+43:08 - Jose Alberto Montoya Santander
+Sí. OK, va. Buenísimo, muchas gracias. No, ustedes, estamos. No, gracias.
+
+43:12 - Unidentified Speaker
+Gracias, Ana.
+
+43:13 - Francisco Javier Ruiz Guerrero
+Buen día, gracias.
+
+43:14 - Jose Alberto Montoya Santander
+Gracias. Les comparto en un rato el La minuta, ¿vale? Sí, gracias.
+
+43:20 - Unidentified Speaker
+De acuerdo. Gracias. Dale, chao.

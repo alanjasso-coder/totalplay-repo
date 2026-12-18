@@ -41,7 +41,7 @@ probarlo en un prototipo.
 - **App primero:** la app nueva es el destino. La web que prepara el equipo de sistemas es un punto
   intermedio.
 
-Fuente: sesiones del 28 sep, 7 oct y 8 oct (transcripciones locales, sin versionar).
+Fuente: sesiones del 28 sep, 7 oct y 8 oct (transcripciones en `fuentes/transcripciones/`).
 
 ## Objetivo
 
@@ -297,8 +297,8 @@ de `tp-web-sprint-04`, con el flujo consolidado de la app.
 - [Diagrama web del equipo de producto](../fuentes/documentacion-contextual/2026-09-07_log-in-marketplace-web_v2-pre-revisado-ilg.pdf).
 - [Informe «Perfilamiento progresivo y fricción UX»](../archivo/rediseno-app/reports/perfilamiento-progresivo-y-friccion-ux.md)
   (todavía sin versionar).
-- `fuentes/transcripciones/`: transcripciones de las sesiones. Son locales, no se versionan porque
-  contienen conversaciones internas.
+- `fuentes/transcripciones/`: transcripciones de las sesiones (versionadas desde el 17 dic; son
+  conversaciones internas, el repo es privado).
 
 ---
 

@@ -1,0 +1,263 @@
+Daily TP PD
+Thu, Oct 29, 2026
+
+0:00 - Jose Alberto Montoya Santander
+Qué onda Jeremy? Buenos días. Y no lo sé. Sí, sí, sí, sí mal y los dailies de más bien canceló los dailies de este jueves y viernes.
+
+0:35 - Jessica Tavira
+Así como decen los primer avisó.
+
+0:39 - Jose Alberto Montoya Santander
+Es quien sabe en una de esas, eh? No esperemos que no, que es insistirá para que tengamos y van por acá.
+
+0:51 - Jessica Tavira
+Pero bueno, cuéntanos otro que te Dijo Selma, Cris dijo que te daba feedback antes de la comida.
+
+0:59 - Jessica Tavira
+Ah, OK.
+
+1:00 - Jose Alberto Montoya Santander
+Pues nada, ahorita ya también le compartí a Selma el link, le platiqué un poquito de las decisiones que tomé. Ya también me dio feedback rápido, le compartí el link. La idea es que le pueda echar un ojito y esperar tanto el feedback de Selma como el de Cris para hacer un matchup Lo que estoy pensando es sobre los comentarios que me den ambas poder armar como este Mashup y presentar cómo quedaría esta versión.
+
+ Lo que estoy pensando es que mientras llega ese feedback, puedo empezar a ver los componentes que tenemos sueltos, que son como importantes, como los botones, los cards, dónde van a vivir esos elementos. Entonces me dedicaría en lo que tenemos ese, esa retro, a levantar todos esos espacios para ya tener por lo menos un repositorio de esto del marketplace de la copia de Amazon.
+
+1:59 - Jessica Tavira
+Ya llamas de otra manera, de otro nombre.
+
+2:03 - Jose Alberto Montoya Santander
+De encontrar el nombre.
+
+2:05 - Jessica Tavira
+Amazona. En una de esas.
+
+2:08 - Jose Alberto Montoya Santander
+Pero sí, ahorita pues de momento es en lo que estaría estaría viendo todo lo relacionado a este UIKit. Puedo decir de otra forma. Y de todas formas, ayer ya bajé muchos elementos en local para celers, para ver cómo, cómo, cómo me siento yo construyendo y si va a ser funcional para todos. Me funcionó. Se lo voy a levantar ya en una, en un archivo para ver si les funciona a ustedes y ya también recibir feedback si, si hay espacio para esa parte.
+
+
+
+2:45 - Jessica Tavira
+Vale. Pues yo desde ya. Estoy armando mis tickets para las páginas, ya están como todas sus variantes, están en responsivo, entonces ahorita que estén todos los etiqueto o les aviso para que me ayuden a revisar ellos puntualmente y pues una bendición de Dios, pasarseos a Odi, ¿verdad? Si ven algo ustedes que les salte, pues que me digan, si de Jessica está saltando, se ve muy Y pues ya ahí este. Nada más de el diagrama Jeremy, que en efecto no lo mandaron, ya están buscando también amarillo, porque creo que se fue de vacaciones también.
+
+ Entonces justo el punto que yo también extraño a Adrián y el que si no lo tenemos, no podemos oír. Literalmente son nuestros topos. No, pues si no lo tenemos, tocará mandar un correo o algo que exprese Y ya, ya, ya prioridad que trae esto. Y pues ya. Vale.
+
+3:48 - Alan Jeremy Jasso Vargas
+De los tickets, eh, tiene que ver con los, el PLP, el rediseño del PLP y eso, o los tickets sobre el Marketplace actual, los que levantábamos en Notion.
+
+4:02 - Jessica Tavira
+Ah no, los tickets suelen ser específicos sobre el rediseño que necesita el PPP, SDP y Starfish y sus versiones responsivas y los nuevos componentes que van sobre eso. No es que ahorita errores. No, no he levantado llamas, incidencias y por ahí comentarios. Ayer yo preguntaba justo a Cris, no? Digo, eso es que no sabemos bien qué onda. Yo creo que es como prioridad. Cuidado que vea también Rafa, voy a equipo como prioridad.
+
+ Y lo que me decía es que si hay algo que estás ayudando mucho a no ser parte de checkout, específicamente de las tarjetas y aparte de ello, entonces en algún punto tenemos que hacer como esfuerzo o priorización de arreglar la experiencia que empecemos. Pues justo no por checkout, como sea, pues con y todo el usuario está loggeando. Pero aparte de checkout, sí que está causando ahí como ese dolor. Entonces, no es para tener como en el tintero.
+
+
+
+5:14 - Alan Jeremy Jasso Vargas
+Sí, de hecho, los tickets que ayer mencioné con ODI, que están en Ocean, tienen mucho que ver con esa etapa del checkout. Y un poco de logging. Entonces, pues ya ven que son 10 tickets ahí que no ha tomado en cuenta ODI. Y ya vemos.
+
+5:34 - Jessica Tavira
+Pues entonces así seguimos. Bueno, yo sigo avanzando con lo del diagrama este, en paralelo.
+
+5:46 - Alan Jeremy Jasso Vargas
+O sea, mi idea es que nos comparta el diagrama Marilu y hace como especie de de empate, de match, entre este diagrama que estoy haciendo y lo de Marilu. Pero no puedo, o sea, tal vez en la en la sesión de las cinco pueda presentar un avance de este diagrama, con el disclaimer, ¿no? O sea, nosotros estamos avanzando sin ese insumo, o sea, estamos como en hablar de las ciegas. Entonces, cierto avance, pero puede un refinamiento de lo que yo estoy diciendo.
+
+ Entonces, pero ahorita que menciona Jessica lo de la prioridad, que posiblemente sea checkout y login de acuerdo a instrucción de Annabel.
+
+6:42 - Alan Jeremy Jasso Vargas
+Entonces creo que también se está avanzando ¿No?
+
+6:47 - Alan Jeremy Jasso Vargas
+Sí, pero es como que una vez que cerramos, o sea, más o en ese crisis.
+
+6:55 - Jessica Tavira
+Cierran primero lo que traen de las páginas. Cierran primero y hay un link de sellas. Y si en un punto nada más hay poco, es arrediar el portal de sellas que también el foco se vuelva. Checkout y login. O sea, para esta semana de tres que cerramos eso, las páginas, eh, ya de sellas y pues avanzaría más pósito en el en el portal. Va, va.
+
+7:19 - Alan Jeremy Jasso Vargas
+Ok.
+
+7:20 - Jessica Tavira
+O sea, creo que medio mejor Todas las propiedades por como estamos ahorita, pero no sé más nada. Entonces estoy como, ¿qué onda?
+
+7:30 - Jose Alberto Montoya Santander
+Oye, Jeremy, ayer mencionabas acerca de poder prefiltrar a los usuarios en la landing de sellers. Esto, evidentemente, creo que va a estar bloqueado por el diagrama que te deben, pero igual si logras ver algo y consideras que es importante, y para que lo pueda agregar a la landing.
+
+7:53 - Alan Jeremy Jasso Vargas
+Sí, sí. Mi idea, ya ven que... Bueno, brevemente les comparto cómo estoy haciendo esto. La idea es hacerle fluida la experiencia al seller, ¿no? Entonces, estoy pensando que en un... Ayer esta ODI mencionó que se está tomando en cuenta que desde un primer momento que se registra su correo y el sistema detona el token, ahí se está creando un ID dentro de Miracle. Entonces, mi idea es proponerles que desde un primer momento se les esté creando una especie de perfil al seller y un portal al seller.
+
+ Entonces, a partir de ahí, pues que sea como una especie de cuenta, ¿no? Cuenta en donde se le esté notificando cuál es su proceso de registro del seller. Entonces, creo que esa es una manera como fluida, por todo este proceso que el seller tiene en la documentación, en la validación de legales también. Entonces eso es lo que estoy, lo que estoy pensando y bajando en este, en este diagrama. Entonces de lo que platica Beto, pues yo creo que lo podríamos dialogar entre todos, porque también lo que mencionaba Jessica ayer es, veamos si por debajo está preparado.
+
+ Bueno, así lo entendí ¿No? Veamos si por debajo está preparado el sistema, por todas estas reglas que todavía no están detectadas. Pero a lo mejor, si llegamos con esa propuesta también a TotalPlay, podríamos decirles, ¿saben qué? Pues ya tenemos que tener definidas estas reglas, ¿no? Porque en un primer filtro también eso sería, les podría ayudar a filtrar a los sellers. Entonces, pues sí, voy a estar trabajando con eso, Beto.
+
+ Y a lo mejor primero toque pase con ustedes y me den retro.
+
+9:48 - Jose Alberto Montoya Santander
+Sí, porque hay varia botonería ya en la landing, pero la verdad es que si me preguntan, no sé a dónde lleva cada botón. O sea, hay unos botones internos y así, pero más allá a dónde conecta, con qué pantalla. Podríamos ir desarrollando eso si es necesario.
+
+10:05 - Jessica Tavira
+Y si quieres ahorita. La intención es que todo sea como dentro de la misma. En el momento hay unos llamados bien específicos que ya tendrían que mandarte al formulario. Pero si podemos comenzar a revisar esto que dice Jeremy, ver incluso qué botones entran en general. Pero si quieres ahorita los revisamos.
+
+10:30 - Unidentified Speaker
+O quieres que los revisemos?
+
+10:32 - Jose Alberto Montoya Santander
+Pues quieres terminar una sesión o ¿Quieres de una vez para que también Jeremy se vea todo lo que estamos como?
+
+10:39 - Jessica Tavira
+Pues para ver si hace sentido o no, porque a fin de cuentas se acuerda que esta primera iteración no se debe de hacer ahora ya en cuestión de el wayframe, no? A lo mejor hay cosas que ya puestas no hacen sentido y pues que de una vez decidamos matar ellas o dejar ellas.
+
+10:56 - Jose Alberto Montoya Santander
+Ok, entonces, ¿quieres compartir? ¿Tienes más contexto con No, bueno.
+
+11:04 - Jessica Tavira
+Tú eres la buena en eso. Si tú ya estás vistiendo y cuestionando.
+
+11:13 - Jessica Tavira
+Eso sí.
+
+11:15 - Jessica Tavira
+Yo nomás estoy diciendo como. Primero las damas.
+
+11:21 - Jose Alberto Montoya Santander
+En qué?
+
+11:22 - Unidentified Speaker
+Qué fue su sanidad?
+
+11:25 - Jessica Tavira
+La vieja confía. Se puede usar esa carne? Una vez al mes, usenla sabiamente. Lo hubieses avisado. No, ya la quemaste, chico. Ya la quemaste, de ningún modo. Ahí ya se ve la pantalla, ¿no?
+
+11:51 - Unidentified Speaker
+Sí.
+
+11:52 - Jessica Tavira
+Bueno, este primero, Adam, esta posición Están estos cuatro modos importantes y finalmente el llamado a acción para iniciar el registro en el portal. A la medida de tu negocio debería de mandar a esta sección donde explicamos como que las cuatro categorías principales que son productos, restaurantes, servicios y experiencias digitales. Entonces eso es lo que explica y es donde lleva ese botón Aquí internamente cada uno de estos, pues es un tab y te lo explican justo aquí de manera como está ahorita el el portal, por llamarlo de alguna manera.
+
+ Todos van a ir al mismo formulario si es quiero ofrecer experiencias, restaurantes y además ahí mismo el registro. Pero creo que este es el punto, Jeremy, donde también pudiera ayudarnos a filtrar o hacer ese prefiltro, no? Entonces ahí sería interesante pues a ver qué pasa y también decirles oye yo desde aquí ya me estoy preparando porque ahí tiene un punto interesante así nació y es así de luego este cómo comenzar literalmente es un poquito de el proceso y demás nuevamente quiero comenzar a lo mejor es un nombre distinto a pero tendría que abarcar el formulario no aquí internamente no hay formula Y aquí lo que está pendiente es abierte antes de la comisión y demás.
+
+ Pero para este punto creo que ya podemos mandar el formulario sin hacer ese paso. Ya sabía que estaba.
+
+13:31 - Jose Alberto Montoya Santander
+Luego requisitos. Es por lo que estoy entendiendo. Todo sale para el formulario, no? O sea, también si Jeremy puede conseguir que el prefiltrado se ve en el formulario, dependería, por ejemplo, en la sección de En esta modalidad es en esa modalidad.
+
+13:48 - Jessica Tavira
+Es esa tendría que ser el.
+
+13:49 - Jose Alberto Montoya Santander
+Es el único acceso para el prefiltro, para el formulario desde el milán. Dime. Sí. Ok.
+
+13:52 - Jessica Tavira
+Y si te digo, o sea, este, por ejemplo, si lleva quiero comenzar y te dice antes de comenzar, bla, bla, bla Yo, o sea, yo creo que con este contexto o siguió entendiendo esto un poco después de la fórmula. Por eso te digo, identificamos los requisitos y comisiones literalmente de hablar de lo que hoy tenemos cachado y que nos ha dicho el equipo comercial de cómo se trabaja. Aquí tenemos información con muy general de lo que requieren o que primero que si requieren algo de cosas específicas.
+
+ Que se despiden, supongo, y lo mismo. Inicia tu registro, iría para el portal. Creo que más bien son maneras distintas. Se llamaría ese cual tu acción para que no se torne repetitivo. Y el último, pues las preguntas frecuentes que pues ya este justo no son los distintos colapso que ya hemos visto. Y lo mismo si después de esta parte de comisión y demás, por la razón que quieras, no viste este para iniciar tu registro, pues igual está este de ir a vender en total de shop.
+
+ Ahí sí sienten que es tu moch. Igual podemos quitar alguno o podemos mover modos. Ahora ya que huevo haber ido más este modulo, yo creo que sumaría más valor para cerrar después de las preguntas frecuentes que aquí, porque están muy, muy seguido, no? Pero son esos cambios que creo que podamos ir considerando. Ella de armar el cambio.
+
+15:37 - Jose Alberto Montoya Santander
+Si ese de tu negocio puede estar en total play shop, si está muy pegado y pequeño junto al otro, yo también lo dejaría al final.
+
+15:47 - Jessica Tavira
+Y se siente más como si realmente tu negocio puede estar en total play shop. Bueno, pero pues básicamente es eso, Jeremy. Y como dices, esta sería la parte interesante como para prefiltrar un poco, no? Y que incluso si quise queremos poner algo más, pues igual se apuesta todavía un poco de componente y demás. Pero si implica ese cambio en formulario, no? Si no lo queremos, perfecto. Simplemente esto va a llevar al portal y vamos.
+
+ Va, pero pues ya ya gastó Beto su primero y ya estamos ahí. Si lo puedes ver también.
+
+16:24 - Jose Alberto Montoya Santander
+Hay que bueno que el mes termina mañana.
+
+16:29 - Jessica Tavira
+Ay, qué malo que esto ya te cuenta para noviembre.
+
+16:33 - Unidentified Speaker
+Ya llevo unos minutos.
+
+16:34 - Unidentified Speaker
+De modo.
+
+16:35 - Alan Jeremy Jasso Vargas
+Es correcto.
+
+16:36 - Jessica Tavira
+No, pero ahí te lo dejamos, Jeremio. Si está ahí un público, también si quieres echar ojito y todo. Y pues igual, si hay algo que quieras enterar, ahí me te llega ahí pronto. Listo. Nomás sí que mantenga ya esta exploración que hizo desde tablet y móvil. Y hay copio en general. Pues ya viene con todo el feedback que nos utiliza. Y pues ya. Y viene también basado en el board que te compartí. Y pues debo que hemos podido recuperar de información.
+
+
+
+17:10 - Alan Jeremy Jasso Vargas
+No, porque no hay más información. Pero ya. Bueno, pues sí, tomo en cuenta eso. Y lo sumo tal vez al inicio del diagrama.
+
+17:20 - Jessica Tavira
+Sí, justo. Sí, estaría, estaría bueno. OK. Ahorita te cuento a ver qué nos dice Adrián y a ver qué pasa.
+
+17:30 - Alan Jeremy Jasso Vargas
+Sí, de todas maneras yo estoy al tanto de todo.
+
+17:36 - Unidentified Speaker
+Sí, igual, cualquier cosa.
+
+17:38 - Jose Alberto Montoya Santander
+Hoy mandamos platicándote por Slack cualquier cosa o novedad.
+
+17:42 - Alan Jeremy Jasso Vargas
+Oigan, olvidé mencionarles.
+
+17:44 - Alan Jeremy Jasso Vargas
+Que hoy no vengo.
+
+17:46 - Jessica Tavira
+Hoy no voy a la oficina.
+
+17:49 - Alan Jeremy Jasso Vargas
+Hice una sección. Dentro de Slack. Ay qué tonto.
+
+17:54 - Jessica Tavira
+Dentro de Slack.
+
+17:56 - Alan Jeremy Jasso Vargas
+Dentro de Slack.
+
+17:58 - Jessica Tavira
+Ay no, tú y tus secciones. No puedo con un chat normal y tú quieres más secciones.
+
+18:07 - Alan Jeremy Jasso Vargas
+Es que lo hice porque creo que se estaba saturando todo.
+
+18:14 - Jessica Tavira
+Ah, ya.
+
+18:17 - Alan Jeremy Jasso Vargas
+Hice una sección de transcripciones y ahí estoy subiendo todo lo que va capturando la IA. Por días y también por tipo de sesión. Por ejemplo, la de ayer, la subí, viene una minuta y también viene la transcripción.
+
+18:43 - Jessica Tavira
+para que lo puedan descargar. Ivan, muchas gracias. Me encanta la notación.
+
+18:51 - Alan Jeremy Jasso Vargas
+Ivan no estuvo. Antes que nada más le pido, pido un resumen, lo pego y ya, y agregó la agregó la transcripción.
+
+19:05 - Jessica Tavira
+¿Cómo que quiere mi escriban oye?
+
+19:09 - Jose Alberto Montoya Santander
+Pues así es. Sí, sí se ocupa.
+
+19:15 - Alan Jeremy Jasso Vargas
+¿Cómo vas con los del cierre del mes para Multiplica? Solo me hace falta... Todo octubre. Los 15 días de octubre tengo que recordar que hice los 15 días pasados.
+
+19:40 - Jessica Tavira
+Pregúntale a todos tus agentes. Pregúntale a todos tus agentes.
+
+19:45 - Jose Alberto Montoya Santander
+Me platico diario con GPT, entonces ya tengo, ya tengo resuelto eso. Es más.
+
+19:51 - Jessica Tavira
+Y una en tarea a mi chat GPT donde dice recopila puntualmente mis tareas de trabajo de las que te hablo día a día y llena este archivo.
+
+20:04 - Alan Jeremy Jasso Vargas
+Te lo voy a copiar.
+
+20:08 - Jessica Tavira
+Sí, ya dije, ya no voy a estar escribiendo bitácoras. Ya se va a revisar, ¿verdad? No voy a ponerme pregunto sobre el multiverso de Big Bang Theory. Acto seguido se va a ir con la consulta. Yo creo es que Jeremy sí me hizo eso sin razón.
+
+20:36 - Jose Alberto Montoya Santander
+Yo también.
+
+20:37 - Jessica Tavira
+A ver, me conocen, me conocen cosas. Pero bueno, pues vamos a ver. Hay cualquier cosa. Pues ahí andamos en el chat. Pues nada. Les voy comentando.
+
+20:51 - Alan Jeremy Jasso Vargas
+Cuídense y tengan bonito día. Igual. Ahí.

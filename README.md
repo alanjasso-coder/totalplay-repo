@@ -85,7 +85,7 @@ de compra**. Si buscas algo, empieza por la tabla; las reglas completas están e
 | El estado, las prioridades y quién decide | [`docs/roadmap.md`](./docs/roadmap.md) |
 | Qué hace cada documento y si está vigente o en pausa | [`docs/README.md`](./docs/README.md) |
 | El trabajo de diseño del portal, por etapa | [`portal-web/`](./portal-web/README.md) |
-| Una sesión grabada (transcripción) | [`fuentes/transcripciones/`](./fuentes/transcripciones/_indice.md) (en GitHub solo está el índice; los textos no se suben) |
+| Una sesión grabada (transcripción) | [`fuentes/transcripciones/`](./fuentes/transcripciones/_indice.md) (texto completo de las 57 sesiones, con su índice por fecha y frente) |
 | Los PDFs y Excel de los workshops y de Hibrids | [`fuentes/documentacion-contextual/`](./fuentes/documentacion-contextual/) |
 | El rediseño de la app o Web Commerce (en pausa) | [`archivo/`](./archivo/README.md) y `docs/prd.md` |
 | El video y las slides de la reunión de líderes | [`Presentación líderes 2026/`](<./Presentación líderes 2026/README.md>) |

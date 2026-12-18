@@ -1,0 +1,357 @@
+Proceso de alta de sellers.
+Mon, Oct 26, 2026
+
+0:04 - Unidentified Speaker
+¿Te confirmó esta audiencia?
+
+0:29 - Alan Jeremy Jasso Vargas
+No, pero. Pues me dio esos espacios de 4 a 5. Estuve validando el desarrollo, bueno, el avance que se tiene. Hasta donde voy, pues no van, no va. Conforme a la propuesta del diagrama.
+
+0:57 - Iván López
+¿De qué flujo? ¿Ahorita? Imagino que han hecho lo que les ha dado la gana.
+
+1:06 - Iván López
+Seguro no tiene nada que ver.
+
+1:09 - Alan Jeremy Jasso Vargas
+Ok. Sí. Odilia ya me compartió un diagrama. Sí, ¿verdad?
+
+1:14 - Iván López
+Lo vi en un TEDxAdjunto. A ese te refieres, ¿verdad? ¿Y tienes dudas sobre el diagrama? ¿Quieres que lo revisemos ahorita por encima con Lodi?
+
+1:32 - Alan Jeremy Jasso Vargas
+¿O ya lo pudiste revisar? No, todavía no. Apenas lo estoy desmenuzando ahorita. Mi avance es... Tengo que revisar rápidamente el flujo de la URL que nos compartió. Y pues es bastante largo. Sí, es muy muy pesado.
+
+2:00 - Iván López
+Esta plantilla no creo que sirva.
+
+2:04 - Alan Jeremy Jasso Vargas
+Hay un punto en donde el sistema solicita subir los productos. Pero. Ok. Por medio de esta plantilla, de este Excel.
+
+2:16 - Iván López
+Desde donde yo tengo entendido, igual ahorita lo validamos con ODI, no se suben los productos todavía. Los nuevos ya se suben en otro de los portales que ya te comenté, que es el de Excel. Pero primero, esto es solamente el alta. Siento que Sistemas lo que ha hecho básicamente es darle instrucciones a la IA de un alta de Excel general, pero la realidad es que yo entiendo que el flujo que tiene ODI es para cómo me doy de alta.
+
+ No como doy de alta a mis productos.
+
+2:47 - Alan Jeremy Jasso Vargas
+No sé si has podido profundizar ahí. Sí. Bueno, así que voy. Lo que veo es que están mapeando también la interacción de otras áreas. Correcto. El Hunter, el Farmer. No entiendo ¿Qué es KAM?
+
+3:10 - Alan Jeremy Jasso Vargas
+El KAM es Key Account Manager.
+
+3:12 - Iván López
+Ah, ok.
+
+3:13 - Alan Jeremy Jasso Vargas
+Es el responsable, por ejemplo, del...
+
+3:16 - Iván López
+A ver, hazle zoom en el Hunter. Dice, pues aquí es lo que tiene que hacer el Hunter, que es un poco el que ayuda en este proceso de dar de alta en sistemas. Pues entiendo que recibir las marcas, no sé qué será ahora mismo. Mismo, la verdad. Contactar comercio. No sé muy bien eso, cómo entra en el flujo. Es que yo siento que este flujo es muy genérico, pero no es el nuevo. No sé, lo que quiero validar como diría.
+
+ Ajá, exacto. Eso es de DocuSign y dámese el control. Eso es lo que tienen que hacer a través del sistema. Y ya ves que sigue. ¿Cuáles son las etapas que tiene el flujo? Registro. Registro, OK.
+
+4:09 - Alan Jeremy Jasso Vargas
+Que este es como, ajá, el alto.
+
+4:14 - Iván López
+De documentos, perfecto. Contrato. Y ya, ¿no?
+
+4:19 - Unidentified Speaker
+Alta y catálogo.
+
+4:21 - Alan Jeremy Jasso Vargas
+Subo. Es que se me hace más fácil navegar por esto.
+
+4:31 - Unidentified Speaker
+Vale, yo creo que.
+
+4:34 - Iván López
+Y esta última parte de alta de productos.
+
+4:42 - Unidentified Speaker
+Quiero ocupar.
+
+4:47 - Iván López
+Vale, yo creo que tu flujo termina en la etapa 3. La 4 ya sucede en el el sistema en otro lugar. A partir del C55, eso ya es un tema que no debería estar en el onboarding. Eso ya, una vez que está dado de alta y tiene el contrato y todo, se le da acceso a Miracle y ahí es donde hace todo lo demás. Entonces, tu ciclo termina en la etapa 3, cuando cierra el contrato y se le da de alta o se le autoriza ya el uso de Miracle.
+
+
+
+5:38 - Alan Jeremy Jasso Vargas
+Miracle.
+
+5:39 - Alan Jeremy Jasso Vargas
+Eso es lo que quiero validar con Odilia.
+
+5:43 - Iván López
+Es mi visión. ¿Las dos que tienes por ahí arriba? Sí. Digamos que te inicia en la 55, Jeremy, de tu cajita. El azul que acabas de pintar. Las dos últimas, si te llevan, la que no es la 55.
+
+6:04 - Alan Jeremy Jasso Vargas
+Y yo creo que parte de este proceso...
+
+6:14 - Iván López
+A ver, hazle zoom a la parte de arriba al inicio del registro. Ingresados. Datos duplicados en el sistema Miracle.
+
+6:37 - Iván López
+Pero entonces aquí se conecta, no?
+
+6:41 - Alan Jeremy Jasso Vargas
+Sí, es que yo creo que aquí lo que falta.
+
+6:47 - Iván López
+El. No me completo correo telefónico. Yo creo que aquí en este ingresar por mi información general de comercio, para generar usuario, es más bien validar, o sea, yo creo que hay que ver cómo invertir probablemente estas cosas. Primero generas con la información básica tu correo, tu token, etcétera, y la contraseña de acceso al portal, y a partir de ahí empiezas a ingresar información, o no sé qué información a lo mejor necesitas antes, ya con eso creas la cuenta, o sea, eso es lo que hay que analizar.
+
+ Hola, Odilia, ¿cómo estás?
+
+7:25 - Odilia Gomez
+Hola, una disculpita. Estoy ahí esperando, pero no funcionó mi Meet. Me tuve que salir y entrar de nuevo.
+
+7:35 - Iván López
+Estamos aquí revisando parte de la documentación que le pasaste a Jeremy, porque él se está encargando de rediseñar todo este flujo de la experiencia del usuario en el proceso de onboarding. Danos un poquito más de contexto, porque yo estoy viendo este flujo y entiendo que este es el flujo actual.
+
+8:00 - Iván López
+Hoy funciona así, pero esto también hay cosas que vamos a cambiar, ¿verdad?
+
+8:05 - Odilia Gomez
+Ese es el flujo actual, sí. Hace cuenta, tenemos ya un proceso de afiliación que se hace a través de una aplicación para geografías que le llaman APK de afiliaciones. Lo usa el equipo de geografías regiones. Ellos actualmente afilian a restaurantes. Con eso se solicitó hacerlo también para App de Marketplace y también para la web, que es este flujo, la web. Lo que aquí mapeamos es así como ya funciona restaurantes y también todo el proceso manual que actualmente ya hace Chris.
+
+ Entonces, con esto ellos, eso fue el flujo que tomaron de base para hacer el mapeo. Entiendo que TI tiene un Figma con lo que lanzaron ya la aplicación. No, no lo tengo yo. Este no me lo han querido pasar, pero tienen un Figma con este, este flujo. Lo quiero que les explique ya el flujo. Cómo está diseñado? Cómo funciona? O más bien? Yo creo que eso lo podemos.
+
+9:04 - Iván López
+O sea, creo que es bastante comprensible el flujo. O sea, lo que me gustaría identificar es que cambian este flujo, porque uno de los temas que nos comentaba Anabel y Chris es que precisamente lo que queremos conseguir es automatizar y quitar procesos manuales. Y yo creo que este flujo nace a través de procesos manuales, y eso es lo que queremos evitar. Una de las cosas que comentaban era, ok, lo que necesito es que casi casi que ya se registre desde el inicio y el seller solito pueda ir validando y progresando en su ya avance los procesos corran por detrás a través de las personas y validadores que tengamos que tener.
+
+ Pero aquí yo veo que al inicio hay mucho proceso manual, que no se le da todavía el acceso a Miracol hasta casi casi que el final. Y justamente eso es lo que tenemos que invertir. Es decir, la idea que se habló con Abel y Cris y Bárbara era arrancar casi casi como si te estuvieras registrando con información básica, pero que ya desde ahí te pudieras crear una contraseña y un usuario. Y con eso, pudieras ir dando continuidad a tu proceso y viendo qué te falta y viendo si ya pasaste a la siguiente etapa.
+
+ O sea, como que todo eso fuera más automático. Entonces, ese es nuestro entendimiento.
+
+10:27 - Unidentified Speaker
+Sí.
+
+10:27 - Odilia Gomez
+O sea, sí es verdad que lo que quieren es que ya haya un registro en Miracle. No sé si aún te acuerdas, pero en Miracle tú no puedes registrar a cualquier usuario. Tienes que ser un seller porque te pide cierta información específica para ya darte de alta en Miracle. Entonces, el proceso que aquí se define es que el usuario que quiera incorporarse como un seller en Miracle, en el momento que hace el primer registro, que cuando ingresa sus datos ahí de la primer pantalla que les mandé ahí de web, todo eso lo que registrar.
+
+ Cuando ya lo registras, entonces te creamos un usuario. Ese usuario si lo registramos en Miracle. Solamente no te doy acceso a Miracle, solo te genero un usuario en Miracle para que cuando tú cumplas todo el proceso que viene descrito aquí, que te genere el contrato, que tengas el alta del proveedor en gobierno de proveedores y toda la información ya queda registrada, ahora sí te doy de alta. Mira, con toda la información para que tú ya seas un seller, pero préviate que hice un acreedor.
+
+ O sea, pensando en el flujo rápido, es eso, ¿no? Que tengas el contrato firmado, todo, que te dé de alta en gobierno de proveedores. Obviamente que no seas un proveedor bloqueado o que no te pueda dar de alta en grupos Salinas. Y con eso, y que no estés previamente también ya registrado, ¿no? Que son ciertas validaciones que se tienen que hacer. Entonces, ahora sí, una vez que ya está, yo te doy de alta en Miracle.
+
+ En ese proceso de darte de alta en Miracle, tengo que mapear toda la información que tú me diste en tu proceso de afiliación. Con esa información, yo te doy de alta en Miracle. Incluso para que yo te pueda dar de alta en el gobierno, en gobierno de proveedores, tienes que pasar por todo este flujo. Porque la validación que se hace en gobierno de proveedores es que te, pues, toda tu información fiscal, tu cuenta bancaria, etcétera, etcétera, ¿no?
+
+ Y que tiene que, y que no estés previamente registrado te decía. Entonces, por eso, si te genera un usuario en Miracle, si te rechazan por alguna razón que no pueda ser un proveedor de grupos Salinas, entonces yo borro, incluso todos los usuarios que se van creyendo, quedando en el camino y que no concluyen su proceso después de cierto tiempo, te voy a borrar para que cuando te quieras afiliar nuevamente conmigo, entonces ahora sí te vuelvo a crear un usuario, ¿no?
+
+ O te lo vuelvo a activar. Pero el punto es que no tengamos tampoco basura dentro de todos los sellers que tenemos ya en Miracle. El Miracle ya es productivo y ya puedes cargar tu producto. ¿Qué hacemos? Una vez que ya estás confirmado que ya te puedo dar Delta en Miracle, incluso por eso me das un menú para restaurantes. Incluso por eso me das tu catálogo de proveedores y de productos, perdón, si eres shop.
+
+ Y con eso yo también ya lo estoy de alta en Miracle. Entonces, allí te piden una serie de cosas. Tú puedes decirme, yo soy un seller, pero yo tengo un integrador. Entonces yo no te doy de alta por tu catálogo de productos, porque necesito saber si eres con un integrador. Sí te doy de alta como seller, pero el integrador tuyo me tiene que mandar a mí el producto, bueno, todo el catálogo de productos para efectos de integración.
+
+ Por eso se pide como mucha información, ¿sabes? Pero ya antes sí había un proceso muy manual en el que Chris todos los leads que llegaban lo registran en un Excel y todo el flujo allí lo hacían y luego mandan todo mano a la mesa de control. Mesa de control valida toda la información de manera manual. Y luego, ya que está, ellos lo guardan en un Excel, todo el procesito. De allí entra el equipo de Bárbara, que es el rol de gobierno de proveedores.
+
+ Y ya con esa información van y lo cargan al gobierno de proveedores, les dan un acreedor, regresan y lo vuelven a guardar en ese Excel. Y allí nadie lo toma cuando da de alta al seller, hace todo manual. La idea con esto es que no se haga así, sino que de aquí ya haga todo el procesito. Tú los vas llevando de la mano, efectivamente van metiendo sus datos, van cargando información por si eres persona física, si eres persona moral y te va llevando de la mano.
+
+ Esa es la idea. Incluso ya hay diferentes perfiles que se solicitaron dentro de la herramienta que ya nos entregaron y ahí es donde Tenemos el perfil del seller, que hace el primer registro. Y luego tenemos el perfil de mesa de control, que quién es quien le va a llegar toda la información y hace la validación o solicitar correcciones de los documentos. Un perfil de catálogo, que es quien valida que el catálogo que está subiendo de tu menú o de productos esté correcto.
+
+ Y hay un perfil de gobierno de proveedores, que es quien valida tu información, lo sube, gobierno de proveedores en Grupo Salinas, regrese y guárdase la creadora aquí. Y hay un este, también hay un perfil comercial que es a quien le va a llegar todos los leads. Vamos a tener una configuración de por catálogo, sí, una tablita donde tú vas a, Chris va a poder configurar a Leslie, arroba no sé qué, ve todo lo que es categoría, este, tecnología, ¿no?
+
+ Y Marían ve tecnología, ve moda, por ejemplo. Entonces tú todos esos leads que van llegando, les va a llegar a ellos. Entonces, ya se está automatizando, por así decirlo. Faltan ciertas cositas que aún no quedan y que en el flujo lo que les ponía en el correo es que este es el flujo, partimos de ese flujo, pero en la última sesión que fue hace una semana, Chris ya me pidió unos ajustillos, que es que el gobierno de proveedores pueda solicitar también una aclaración en la cuenta bancaria.
+
+ Y ya eso no lo teníamos, por ejemplo, ¿no? Entonces, ¿cómo...? Yo creo que lo que...
+
+16:22 - Iván López
+O sea, digamos que... A ver, lo complicado es que, por un lado, se está trabajando con un flujo para sistemas, que entiendo que es el que están intentando tomar como punto de partida, pero también nos están pidiendo a nosotros hacer ajustes a nivel de la experiencia del seller, en este caso. Y probablemente lleguemos a la segunda etapa, que es toda esta experiencia de los diferentes actores que participan en la validación y autorización del seller.
+
+ Pero vamos paso por paso, porque uno de los temas críticos, y quiero entender muy bien, es justamente este tema de las credenciales. Lo que sí es importante para el nuevo flujo que nos solicitaron es que al ingresar la información mínima, digamos, cuando hagas este primer contacto del seller, podamos en ese momento ya crear una cuenta en Miracle. Obviamente no crear otra cuenta adicional, en otro sistema y que con eso ya digamos que se registre con esos datos básicos, tengamos un usuario mínimo viable, digamos, y con eso puede ir haciendo la validación a través del sistema.
+
+ Entonces eso, la idea es que al final vaya siguiendo una especie de wizard que le acompañe y le diga lo que tiene, lo que está ok, lo que le falta, y en cuánto tiempo le damos respuesta y que reciba feedback. Todo ese proceso es el que tiene que estar diseñando Jeremy para que el seller entienda un poquito dónde está, si ya ha superado cada una de las etapas que tiene que superar para convertirse en seller o que reciba feedback si es que alguien interno del equipo de los que acabas de decir le solicita algo adicional o necesita que le ajuste algún campo.
+
+ Ese proceso es el que tenemos que crear. Pero no podemos hacerlo Si no se guarda la información, por eso es tan importante tener el registro o la cuenta desde el inicio.
+
+18:16 - Odilia Gomez
+Sí. Lo que van a hacer es, si se crea el usuario con tu correo, si se crea en Miracle. Obviamente, no tienes acceso a Miracle. Ese es uno. Pero si lo creas en Miracle. Lo que ya estás yendo también es que, entonces, tú si te quedas en el paso uno, en el paso dos, se te olvida, ¿no? Te vas. Y cerraste todo. Regresas y vuelves a meter el correo, hace una validación y dice tú ya existes. Entonces te dejo en el mismo paso y te digo tú ya tienes un preregistro tal, tal, tal.
+
+ ¿Quieres continuar? Y le dices sí. Entonces continúa ahí mismo y se sigue, ¿no? Sigue todo el procesito. No se pierde, por así decirlo. Eso ya pasa ahorita. Ya lo hicieron. Entonces ellos sí van guardando incluso toda esta información, lo van almacenando en un CRM de afiliaciones. Entonces, en ese CRM, ya nos los enseñaron, ahí ya va a vivir toda la información del seller, todo lo que aquí capture o conforme se va a guardar, ¿no?
+
+ Eso sí, obviamente que sí, y tenemos que tener estas reglas, creo que le pusimos seis meses. Si en seis meses no has concluido ni siquiera tu preregistro, pues ya te borro, porque entonces vamos dejando basura, basura, tampoco es la idea, ¿no? Incluso, este, va a pasar que en algún punto, aunque haya alguna importante, pues se puede truncar la afiliación aquí y que ya lo retomen manual, para una negociación o algo.
+
+
+
+19:40 - Iván López
+Ok, pero entonces en esta primera etapa donde interviene el hunter, esta que primera etapa toda no pasa así, porque no revisa y valida las marcas, todo esto ya fluye directamente en el sistema, ¿no? Ya fluye todo en el sistema.
+
+19:52 - Odilia Gomez
+Si les cae, o sea, cuando tú te registras, si te cae a ti como hunter o como gerente de esa categoría, sí te va a caer. Para que tú sepas en qué proceso va y cuál es el lead que hay no solo para efectos de consulta. Y también que si le quisieran dar, acelerar algún proceso, porque están viendo que ya se tardó mucho y les interesa bastante, pues ellos también puedan presionar, pero que el flujo lo hagan desde el sistema, ¿no?
+
+
+
+20:21 - Iván López
+Eso sí. Eso es lo que nos estaba generando duda, porque de repente pareciera que necesitábamos todo este proceso manual para poder iniciar el proceso. Entonces, digamos que este es nuestro punto de partida y confirmarnos también el cierre Llévanos hasta el final, Jeremy, porfa. Ah, entiendo que en el momento... Háblanos sobre todo de la parte del catálogo, porque desde mi entendimiento, en el CRM, ya no sucedería...
+
+ O sea, en este proceso de afiliación, toda la parte de arte y catálogo ya sucede en Miracle. O sea, ya eso no es parte del proceso de afiliación, ¿no? Una vez que te confirmo, o sea, que se genera, digamos, que el contrato está OK y ya está Listo. Ahí ya, digamos que su usuario de Miracle ya sería, ya se activa, digamos, y ya puede hacer toda la gestión del catálogo desde Miracle. No hace falta que lo hagamos en la afiliación, ¿correcto?
+
+ Correcto.
+
+21:14 - Odilia Gomez
+O sea, cuando ya tienes el contrato y luego el gobierno de proveedores te da de alta, ya con él se crea a Creador ID, que es súper importante para nosotros. Y ya ves que tú previamente cargaste todo tu catálogo de productos, entonces ya lo va salido catálogo y ya todo. Entonces, ahí no pasó nada. Pero hasta que ya tienes el acreedor, te confirmo que ya puede ir. Por así ellos le llaman un lead ganado, un que ya ganaste como esa afiliación.
+
+ Entonces, ya en ese momento yo te doy de alta en Miracle y ahí mapeo todos los campos que son obligatorios a llenar en Miracle, que ese es un campo Excel que yo tengo. Porque una cosa es lo que metas aquí, pero yo en Miracle necesito llenar un montón de información.
+
+21:58 - Odilia Gomez
+¿Por qué les pedimos todo ese catálogo antes de esto?
+
+22:04 - Iván López
+¿Es fundamental el proceso que mandas el catálogo antes de Miracom?
+
+22:09 - Odilia Gomez
+No, la idea que se hicieron en APK de regiones, desde regiones ya viene eso, es que tú puedas leer el menú en PDF en un Excel y lo puedas cargar automáticamente.
+
+22:25 - Iván López
+Entonces, pero eso es después a lo que voy a decir.
+
+22:30 - Odilia Gomez
+Eso sucede después.
+
+22:31 - Iván López
+Lo que entiendo es que durante el proceso de afiliación se les está pidiendo que carguen un Excel con el catálogo.
+
+22:39 - Odilia Gomez
+Si no es obligatorio, porque necesitan validar que si me estás cargando el uno, me estás cargando un PDF X y ya no te piden otro momento subirme. Y si ya me vas a subir al de una vez súbeme tu menú y ya no te lo pido en otro procesito de que me subas el menú o tu catálogo de productos.
+
+23:02 - Iván López
+Yo creo que ahí lo vamos a tener que revisar, Odilia, porque la realidad es que cada cosa que le pedimos es una fricción adicional y eso requiere, no sé, yo recomendaría separar lo que tiene que ver con la afiliación, que es establecer, digamos.
+
+23:17 - Odilia Gomez
+Que ojo, no es obligatorio, o sea, ahí depende, hay varias validaciones. Si eres integrador, yo no te pido que cargues ni menú ni catálogo de producto o catálogo de productos. Si es este, solamente te lo pido si vas a estar con nuestro portal de Miracle, ahí sí te lo pido para que lo puedan cargar automáticamente. El punto es, si bien no lo pedimos en ese momento, es en qué momento lo vamos a pedir.
+
+ Porque la idea es que no nos los pasen manual ni nada. De hecho, cuando es con catálogo, de productos cuando es shop, te dejo descargar el layout, lo llenas y lo vuelves a subir. Y es una plantilla.
+
+23:55 - Iván López
+Una cosa es que tú tengas delante al proveedor y otra cosa es que puedas empezar a vender. Porque hasta que tú no cargues todos los productos en el catálogo, que eso pase en Miracle, pues en realidad es tu problema. O sea, si tú no quieres vender, pues no lo cargues. Pero ahí tendremos a los hunters que les metan presión. Pero dentro del proceso para validación del proveedor, yo creo que es una piedra en el camino.
+
+
+
+24:18 - Odilia Gomez
+Si pudiéramos omitir Nada más hay que validar o dejarlo opcional en todo momento. Si lo quieren subir, que lo suban o que no lo suban.
+
+24:27 - Iván López
+Yo se lo pediría si realmente nosotros ese catálogo ya lo vamos a cargar en Miracle de forma automatizada.
+
+24:33 - Odilia Gomez
+Sí se hace. O sea, si lo suben, nosotros lo cargamos de manera autorizada. De hecho, ellos ya leen el PDF o el XML o lo que sea. Ya se lee y se sube. Actualmente eso es parte de... Las mejoras que solicitaron para APK de regímenes.
+
+24:50 - Iván López
+Ok, bueno, pues lo revisamos entonces. Pero vamos, yo creo que es como intentar soltarnos, o sea, como ir en avanzada a partes del proceso muy posterior, cuando en realidad es algo que seguramente después se puede hacer igual y lo cargues, subas el PDF y te carga el catálogo.
+
+25:07 - Odilia Gomez
+Entonces, bueno, vamos a identificar esos puntos de fricción y con eso ya definimos un flujo ahora mismo, cómo funcionaría Y yo lo que hice aquí, de esto que está mostrando Jeremy, es que no tenemos, ellos actualmente, no sé si pudieran registrarse, pero ellos tienen una línea de tiempo. Esa línea de tiempo no está tan clara, entonces faltan con muchos procesos. Yo lo que les decía es, necesitamos poner el end-to-end desde que me empiezo a registrar hasta que ya me voy a afiliar y ya estoy dado de alta en Miracle.
+
+ Eso no lo tienen, nada más tienen la parte hasta que completo mi registro. Y de ahí lo que sucede después ya no se lo muestran. Entonces yo lo que les decía es necesitamos mostrar la línea de tiempo completita. Por eso les hice eso que le mandé a Jeremy. Es una de las mejoras que le solicité al equipo, pero no lo han implementado.
+
+26:03 - Iván López
+Entonces, bueno, bueno, lo revisamos entonces también y vemos cómo, cómo ayudarnos en este Wisa. Ajá.
+
+26:09 - Odilia Gomez
+Y también, Chris, quiere que haya filtros, que ellos como van a tener un rol administrador puedan entrar a ver cuántos usuarios ya están en proceso o registro completado. Creo que te mandé otro, Jeremy.
+
+26:24 - Iván López
+Eso es desde la vista de operador, digamos. Nosotros todavía no vamos a trabajar en esa vista.
+
+26:31 - Odilia Gomez
+De la vista de comercial, por así decirlo. Y también hay una vista del seller, ¿Por qué? Porque el seller puede registrar más de una sucursal. O sea, tú, Iván, puedes dar de alta todas tus sucursales. Entonces, para saber cuáles ya están en proceso, ya están completados, cuáles están en revisión, cuáles necesitan corrección o cuáles se han rechazado, por ejemplo, que puedas filtrarlo por esos estatus como a nivel general, independientemente.
+
+
+
+26:59 - Iván López
+Pero digamos que eso es ya una vez que estoy, o sea, eso es también en otro lugar, o sea, ya no es ¿Es en la afiliación?
+
+27:08 - Odilia Gomez
+Sí, es en la afiliación. Porque tú puedes ver...
+
+27:11 - Iván López
+No, porque yo ya estoy afiliado. Y cuando quiero agregar más sucursales, lo que hago es agregar.
+
+27:17 - Iván López
+Pero ya estoy afiliado como seller.
+
+27:20 - Odilia Gomez
+Ya estás afiliado como un seller, pero si tienes otro RFC, tienes que volver a hacer todo el procesito. Entonces, tú puedes tener una afiliación o dos, y te pueden rechazar uno, o puedes tener uno en proceso, O sea, puedes tener varios. Varios este, varias pantallitas hay.
+
+27:38 - Iván López
+Ok, pero entonces hay que identificar a qué llamamos un seller. O un RFC. Un RFC, sí.
+
+27:46 - Odilia Gomez
+Tú, un seller puede tener dos RFCs. Entonces son dos sellers, no son un seller. Sí, podrías decirlo, que son dos sellers, pero nada más eres la misma persona que lo hace. Filia.
+
+28:00 - Iván López
+Ahí es donde voy. O sea, entonces, ¿cuál es el dato clave del celo?
+
+28:05 - Iván López
+¿El correo?
+
+28:06 - Odilia Gomez
+El RFC. Ah, sí, el correo. Que el correo es único.
+
+28:10 - Iván López
+OK.
+
+28:10 - Iván López
+Pero entonces, sí, válido si hay RFC. Si está el RFC, yo no puedo dar dentro de un comercio.
+
+28:17 - Odilia Gomez
+Sí, si tú ingresas y el RFC ya existe, te dice que ya tienes el RFC registrado y puedes registrar otro.
+
+28:24 - Iván López
+Es que eso no sé si está quedando muy claro el flujo, Bueno, lo revisamos para porque esos son el tipo de cosas que necesitamos que queden muy claras.
+
+28:35 - Odilia Gomez
+Seguro no, porque es nuevo que nos comentó Chris. Seguro no, no está.
+
+28:40 - Odilia Gomez
+No, no.
+
+28:41 - Iván López
+Podrías. Podrías prepararnos un flujo de esto actualizado con los últimos cambios y sin los manuales. Sí, déjame.
+
+28:47 - Iván López
+Déjame ver si vino Marilu.
+
+28:49 - Odilia Gomez
+Ella es la que lo hace y a ver si en estos días me lo actualiza. Vale.
+
+28:55 - Iván López
+Sí, porque habría que. Yo creo que si podemos poner a Marilu en contacto con Jeremy, sería fantástico para que de alguna forma podamos homologar un proceso nuevo, un poco basado en este y con nuevas decisiones para que nosotros podamos pintar un flujo.
+
+29:12 - Odilia Gomez
+Para generar un nuevo flujo. Ah, bueno, sí. Igual le digo a Cris primero que ajustemos esto y una vez que esté ajustado ya te lo comparto con Marilu. Y ya hacemos otro nuevo con Marilu. ¿No? Para que quede en la versión ya. O trabajarlo de la mano con Jeremy.
+
+29:29 - Iván López
+Al final, lo importante de todo esto es que al final nosotros podemos ir tomando decisiones en cómo va a ser la experiencia del seller. Y estas decisiones como cuál es el dato clave, qué sí son bloqueantes, cómo le va o a dónde suceder, vamos a poner el login, es importante que quede documentado en algún sitio. Entonces, lo podemos ir haciendo sobre la marcha, pero sí es importante que la comunicación entre Jeremy y Marilu sea constante para que puedan tomar decisiones, incluso Marilu pueda validarlo y le dé respuesta a Jeremy.
+
+ Oye, sí, esto sí podemos, esto no podemos.
+
+30:00 - Odilia Gomez
+Y ya con eso va pintando las pantallas. Marilu, nada más agárrame el proceso. No se sabe el proceso.
+
+30:06 - Iván López
+OK, pero hazme el proceso basado en los cambios que le de Cristina, que le des tú y que le de Jeremy. Exacto, exacto. Sí, sí, sí.
+
+30:14 - Odilia Gomez
+Vale, bueno.
+
+30:15 - Iván López
+Pues, entonces, involucrémosla para que ella lo documente final. Ándale. Y, pues, entonces, sí que estuve en loco en ella, pero tú y Jeremy, que si estén alineados en, OK, aquí pasa esto, este es el dato clave, aquí se va a pedir esto. No puede tener dos referencias. Y si sí lo tiene, entonces, a lo mejor tenemos que iniciar, o sea, cuando entre. Podría estar dando de alta varios comercios en RFC.
+
+ Y eso no sé si lo tenemos tan claro en el flujo.
+
+30:40 - Odilia Gomez
+Entonces, ese es el tipo de decisiones que tenemos que tomar. Sí, exacto. Sí, porque cuando es on demand y es restaurantes, ahí tú metes muchas sucursales para el mismo RFC.
+
+30:50 - Iván López
+Y no sucede lo mismo para un shop, por ejemplo.
+
+30:54 - Unidentified Speaker
+Vale.
+
+30:54 - Odilia Gomez
+Pues, eh. Sí, déjame ver si viene Marilu, porque no la he visto. Pero si no, armo una sesión para mañana. ¿Les parece?
+
+31:02 - Iván López
+Sí, yo creo que sí. Oye, ¿nos subimos a la sesión de revisión?
+
+31:06 - Odilia Gomez
+Porque ya son las 5 y no sé si se va a conectar o no. Sí. Vale. Gracias. Bye. Bye.

@@ -1,0 +1,443 @@
+Planeación sprint
+Tue, Oct 6, 2026
+
+0:02 - Iván López
+Bueno, ¿cómo están? ¿Qué tal ayer lunes?
+
+0:06 - Alan Jeremy
+De oficina y con frío, ¿sabes?
+
+0:09 - Jose Alberto Montoya Santander
+Sí, es lo que pasa en Festival Play.
+
+0:13 - Iván López
+Siempre haces frío y aunque pongan... O sea, yo cada vez que voy empiezo a sudar y a tener frío al mismo tiempo. Es un clima muy extraño.
+
+0:27 - Unidentified Speaker
+Es un clima total.
+
+0:29 - Iván López
+Bueno. Vamos a aprovechar el ratito que hemos tenido ahora para revisar actividades de esta semana, establecer el tiempo del sprint e identificar dependencias, áreas ahí que a lo mejor no tengamos en vista y que podamos concluir en un corto periodo de tiempo. Antes de avanzar con esto, les comento, ayer estuve hablando con Alejandro Serrano y con Adrián Pulgarín, Ya parece ser que vamos a establecer camiones de publicación directos con Adrián y con su equipo y poder ir validando y documentando las historias de usuario de todo lo que esté en el móvil.
+
+ Esto que ya vivió Jeremy la semana pasada, ya lo vamos a estar haciendo de forma constante para que ellos puedan ayudarnos a validar, tomar órdenes de negocio y documentar sus historias en paralelo y a determinados usuarios. No es cierto que haya una asistida de usuario que se desarrolló con Hedrix. O sea, de lo enterable que sea, no se van a confirmar si no hay una asistida de usuario. Pero, por lo que yo entendí ayer, no debieron ser muy buenas o les faltaba información.
+
+ Entonces, es muy probable que básicamente rehagan todas las asistidas de usuario. Eso también nos va a afectar mucho. Es más un tema que tendrá que planificar alguien. Yo lo que estoy intentando, ya saben ahí de mi interés en meter la IA así a huevo en todo, pero sí quiero empezar a... Todo esto se empieza a descontar también de una forma mucho más fácil, ¿vale? Entonces estoy viendo cómo armar este espacio colaborativo donde podamos meter requerimientos estructuralistas del usuario, ir actualizando el usuario en función de las decisiones que se vayan tomando, La verdad es que, estoy honesto, no lo he hecho mucho.
+
+ O sea, lo he hecho yo por tu cuenta, pero no en colaborativo. Así que voy a investigarle. Si alguno de ustedes ya lo ha vivido o quiere aportar ahí granito de arena, bienvenido sea. Pero mi misión es estructurar un espacio realmente cloud en el que podamos trabajar de forma colaborativa y tengamos no solamente temas de diseño, sistematización y diseño, sino también requerimientos, PRDs, etcétera, todo el proyecto.
+
+ A mí lo que me gustaría es pensar en un modelo de fábrica de contexto y que, de cara a un futuro, ya tengamos contexto a nivel de requerimientos, contexto a nivel diseño, a nivel de sistemas, y que poco a poco eso se vaya construyendo solito. Bueno, solito, como todo. Y cuando ya vayamos a los demás, tengamos más información para entregar a sistemas en caso de que empiecen a desarrollar las aplicaciones a través de Microsoft Excel, como han hecho con la copia de Amazon.
+
+ Así que, bueno, eso es un poco lo que tengo en vista. Lo he ido preparando y les iré informando para que estén ahí también conectados con ese plan de trabajo. ¿Algún de ustedes lo ha hecho ya o ha participado en proyectos con ese tipo de requerimientos, con IA y metiéndole a IA como casi, casi que un integrante más de un equipo?
+
+3:43 - Jose Alberto Montoya Santander
+Yo no, pero la verdad creo que todo apunta para allá. O sea, tener un repositorio donde todo conviva, ese va a ser el camino donde el contexto viva para todos. Entonces, eso está bueno.
+
+3:56 - Iván López
+Yo creo que vamos a tener que empezar a grabar las sesiones. Por ejemplo, la de IADM del otro día, hubiera estado buenísimo grabarla.
+
+4:05 - Alan Jeremy
+¿Está grabada?
+
+4:06 - Iván López
+Bueno, pues esa transcripción de la Junta, yo creo que tenemos que meterla como parte del contexto y que, de alguna forma, formé parte de la documentación y ayudó a construir todos los requerimientos. Así que voy a trabajarlo, experimentaré un poquito con eso y a ver qué tal funciona.
+
+4:30 - Alan Jeremy
+O nos subimos hacia el barco o nos vamos a quedar fuera.
+
+4:37 - Iván López
+No estoy tratando de hacer nada, pero imagino que ya tengo me ha pedido Tomás Juliana para documentación y referencias, ¿no?
+
+4:51 - Alan Jeremy
+Vamos a hablar de tu inglés.
+
+4:55 - Jose Alberto Montoya Santander
+Te digo, no se entiende muy bien.
+
+5:01 - Unidentified Speaker
+Parece que estás haciendo busitos. Casi no se escucha.
+
+5:08 - Alan Jeremy
+¿Me escucha mejor? Bueno, yo preguntaba si la idea era como una especie de Azure en donde pues varias, varios roles pueden estar interactuando con las historias de usuario y toda la documentación, pero creo que también la idea es que la IA tenga un rol dentro del proceso de la vida del producto porque ni siquiera nada más de diseño, sino de todas las células. Yo no tengo experiencia, pero la vez pasada le preguntaba a Beto que existen repositorios de código abierto que podrían ya contener este producto o la idea que tenemos y nada más tal vez ajustarla.
+
+ Es como una especie, bueno, en GitHub existen ya productos o sistemas de código abierto, ¿no? Entonces, tal vez podría ayudarles en buscar algún repositorio de código abierto que vaya de acuerdo a la idea.
+
+6:30 - Iván López
+Vale. Todo lo que conozcan, enviénmelo. De hecho, Bien, Jessica, gracias por el video. La verdad es que lo empecé a ver, no pude verlo entero, pero sí me sonó bastante interesante también, así que lo voy a secar entero. Pero sí, para hacernos información, y yo voy dándole forma, mi idea original es tener como un repositorio de información completo del proyecto del Notion, y a partir de ahí, solucionar alguna inteligencia para que nos ayude a ir documentando el Notion, y a ir inspeccionando el pedimentario, inspeccionando el micrófono, hacer un ascensorio, y armar un equipo en un clóset.
+
+ Creo que nos va a ser más útil. Pero igual, soy en un IDEA todavía, así que no se lo comento. Bueno, vamos a pasar a revisar las actividades en Trello.
+
+7:21 - Unidentified Speaker
+¿Quién comienza?
+
+7:22 - Jose Alberto Montoya Santander
+Si quieren yo, porque yo por ahí estuve revisando Trello y tengo unas actividades que tengo sueltas que se comprobaron prometieron con el Spring pasado. Entonces quiero empezar especificando ese tipo de. De cosas, la verdad es que esperaba que tuviéramos un nuevo track, porque si ya empecé a sentir que está medio sucio. Por ahí ya estoy compartiendo pantalla.
+
+7:47 - Unidentified Speaker
+La pueden ver?
+
+7:48 - Iván López
+Sí, ya sé.
+
+7:50 - Jose Alberto Montoya Santander
+Entonces, con respecto a las tareas ahorita en la que estoy, justo como les comentaba, es el tema de la consolidación de los Foundations. La idea es que vaya auditando todo lo que hay detrás del sistema. Por ejemplo, ahorita estoy con todo el audit de color. Ahí como lo estoy trabajando es ir color por color, encontrar la consistencia. Si hay saltos entre el color que no tenga como una consistencia coherente.
+
+ Ahorita no estoy corrigiendo nada. Ahorita nada más estoy organizando todo lo que hay dentro del sistema. Ya empecé con el tema de nomenclatura y los primitives. Antes en Figma vivía todo como en un solo repositorio, que era Radius, Shadows, Border, Spacing, Padding, todo lo que tenía que ver con primitives vivía en un solo lugar. Y eso en un futuro nos va a empezar a poner el pie. Entonces empecé a organizar todo lo que es primitives, Empecé ya a separar lo que es color primitive.
+
+ Todavía no he podido desconectar los colores pasados a estos colores. Eso es lo que voy a estar revisando el día de hoy. Igual empiezo ya con el aspecto del semántico para colores. Identificar, por ejemplo, si en una carta el texto se ocupa en gray 200, esa es la forma primitiva de ocupar el color. La idea es que ahora tengamos una capa encima, una capa semántica, que indique color text disabled y apunte hacia uno de los primitivos.
+
+ Entonces eso lo tengo que validar junto con la idea haciendo contrastes con los tres primeros sprints. Voy por partes. La idea es construir una arquitectura que esté relacionada a lo que ya existe. Por eso estoy haciendo el audit con cada uno de los sprints para detectar los patrones y sobre eso empezar a tomar decisiones para la arquitectura. De momentos en lo que voy a estar como poniéndole como más empeño en esta semana y pues eso es para mi primer tarea del Consolidar Foundation.
+
+
+
+9:56 - Unidentified Speaker
+Por aquí desglose todas las tareas.
+
+9:58 - Iván López
+Pregunta de Iberto, ¿qué tan crítica es esta actividad? ¿Qué tan crítica?
+
+10:02 - Jose Alberto Montoya Santander
+Es la más crítica de hecho. Es la que empezó a hacer este que se empiece a a descomponer un poco las pantallas porque hay varios bindings. No hay colores que no están conectados a pantallas y ya no empieza a tener claridad la idea de cómo comporta, cómo se comporta el color dentro del sistema. Entonces lo que quiero es adaptar todo eso para que tenga más contexto de cómo ocupamos el color en la app.
+
+ Después dejé estas otras cuatro tareas.
+
+10:39 - Iván López
+Ya tengo todo esto, como les comentaba ayer, tengo un repositorio local.
+
+10:48 - Jose Alberto Montoya Santander
+Todavía no he podido revisar cómo podemos hacer que este repositorio local que yo tengo sea compartido con ustedes para que podamos generar contexto alrededor de... Permítanme. Bueno, la idea es que todo este repositorio que estoy trabajando podamos consumirlo y el contexto de trabajo para cuando empecemos a levantar pantallas sea mucho más fácil de consumir para la IA. Entonces ahorita lo reviso.
+
+
+
+11:33 - Iván López
+Una sugerencia, Is. ¿Has intentado conectar Cloud a Notion para que Notion pueda documentar todo y que sea colaborativo? O sea, sí lo he conectado. Ahorita no lo tengo conectado.
+
+11:43 - Jose Alberto Montoya Santander
+Justo es lo que voy a hacer, pero con chat GPT. Pero justo ahorita vamos saliendo. No sé si entraste ayer a mí a una sesión de cómo ocupar la guía de una manera más estratégica para proyectos así. Y la neta es que me llevo varias cosas que quiero traer para Y justo una de esas es ocupar varias ideas. O sea, sugiere que ocupemos GPT y nos apodemos de Codex para documentación. De Cloud Code para documentación.
+
+ Entonces voy a empezar a ver cómo puedo llevar este flujo de trabajo hacia Notion para que podamos tener como ese repositorio compartido de mientras. Lo que podamos más adelante tener un contexto más amplio en un repositorio tipo GitHub.
+
+12:27 - Iván López
+Sí, yo creo que Intenta comenzar una noción, a ver si es viable como... Documentación centralizada, aunque sea durante varios días, pero que al final estos documentos con texto, digamos, ya estén todos en el mismo lugar, para que no tengas que tener diferentes lugares donde estáis los textos. Probemos a ver qué tal funciona, y si no nos constela, empezamos a pivotar, pero creo que puede ser una buena sugerencia que tengamos en el espacio.
+
+ Ok.
+
+12:56 - Jose Alberto Montoya Santander
+Sí, me lo llevo para empezar a conectar con Notion también todo lo que estamos avanzando. Entonces, sí. Y pues nada, tengo ya documentadas otras cuatro tareas que considero importantes. Auditar y priorizar componentes críticos. Aquí la idea es buscar cuáles son los componentes que se ocupan más y empezar a revisar que esté todo bien trazado en el componente desde estados variantes, nomenclatura, colores, tipografía, bordes, todos estos componentes críticos ya deberían estar resueltos y respaldados por el sistema de diseño en Figma.
+
+ Entonces esto también lo desglose en tareas pequeñas para que también pueda ir trackeando en qué estoy y sea mucho más visible el hilo de donde estoy trabajando.
+
+13:44 - Iván López
+Yo preguntaba, ¿por qué esta actividad es una actividad tuya y no se va dando conforme el equipo?
+
+13:51 - Jose Alberto Montoya Santander
+Hay lo que puedo hacer o lo que podemos hacer es conforme sus flujos vayan requiriendo ciertos componentes, los puedo ir revisando para que yo pueda liberar ese componente que ya están ocupando. Ya está auditado, ya tiene un, ya tuvo un proceso de levantamiento de estados, de variantes, que ya está todo conectado correctamente y los puedo liberar. Entonces puedo dentro de esta tarea trabajar en paralelo con los componentes que tengan ya detectados al equipo.
+
+ Es decir, si ahorita Jeremy para el registro de inicio de sesión empieza a ver que su input empieza a tener problemas o hay inconsistencias, empiezo a trabajar con ese. Pongo en pausa los componentes. Voy a hacer un listado de todo esto. El listado de los componentes críticos que debería empezar a revisar. Y de la mano trabajaría con los componentes que el equipo necesite que esté revisando para poder revisar todos los estados, como decía.
+
+ Y poder liberarlos.
+
+14:48 - Iván López
+Vale, yo creo que el único tema que me hace un poquito de ruido aquí, Beto, es que estamos entendiendo que el sistema de base está mal. Es decir, vamos a hacer una base de... Bueno, tengo que revisar lo absolutamente todo porque todo puede estar mal. No es que esté incorrecta esa visión, pero al final es... ¿Por qué no vamos resolviendo los problemas según los vamos encontrando en lugar de una auditoría compleja?
+
+ ¿O por qué no auditamos solamente y además asumimos que está correcto hasta que deberíamos dar un poco el beneficio de la duda. Tengo un poquito de miedo porque siento que, como decíamos, al final creo que el objetivo es entregarles valor y lamentablemente esto a mí se me ha generado y al equipo también, pero al negocio no todavía. Entonces ahí es donde creo que es buena, grave y curva, y no me gustaría que eso les pudiera perjudicar.
+
+ Entonces, revisemos cómo afrontar y cómo hacer esta auditoría, pero a lo mejor de forma esencial, en paralelo a lo que se esté trabajando. De verdad, para que no piensen que no estamos encoclados de un propósito, Ahí sí yo veo, lamentablemente, la capa en la que yo estoy trabajando es una capa interna del equipo, como mencionas.
+
+16:23 - Jose Alberto Montoya Santander
+Entonces yo creo que sí es importante que le empecemos a dar forma a esto. No estoy diciendo que lo que entregó Hybrids esté mal. Yo más bien creo lo que estoy haciendo es una organización de lo que nos entregó para que el equipo pueda consumir de manera mucho más organizada todo lo que tenemos para construir. Entonces sí, de cara a negocio, sí es una capa que pudimos haber saltado o trabajado en paralelo, pero yo creo que estamos en un buen momento de poner en orden todo, por lo menos la base.
+
+ O sea, por eso este sprint que estoy solicitando tareas yo considero que estas tareas son cruciales para los siguientes entregables del equipo y de la mano evidentemente el sistema es enorme es bastante amplio desde cómo comunicamos las cosas cómo liberamos las cosas hasta este tipo de cosas entonces creo yo que este es como el primer granito de arena de lo que va a ser el sistema de diseño y liberando esta primera capa podemos tener un poco más de control con cómo vamos trabajando los sprints Entonces, sí levanto la mano de nuevo para hacer esta petición de todo esto de que estoy trabajando sea mucho más automatizado, pero de momento creo que es buen momento para empezarle a dar cara a la solución base.
+
+
+
+17:49 - Iván López
+Entonces, pon un poco en los componentes que tengan que ver con los dos trucos, por ejemplo, a cambiar de tipo. O todo lo que tiene que ver con log, registro, cuenta, etcétera. Y ahí del PDP. Y todo lo que tiene que ver con Ads, módulos publicitarios, PDF, PNP, innovación, ¿vale? Porque al final tenemos muchos universos, ¿no? Entonces, mientras que lo mantengas en esa dirección de estoy estructurando y lovitando todos los componentes que forman parte de los dos bloques, mientras que nos quedamos ahí, estamos bien, ¿vale?
+
+ Porque, efectivamente, no nos van a agarrar en curvas, sino que estás preparando y asegurando que digamos el paraprofesionalidad, etcétera, etcétera, etcétera. Los foundations, los componentes clave de los grupos que estamos trabajando. Exactamente. Ah, pues, sigamos esa línea.
+
+19:06 - Jose Alberto Montoya Santander
+Digo, yo voy revisando lo que va armando Jeremy y esta Jessica, y si el tiempo da, me empiezo yo a seguir con mi listado de backlog de los componentes que sé que son cruciales para el sistema.
+
+19:23 - Iván López
+Vale. Pero sí, yo voy a defender siempre Pero si no vamos a poner el pitch, nos pueden de repente poner en riesgo. Vale, entonces léete con esa mensaje de estoy preparando los componentes que necesito para las entregas que estoy trabajando. Vale.
+
+19:43 - Jose Alberto Montoya Santander
+Es justo. Va. Y pues nada. Este con la siguiente tarea es igual alinear componentes con fundación que esto. Esta tarea va más enfocada con lo que está trabajando Jeremy y Jessica. Revisar que los componentes que ya están utilizando estén conectados y funcionando correctamente. Igual me lleve como todos los espectros que voy a estar revisando desde Colores, Peixin, seis, seis, sin Redius, tipografía, estados, Entonces, con respecto al listado que armaría versus también completar con las componentes que está ocupando actualmente el equipo e incursionaría con todos estos aspectos en todos los componentes.
+
+ Y por último, definir una gobernanza ligera, que es algo que vengo también tratando de empujar. La idea es que el equipo esté alineado a una forma de trabajo, un proceso de trabajo para poder tanto crear un toque reutilizar componentes, etcétera. A mí sí me gustaría en algún momento para esta tarea poder generar como un mini workshop entre nosotros donde yo prepare esta presentación con el objetivo de compartirles cómo sería el proceso de gobernanza y encontrar en este workshop huecos donde tenga que ocupar algún feedback del equipo para poder mejorar el proceso.
+
+ Pero de momento con una definición de gobernanza mínima, creo que es suficiente y necesario. OK, perfecto.
+
+21:10 - Iván López
+Estas actividades las tienes para, ¿cuál es el alcance del team? ¿Es estas semanas o dos semanas? ¿Cuánto tiempo están calculando? ¿Lo han podido platicar? Sí.
+
+21:21 - Jose Alberto Montoya Santander
+Ayer me acerqué con Jessica también para ver cómo había definido sus tareas. Y creemos, bueno, yo considero que dos semanas es algo bastante viable si hay que reducir tiempos o trabajar en paralelo con algo, tenemos el espacio para poder abordar diferentes temas y salir con el sprint.
+
+21:43 - Iván López
+OK, de acuerdo. ¿Están todos de acuerdo con el sprint de la semana? ¿Todos lo han pensado hacer en las semanas? ¿O solo para uno? ¿También te alineaste? ¿Vieres un poquito a menos?
+
+21:58 - Alan Jeremy
+Sí, yo estoy trabajando en el momento.
+
+22:01 - Unidentified Speaker
+OK.
+
+22:02 - Iván López
+De acuerdo, Beto, ¿algún tema que te estoy bloqueando? Adicional a lo que ya hablamos de inteligencia artificial y los servicios que ya estoy trabajándolo.
+
+22:11 - Jose Alberto Montoya Santander
+No, de momento nada, nada más estas tareas que quedaron como del primer sprint. La neta no quise moverlas, las dejé aquí y voy a estar revisando si vale la pena continuar sobre esta o cambiarlas. Y pues nada, de mi lado ya no hay otra cosa que necesite compartir por el momento.
+
+22:31 - Iván López
+Vale, a mí la única cosa que me preocupa es que con respecto a la auditoría, el sistema o el entendimiento del sistema, lo estés interpretando sin el contexto completo. Entonces, si hace falta, Agendas es nuestro amigo para resolver dudas con respecto a por qué se está haciendo ¿Por qué el juego así? ¿Por qué este componente? ¿Por qué así? Porque entiendo que al final no estás teniendo un cancho de un equipo previo que te explique cómo está funcionando el ecosistema, cómo funcionan las integraciones.
+
+ Entonces, si es necesario, hazme dos sesiones conmigo para que te ayude a completar esos gaps en contexto. Pero, pues, búscame tú, ¿vale? Porque yo te puedo contar, pero la verdad es que lo que me gustaría ver más que contar, que está sufriendo el altruismo, entrar en dudas tonteras o en temas que te preocupen, o en temas que no entiendas, o en temas que te hacen ruido, o no terminas bien conmortal.
+
+ No tienes la liga para buscar espacios, búscalo y hacemos revisión, no es de contexto ni de sentido, a lo mejor de ciertos componentes.
+
+23:49 - Jose Alberto Montoya Santander
+Creo que podemos aprovechar muy bien el Daily Para eso, si es necesario, te busco en un espacio para bajar temas más puntuales.
+
+23:58 - Iván López
+Por lo general, en el Daily vamos a intentar no entrar en temas puntuales, sino simplemente tener espacios en los dos bloqueos. Pero lo que podemos hacer es, yo lo que estoy observando, quiero observar, es un espacio de 30 minutos después de en el Deluxe, para que cualquiera que pueda invitarme a una conversación o algo más, un one to one o una conversación de tipo, que podamos aportar un espacio.
+
+ Yo creo que lo que voy a hacer es agendarla de forma tentativa para todos y aprovecharla cuando sea necesario. Y cuando no, la cancelamos y simplemente sigan con sus actividades, ¿no?
+
+24:34 - Jose Alberto Montoya Santander
+Para que ellos puedan resumir esos espacios siempre. Sí, me lo entiendo.
+
+24:38 - Unidentified Speaker
+Gracias.
+
+24:39 - Iván López
+Gracias a ti, Beto. ¿Quién sigue? Solo una cosa, Beto, por favor. Pon tiempos. O sea, ya has puesto creo que prioridades, porque nos has numerado tus actividades. Pero pone más o menos una fecha de la insalada de actividades dentro de esas dos semanas para entender cuándo deberíamos entregar las posibilidades hasta el final y entender un poquito el flujo de trabajo.
+
+25:13 - Unidentified Speaker
+Ok.
+
+25:13 - Alan Jeremy
+Oye, oye, es que. Yo decía.
+
+25:17 - Iván López
+Quieren que sea de educación, de educación, democracia, nada.
+
+25:24 - Unidentified Speaker
+As you wish.
+
+25:27 - Alan Jeremy
+Bueno, ya lo viste. A ver.
+
+25:31 - Unidentified Speaker
+Para el candidato.
+
+25:34 - Alan Jeremy
+Puedo ver el pantallón? Sí. Y si se ve tu pantalla?
+
+25:45 - Alan Jeremy
+Bueno, lo que estuve trabajando ayer fueron tres tareas. La primera tiene que ver con lo de, pues, el perfilamiento progresivo que estábamos platicando ayer con Iván. Entonces, lo que hice fue hacer esta especie de checklist. El nombre de la tarea se llama mapear los tipos de Y bueno, estas son las micro tareas que pues tiene el software editorial. Mi idea es comprender cuáles son los perfiles, ¿no?
+
+ Dentro de la aplicación, pues existen varios tipos de perfiles, ¿no? El telco, el, en este caso los puedo comprobar.
+
+26:42 - Alan Jeremy
+Estos son los perfiles. Entonces, por cada tipo de perfil tendría que yo estar ubicando esos puntos, esos touch points en todo lo, toda la especie del journey, la captura de información dentro de la aplicación. Entonces, eso tiene que ver esta tarea. Una vez que, pues, entienda mucho más este perfil progresivo que se va a estar planteando el equipo, pues yo tendría que estar trabajando sobre una propia ¿Vale?
+
+ ¿Cómo va a estar este diseño de experiencia dentro de la aplicación? Para eso, capturé una segunda tarea. Igual, también agregué una especie de checklist que me va a poder permitir abordar esta otra tarea. Entonces, la parte de la ubicación de los perfiles dentro de la aplicación está dividida en dos. Una, para comprender. Toda la documentación que existe actualmente. Y la segunda, para compartir una propuesta al equipo.
+
+ Estas son dos tareas que tienen que ver con parte, digamos, de la arquitectura de información, de la integrabilidad de la aplicación. La segunda tarea tiene que ver con lo que platicaba Beto. Dentro del team, a mí se me encargó trabajar sobre el repositorio. Dentro de Github. El día de ayer estuve investigando cómo podríamos estructurarlo, entonces entre ayer y hoy pues estuve bajando esa información.
+
+ Hasta el momento pues he logrado localizar esta propuesta de organización dentro del Github. Todavía no, mi idea era proponerles un Github aunque todavía no lo tengamos de total page, un GitHub por el momento, con mi cuenta, y poder hacer una especie de piloto o de prueba con esta estructura. Todo esto, un poquito de la estructura, viene del workshop que tuvimos aquella vez dentro de Multiplica, Multiplica el equipo diseño, su design system lo está acomodando de esta manera.
+
+ Toda la parte de la documentación. Entonces, aquí es la que idea el objetivo del repositorio es que cualquier inteligencia artificial entre a consultar este repositorio y este repositorio tendría que estar actualizado. Dentro de este board ya viene un poquito... Déjame entender un poquito más esto, Jeremy.
+
+29:59 - Unidentified Speaker
+El objetivo del repositorio es ¿cuál?
+
+30:02 - Iván López
+Dame un poquito más de visión de esto. También a promoverlo internamente. ¿El objetivo del repositorio?
+
+30:12 - Unidentified Speaker
+Sí, correcto.
+
+30:13 - Alan Jeremy
+El objetivo del repositorio es que toda la documentación, hasta este momento el team necesita una carpeta, alguna cosa centralizada sobre toda la documentación que tenga que ver con el Design System. Aquella las reglas, la parte de los foundation, cómo se ocupan los componentes, la documentación de cada componente, sus variantes, todo eso dentro de Markdown. El objetivo de este repositorio es que cada inteligencia artificial que nosotros ocupemos vaya y consulte ese repositorio de manera actualizada y pueda replicarlo y pueda construir pantallas con base a esas instrucciones que están dentro del repositorio.
+
+ De alguna manera, ese repositorio va a ser un enlace entre Figma y GitHub. Entonces, digamos que el GitHub va a ser una especie de cerebro, como de, pues sí, un cerebro que va a tener todo el entendimiento del sistema de diseño. Ahora, podríamos escalar a que no nada más contenga las reglas, los foundations, las bases del sistema de diseño, sino también alguna carpeta, sí, alguna carpeta, alguna sección de ese GitHub que tenga que ver con investigación o con todos los fundamentos, no nada más del sistema de diseño, sino de todo el producto digital.
+
+ Esto que estaba platicando, la investigación que estoy haciendo sobre los perfiles de usuario y que estábamos platicando con Iván sobre la captura de información progresiva de los usuarios. Esa información también podría estar contenida en el GitHub de manera estratégica en alguna otra carpeta para que la inteligencia artificial no la consulte cuando esté diseñando pantallas. Entonces, en resumen, el GitHub es una, Es un mecanismo, es una herramienta centralizada para que todos los consultemos y podamos diseñar las pantallas.
+
+ ¿Cierto, Beto? Eso es el objetivo, ¿no? Costo aseguro.
+
+32:39 - Jose Alberto Montoya Santander
+A mí tengo una duda.
+
+32:41 - Iván López
+Tengo una duda. Porque este director de interior nos están viendo mucho desde un vista de sistema de diseño, pero entiendo que ahí no vamos a tener reglas de negocio en el sentido de funcionalidades o más allá, o requerimientos. ¿Eso sería otro repositorio o se lo imaginan dentro o fuera? ¿Cómo lo conectamos?
+
+33:02 - Jose Alberto Montoya Santander
+Es que justo lo que mencionabas al inicio de la sesión, Iván, de tener un repositorio donde conviva toda la información y contexto del negocio del app, tendría que ser un repositorio general. O sea, ahorita nosotros desde nuestra trinchera proponemos el repositorio a nivel diseño. Pero la idea es que en ese repositorio conviva negocio, estrategia, todo lo que se alrededor de la aplicación para que las guías entren a consultar lo que el diseño está avanzando, lo que el negocio está avanzando en un súper repositorio, como lo presentabas al principio.
+
+
+
+33:38 - Iván López
+Vale, ahí la única duda que tengo es si GitHub entonces es el lugar adecuado, porque al final yo sí me imagino toda esta estructura que está mostrando Jeremy en GitHub, porque son temas de diseño y para Pero al final, si tenemos que documentar toda la parte de producto, historias de usuarios, requerimientos, perfiles, etcétera, creo que ahí se nos va a quedar corto un MD. Probablemente tengamos que tener sí estructurado en éticas o universos, y luego ya todos son documentos independientes para los requerimientos.
+
+ Siento que ahí un MD no va a ser suficiente, entonces pensemos ¿Cuál sería el formato adecuado para no tener dos repositorios diferentes? ¿Una inyecta, abierto con retenimientos, automotor de alguna forma? ¿Estete integrado? Si es que es una buena práctica. Si no, pues vemos otras opciones. ¿O conectamos algo? Porque yo estoy pensando en... Para mí lo ideal sería tener un JIRA, una JAA, donde tengamos la estrategia de producto y de retenimientos, interacciones, etcétera, y a lo mejor consumamos un contenido de OIC.
+
+ Y efectivamente así tenemos el repositorio del sistema de diseño y el repositorio del funcionamiento del producto y la estrategia de producto de nuestro lado.
+
+35:21 - Alan Jeremy
+a centralizar la documentación de los proyectos de la célula. Posiblemente este GitHub pueda ser enlazado a esta plataforma que pudiéramos estar creando internamente. Entonces, sí entiendo bien cómo la visión de esto, de la escalabilidad de esto.
+
+35:48 - Alan Jeremy
+Y aquí en Trello. Bueno, estas son las tareas de Trello. El día de ayer solamente me hace falta capturar esta tarea. Creo que va encaminada a lo que platicaba Beto sobre los componentes que nosotros vamos a estar utilizando en las tareas que nos toca. De mi parte, pues la parte del registro progresivo de los usuarios. Entonces entiendo que aquí me tocaría como analizar los componentes y yo tocaría hacer con Beto para que estén estandarizados y ver cuál es el refinamiento o la mejora de esos componentes.
+
+ Entonces eso pues estaría entrando en alguna tax extra que yo voy a estar creando.
+
+36:43 - Iván López
+Ok, yo voy a aclararla el día de hoy para que quede registrada propia.
+
+36:48 - Unidentified Speaker
+De acuerdo.
+
+36:48 - Jose Alberto Montoya Santander
+Ahí solamente quiero agregar de lo de ayer. Después de los comentarios de Iván, básicamente todo lo que fue que presentamos en la presentación me lo estoy llevando yo. Pero sí, si me podrías ayudar mucho con identificar en los flujos que ya estás tomando, cuáles son los componentes que se te están rompiendo o que no tienen una una conexión estable. Y ya para que yo los pueda revisar y adecuar.
+
+37:16 - Alan Jeremy
+OK, vale. Vale, vale.
+
+37:18 - Iván López
+Me falta una tarea, Jeremy, que creo que va a ser importante. Y es, digamos, cómo revisar puntos, igual que el tema de la matriz de perfiles y usuarios. Y es cómo, y es más a nivel estratégico, pero es cómo definimos la narrativa o cómo diferenciamos las narrativas entre la cuenta digital y la cuenta total. ¿Te acuerdas que tenemos esa creación de cuenta nueva, digital, que está independiente del contrato?
+
+ Esa narrativa no está creada, hay que documentarla, alinearla con el negocio y eso ya nos va a permitir crear, digamos, las copies durante todo el truco. Porque como no tenemos esta visión clara negocio tampoco, creo que tenemos que estructurarla, prepararla y definir los criterios de esa narrativa para poder ajustar los pantalones, ¿vale? Así que agrégate esa tarea para que en estas semanas lo podamos definir.
+
+
+
+38:21 - Unidentified Speaker
+OK, vale, le agrego.
+
+38:23 - Iván López
+¿Tienes más actividades de este sprint? Porque vemos la de la matriz, vemos la de repositorio, ¿Tienes alguna más?
+
+38:32 - Unidentified Speaker
+No.
+
+38:33 - Alan Jeremy
+Faltaría la parte de la narrativa y agregar la tasca esta de la investigación sobre la plataforma, ¿no? Que es un paralelo. Vale.
+
+38:43 - Iván López
+Creo que me está faltando el prototipo que acordamos con el equipo de producto para validar ese prototipo, ese flujo completo y el re-diseño de ese flujo de trabajo en Sigma. Está como que creo que está en implícito en lo que estás viendo, pero creo que es importante que en esas actividades que dedicamos usen reales.
+
+39:08 - Unidentified Speaker
+Qué vale?
+
+39:09 - Alan Jeremy
+Sí, qué va a ser? Sí, justo eso, la entrega, no? Pero ya detectando, actualizando el registro progresivo, tendría yo que bajarlo en esta en el prototipo del Figma y presentarlo.
+
+39:22 - Iván López
+Ok, pero cuál es el prototipo en Figma? Cuál es el prototipo navegable? ¿Qué tenemos que conseguir para ganar este sprint? Porque estoy viendo muchas actividades, pero no cuál es el propósito y cuál va a ser la función y entregarle que vamos a obtener de este Sprint final con todas las actividades que tienen. Entonces, ayúdenme a crear esa tarjeta para que la pueda revisar y veamos si estamos en línea.
+
+ ¿Vale? Porque recuerden que el objetivo de este sprint no es solamente avanzar, es finalizar, entregar valor. El valor al negocio puede ser cerrar y documentar el prototipo final. Y si no pedía calidad, documentado y diseñado. Pero hay que establecer ese prototipo para ver qué tareas nos faltan. Yo estoy viendo que nos faltan tareas a lo mejor Es el tema de prototipo, es el tema de documentación de los tipos clave.
+
+ O sea, identifica cómo cerramos en Spring para que tú ya tengas un entregable de valor al equipo de producto. Vamos contigo.
+
+41:03 - Jessica Tavira
+Vale, es comporte la pantalla.
+
+41:09 - Unidentified Speaker
+Gracias, Jeremy. Entonces. Según yo, ahí ya me ven verdad.
+
+41:22 - Jessica Tavira
+Si te vemos y aquí están justo mis tareas justo con la intención que comentabas de poder tener ya una un modelo de arquitectura como más estable más validado y reflejado en el prototipo si bien ya ahorita se avanzó no en auditoría en cuestión de cómo está funcionando la parte de tiendas falta robustez seria en cuanto a cómo funciona el modelo de restaurantes farmacias supermercado o sea confirmar ahí cuál es el funcionamiento real de cómo lo están estructurando por ahí tengo marcadas varias este dependencias o inputs que justo pues yo estoy buscando por ahí a esta Cristina no para que me ayude a identificar cosas como qué onda con cómo se registran y demás, qué onda con si hay un owner de catálogo, cómo funciona la parte de filtros, quién nos decide, por qué nos decide, ¿no?
+
+ Por ahí te marcaba en AFiction que todo esto que voy a solicitar es con una cuestión de una muestra significativa, ¿no? De tanto de SKUs como de categorías que creo que son importantes para poder llegar a ciertas conclusiones. Realmente todo esto pues la mayoría de las cosas depende de Cristina de área de Cristina o de área de data eso que estoy identificando ahí con esta crisis con Diego ver qué depende de cada cual para poder tenerlo porque justo pues intención es entregar no uno auditar a grande a mayor detalle no ya todas esas verticales no nada más quedarnos con tienda sino ya también aparte de restaurantes supermercados y farmacia para de ahí poder identificar toda la cuestión de la taxonomía que deben de seguir cada uno dentro de el shop y cómo se va a adecuar de ahí proponer como que justamente es un tema importante como tal posibilidad digamos que no nos la han pedido
+
+43:45 - Iván López
+no es parte del requerimiento base Digma y diseñar las pantallas y tal. Esto parte de un problema que has identificado y que nos afecta a toda la experiencia de navegación. Entonces, el enfoque es muy correcto. Pero tenemos que entenderlo internamente y Cristina lo acepta internamente, porque vamos a tocar la arquitectura. Entonces, lo que hay que hacer es una presentación, para que puedas presentar el problema identificado y decidir que es un problema porque es crítico atacarlo y cómo lo vamos a atacar.
+
+ Es una presentación un poquito más estratégica para dar contexto a Cristina y a ese equipo y que también Cristina nos autorice este camino. Yo lo veo crítico y lo veo muy importante pero es importante que Cristina de alguna forma lo entienda, lo valide y también si no debemos avanzar con eso, no avancemos por eso y que nos lo diga Cristina.
+
+44:46 - Jessica Tavira
+Bueno, asumiendo que tengo ese paso después de la presentación y explicar irracional, justo decirnos a la auditoría, a la revisión correcta, pues ya de la taxonomía, poder salir de ahí con una propuesta como más integral, poder salir también con una propuesta de un modelo de información que pueda abarcar todas las verticales que viven en el shop y demás, dejar como que esas reglas claras y que todo eso sirva para lo que decías, ¿no?
+
+ La adaptación del prototipo realmente de las distintas, este, verticales o universos, ¿no? Porque están planteados ahí como de una manera interesante y necesita cada uno su, este, pues su respectiva ya regla y comportamiento. Y justo, pues, intención de todo esto es salir también con un análisis de todos los gaps que tendríamos que estar cerrando, que tendríamos que estar moviendo para que este prototipo, pues, pueda llegar a ver la luz de esa manera, pero muy respaldado de toda esta investigación y demás para poder decir, ok, aceptamos los cambios y demás para que el momento en que salga la app, pues, salga ya bajo toda esta visión del prototipo.
+
+ Pero si coincido, me faltaba ese paso como con Cristina de platicar ya primero antes de decir que quiero toda esta información es porque ya quiero que identificamos el primer nivel para de ahí empezar a mover todito.
+
+46:20 - Iván López
+Vale. Yo aquí lo que estoy viendo es mucho enfoque en research, que está bien. Pero digamos que en este stream vamos a tener impacto en pantallas o va a ser solamente impacto en una estrategia de contenido, en arquitectura de información, Dame un poquito de visibilidad de que vamos a lograr este esfuerzo. Son esas cosas, Iván.
+
+46:44 - Jessica Tavira
+O sea, salir con algo de research muy, este, como más pulido o con mayor detalle, pero también que haya, y por eso te pongo aquí, ¿no? Este prototipo que sí demuestro que valide esta arquitectura que se está proponiendo para las distintas verticales. O sea, sí, se tendrían que haber ya cosas como básicas, ¿no? De que ya se está aplicando esta esta nueva arquitectura, cómo se están aplicando los atributos, cómo se están aplicando los filtros, cómo se tendrá que estar comportando ya realmente el cart de producto, porque aunque hoy en día está y es un componente que ahí está y está medianamente adaptado a algunas pantallas, no hay una, no hay una claridad total como, ni de todas las verticales, ni de cómo se comportan por ahí de cierre o no, este, algunas etiquetas o cosas de ese tipo, entonces tendré que estar visualizando todo esto y prototipo no cómo se veía el pdp cómo se ven realmente lo que sí son filtros cómo se ve incluso si se puede llegar al pdp no para poder este tener esa noción y cómo se ven distintos tipos de producto de las distintas verticales no porque está claro que hoy en día lo mejor tomaron algunos ejemplos de moda algunos de tecnología medianamente uno de restaurar pero no hay nada como con reglas muy claras o muy pulidas, sabes?
+
+ Entonces esa es la intención, que toda esta research, este prototipo o estas pantallas. ¿Hay algún responsable de catálogo?
+
+48:15 - Iván López
+¿Tienes a alguien identificado en el equipo que sea responsable de catálogo?
+
+48:20 - Jessica Tavira
+No, justo eso que estoy revisando con esta, este Cris, porque a lo que hoy me comenta son tres chicas las que llevan los catálogos maneras como por áreas por llamar de alguna manera pero per se no hay como alguien que sea el responsable de no de hecho ayer me di cuenta y por ejemplo sale algo nuevo como telescopios o binoculares y literalmente se regresa Chris con Rafa a ver qué onda y es como por pues si ya fue Anita que lleva esto que lo meta así entonces no hay como alguien que tenga un ownership real más bien estamos como reaccionando al movimiento del negocio ¿sabes?
+
+
+
+49:10 - Iván López
+Vale, yo creo que aquí vamos a...
+
+49:14 - Unidentified Speaker
+pueden pasar dos copias, tres copias ¿vale?
+
+49:17 - Iván López
+y creo que es muy importante esta presentación un poco estratégica con estos casos con ventas de realidades que estamos viviendo en la plataforma y que impactan mucho en la experiencia. Pueden pasar una, que continúes con el plan y estemos OK con eso. Otra, que de hecho, yo veo esta actividad con relativa al catálogo y a la arquitectura de información y al buscador. Está todo muy conectado. Incluso con Jackson o metamos a alguien más en el equipo muy especializado en temas de de taxonomía, arquitectura de información, etcétera, etcétera, porque al final sí toca diseño, obviamente, pero la realidad es que esto es un tema específicamente de gestión de un catálogo de taxonomías, de filtros, etcétera, que puede tener un track independiente va a tener trabajo de aquí a varios meses.
+
+ O sea, y lo que yo no quiero aquí es colapsarte con esa actividad, porque quizá tienes identificada, no es impacta, pero en realidad tiene que estar en manos de otra persona.
+
+50:23 - Unidentified Speaker
+Al final es un constante que no va a parar nunca.
+
+50:27 - Iván López
+Y conseguir que esta arquitectura sea correcta y alineada y haya reglas, etcétera, requiere una persona dedicada. Y yo no quiero que tú estés dedicada a eso. Que a lo mejor identifiquemos las problemáticas, veamos propuestas, pero realmente es que uno las ejecute. Las tiene que ejecutar otra persona, o bien externa o bien dentro del equipo Cristina, que sería la tercera opción. Entonces, creo que va a ser muy útil que tú con esta información prepares esta presentación estratégica, y a partir de ahí, retornamos a esa conversación con Cristina, yo contigo, y con Rafa incluso, para ver qué procede.
+
+ Porque yo de verdad no quiero que una persona del equipo de diseño que tiene que estar muy orientada a la experiencia completa esté dedicada solamente a la arquitectura, a la taxonomía y a los cintos. Con eso se te va a ir todo el proyecto en eso y no quiero, la verdad.
+
+51:21 - Jessica Tavira
+Y de hecho, lo que te digo, ahorita del equipo de Cristina son dos personas que llevan dividido y catálogo. Hay otra persona de Ado de Data, de Diego, que tiene como que ese manejo también de... Tiene otro de cómo le llama justo como a ese excel de data y que realmente funcionan las tres como juntas por llamarlo de alguna manera pero nadie tiene como reglas este fieras no sé si es una realidad entonces tampoco pretendo abarcarme la chamba de que ahorita es de tres personas no sino más bien desde el lugar que dices no de oye sabes que esto sea problemática más o menos esta es la sugerencia y de ahí pues que se tomen las medidas necesarias pero si es un hecho que yo tampoco estoy ambicionando arreglar todo el catálogo porque porque sé que me voy a volver loca en el intento y también pues no yo creo que tienes que
+
+52:20 - Iván López
+definir las reglas y las pautas pero que alguien tiene que ejecutarlas entonces es importante que lo dejemos súper claro con cristina y con anabel para que no se lleven una idea incorrecta correcta de lo que vamos a hacer. Entonces, por eso, estamos súper bien en esa línea. Ayúdame a definirlo en estos primeros días. Para que gustemos a Cristina, validemos y continuemos o acotemos muy bien su alcance en este sprint, ¿vale?
+
+ Sí, sin tema.
+
+52:45 - Jessica Tavira
+Me lo llevo, entonces, para que ahí le des el check. Y también preparo, bueno, más bien, me lo llevo para hacer esa presentación. Como dices, creo que eso nos va a ayudar mucho a acotar. Y ya de ahí, también, pues, seguimos como desencadenando nada más. Va, pero va.
+
+53:02 - Iván López
+Solamente ten en cuenta en tu pitch, en tus actividades, el buscador también. Estás analizando desde una perspectiva de navegación a través de lujos de categorías, pero te impacta en tres temas. Uno, en la navegabilidad, que es lo que es el principal con que tú has planteado. La búsqueda, que es otro gran tema que nos impacta en... Filtros, resultados de búsqueda, e incluso inteligencia artificial.
+
+ ¿Cómo la inteligencia va a poder darte resultados? ¿Va a poder superar cosas si no están correctamente etiquetados? Y tercero, SEO. Que también impacta. Porque a nivel SEO, también cómo estén estructuradas las categorías en el web, va a pegar muchísimo. Entonces, esos tres elementos deben formar parte de esa visión estratégica de la presentación. Trabájala, la estructuramos, la revisamos juntos y se la presentamos a Cristina.
+
+ Estos tres enfoques son súper importantes para darle la visibilidad de por qué es importante esta estrategia que estás deteniendo, ¿vale?
+
+54:17 - Jessica Tavira
+Se ha llevado, hecho.
+
+54:18 - Iván López
+Muy bien. Pues, listo el equipo, creo que queda claro. Sigual 10, te pido por favor que definas ¿Cuál es tu propósito en este clip? ¿Cuál es el objetivo de tu perfil en este clip? ¿Qué es lo que tenemos que llevarnos y qué aportamos de valor para que la gente haga un saludo?
+
+54:43 - Unidentified Speaker
+Y listo. Muy bien.
+
+54:45 - Alan Jeremy
+Tim, ¿alguna duda? No.
+
+54:47 - Unidentified Speaker
+Vale.
+
+54:47 - Iván López
+Entonces, mañana empezamos con las sesiones de daily y la hacer, revisar, trenar, definir qué hice ayer, qué voy a hacer hoy, qué me está bloqueando, igual que hemos hecho estos días, pero ya en vivo y recibiendo algunas en vivo, o clavando algunas en vivo. En el caso de que no hay una sesión bien conectada con el chat, la pueden hacer ustedes, o sea, creo que también es valioso que la hagan ustedes, o a lo mejor nos pasen un reporte final por Slack si es que no se va a conectarnos, pero no me necesitan todos los días, creo que al final el objetivo es que entre ustedes Conozcan cómo están avanzando y qué dependentes tienen.
+
+ Y por favor, no trabajen en silos, con un equipo. Jessica, tibotea ideas con Jeremy o con Betxo, Jeremy, tú igual. O sea, busca el equipo para que aprovechen algo. El equipo también sepa en lo que estás y tomemos decisiones en conjunto. Esto no se trata solamente de trabajo de tres personas de forma individual y consulten a Iván, sino que entre los tres puedan defender el trabajo que estén haciendo Así que apóyanos en nuestros colegios de esporte.
+
+ Muy bien, pues muchas gracias, Tim. Buen trabajo. Nos vemos mañana, si no antes.
+
+56:07 - Unidentified Speaker
+Nos vemos. Gracias.

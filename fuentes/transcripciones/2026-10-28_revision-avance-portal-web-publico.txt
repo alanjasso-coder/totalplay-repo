@@ -1,0 +1,738 @@
+Revisión Avance Portal Web Público
+Wed, Oct 28, 2026
+
+0:47 - Beto Santander
+Audi, buenas tardes.
+
+0:49 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+O sea, literalmente estamos en un reporte de aquí en línea, porque en un minuto la ganaron. Y no es por meditar. Tienes a ver si está tirando. Bueno, no es para eso.
+
+1:06 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Es porque. Oye, es que me pasaste. Es lo que tengo que poner en imagen o en modulo con indicadores y etiqueta.
+
+1:13 - Beto Santander
+Es en imagen. Si quieres, te comparto módulo con indicadores. También las medidas te sirven.
+
+1:18 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+No, porque ya vienen, pero más bien es si no es lo mismo, entonces sí.
+
+1:23 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Si no, no es lo mismo en tablet.
+
+1:25 - Beto Santander
+No sé por qué tienen esa medida, pero déjate la actual. Eso también. Oye, lo componentes que no es para.
+
+1:32 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Oye, entonces nada más hay que validar de los otros que ya tenemos ahí si están viendo o no, no?
+
+1:38 - Beto Santander
+Ok, sí. Dónde puedo checar las medidas que tienen?
+
+1:42 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Yo copié y pegué lo que tú pusiste en el noche.
+
+1:45 - Beto Santander
+Ok, no debería de haber este problemas, pero le he hecho también un ojito para que me aserció de que todo está en órdenes.
+
+1:54 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ajá, sí, porque esto yo lo lo saqué del Notion y de allí fue que lo lo hice.
+
+2:03 - Beto Santander
+Lo que no sé.
+
+2:05 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Sí, copiaste, pero este.
+
+2:07 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Déjame en hecho luego.
+
+2:10 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Entonces déjame visualizar los otros. Entonces aquí me vas a pasar lo de en el otro verdad? Lo de en el módulo.
+
+2:24 - Beto Santander
+Sí, con los componentes extras.
+
+2:27 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Sí.
+
+2:28 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Entonces, cuál tomo para para Télico? Para que Télico te pase un banner o así lo que dice imagen. Lo que dice imagen.
+
+2:44 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Y el otro para qué es? Muy bien.
+
+2:52 - Beto Santander
+Sí, sí, sí, con los indicadores.
+
+3:23 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Perdón. Esas para que son con las medidas.
+
+3:30 - Beto Santander
+Déjate presentó pantalla para explicarte.
+
+3:34 - Conference Room (Odilia Gomez Vasquez) - Beto Santander
+Por ahí estoy compartiendo pantalla Odilia.
+
+3:40 - Beto Santander
+¿Puedes ver? Mira, esta medida es que con los componentes que tengo aquí, estos slides y la etiqueta de patrocinado. Y solo la imagen tiene otra medida, son dos consideraciones para la imagen. El módulo completo, cuánto mide y cuánto mide solo la imagen.
+
+4:04 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ahorita te confirmo.
+
+4:05 - Beto Santander
+Bueno, entre lo que va de hoy y mañana tempranito, te confirmo las medidas que están en el Notion. Y si hubo un par de ajustes, me senté con esta Selma para ver, verificar que las medidas que tenemos en en la home le funcionan a ella. Pero si no me recuerdo, solamente como con corregimos este. Ahorita me asesoro y mañana temprano te aviso de que si están bien todas las medidas.
+
+4:35 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Va ok. Gracias.
+
+4:41 - Unidentified Speaker
+No, no, no, ¿Quién es?
+
+5:25 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+¿Quién es? ¿Alguna pregunta?
+
+6:06 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Si me puedo subir en la web.
+
+6:27 - Unidentified Speaker
+¡Gracias!
+
+7:09 - Unidentified Speaker
+Buenas tardes.
+
+8:13 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Él le escribía a Cristina para que se unas. Y no sé si lo han. Se va a unir también.
+
+8:22 - Beto Santander
+De acuerdo, y creo que Iván no se va a poder subir hoy.
+
+8:33 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ok, entonces solo esperamos al 3.
+
+8:38 - Unidentified Speaker
+Sí, por favor.
+
+16:04 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Beto, oyes, ustedes no tienen la gris al lado.
+
+16:11 - Unidentified Speaker
+Se le pueden comentar.
+
+16:14 - Beto Santander
+Y los. Me acabo de sumar, hoy está con una chica, está ocupada, pero.
+
+16:26 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Pero ya está. Ya se acercó, oyes.
+
+16:32 - Unidentified Speaker
+Muchas gracias.
+
+16:55 - Unidentified Speaker
+¿Javi?
+
+16:59 - Unidentified Speaker
+Dice que le subiera cinco minutos.
+
+17:23 - Jess Tavira
+La primera, arreglaron unos temas.
+
+17:38 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Bueno, este ahorita ya son... En un tema donde están cancelados.
+
+18:03 - Jeremy
+Y se nos fue y es.
+
+18:06 - Unidentified Speaker
+Y listo y vino rápido conmigo.
+
+18:08 - Beto Santander
+Yo es que si nos podemos conectar cinco y media, no tiene agendada la sesión y que si le puedes ayudar también a mandarle el invite para que lo tenga registrado. Sí, sí, Beto, gracias.
+
+18:23 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Oye, este ya está bien. Yo, yo aquí me voy a esperar porque no se me pasa.
+
+18:30 - Beto Santander
+Ya son 10 minutos.
+
+18:33 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Sí, exacto. Va.
+
+18:36 - Jeremy
+Oye, hoy ponemos un vídeo sobre Notion y los tickets que subimos.
+
+18:45 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Sí, este.
+
+18:47 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Sí.
+
+18:47 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Sí, sí. Ok. Esto.
+
+18:51 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Otro es...
+
+18:52 - Unidentified Speaker
+Sí, se ve.
+
+18:54 - Jeremy
+Aquí están en Notion.
+
+18:59 - Jeremy
+De lo que lleva la semana, esta y la pasada, hemos estado trabajando con este levantamiento. El equipo y Iván ya revisó estas incidencias, que son entre 5 y 6, pero vemos que no se han movido. Yo recuerdo que Iván se ponía en contacto con contigo, con Cristina, para ver si éstos ya se movían a JIRA.
+
+19:31 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ah, sí, más bien nosotros tenemos que registrarlo en JIRA para que ya nosotros vamos cambiando. Estos son como ocho.
+
+19:43 - Jeremy
+¿Cuántos son, Jeremy? 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.
+
+19:50 - Jeremy
+Ah, caramba.
+
+19:51 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ok. A ver, dame un momento.
+
+19:54 - Unidentified Speaker
+Sí.
+
+23:07 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Yo los voy a levantar Jeremy y ya este ahorita te los muevo.
+
+23:12 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ah, bueno, está bien.
+
+23:14 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Ahorita te van a mandar la historia. Vosotros no están en gira todavía.
+
+23:18 - Unidentified Speaker
+Este.
+
+23:19 - Unidentified Speaker
+Ok.
+
+23:19 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Lo que sí es que los que ya están, vamos a tratar de realizar los ayunos que ya nos regresaron y vamos a ver cómo le hacemos para irlos realizando. Si no, yo creo que en un chance fuera del horario de las 6 no podemos como hacer como una revisión, depende de sus tiempos también.
+
+23:42 - Jeremy
+Ok, va. Solo quería, es que esto lo tengo pendiente con Iván, pero tiene que ver con la captura de la dirección. Ajá. Lo que estamos notando, bueno, te lo platico rápido, y tú me dices si me digo Lo que está sucediendo es que cuando un usuario nuevo, un cliente nuevo, se comienza a registrar, le solicitamos la dirección, ¿no? Pero cuando termina de crear la cuenta, el portal lo lleva a direcciones para volver a capturar la dirección.
+
+ Esto creemos que pasa porque aquí arriba el portal no está solicitando la ubicación exacta con la ayuda del PIN.
+
+24:47 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Entonces lo que nosotros queríamos es implementar dentro de esta misma ventana el PIN de la ubicación Sí, que no sea doble.
+
+25:00 - Jeremy
+Ajá. Entonces, pues, por acá les manejamos unos biframes rápidos. Y, pues, esta es nuestra propuesta, ¿no? En el mismo modal o en la misma, en el mismo paso, que el usuario capture. O que se guarde la dirección que tú pusiste.
+
+25:17 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+O sea, si ya lo registraste, que se guarde y no lo tengas que volver a escribir todo, ¿no? Y luego ya lo, lo, Sí. Sí, sí, sí. Ya te lo, lo que no tienes es el visto bueno de Iván nada más.
+
+25:36 - Unidentified Speaker
+Sí.
+
+25:36 - Jeremy
+Bueno, vamos a ver, ya. Bueno, nos vamos a retirar.
+
+25:41 - Unidentified Speaker
+Y ya, está aquí.
+
+25:43 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ok. Va. Entonces. Yo, yo, ahorita yo los doy de alta. Cualquier duda o pregunta por lo que tengan aquí adentro, pues, Sí, yo lo que voy a decir es literal, copiar y pegar, ¿no?
+
+26:04 - Unidentified Speaker
+Si me piden alguna retro, ya yo te digo.
+
+26:10 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Y lo que te, y también, ay, Jeremy, ¿puedes volver a mostrar tu notion? Que le quería explicar algo también a Beto. Hay una ley de atributos, que atributos que está en TicketGira.
+
+26:36 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Atributos o no, que diga atributos.
+
+26:41 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+No, otro, atributos, atributos. ¿Puedes buscar lo que diga atributos?
+
+26:49 - Jess Tavira
+Sí, atributos.
+
+26:50 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+habilitación de atributos ese ya nos lo hicieron este veto pero o sea más bien no es que nos los hayan hecho lo único que nos dijeron es que a nivel categoría nadie podía configurar todas las categorías que se tienen ¿no? Ejemplo, ya ven que luego en iPhone aparece el filtro de peso, pero realmente pues no aplica porque no hay un peso como tal. Entonces, ese ya lo hizo Nye y ya configuró. No sé si pueden entrar a SHOP.
+
+ Y si ustedes entran a tecnología y a todos los atributos que ven, ya no es, o los filtros, ya no es de todos los atributos que se tienen. Sí, voy. De cada uno, no se que se pasa no se que hay se tardan en cargarse Subtítulos realizados por la comunidad de Amara.org Subtítulos realizados por la comunidad de Amara.org Bueno, en lo que carga, lo que les quiero decir es que quien tiene el poder por así decirlo de hacer la configuración es nadie.
+
+ Él ya pone cuáles son los filtros que queremos por categoría. Por un lado, solamente son los. Los atributos, le llamamos este lado atributos heredados, pero hay unos atributos específicos que, por la forma en que se configura el Miracle, no son como tal un atributo. Entonces, es complicado que eso lo puedan agregar como un filtro. O sea, si necesitamos a lo mejor un desarrollo más específico para eso.
+
+ Entonces, ese no se puede. Incluso, no sé, aquí nada más viene para las PLPs, pero supongo que es como para los filtros de categorías. Cuando tú estás en una pantalla de búsqueda concreta, ahí no se están aplicando esos filtros. Mi duda es si allí también donde lo queremos. ¿Leo? ¿Ahorita acabas viendo un poco? Sí. ¿Cómo vas? Sí, pero no, no, no levanta, creo, la aplicación.
+
+30:26 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Ahora yo estoy malito. Tienen que validar treinta. Necesito, él tiene que estar en una matriz. Ok. Listo que la revises. Listo que la revises.
+
+30:43 - Unidentified Speaker
+Oye, ¿estás acordado?
+
+30:44 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+No. Podemos... Organizalas hoy, y si no alcanzas, lo primero que tienes que hacer mañana es... ¿Marca un error o algo, Jim?
+
+30:56 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Va a ser lo mismo que ayer.
+
+31:00 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Sí, sí.
+
+31:02 - Jess Tavira
+No, yo tampoco puedo entrar. No, ni yo, y tampoco puedo mandar igual.
+
+31:13 - Beto Santander
+O sea, no puedo hacer nada.
+
+31:18 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ustedes sí tienen red? Si acaban la matriz, si acaban la matriz.
+
+31:30 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Ayudas a los jóvenes.
+
+31:31 - Unidentified Speaker
+Yo también creo, por eso no, no, no en el futuro.
+
+32:11 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+han empezado a saludar y a sonar.
+
+33:32 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Hola, ya llegué, ya estoy aquí. Qué bueno, ¿por qué no podemos entrar a la web?
+
+33:42 - Cristina Taboada Acevedo
+¿Tú sí puedes, Cristina?
+
+33:44 - Unidentified Speaker
+No pueden entrar a la web, ¿por qué?
+
+33:49 - Cristina Taboada Acevedo
+No sé, no carga, no levanta.
+
+33:53 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+¿Nadie está ahí contigo? ¿Nadie? Sí. Pero yo ya estoy levantando.
+
+34:00 - Cristina Taboada Acevedo
+Sí, puedo. ¿Ya pudiste? Sí.
+
+34:02 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Está un poco lento. Sí.
+
+34:05 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Pero, por ejemplo, el giro todavía no me carga.
+
+34:10 - Unidentified Speaker
+Sí.
+
+34:10 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Yo ya veo todo.
+
+34:12 - Jess Tavira
+Sí.
+
+34:13 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Está cargando. No, ya cargó. Yo creo que estaban haciendo el último, pero ya.
+
+34:20 - Cristina Taboada Acevedo
+No, no me varía ni tan poquito.
+
+34:24 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ya sé. Que avise. Sí, compadre.
+
+34:28 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+¿Quieren proyectar?
+
+34:29 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Es que les estaba contando de unos atributos que nos habían pedido Cristina, que querían que se vieran todos los atributos como filtros y que también se vieran todos los atributos al PDP, pero le decía que si se ven algunos atributos, ay, no sé si se ve bien en pantalla.
+
+35:05 - Unidentified Speaker
+¿Pantalla si lo ven?
+
+35:07 - Unidentified Speaker
+Sí.
+
+35:08 - Jeremy
+Ya, ya se ve.
+
+35:10 - Unidentified Speaker
+OK.
+
+35:11 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Entonces, lo platicaba con Naye, porque decía, ya se ven los atributos. De hecho, Naye puede configurar por categoría qué filtros queremos ver. De todos los atributos que se tienen marca, comprar por color, bla, bla, bla. Todo eso nadie lo puede configurar y ya lo hizo para todas las categorías. Sin embargo, solo funciona de esa manera, por categorías, y solo funciona para las categorías, para los atributos que nosotros le llamamos heredados.
+
+ Hay unos atributos que son específicos, pero como son esos atributos, el seller, cuando nos manda su, pues, Sí, su catálogo, ves que le tienen que poner el atributo, dos puntos, como marca, dos puntos, bla, bla, y luego pipe y luego y así, ¿no? Esa estructura. Si no la ponen, pues nunca va a aparecer como parte del atributo del producto. Y por ende, como también solo con figurón, solo funciona para esos atributos heredados, no funciona para los específicos.
+
+ Que nadie va creando. O sea, si no son heredados, no funciona. E incluso no funciona en una búsqueda. De hecho, vimos que si yo le pongo iPhone, si ven tecnología, pues ya tienen todos los atributos correctos, ¿no? Pero si yo lo hago en búsqueda, en búsqueda me muestra todos de nuevo. Entonces, no está haciendo como el filtro o para búsqueda solamente por categoría que configuran ahí. Entonces, eso no sé si meterlo como mejora, no tanto como incidencia, porque eso ni me está pidiendo Sheila que se lo muestre en la app, y pues en la app tampoco lo tenemos.
+
+
+
+37:10 - Cristina Taboada Acevedo
+No, pero al final sí debería de tener una, ¿cómo se llama? ¿Un atributo? No, no, no. Es que se me fue. O sea, debería, la experiencia debe ser la misma. O sea, debería estar homologado. Si nadie lo quita para las categorías, esos atributos se deberían de quitar en general, o para filtros. Se deberían quitar esos filtros en general. O sea, ¿por qué no está funcionando? Pero no está funcionando, dices que no está funcionando igual en búsqueda que en la categoría.
+
+ Exacto. A ver, nadie no configura este filtro si no quiero para la búsqueda pero no lo quiero para la categoría. Este filtro quiero que se muestre o no se muestre. Si nadie pone no quiero que se muestre, no se muestre en ningún lado. Yo lo pondría como incidencia porque lo que está pasando es que no se está homologando la experiencia. Eso. No se está homologando la experiencia.
+
+38:12 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ok, no solo en las categorías, sino también en búsqueda. Pero a nivel PDP, esos atributos no los vamos a poder ver si no lo, obviamente, si no lo ponen con la configuración que pide Miracle. O sea, si el seller no lo manda con la configuración que pide Miracle, no nos va a aparecer como un atributo en esta parte.
+
+38:39 - Unidentified Speaker
+¿En esto?
+
+38:40 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Esto sí, por ejemplo. Aquí, altura, ancho, marca, peso, recondicionados, tamaño y tipo. Dice Naye, ¿quién sabe por qué lo pusieron? Porque esto no aparece en la app. Lo único que aparece en la app es la marca y creo que tipo de artículo. Y lo demás no aparece, pero aquí en web sí lo están dejando. Pero solo eso, si Naye pone algún otro atributo, que es este, que ella le llama específico, no se muestra acá.
+
+
+
+39:16 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Porque en la app tampoco funciona.
+
+39:19 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Y lo que me está pidiendo Sheila es que le muestre el apartado en la app de cómo funciona. Pero eso no lo tenemos en la app.
+
+39:33 - Cristina Taboada Acevedo
+No, pero si no lo tenemos en la app, esto que se está tampoco mostrando se debería demostrar.
+
+39:41 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Exacto, sí, o sea, es todo un rollo, o sea, si pido que lo homologue, lo pido que, pero no sé qué tanto queremos esto, o no. Pero en la app esto no aparece.
+
+39:55 - Cristina Taboada Acevedo
+No sé si debe de estar homologado, y sí se deberían de ver los atributos del producto, pero no todos los atributos deben de ser visibles, o sea, así nadie puede ocultar o no los filtros de un producto debería de pasar algo similar con los atributos no sé si eso es que creo que nadie no puede sumarse porque está viendo el tema pero no se podía sumar porque ella es la en donde estás en sala?
+
+40:35 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+No, porque ya ves que la sala no está disponible.
+
+40:40 - Cristina Taboada Acevedo
+Ah, sí es cierto.
+
+40:42 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Pero en qué está haciendo Naye?
+
+40:46 - Conference Room (Odilia Gomez Vasquez) - Speaker 2
+Creo que tenía que hacer unos...
+
+40:49 - Unidentified Speaker
+Déjale preguntar.
+
+40:50 - Cristina Taboada Acevedo
+Dile que se sume, o sea, a ver, vamos.
+
+40:56 - Unidentified Speaker
+Puede hablar, ¿no?
+
+41:03 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ya, ahorita que se se ocupe con... ¿Dani? Déjame ver si en la app te lo puedo enseñar.
+
+41:30 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Entonces Sheila me está diciendo que le diga en qué parte, no sé que ya está funcionando así de la app, pero no lo tengo.
+
+41:45 - Unidentified Speaker
+Mira. Se sumen. No.
+
+41:47 - Cristina Taboada Acevedo
+CC por Antarctica Films Argentina Bueno, a ver, en lo que se sube, Nadia, si quieren vamos viendo los otros temas y eso lo dejamos para el final, para avanzar. Yo tengo que ver todavía todo el tema con Bárbara. Entonces, Jeremy, Jess me dijo que traías tú algunos puntos, no sé si quieras tú empezar o empezar alguien más.
+
+43:09 - Jeremy
+Sí, yo son rápidos, solo son dudas. Hay un diagrama que nos compartió en un primer momento y vienen algunos conceptos, como el seller puede ser, bueno, puede ser que forme parte de shop, puede ser que forme parte de restaurantes, o puede ser que forme parte de... Ese sumó Nayi.
+
+43:32 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Y miren, lo que te decía es, ahorita que nadie te explica más, pero por ejemplo, a nivel categoría, Nayi ya dejó que solo se muestre el filtro de marca, comprar por color, comprar por precio, memoria, tamaño, almacenamiento, procesador y listo. Pero cuando yo hago la búsqueda me muestra todo lo mismo, pero me aparece también hasta aquí el peso, la talla, piezas.
+
+44:05 - Cristina Taboada Acevedo
+Ajá, pero eso es lo que te digo, ahí yo lo pediría, o sea yo si lo pondría como incidencia porque debería de estar homologado, nadie nos pone que se oculte o no un filtro, si es justo la categoría.
+
+44:24 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+¿Soy yo o no te escucho?
+
+44:26 - Jeremy
+Creo que Odín no nos escucha.
+
+44:29 - Cristina Taboada Acevedo
+Creo que eres tú. No, sí, Odín no nos escucha.
+
+44:33 - Unidentified Speaker
+Yo sí lo escuché.
+
+44:34 - Cristina Taboada Acevedo
+O sea, todos escuchamos, pero Odín no nos escucha.
+
+44:38 - Beto Santander
+No, no nos escucha.
+
+44:40 - Jeremy
+No nos escucha Odín.
+
+44:42 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+por eso interrumpió es que llegaste y este Jeremy estaba hablando yo dije ok, le urge ver esto y la gente dijo pues no escuchando yo dije creo que estoy hablando sola perdóname Jeremy en vez de gritar A ver, bueno, esa sí, incidencia tiene que estar homologado.
+
+45:15 - Cristina Taboada Acevedo
+Insisto, nadie no decide para dónde se ve un filtro o no. Si ella pone se oculta, se oculta para todo.
+
+45:25 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ya nada más para cerrar esto y seguirme con Jeremy.
+
+45:30 - Cristina Taboada Acevedo
+Lo de los atributos que mencionabas y por qué queríamos que nadie se subiera. ¿Qué pasó? A estos atributos que estábamos platicando nadie de estos que aquí se muestran como varios que no precisamente son los mismos que él se le agrega es que no sé si yo soy yo o no sé me quedé en tus teléfonos y en los atributos y los atributos de su teléfono no bueno especificaciones allá ya está han Esas especificaciones.
+
+ ¿Y esas especificaciones se ven en app? Sí, pero son del campo de especificaciones.
+
+46:13 - Nallely Velasco Flores
+Es donde tienen que poner la estructura del type, que es, no sé, título, dos puntos, nombre, type, no sé, lo que ellos quieran poner, lo que se les ocurra poner, ellos lo pueden poner y lo tabulan con type. El tema de eso y lo que veía con ODS, no podemos tomar eso como filtro porque cualquier se les va a poner lo que se les ocurra. Tanto que veíamos un caso que en vez de poner beneficio puso beneficio o algo así.
+
+ Entonces vamos a tener una de cosas horribles.
+
+46:48 - Cristina Taboada Acevedo
+Tanto respuestas como filtros. Esas solo son especificaciones y esas mismas especificaciones son las que se deberían de ver en los productos, punto. Sí, pero no solo en los productos, pero no se deben de tomar como filtros. Los filtros son son los que tú creas, no?
+
+47:05 - Nallely Velasco Flores
+Exacto, sí justo y esos son los que creé por categoría pero que en algún punto César me dijo que estaban mal creados y que necesitaba revisarlo y que necesitaba enseñarme cómo hacerlos y que esos se tienen que ir a Salesforce y creo que los tiene que tomar Adri y ya de ahí ya no sé si Adri los pueda mostrar como orgánicamente o necesitamos de IPTV. Pero el tema es que para hacer los campos es lo que tiene detenido este César que nos va se nos iba a dar fecha hoy para ver cuándo veíamos toda la parte de Miracol pero pues ya nos hizo la cuenta.
+
+
+
+47:42 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Y solo que Cristina en Notion lo que me pidieron es que se homologaran todos los las específicas bueno todos los atributos que tenga un pdp sea un filtro.
+
+47:54 - Cristina Taboada Acevedo
+Ah no eso si no hay si hay Ahí sí yo difiero un poco de ese punto. Yo te diría que no. Porque justo todas las especificaciones van a venir, por ejemplo, la medida del empaque. Porque tienes que la medida del producto armado y la medida del producto sin armar, o sea, el empaque. Ese a mí yo no quiero que sea un atributo, digo, un filtro. Porque al final no es algo que, o sea, nunca vas a buscar de, que el empaque mida tanto por tanto, pero si es una especificación, porque es cómo te va a llegar el paquete, vamos a decirlo así.
+
+ Entonces, yo ahí sí dispiero un poco de que absolutamente todos los atributos se vuelvan un filtre. Sí, algunos, pero no todos.
+
+48:46 - Cristina Taboada Acevedo
+O sea, que sea como lo tenemos ahorita.
+
+48:49 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Nada más voy a verlo con Aya, que las especificaciones también se han un filtro, pero lo demás lo dejamos así. Nada más para que entonces lo va a poner en comentarios aquí en el Notion.
+
+49:04 - Cristina Taboada Acevedo
+Sí, y aparte muy importante, o sea, ahí sí revísalo con alguien porque si lo dejan justo, que las especificaciones sean filtros, nos van a empezar a jalar los filtros todos raros. Más bien dicho, los filtros que, o sea, los productos que deben de tomar como los filtros son los que nadie o César le está tratando de, o sea, los campos que está creando Nallely.
+
+49:34 - Unidentified Speaker
+Sí, ok. Va.
+
+49:35 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Sí, me parece bien.
+
+49:38 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Listo. Ahora sí te Disculpame, dejo, disculpita. Jeremy.
+
+49:41 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+No te preocupes.
+
+49:42 - Jeremy
+Jeremy, ¿es mucho lo que vas a revisar?
+
+49:45 - Jess Tavira
+Si no, más rápido para ver con Beto. El look and feel de la página. No sé si me escuchó.
+
+49:53 - Jess Tavira
+Sí, dale.
+
+49:54 - Jess Tavira
+¿Tenemos que repetir nada más para que nos orienten sobre la dirección creativa? ¿Qué es justo más para que sigamos esperando?
+
+50:03 - Beto Santander
+Sí, aquí hubiese estado bien que se sumara a Selma para que pueda ver esta parte porque hay varias imágenes que voy a solicitar que me apoye. Ahorita yo les presento igual pantalla. Ahorita yo puse unas imágenes como de posición solamente para no dejar el look tan suelto y proponer un poco también desde este lado. Entonces la idea para la página de Sellers es tener un espacio diferente a Marketplace.
+
+ La idea es poder llamar la atención un poco más del seller y poder conseguir en su incorporación al Marketplace. Entonces voy a hacer un recorrido. Aquí también quiero hacer esta anotación de el tema de los copies. Ya lo revisé con esta. Y es los comentarios que nos dejaste, Cristina, ya están también aquí aterrizados. Ya es recortamos mucho el contenido. Anteriormente era mucho, mucho contenido de lectura.
+
+ Entonces uno de los comentarios de Ivan fue que buscáramos recortar contenido para evitar que le llega tanto, más bien era como impactar por el lado de la imagen. Y pues nada, traté de homologarme con lo que se está construyendo del Marketplace. Aquí se hicieron algunas adecuaciones del color para poder presentar el modo dark de Total Play Shop. Y voy a hacer un recorrido sobre el comp. Quiero presentarles el giro.
+
+ La idea es poder traernos algunos de los botones que ya se están ocupando, empezar a ocupar colores alternativos para la versión dark. El uso del color, la idea es tener degradado, acompañarlo de estos elementos como lo que habíamos visto en el bento box, es empezar a homologar la comunicación visual para que el usuario se sienta más relacionado a lo que ya vio en Marketplace. Esta sección se va a ocupar con tabs.
+
+ La idea es que cuando el usuario el seller, pase el mouse sobre estos tabs, cambie la información que tenemos en el costado derecho. Y esta información que tenemos de estas secciones ya está también documentada en la información que nos compartiste, Cristina, para poder ajustar. Quiero presentarles en general el look, cómo se ve. Y quiero hacer esta presentación. Esto todavía no lo he validado, con este Iván.
+
+ La idea es también que me dé feedback si ve algún algún área de oportunidad para poder mejorar esto. De momento quería hacerles la presentación y presentarles como dos caminos que estuve explorando para también poder tener un poco más de información de su feedback. Esta es la otra propuesta. Es básicamente lo mismo. La idea es jugar un poco más con los títulos, jugar con los degradados, La composición cambia.
+
+ Aquí ya se está jugando con composición a dos módulos. Y el tema de los tops también exploré otra alternativa para ver cómo podemos incorporarlo y ver qué es lo que nos puede funcionar más. Entonces esto todavía, como les digo, todavía no lo he revisado con Iván, pero quería presentarlo por si Iván en estos días al parecer no va a poder sumarse a las sesiones. Entonces estaría bueno también si hay comentarios de su lado, empezamos a a revisar y para empezar a documentar la landing.
+
+
+
+53:30 - Cristina Taboada Acevedo
+Yo lo veo bien. Yo lo veo bien, Beto, porque si te hace, si te recuerda la página, vamos a decirlo así.
+
+53:42 - Beto Santander
+Sí. Sí, justo eso es lo que quería.
+
+53:46 - Jess Tavira
+La primera versión que es completamente con este fondo dark y os cuento y neón y bases de Total Play que solo salen, o hay otra versión que juega un poco más feto con, si está el dark pero también está un poco de blanco, de grises y demás, saber como que por cuál tienes o tienen preferencia o cuál ven más afín en todo el ecosistema y en lo que al final de cuentas sé quién comunicar a ese cual ves mejor.
+
+
+
+54:20 - Cristina Taboada Acevedo
+A ver, siendo muy honestos, yo no soy, bueno, en general no somos tan fan de la página como este, el Dark, honestamente, pero si tomamos en cuenta que parte de esto va a salir del portal de todo y que de ahí estamos hablando a nuestra propia página. Nuestra página fuera del GDEMP realmente no está dark, entonces...
+
+54:57 - Cristina Taboada Acevedo
+Yo preferiría no dark, pero...
+
+55:00 - Cristina Taboada Acevedo
+Sí, o sea, ahí es fallido, eh.
+
+55:05 - Jess Tavira
+Digo, aquí nos están esperando las alternativas, justo para saber, pues, para dónde queremos solucionarnos, no? Entonces, no sé, actualmente, ya conociendo, ¿no? Y feedback que nos pueda dar, no sé, Ana Belén y Miray o Rafa, ¿no? Y demás, ¿cuál dirías? Ah, yo creo que esta, pues, gustaría es más.
+
+55:30 - Unidentified Speaker
+O esta, explora nomás a poner.
+
+55:33 - Unidentified Speaker
+Ok.
+
+55:37 - Unidentified Speaker
+En.
+
+55:38 - Beto Santander
+A ver aquí lo que podemos hacer es te puedo compartir los link del Figma para que le puedas echar un ojo ya un poco más juicioso y tomes la decisión con calma para que no te sientas tan presionado de elegir ya, porque también no me gusta eso, porque también compromete mucho esto, sabes? Entonces prefiero que lo revises con calma. Igual si lo pueden revisar con Selma o yo se lo presento a Selma también.
+
+ Para recibir feedback de su lado y ver si ella se acomoda con alguno o con otro, pero primero prefiero que tú me des la línea y sobre esa línea las adecuaciones necesarias ya para empezar a documentar esto.
+
+56:21 - Jess Tavira
+Y ahí nada más, Cristina, porque sé que probablemente va a surgir el comentario con el número de suscriptores. Ya lo pusimos nada más como más de 5 millones y sí quisiéramos conservar esa cifra y ese apartado en específico para aperturar el resto de la historia porque, a primeras cuentas, ese punto dispara mucho esta cuestión de credibilidad, dispara mucho esta cuestión de oferta, nos hace pues justamente competitivos, ¿no?
+
+ Porque es de, oye, sí tienen con qué y y me gustaría estar ahí, ¿no? Y lo variado del ecosistema que tiene un general total. Entonces, ahí si quisiéramos, Darío, queremos ver si te convence un poco más esta manera que la cifra cruda como tal, pero sería lo único que sí agregaría ahí y que, si te puedo decir, hicimos un poco caso un poco, Darío, por esta cuestión, ¿vale?
+
+57:27 - Cristina Taboada Acevedo
+Ok, ok. Pues sí, si quieren nada más compartanmelo y ya con eso le echo más ojito y ya les les digo por qué, por qué nos vamos.
+
+57:39 - Beto Santander
+De acuerdo, te lo mando de una vez, Cristina, te lo mando por WhatsApp.
+
+57:45 - Cristina Taboada Acevedo
+Así, porfa.
+
+57:45 - Jess Tavira
+Y estaría bueno, Cristina, como dice Gata, que una vez yo doble chequeé con Salma.
+
+57:52 - Cristina Taboada Acevedo
+Ajá, o sea, no solo, no solo él, Sí, está bien.
+
+58:22 - Beto Santander
+Y ya te lo comparto de una vez. Y listo, Jeremy. Muchas gracias.
+
+58:36 - Jeremy
+Ya nada más era presentar este primer avance. ¿Me pueden ver en pantalla?
+
+58:49 - Unidentified Speaker
+Sí.
+
+58:51 - Jeremy
+Son preguntas rápidas. Este fue un primer diagrama que nos compartió hoy y aquí lo que podemos ver es que lo que tenemos es que existen estos conceptos de SHOT. Un seller puede ser que pueda entrar a este también puede que entre al modelo de restaurantes o puede que entre al modelo on-demand. La pregunta aquí es, ¿shop se refieren a retails? ¿Restaurantes? Bueno, la parte de on-demand se refiere a...
+
+ ¿No tenemos alertamientos de shop respecto a la incidencia?
+
+59:40 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Shop nos referemos a todo lo de market store y lo de restaurante. Restaurantes y alimentos que se entrega en menos de 45 minutos.
+
+59:52 - Cristina Taboada Acevedo
+Es que, a ver, nada más rapidísimo, realmente, a ver, es que por conceptos, todo es Total Play Shop, se refería al marketplace, a la venta los productos, servicios digitales, este gran consumo y Total Play Shop, digo y Total Play Restaurants. Ya todo es homólogo, todo está dentro de Total Play Shop y lo que tienes son diferentes verticales. Sí cambia, ¿por qué? Porque la forma en que haces el onboarding, la forma en que se cargan los sellers, la forma en que uno carga productos y el otro carga menos, realmente se divide un poco en 2, que es restaurantes y todo lo demás.
+
+ Ya hay, o caes en uno o caes en el otro, vamos a decirlo así. En el flujo de la compra y demás, sí pueden variar entre servicios digitales y demás. Pero para el alta de un seller, o caes en uno o caes en otro. En restaurantes, on demand, que es lo que, como dice Odilia, lo que recibes en menos de 60 minutos. Todo aquello que se va con una venta, con una entrega programada o una entrega digital.
+
+1:01:14 - Unidentified Speaker
+Ok.
+
+1:01:15 - Unidentified Speaker
+Ok.
+
+1:01:15 - Jeremy
+Y estas dos vertientes, la solicitud de información, ¿es la misma? Aquí lo que vemos es que sí. Sí, sí, es la misma.
+
+1:01:29 - Cristina Taboada Acevedo
+O sea, en cuanto a que información legal, vamos a decirlo así, es la misma, varía solamente que a uno le vamos a pedir un menú, o sea la parte de restaurantes, y al otro ya le pedimos los productos. Pero los datos para darle de alta, crear, son los mismos. Ahí te cambia si eres persona versus persona moral, no tanto el tipo de negocio que vayas a subir.
+
+1:02:08 - Jeremy
+Ok, ahora otra pregunta, que en un primer momento también hacía comentario Iván sobre la posibilidad de mover la etapa de registro de productos, del catálogo de productos, porque tenemos entendido que en miércoles también el seller puede registrar sus productos. Actualmente en el portal que Dev que desarrollo ha estado trabajando, hay una etapa donde se le solicita subir por medio de un Excel, una platilla de Excel, los productos.
+
+ Esto podría ser generar fricción en un primer momento a los sellers, a la primera del registro de los sellers. Para nosotros diagramar una propuesta, ¿ustedes están de acuerdo con mover esta etapa del registro de catálogo de productos?
+
+1:03:07 - Jeremy
+No sé si me entendí ahí.
+
+1:03:10 - Unidentified Speaker
+Como, como, a ver, ajá, otra vez.
+
+1:03:14 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, Cristina, es lo que ayer, Cristina, es lo que ayer platicábamos de cuando cuando se aprobaba, cuando el catálogo aprueba la parte de catálogo de productos o de menú, ya ves que te decía que lo que decía Iván también, al igual que tú, es que al fin, eso se hiciera al final para no causar fricción, que no sea un paso intermedio. Sí, sí, sí, correcto.
+
+1:03:40 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Es eso, es eso a lo que se refiere.
+
+1:03:43 - Jeremy
+Ok, ok. Todos estamos de acuerdo de que en el esto que les voy a platicar es para saber si yo tengo bien entendido este proceso del registro del seller. Primero, el seller entraría en la landing que Jess y Beto les acaban de compartir. Entraría como una especie de prospecto. La abordaríamos en este proceso de registro. Entonces, en un primer momento, a lo mejor le tendríamos que solicitar su correo electrónico.
+
+ Más o menos va por ahí lo que construyó Desarrollo, en donde se le solicita ya sea un inicio de sesión o un registro normal, como se solicitan estas plataformas. Después, comenzaría a capturar información de su negocio. Va a haber un punto en donde se comience a afiliar con Total Play. Ahí comienza a entrar un protagonista u otro actor que es el Hunter para darle seguimiento. Puede que se convierta aquí en proveedor y también en acreedor porque aquí es donde comienza a solicitarle documentación.
+
+ Una vez que todo está checked con la documentación que se le solicita, ya sea un restaurante o un shop, se convierte en selder afiliado. Ya se le abren las puertas a Miracle y comienza a capturar sus productos con asesoría de TotalPlay. Una vez que se configura todo esto, ya se le activa la tienda oficial. Entre estos pasitos hay un entendimiento si el seller o el tiene las suficientes características para que TotalPlay le abra una tienda dentro del marketplace.
+
+ Esto es una especie de zoom out para que ustedes me digan si esto es el flujo de un lead para convertirse en sellable. Sí.
+
+1:06:53 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, lo único que cambió un poquito el filtro, ¿no, Cristina? En el tema del registro. O sea, lo que se está haciendo es el prospecto lead, eso sí. Eso sí, que donde entras a la página que nos enseñó Fabián y después ya entra al preregistro que es lo que yo ya más o menos te mostré lo que tienen. Allí en cuanto tú te registras metes tu teléfono ¿no? Recuérdame que ingresas primero tu teléfono y es el correo ¿no?
+
+ En ese momento te llega a tu correo un token. Sí, exacto. Con ese token, ese primer pasito, lo que haces tú, si quieres verlo así, sí, ese es tu preregistro con el correo, en ese momento te llega un token, en ese momento ya lo estamos dando de alta como un usuario en Miracle, no como un seller, sino como un usuario en Miracle. Y de allí ya cuando registras el token, token validó todo el acito de validación que se hace en ese, ahora sí vas al registro de paso por paso de todos los datos ya para efectos de afiliación.
+
+
+
+1:08:35 - Unidentified Speaker
+Nada más si quieres regresarte tantito a tu, a tu flujito, donde tenías.
+
+1:08:43 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ajá, entonces Sí, ya haces la afiliación como tal. En esa afiliación va el flujo, no? De ahí vienen las de la afiliación. Registras todos los datos, cargas todos los documentos, no? Lo mandas a revisión, eh? Se aprueba, no se aprueba. Con eso, pues ya una vez aprobado, se hace la generación del contrato. Eso lo hacen diferentes actores, por así decirlo. No es el set de mesa de pero hace tu revisión de contrato, de tu revisión de documentos y luego se genera tu contrato, lo visualizas como seller y luego ya entra todo el proceso de firma de contrato de diferentes actores.
+
+ Y una vez que ya está tu contrato firmado, ahora sí pasa a la alta administrativa fuera del sistema, como ahí ya lo tienes fuera del sistema. Una vez que ya está tu alta, regresa y cargo el ID generado, ¿no? Que le llamamos a creador ID, generado a nuestra aplicación o puede haber un rechazo totalmente de que no puede ser proveedor o puede solicitar una aclaración. Ese es el flujo que ya le pedimos a Mario que nos ajustará, pero básicamente en el flujo que tiene, sí, en el que tú estás mostrando, sí, sí es así, sólo que este, para que ya seas proveedor Primero tienes que tener el contrato firmado, ¿no?
+
+ Y luego tener el alta correcto. Porque si por alguna razón no se puede generar el acreedor ID porque no te pueden dar de alta en grupo, entonces ya no te vuelves proveedor. O sea, se rechaza tu afiliación, por así decirlo. Y si sí, entonces ya hasta que se genere correctamente tu acreedor ya tiene es como el día ganado. Gracias. Nada más sería como esa partecita, pero de ahí ya en general todos. Y como dices, ya una vez que lo tienes, se genera tu tu acreedor y todo.
+
+ Y ya en ese momento se cree que creamos en Miracle como un célebre con toda la información que nos proporcionaste. Llena, se llena en automático. Obviamente, Max se genera toda la información y ya con eso, con el mismo forro de que te Y si no tienes un correo, podrías ingresar con un celular. Podría ser un celular activo y luego este si eres de portal que no tiene integrador, se te va a cargar el catálogo.
+
+ Si eres restaurante del menú y si eres un celular, este que va a ser nuestro cerebro. Así es como el catálogo de productos que ya el flujo de aprobación y todo que ya no está aquí. Pero en general así es el flojo. Ok, vale. O sea, ese flojito no te lo hemos compartido porque apenas ayer le pedimos a Marilu, no es que dijo que hoy lo entregamos.
+
+1:11:47 - Jeremy
+Sí, sí, pero bueno, con este entendimiento, entonces me dio todo esto. Y una vez que nos comparta Marilu esos ajustes, pues a lo mejor yo regreso con ustedes y también vuelvo a tener estos ajustes entre hoy y mañana. Mi idea es desmenuzar todo este flujo general para presentarles el diagrama y que me den sus puntos de vista y comentarios.
+
+1:12:27 - Unidentified Speaker
+Sí, sí, espero que el Marielo nos los pueda compartir.
+
+1:12:35 - Jeremy
+Ok, y una pregunta.
+
+1:12:38 - Jeremy
+No recuerdo si Iván nos marcó algún tiempo de entrega de esto. ¿Ustedes tienen algún deadline? Porque creo que esto diferencia de la landing de Beto y Jess, va a tener mayor impacto.
+
+1:13:00 - Cristina Taboada Acevedo
+Porque es todo un flujo. Correcto. Mira, no sé si acordaron una fecha. Si quieres, mañana averiguo. Pero la verdad es que no estoy segura si se acordó de alguna fecha.
+
+1:13:16 - Unidentified Speaker
+Ok.
+
+1:13:16 - Jess Tavira
+Para el portal, no tendremos personal fecha. Nada más me acuerdo que el más bien Rafa me decía que igual sale en un máximo de dos semanas o algo así o estaría viendo la luz de manera pública en dos semanas, que si tenía urgencia también el landing para construirlo y pues también he tenido prioridades al menos esta semana en particular era que cerráramos y que eran documentadas las páginas pages y los PDFs.
+
+ Ya básicamente ya están los ajustes que nos pediste, Cristina. Ya están también en responsive. Ya nada más termino de documentar todo para mandárselo a ODI y que puedan ayudarnos a editar en desarrollo. Y, pues, Sellers, la landing de Sellers, estaría pendiente que nos ayudes ahí con Selma a decidir cuál, por qué DNA les gusta. Ya para nosotros afinar a detalle fino con y del portal, pues, que nos confirmen bien una fecha para saber, este, pues, qué nivel de prioridad llegamos, ¿no?, o qué hacemos para que se muevan y poder cumplir la fecha que nos dan.
+
+ ¿Vale? Pero recuerdo que así yo traía.
+
+1:14:38 - Unidentified Speaker
+Ok.
+
+1:14:38 - Cristina Taboada Acevedo
+No, sí, sí. OK, ya sí.
+
+1:14:43 - Jess Tavira
+Nada más pues ahí que confirmamos este, justo, Cristina. Digo, ahorita está a dependencia del diagrama que comenta Jeremy, ya para de ahí pues comenzar. Jeremy. OK, vale. Está bien. OK.
+
+1:15:06 - Cristina Taboada Acevedo
+¿Nos traen algo más? No, Cristina.
+
+1:15:08 - Jess Tavira
+Nada más creo que manera de decirle es que nos apoyen a, uno, este diagrama para que Jeremy pueda continuar. Dos, que nos ayudes con el ending de sellers para ver qué creativas seguimos. Ajá. Y tres, nosotros ya nos llevamos el documental, porque ya está en responsivo el category, el store y el TDP, para que mañana lo pueda tener completado y pueda pasar Bueno, pero eso es ya manera de cierre y en donde estamos.
+
+
+
+1:15:40 - Cristina Taboada Acevedo
+Perfecto, Jess. Pues está muy bien. Entonces mañana yo les doy comentarios de lo que queda de mi lado, que es lo de Beto. Y pues ya mañana seguimos viendo el status, va, cómo va avanzando.
+
+1:15:59 - Beto Santander
+Muchas gracias.
+
+1:16:00 - Jeremy
+Muchas gracias a ustedes chicos.
+
+1:16:04 - Unidentified Speaker
+Gracias, hasta luego.

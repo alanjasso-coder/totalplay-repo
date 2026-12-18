@@ -1,0 +1,275 @@
+Daily - Product Team
+Tue, Dec 15, 2026
+
+0:00 - Alejandro Serrano Vera
+Hay otra pandemia, pero está escondida.
+
+0:03 - Alan Jeremy Jasso Vargas
+Hola, buenos.
+
+0:04 - Unidentified Speaker
+¿Cómo estás?
+
+0:06 - Alan Jeremy Jasso Vargas
+Muy bien.
+
+0:07 - Alan Jeremy Jasso Vargas
+¿Y tú?
+
+0:08 - Unidentified Speaker
+Muy bien.
+
+0:09 - Alan Jeremy Jasso Vargas
+¿Están enfermos? No, ¿verdad? Pues verás. Ah, ¿sí? No sé de qué lado la ves, pero no sé si es así.
+
+0:22 - Jessica Tavira
+Le digo a Alex que yo En ese domingo. Así era.
+
+0:29 - Jessica Tavira
+Así me dará o no me dará nada.
+
+0:32 - Jessica Tavira
+O sea, no es decir que voy a morir ni nada por el estilo. Saben cuál es el tema?
+
+0:39 - Alejandro Serrano Vera
+Tiene gargantillo. Pero saben cuál es el tema ahorita que como está tan feo y hay tantos virus? El tema es que así como te puedes mejorar, puedes recaer luego, luego otra vez. No digas eso.
+
+0:53 - Unidentified Speaker
+Hola, hola, buen día.
+
+0:55 - Unidentified Speaker
+¿Cómo estás, Jorge?
+
+0:57 - Jorge Hashley Castillo Perez
+Bien, gracias.
+
+0:59 - Jorge Hashley Castillo Perez
+¿Y ustedes?
+
+1:00 - Unidentified Speaker
+Bien, también.
+
+1:02 - Unidentified Speaker
+Listo.
+
+1:02 - Jorge Hashley Castillo Perez
+Nada más me pongo audífonos y ya.
+
+1:07 - Alan Jeremy Jasso Vargas
+Ahí. Ahí creo que ya.
+
+1:11 - Unidentified Speaker
+¿Me escuchó?
+
+1:13 - Unidentified Speaker
+Sí, todo bien.
+
+1:15 - Jorge Hashley Castillo Perez
+Ah, súper. Beto se quedó atorado en el tráfico, entonces ahorita momento se une con nosotros. Y bueno, te quedamos para platicar las actualizaciones. La dinámica pues es que justo vamos revisando cuáles son los frentes y el avance de cada uno. Ahorita lo que tenemos en curso más relevante pues es el CLP. Tenemos reunión con Anastasia más tarde, nos pospuso de ayer para hoy a las 10 y en esa sesión vamos a revisar los avances de los componentes que ya ya han estado actualizando con ODI.
+
+ Estamos avanzando también por el frente de los tickets en gira. Ayer me quedé en que llevaba 7 de 16, unos 4, 6, sí, siguen siendo 7. Realmente del lado de ella, pues, es el tema de las historias de usuario y hacer match con cosas que tienen que verificar con QA. Paralelamente estamos revisando con desarrollo la actualización de estos componentes. El objetivo es implementar la lógica y los flujos de navegación según los casos de uso mapeados, que también ODI nos está dictando cuáles son los casos que nos está haciendo falta documentar o representar a través del diseño.
+
+ Y yo creo que más bien al final del día te vamos a dar un estatus de cuándo sería la finalización. O sea, si tenemos que hacer este touchpoint con desarrollo, y con ODI para tener mapeado esto, pero también estas iteraciones nos han servido mucho para pulir desde nuestro lado también los casos que le interesa a ODI representar para temas de validación con QA. Acá, no sé si Jessica o Jeremy tienen algo que agregar respecto a este proceso.
+
+
+
+3:12 - Alan Jeremy Jasso Vargas
+No, la verdad es que no.
+
+3:15 - Jorge Hashley Castillo Perez
+Preguntar dos cosas rapidísimo.
+
+3:17 - Jorge Hashley Castillo Perez
+Cuéntame nada más.
+
+3:19 - Alejandro Serrano Vera
+No es meter presión, solamente es transmitírselas. Pero independientemente de la fecha en la que pueda estar listo por parte de ellos, nosotros deberíamos perseguir una fecha de planeación. Este. Cuál sería la fecha plan para nosotros terminar todo lo del celep con ellos?
+
+3:41 - Jorge Hashley Castillo Perez
+Este pues realmente me interesa a validar con ODI cuál es el avance de la documentación y también hacer este Touchpoint con UX. Pues realmente para estimar las capacidades y cuál es este tiempo. O sea, ahorita lo puedo confirmar con base a estas reuniones que tenga, pero al final, antes de la fiesta de fin de año, este, lo confirmamos contigo. O sea, antes de la comida, por ejemplo.
+
+4:08 - Alejandro Serrano Vera
+Ok. Y la otra, ahí a la una otra vez para vernos con Odi y con Adrián, ¿cierto? Sí, correcto.
+
+4:16 - Jorge Hashley Castillo Perez
+También la pospusimos de ayer para hoy. Justo nos pidió este espacio, Odi, para actualizarnos en cuanto a JIRA y también para revisar el flujo de trabajo propuesto. De hecho, ayer estuvimos trabajando en este flujo. Ya tuvimos una reunión con ellos donde nos platicaron cuáles son los pasos en los que trabajan y nosotros hicimos un mapeo de cómo podemos subirnos a este proceso, según también el proceso que hemos llevado.
+
+ Ya tenemos una propuesta que queremos validar con ellos, pero también contigo, para que quede asentado el acuerdo de cómo van a ser los puntos de contacto, las etapas, desde que llegue un requisito, hacemos el despliegue de este proyecto. También por eso, es el touchpoint con UX, para...
+
+5:06 - Unidentified Speaker
+Gracias, se acaba de unir Beto.
+
+5:09 - Jorge Hashley Castillo Perez
+Ok, este sí, o sea, también con base en lo que veamos con UX, ya podemos empezar a definir fechas más concretas según las capacidades de cada equipo y hacer un estimado de cuánto nos va a tomar hacer un despliegue para próximos pasos. Ahorita lo que estamos haciendo también es empezar a briefear el PLP, cuáles son los componentes candidatos, ¿cuáles son los flujos que vamos a necesitar representar?
+
+ Entonces, en la sesión con ODI también queremos empezar a hacer este mapeo y arrancar este flujo de trabajo que estamos proponiendo ya implementado con PLP. Sé que también tenemos el MVP de salud y algunos otros frentes como son el financiamiento y plazos fijos y el sistema de diseño está coordinando con el equipo de UX. Y justo, bueno, queremos aprovechar contigo para revisar esas prioridades. Pues ya las tenemos mapeadas, pero va a lidar contigo en qué orden las vamos a abordar.
+
+ De acuerdo. Pero sí, también, o sea, con base en lo que veamos en todas las reuniones de hoy, hasta la hora de la comida, pues ya puedo empezar a definir este cronograma y dar tiempos más estimados, con un proceso ya definido. Realmente estábamos viendo que el proceso que habíamos llevado, nos hacía falta mapear estos actores donde tenemos que hacer touch points, pues también definir cuál es el tiempo de estos equipos para integrarlos en nuestro proceso, y ya ahorita con esta visión más general, pues ya darte un estimado para próximos componentes y también para CLP.
+
+
+
+6:57 - Jorge Hashley Castillo Perez
+¿Vale?
+
+6:58 - Unidentified Speaker
+Buenísimo.
+
+6:58 - Unidentified Speaker
+Súper.
+
+6:59 - Jorge Hashley Castillo Perez
+Y luego, ya en cuanto a otras dos frentes que tenemos en curso, con Jessica tenemos el análisis de los resultados del taller de Discovery del MVP. ¿De esto nos quieres actualizar? 10.
+
+7:18 - Jessica Tavira
+Sí, es que más que más que otra cosa, estoy haciendo una pequeña presentación para poder objetivamente revisar entre todos justo los resultados, la propuesta de MVP y qué es lo que realmente implica cada uno de estos este oportunidades que pueden integrar los distintos envíos. De hecho, propuesta y ya más bajada de que se ve como en VIP 1, 1.1, 2 y 3, considerando todo lo que vemos ahorita de los actores que están involucrados, las capacidades tecnológicas, las dependencias.
+
+ Entonces, este para que revisemos ahí a gran detalle y veamos cómo decidimos accionar.
+
+8:07 - Unidentified Speaker
+Vale.
+
+8:08 - Jorge Hashley Castillo Perez
+Va de acuerdo y eso va a quedar listo al final del día de hoy o mañana en la mañana.
+
+8:17 - Jessica Tavira
+Queda el día de hoy, espero que antes de la comida y si no regresando de la comida, pero antes de irnos a la celebración para irnos sin pendientes y tranquilos.
+
+8:33 - Unidentified Speaker
+Va.
+
+8:34 - Jorge Hashley Castillo Perez
+Va perfecto. Este luego con Jeremy estamos viendo la auditoría de Eloín para ser más eficiente ya haya algunos hallazgos. También estoy avanzando en temas de investigación en cuanto a plazos fijos. Justo ayer te comentaba Alex sobre la reunión que vamos a tener mañana con Cris y Roberto, que ya me confirmó, y ahí vamos a empezar a mapear cuáles son las necesidades para el replanteamiento de esta funcionalidad.
+
+ También nos ha estado apoyando Jeremy con el tema del video y ahí les palabra para que nos actualice al respecto.
+
+9:12 - Alan Jeremy Jasso Vargas
+Sí, con el tema del login y registro, pues ahí estamos un poquito detenidos con la validación del flujo de un usuario nuevo. En una primera auditoría o revisión, en mi parte agoté todos los teléfonos para hacer esta prueba y nos está haciendo favor Sheila de borrar algunos un número que le compartimos. Por esto del vídeo, no he hecho de nuevo prueba si ya está borrado este número. La última prueba la hice el viernes por la tarde y todavía no está borrado.
+
+ Entonces, igual y ahorita terminando del daily, lo de análisis, hago la prueba para ver si ya está borrado el número y pues reanudamos esa validación de ese flujo. De lo del vídeo, el día de ayer Llegó el avance. Habíamos propuesto dos, bueno, propusimos dos videos. Uno que va a servir como de loop, en donde se está mostrando estas métricas, estos números. Y uno más a profundidad, que dura aproximadamente dos minutos.
+
+ Los dos videos ya están terminados. Ya se generaron a gran escala, a 4K. Solo que Rafa no me contesta si hay alguno, alguna retroalimentación. Entonces, pues, ya estoy por enviar estos dos videos ya en alta para, pues, ya entregar la tarea, ¿vale? Y le estoy mandando un mensaje hoy a Rafa para ver si tiene algún comentario extra. Pero, pues, ya los videos están terminados. Solo que, pues, desde ayer no tenemos ninguna.
+
+
+
+11:05 - Alejandro Serrano Vera
+¿Sí? Te doy un mal consejo. Ya no le pides retro. Mándaselo como final. Es que si no te van a volver a cambiar algo. Y de verdad te vas a volver a ocupar hoy en eso. Entonces yo la versión que vi ayer, a mí me parece bastante buena. Ok. No soy yo quien tiene que juzgar evidentemente. A lo mejor no soy el más indicado para ello.
+
+11:30 - Alan Jeremy Jasso Vargas
+Este, pero me parece que está muy bien. Ok. Vale.
+
+11:33 - Alan Jeremy Jasso Vargas
+Gracias Alex.
+
+11:34 - Alan Jeremy Jasso Vargas
+Entonces semana y este. Pues nada, como platica Jorge, estoy en la tarea de Login y Registro y también analizando lo de Crédito Total Play para encontrar justo los touch points de cómo mejorar esa experiencia para incentivar ese modelo de pago. OK.
+
+12:00 - Alejandro Serrano Vera
+¿Vas a empezar desde el onboarding?
+
+12:04 - Alejandro Serrano Vera
+solamente el checkout.
+
+12:05 - Alan Jeremy Jasso Vargas
+Descubrimos que para que un usuario ocupe el crédito de DotaPlay necesita primero el onboarding, ¿no? Registrarse. Ese onboarding todavía no los proyectan. No hacemos esa demo. Entonces esta sesión con Roberto nos va a servir también para tener más contexto sobre ¿Qué sucede en ese onboarding?
+
+12:30 - Unidentified Speaker
+Jorge.
+
+12:30 - Jorge Hashley Castillo Perez
+Así que ahí quiero mencionar justo que otro hallazgo relevante sobre este proceso viene desde el login, bueno, desde el registro de la cuenta. Lo que nos mencionaba Anabel de que los registros escalonados los tenemos que mapear para identificar los datos mínimos necesarios para el alta de un usuario notelco. Y a partir de ahí, hacer un escalamiento en la información según los servicios a los que quiere acceder cada usuario.
+
+ Entonces, sí está vinculado desde la parte del registro en el Marketplace hasta los datos adicionales y la experiencia que queremos darle al cliente en cuanto a financiamiento y plazos ficos. También otro hallazgo relevante fue que para, bueno, más bien eso ya nos lo habían platicado, pero es sobre los biométricos para poder activar los financiamientos, cuáles son los montos mínimos para hacer esta activación de los biométricos.
+
+ Entonces, son varios pasos que queremos mapear, pero justo también por eso Jeremy trae desde el registro, va a empezar a mapear esta segmentación y escalamiento. Bueno, registro escalonado según los servicios a los que accede cada cliente.
+
+13:50 - Alejandro Serrano Vera
+Sí, Alex. Bueno, déjame preguntar antes de que vaya a decir algún comentario que no es este. Cuando dices de mi crédito, te refieres al préstamo o te refieres a plazos?
+
+14:05 - Unidentified Speaker
+Préstamo Total Play.
+
+14:06 - Alejandro Serrano Vera
+Ok, entonces ya se aplica dos, dos comentarios. Tienes que estar sembrado con el usuario que estés haciendo tu boarding para que te salga la oferta de crédito. Eso, ¿qué significa? Que le tienen que pedir al equipo de crédito que la cuenta con la que estás probando en la app esté sembrada como para poder hacer el onboarding. Si no te sale, no estás invitado al club de Toby. Por eso es importante que sí te lo hagan.
+
+ Entonces, ahí pídele ayuda a Julio. Que te acerque con la persona indicada de crédito para que esa cuenta la que estás probando, te pongan la oferta y pues explíquenle para qué es. Ok. Si sale el tema de que yo ando viendo otras dos cuentas para hacer pruebas con ellos, ese es otro tema completamente distinto.
+
+15:04 - Alan Jeremy Jasso Vargas
+Ok.
+
+15:05 - Unidentified Speaker
+Una pregunta.
+
+15:06 - Alan Jeremy Jasso Vargas
+Sí. Dale, dale. Roberto, ¿No es esta persona con el rol, digamos, de darle cimiento a este proyecto de crédito Total Play?
+
+15:15 - Alejandro Serrano Vera
+No. Es que justo, justo será mi segundo comentario. Él ve todo lo de plazos, pero préstamo no. Ok, ok. Él solamente nos está apoyando con toda la relación bancaria y temas de conciliación contables y negociación con los bancos para implementar plazos fijos. Todo lo que tiene que ver con este préstamo. Hay todo un área de crédito que está por acá. Ok. Entonces hay nada más para diferenciar esas dos cosas.
+
+ Ok. Bien. Gracias.
+
+15:50 - Jorge Hashley Castillo Perez
+Ah, perfecto. Gracias. Y bueno, finalmente con Beto estamos recuperando el sistema de documentación a través de Notion. Surgió este bloqueante que identificamos el... ¿Fue el ayer o fue el viernes, verdad, Beto? El viernes. Sí, que es la vinculación con Cloud. Aprovechar la sesión con Anastasi para confirmar si ellos ya están usando Cloud y si sí, cómo podemos subirnos e incluirnos en este proceso y hacer la vinculación.
+
+ En caso de que no estén usando Cloud y tengan Copilot, nosotros necesitaremos recuperar el sistema de documentación que ya había definido Beto. Entonces, ese camino sería abrir una cuenta de Notion con Multiplica y aprovecharlas de Cloud para hacer esta vinculación. Estamos viendo estos dos escenarios, pero le dejo la palabra a Beto para mayor detalle.
+
+16:45 - Jose Alberto Montoya Santander
+Ayer tuve un punto de contacto con Multiplica. Les expliqué cuál es la situación con el sistema de diseño. Les pedí que me abrieran un nuevo button de lado Multiplica, pero por lo que me platican es un requerimiento especial. Entonces se tiene que resolver del lado de TotalPlay. Lamentablemente Multiplica no puede darme ese acceso porque es un activo de TotalPlay. Y ahí sí se puede convertir en un tema legal importante.
+
+ Entonces, lo que me solicita, lo que me sugirieron es que resuelva con Ana Ceji cómo están haciendo ellos las cosas y con quién me puedo dirigir para poder conectar mi Cloud a su Notion, al Notion de Total Play. Entonces, en la sesión espero poder tocar el punto y tener esto resuelto para empezar de hacer las migraciones de todo.
+
+17:33 - Alejandro Serrano Vera
+Sí, incluso planteenlo como, como lo, lo configurar en ellos y cómo podemos configurar este, el proyecto donde se va a trabajar para lo mismo. O sea, que sea parte de lo que estamos haciendo. Este, porque seguramente ellos, pues ya lo tuvieron que haber ejecutado de alguna forma. Yo creo que lo que está ahí un poco con conflicto, pues es el, lo de externo.
+
+17:58 - Unidentified Speaker
+Exactamente.
+
+17:59 - Unidentified Speaker
+Sí, justo.
+
+17:59 - Jorge Hashley Castillo Perez
+Y bueno, retomando esto, con base en las presentaciones que hemos tenido previamente, realmente les ha traído la propuesta de Beto. O sea, si quieren incluirse en este proceso y adoptar el mecanismo de retroalimentación. O sea, que nosotros tomemos el core de su sistema de diseño y nosotros aportemos actualizaciones y nuevos componentes cuando son repetitivos o reutilizables para otros productos. Entonces, pues hoy va a ser nuestra tercera sesión con ellos.
+
+ Realmente, sí hemos tenido un contacto muy constante a lo largo de estas últimas semanas. Y, bueno, justo el objetivo de la sesión que tenemos ahorita con ellos es revisar actualizaciones de componentes de CLP, confirmar el tema de Close y Notion que ellos tienen, o bueno, que tentativamente tengan, y continuar con el sistema de cooperación para el design sistema que tenemos propuesto. Y bueno, ya para cerrar la sesión, lo que tenemos también a la una de la tarde con Odi y Adrián, es justo que revisemos y validemos este flujo de trabajo propuesto, pero de la célula, con los puntos de contacto que mapeamos, stakeholders y las diferentes etapas.
+
+ Esto se ha convertido en un tablero de Trello para darte también visibilidad exactamente en qué va cada cosa y también a nosotros nos va a servir como punto de control en el avance de estas iniciativas. Y el segundo tema que vamos a ver en esa sesión mapear es cuáles el son brief los del componentes, PLP. Reglas Queremos de negocio, casos de uso que tengamos que considerar para continuar con el desarrollo de esa propuesta.
+
+
+
+19:49 - Alejandro Serrano Vera
+Ok. Yo me voy a subir con ustedes la sesión. Súper. Sí, nos servía muchísimo gusto para llegar a ese acuerdo.
+
+19:59 - Jorge Hashley Castillo Perez
+Bueno, que todos estemos alineados con el acuerdo y que sepas por dónde vamos a arrancar el PLP.
+
+20:07 - Unidentified Speaker
+Super.
+
+20:07 - Alejandro Serrano Vera
+Pues si no hay algo más que agregar, con eso podríamos cerrar la sesión de hoy.
+
+20:14 - Jorge Hashley Castillo Perez
+Igual, estamos pendientes, Alex, de que nos confirmes en qué día de la semana te podrías unir con nosotros. Estamos teniendo estos babies a las 10 de la mañana. Si los tenemos a las 9 y media, tampoco veo inconveniente. Sólo confiérannos en qué día podrías tú unirte de forma recurrente. Y te voy agregando las invitaciones.
+
+20:38 - Alejandro Serrano Vera
+Yo creo que vamos a quedar así como hoy, martes y jueves, si les parece bien que yo me suba ahora. Me gustaría interactuar con ustedes más, estar ahí presentes por si yo necesito destrabar algo. Para eso quisiera que me usen y pues no que hagan la sesión para mí. Digo, se los agradezco mucho, pero necesito que me vean más bien como parte de ustedes. ¿Sale? Va. Va, de acuerdo. Perfecto.
+
+21:06 - Jorge Hashley Castillo Perez
+Este, entonces te voy reportando, este, los acuerdos que tengamos en las sesiones antes de la una y te doy un estimado, bueno, más bien ya la definición de cuándo quedaría finalizado CLP. De acuerdo.
+
+21:20 - Alejandro Serrano Vera
+Eso es lo más importante que traigo. Sí. Y, este, por ahí les comparto en el día si ya quedó prendido o plazos fijos y con para que también ya lo vean productivo.
+
+21:34 - Unidentified Speaker
+De acuerdo.
+
+21:35 - Jorge Hashley Castillo Perez
+Pues muchas gracias Alex y equipo.
+
+21:39 - Jorge Hashley Castillo Perez
+Que tengan buen día.
+
+21:41 - Unidentified Speaker
+Igualmente. Bye bye. Gracias.
+
+21:43 - Jorge Hashley Castillo Perez
+Buen día.

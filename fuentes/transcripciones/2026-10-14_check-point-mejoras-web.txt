@@ -1,0 +1,543 @@
+Check-point mejoras web
+Wed, Oct 14, 2026
+
+0:02 - Iván López
+Subtítulos realizados por la comunidad de Amara.org Subtítulos realizados por la comunidad de Amara.org Muchas gracias. ¿Cómo estás Jeremy? ¿Cómo te ha ido la mañana?
+
+3:21 - Alan Jeremy Jasso Vargas
+Pues muy bien, inicié entrenando y luego regresé a la casa a desayunar, nos conectamos y pues a darle.
+
+3:36 - Iván López
+Y pues a darle. ¡Una motivación! No, bueno. No, pero creo que lo bajaste pues el bomberazo fue así que ya pues vamos a hacer esto desde allá.
+
+4:00 - Unidentified Speaker
+Ni modo.
+
+4:02 - Iván López
+Hola, hola, buenas tardes.
+
+4:05 - Unidentified Speaker
+¿Qué tal?
+
+4:07 - Unidentified Speaker
+¿Cómo estás?
+
+4:08 - Unidentified Speaker
+Bien.
+
+4:09 - Iván López
+¿Qué tal?
+
+4:11 - Iván López
+¿Y es?
+
+4:12 - Jessica Tavira
+con la modora después de comer.
+
+4:17 - Iván López
+No, bueno, Al menos comieron, yo todavía no he comido y no me he levantado de la silla desde la mañana. Ah, pues tú también, tus malas mañas de coserte a la silla. Ah, ¿verdad?
+
+4:32 - Jessica Tavira
+Así me obligan, así me obligan todos. No, chico, eh, al mínimo párate cada cinco minutos, ¿Qué te digo Israelón?
+
+4:40 - Iván López
+Párate, párate. Me preparé, me me levanté a preparar mi café, se me ha quedado Bueno, voy a compartir pantalla y vamos revisando un poco lo que han documentado y vamos alineando criterios y demás. Un segundito. Ahora sí. Hablando de comida, Entonces, avísame cuando vayas a ver mi pantalla. Ahí te vamos. Vale. Entonces, tengo ya un par de ellos que son los que he estado creando. También yo para ponerme a revisar ciertas cosas, entender ciertas cosas y poder darles ejemplos de de lo que yo estaría esperando y de lo que espero, o sea, cómo lo quiere revisar Anabel el equipo de TotalPlay.
+
+ Les voy a poner un par de ejemplos, ¿vale? Y ahorita empezamos a analizar el resto. Tenemos este primero, que es eliminar el acceso duplicado a mis players. Ese sería más o menos el título. Y así es como está explicado, ¿no? En el header de TotalPlay, con sesión iniciada, mis pedidos, que es esto de acá, aparece duplicado. Por un lado como acceso directo, es decir, aquí arriba, y por otro lado dentro del menú mi cuenta en listas de mis pedidos, que tampoco es el lugar, pero bueno, ahí va.
+
+ Que este acceso ocupe esta zona del header compite visualmente con otros accesos. ¿Por qué no me dejas borrar un carácter? Bueno, compite con otros accesos, se vuelve más sensible en pantallas pequeñas o versiones tableto móvil. Mientras que en mi texto, en la versión móvil, se sustituyen mis pedidos por un icono de una camioneta, un camión, ¿cómo lo llaman aquí? ¿Camión, no?
+
+7:08 - Unidentified Speaker
+Sí, camión.
+
+7:09 - Iván López
+Camión, sí. No me está dejando editar. No sé qué está pasando con mi pantalla. Un camión, lo que complica la comprensión del acceso. Esa es la definición un poquito de, OK, Esto está aquí. ¿Y cómo debe pasar? La experiencia esperada. El usuario con sesión iniciada puede consultar sus pedidos del menú de usuario sin encontrar un acceso duplicado fuera del header. Ajustes solicitados. Eliminar únicamente el acceso directo a mis pedidos situados fuera del menú de usuario en todas las páginas que utilicen el header.
+
+ Aplicar la eliminación en desktop, tablet, bimobile. No mostrarlo ni sustituirlo por otro acceso directo a pedidos en ningún redpoint. Conservar la opción en mis pedidos dentro del menú de usuario con su texto y destino actuales. Al abrir el menú y seleccionarla, la persona accede a la misma página de pedidos que hoy. Retirar el espacio reservado al acceso eliminado y redistribuir los elementos restantes con las reglas de alineación y espaciado del header existente, sin dejar un hueco dedicado a esa opción.
+
+ Sobre todo aquí, que no quede este hueco pendiente. ¿Qué no debe cambiar? Conservar el contenido, orden y destinos del menú de usuario, que permite acceso a la pedidos, no modifica la experiencia sin sesión iniciada. Y cuatro reglas. Con sesión iniciada en desktop o tablet mobile, el header no muestra este acceso. En cada dispositivo, abrir el menú de usuario permite encontrar mis pedidos. En el launch mobile no ha reducido el acceso, no reaparece.
+
+ Y los elementos restantes del header no se superponen con el teclado fuera. Eso es uno. Si se fijan, es bastante breve. Necesito esto, quítame esto, que funciona así y va. Y el otro es un poquito más elaborado. En el encabezado de Total Play, el acceso Hola, identifícate, cuentas y listas, abre un menú con opciones de identificación, listas y cuentas. Al elegir cualquiera, se llega al mismo inicio de sesión y las opciones no ofrecen destinos distintos y añaden adicional un paso antes de ingresar.
+
+ Es decir, cuando hago clic aquí, no me lleva a identificación, esto y entonces aquí doy otra vez al clic a identificarme o a empezar para entrar en la página de login y registro. Y en la versión móvil ni siquiera se entiende porque aparece el mí y no sabemos muy bien qué es esto, con lo cual, pues, y da igual, le doy clic aquí y tengo que entrar a identificarse y en esa segunda opción ya abre la página de login.
+
+ ¿Qué esperamos? Que la persona identifique, con una acción principal y accede al inicio de sesión en una sola activación, un solo clic. Un solo clic. Sin elegir una sección intermedia. Hay que sustituir el bloque o la identifica cuenta y listas en desktop y el acceso circular en mi en tablet por un botón primario con el texto exacto ingresa. Eliminar el desplegable de ambas variantes incluidos sus accesos y secciones y la flecha donde exista no conservar mi como acceso alternativo en tablet mobile.
+
+ Al hacer clic en ingresa, navegas directamente al inicio sesión. Usar como referencia el botón de descargar app. Ya aquí no me he puesto muy creativo, simplemente pues el botón más relevante que tenemos es el de abajo, que creo que puede funcionar aquí. Se utiliza este fondo, este fondo en over y este color de texto, porque está en blanco y esto no está a nivel parámetros de accesibilidad. Contenido del botón.
+
+ Y este sería el segundo requerimiento para el equipo de sistemas. No sé si se entienden bien, si les hacen sentido a los dos, si les falta algo que crean que deba documentarse, pero más o menos esto es a mí lo que me gustaría ir presentando, este tipo de cambios, este tipo de solicitudes con esta estructura y más o menos esta dimensión.
+
+11:30 - Unidentified Speaker
+¿Cómo ven?
+
+11:31 - Unidentified Speaker
+¿Sí? Yo no tengo dudas.
+
+11:33 - Alan Jeremy Jasso Vargas
+Parece lógico y puede funcionar.
+
+11:35 - Unidentified Speaker
+Creo que es muy sencillo. Yo creo que se entiende.
+
+11:39 - Iván López
+O sea, tampoco me complicaría demasiado. Y lo importante, a lo que quiero llegar, es que de repente cuando se encuentre con estas situaciones de, a ver, esto no tiene sentido aquí, vamos a poner mejor un botón para ahorrarnos todas estas problemáticas, que también entreguen más o menos cómo se visualizaría ese botón. ¿Vale? Con Nik o Nia o se pueden poner algún screenshot y lo diseño en Figma y le pongo el botoncito para ver cómo se quedaría.
+
+ Eso ya, el cómo lo resuelvan es a cada uno de ustedes lo que les sea más sencillo. Pero el objetivo es que si podamos, en estos casos que si estamos planteando un rediseño, si podamos darles como instrucciones muy claras de qué es lo que se está esperando poner o cómo se está esperando visualizar. Entonces, estas dos ya las marqué como para revisar ahora con el equipo de Navel, ¿vale? Y lo que voy a hacer es ir revisando todas las que ustedes hayan revisado.
+
+ Así que, si quieren, presenten un par de ellas cada uno. Las revisamos en equipo y vemos un poco qué tipo de ajustes serían necesarios, ¿vale? OK. Venga, ¿quién empieza?
+
+12:53 - Alan Jeremy Jasso Vargas
+Ya. Vámonos. ¿Ahí podemos ir en pantalla? Sí, sí. Después de nosotros, ¿eh?
+
+13:08 - Jessica Tavira
+Ahorita desmontemos, es que estamos aquí haciendo cosas raras.
+
+13:19 - Unidentified Speaker
+OK.
+
+13:21 - Jessica Tavira
+sentido de navegando en las computadoras voy a ser más específica voy a seleccionar mejor mi escuela ahora sí por favor porque alguien me dijo que encanté y por eso incorporativo andále ya la mía Bueno, esto tiene que ver con el login.
+
+13:55 - Alan Jeremy Jasso Vargas
+Cuando el sistema detecta que es cliente de Telco, pues manda un token. El token pues se manda a WhatsApp, por WhatsApp, pero Existe un mecanismo donde el propio, la propia, el sistema del teléfono hace que se pueda pegar automáticamente ese token, ¿no? Aquí. En este caso sí se comienza a pegar automáticamente, pero nada más se pega el primer dígito. Todo lo demás, pues ya esto es básicamente lo que sucede, aquí no es código por sms, es por whatsapp agregué una captura de pantalla y como les dije pues estoy como que bajando esa evidencia por el kickjump si quieres, digamos que aquí en estas evidencias es donde estás poniendo las pantallas que capturas, no la pongamos en el requerimiento, solamente con el pantallazo.
+
+
+
+15:13 - Iván López
+Si quieres usar internamente, para ti está perfecto, pero yo creo que como luego vamos a copiar y pegar tal cual en el Jira, mejor no pongamos este tipo de accesos.
+
+15:26 - Alan Jeremy Jasso Vargas
+Pues aquí seguí las reglas de Joan. El segundo punto es qué debe pasar. Experiencia esperada, al recibir el código la persona lo ve completo en el campo sin tener que corregirlo. Ajustes, requisito confirmado, el campo debe recibir el código completo cuando el teclado lo sugiere o cuando la persona lo pega.
+
+15:52 - Iván López
+¿La persona lo ve completo en el campo? En los cuatro campos, ¿verdad? Son cuatro campos. Ajá, aquí.
+
+16:03 - Alan Jeremy Jasso Vargas
+Actualmente no sucede eso.
+
+16:05 - Unidentified Speaker
+No hace esa...
+
+16:07 - Alan Jeremy Jasso Vargas
+automatización, digamos. ¿Qué no debe cambiar? Pues el envío del código, su duración y lapso siguiente, o el paso siguiente en el login.
+
+16:24 - Unidentified Speaker
+¿Cómo sabemos que quedó bien? El celular, el llegar, el mensaje. ¿El WhatsApp no? Ya lo cambiamos.
+
+16:37 - Unidentified Speaker
+Gracias.
+
+16:37 - Alan Jeremy Jasso Vargas
+El teclado sugiere el código y al tocarlo se llenan todos los dígitos, que es lo que les platiqué. Al pegar el código completo se llenan todos los dígitos del campo, al escribir el código a mano también se avanza.
+
+16:56 - Iván López
+Vale, y entiendo que las buenas prácticas en este modelo es que no tengas un botón de continuar. Porque normalmente ya que lo pegas no requieres un botón de continuar. Ya en el momento que metes el último dígito pasa al siguiente proceso, ¿no?
+
+17:14 - Alan Jeremy Jasso Vargas
+Sí.
+
+17:14 - Unidentified Speaker
+De hecho, no sé si eso sucede.
+
+17:17 - Alan Jeremy Jasso Vargas
+No me percaté. O sea, no sé si... No recuerdo.
+
+17:29 - Iván López
+No, yo te digo, si está ahí el botón de continuar, es que no sucede. O sea, normalmente cuando tienes este comportamiento es, tienes los cuatro campos, o sea, los cuatro espacios de dígito y los rellenas uno a uno y cuando tienes el último ya te hacen el proceso de envío. O sea, y cuando lo pegas igual no tienes que pasar por un proceso de envío de continuar, digamos. Sí. Entonces ahí es justo.
+
+17:55 - Alan Jeremy Jasso Vargas
+Agregaremos ese punto, ¿no?
+
+17:57 - Iván López
+Sí, agrégalo como parte del requerimiento aquí.
+
+18:03 - Unidentified Speaker
+Ok.
+
+18:04 - Alan Jeremy Jasso Vargas
+Bueno, voy a explicar, voy a agregar eso y...
+
+18:12 - Unidentified Speaker
+Voy a explicar otro.
+
+18:16 - Unidentified Speaker
+Vale.
+
+18:16 - Alan Jeremy Jasso Vargas
+Bueno, creo que aquí me hace falta la sugerencia.
+
+18:25 - Iván López
+Yo creo que te falta un pantallazo del ejemplo de lo que debería pasar. Por lo menos a nivel... Porque ese 5, 1, 3, 7, 0 que tienes ahí no es la sugerencia, ¿verdad? Es otro tema. Ajá, es otro tema.
+
+18:40 - Jessica Tavira
+Entonces igual lo que te diría es pinta una pantalla o con el copiar y pegar y lo ajustas, quita el botón de continuar y cambia el teclado por uno con la sugerencia y ya con eso ya entienden más o menos de lo que se está buscando yo tengo un comentario con respecto a ese botón qué pasa si el servicio después de que metemos esos cuatro dígitos en ingresar al código no pasa automáticamente ahí el usuario quedaría varado en la pantalla Es decir, yo sí siento que debemos dejar el botón continuar por si el servicio no termina de hacer la acción.
+
+
+
+19:28 - Iván López
+Pero ahí tendrías un feedback. O sea, no es válido y vuelves a iniciarlo o algo así. O sea, busquen, si quieren, ahí lo que pueden hacer es documentar con base a buenas prácticas. Ahí sí pueden poner a lo mejor, si no es esta, esa es otra opción, Jeremy, en lugar de diseñarlo con los componentes que tenemos, busca alguna referencia que sirva va como buena práctica y lo ponemos aquí. Porque seguro vas a encontrar diferentes servicios que lo utilizan.
+
+ Reapliquemos y solicitemos con eso. No hace falta que diseñemos nuestro proceso. Y validamos eso que dices, este método. Porque a mí me consta que por lo general ya no hay más bien tienes un feedback, no fue correcto y vuelves a empezar y te lo pone de cero o te tendría que salir una opción de... O sea a mí lo que me preocupa por ejemplo en ese proceso no me permita recibir un nuevo código más que continuar.
+
+
+
+20:25 - Alan Jeremy Jasso Vargas
+Sí, pero si usted lo de que puedas emitir otro código, el sistema te manda otro código, eso sí lo sé.
+
+20:35 - Iván López
+Ya lo tenemos ahí, casi casi.
+
+20:37 - Alan Jeremy Jasso Vargas
+Esto tiene que ver con las características de la contraseña.
+
+20:42 - Iván López
+Creo que has borrado el bloque 2, Jeremy.
+
+20:45 - Unidentified Speaker
+¿Bloque 2?
+
+20:46 - Iván López
+Sí, en esa misma, donde has pegado la pantalla, creo que te has cargado el bloque 2 que tenías. Ah, no, perdón. No, si está, ¿no? Es este. Sí, perdón, es que parecía que te lo he borrado.
+
+21:04 - Alan Jeremy Jasso Vargas
+Eso tiene que ver con que la pantalla no sugiere las características de la contraseña. Aquí lo que me sucedió también, y creo que es eso, lo que me sucedió es que una vez que capturé la contraseña, me lanzó este mensaje, este feedback. No pudimos actualizar tu contraseña. Pero no me dijo qué ocurrió. O sea, ¿por qué no? Tal vez no cumplió las contraseñas, no cumplió la característica de la contraseña o esa contraseña estaba guardada en el sistema.
+
+
+
+21:40 - Unidentified Speaker
+Ok.
+
+21:41 - Alan Jeremy Jasso Vargas
+Entonces es por eso que agrego este issue. ¿Qué debe pasar? La persona sabe antes de, la persona sabe antes de escribir que debe cumplir la contraseña y si es rechazada, que debe corregir.
+
+21:58 - Iván López
+¿Pero esto es cuando quieres recuperarla o cuando quieres crearla?
+
+22:02 - Alan Jeremy Jasso Vargas
+Las dos cosas. Cuando la crea, cuando recupera la contraseña es esto.
+
+22:08 - Alan Jeremy Jasso Vargas
+Cuando la crea, también no te da retroalimentación.
+
+22:11 - Alan Jeremy Jasso Vargas
+Crea una nueva contraseña. La capturas y sucede lo mismo. Es el mismo componente con las mismas características. Vale, ok.
+
+22:20 - Iván López
+Entonces, reporta lo conjunto para la creación o para la o el cambio de contraseña, aplica la misma regla del componente. Y entonces ahí, ¿cuáles son las reglas? Pues es que el sistema, o sea, no lo sabemos, ¿o sí?
+
+22:39 - Alan Jeremy Jasso Vargas
+¿Quién lo sabe? ¿Cuáles son las características de la contraseña? Sí.
+
+22:45 - Iván López
+Bueno, entonces, como no tenemos clara la regla de negocio, simplemente identificamos que es un error de uso digamos, hay que ofrecerle al usuario feedback de los caracteres y pon alguna pantalla de ejemplo que sirva de referencia de algún otro sistema, ¿vale? No sabemos las reglas, no nos importa cuáles son, pero que el equipo de sistemas las ponga, ¿vale?
+
+23:11 - Unidentified Speaker
+Así lo reportamos.
+
+23:12 - Iván López
+Y creo, equipo, que eso nos va a pasar mucho. Es decir, que no sabemos realmente cuál es la regla detrás, Pero, sea cual sea, que aparezca, ¿no? O sea, que se resuelva desde un punto de vista de feedback al usuario. Va, que va. Súper. Yerim, pues, ayúdame cerrando estas dos, que yo creo que están bastante claras. Y según vayas teniéndolas, asígnamelas como para revisar UX, ¿vale? Y ya las voy depurando para la tarde.
+
+ YERIM MARTÍNEZ SÍ.
+
+23:46 - Alan Jeremy Jasso Vargas
+OK. Entonces, agrego eso y agrego algo de, ¿Cómo se llama? El registro, porque ahorita hablamos solo del login, entonces ya estoy haciendo lo del registro.
+
+23:56 - Iván López
+Ya tienes identificado que en esa pantalla del login, porque a mí, yo cuando veo la pantalla del login, no sé si la puedes abrir de la web. ¿La web? La primera, o sea, la que va antes, esa que solo te pide el teléfono, esa es la primera pantalla de lo que tenemos en la web.
+
+24:18 - Alan Jeremy Jasso Vargas
+Ahora estoy provisionando como la versión mobile. Denlas en paralelo.
+
+24:23 - Iván López
+Yo te diría que siempre velo todo en paralelo. Dale ahí a identificarse, al botón principal. Vale, aquí el storytelling, o sea, ¿ya lo has manejado o lo toco yo? Sí, aquí se mira.
+
+24:41 - Alan Jeremy Jasso Vargas
+Sí, mira. Lo llamé naming, pues desde que el sistema cacha que ya eres un cliente, pues solamente te dice esto, pero estás en shop, en totalplayshop, hay como inconsistencias en cuanto al nombramiento del sistema totalplayshop, en el buscador se hace llamar tpmarketplace, en el footer hay una sección que dice Explorashop, Explorashop. Aquí dice vende en TotalPlayShop y aquí lo voy ligando. Aquí también en el login se menciona Marketplace y también se vuelve a mencionar TotalPlay pero no es TotalPlayShop.
+
+
+
+25:30 - Iván López
+En este caso sí es TotalPlay y ahí es donde o no es un poco lo que quiero resolver y ver cómo presentar esta tarde porque en esta, a ver vuelve por favor la pantalla inicial del teléfono del login, la que tienes, no, más a la derecha. Ahí está, ahí está. Aquí en realidad es, yo estoy en TotalPlay Shop, me está pidiendo que inicie sesión en TotalPlay porque ahí estamos intentando iniciar sesión con mi cuenta de TotalPlay.
+
+ Entonces, el logo es TotalPlay, entiendo que pueda estar correcto porque estoy accediendo a mi cuenta de TotalPlay o a mi TotalPlay, que incluso creo que eso tiene hasta otro logo. No sé, tengo que revisarlo. Pero aquí... Duda uno. ¿Cuándo creo una cuenta? O sea, porque para mí un usuario que no es TotalPlay dice, ay, mierda, crear una cuenta en TotalPlay, pero si no tengo servicio. O sea, creo que aquí hay muchas dudas que desde un primer inicio tenemos que ver cómo resolver.
+
+ Y esto no sé si ya lo tienes levantado o o no vale pues eso si quieres me lo llevo yo para documentarlo pero creo que necesito entender algo has intentado crear una cuenta con tu teléfono asociado a un servicio si crea no crear una cuenta no porque yo capturé mi teléfono y hace el mar es este aquí Pero el tema es, ¿qué pasa si Jeremy crea una cuenta nueva y le pone el mismo teléfono?
+
+27:11 - Alan Jeremy Jasso Vargas
+No se puede. No, porque el primer... Ah, eso no lo... Eso no lo validé. ¿Puedo hacerlo?
+
+27:21 - Unidentified Speaker
+Aquí...
+
+27:22 - Alan Jeremy Jasso Vargas
+Aquí está creando la cuenta. Aquí capturé un correo. Capturé un teléfono, pero aquí tendría que capturar mi teléfono para validar qué es lo que sucede, ¿no?
+
+27:35 - Iván López
+Claro, porque lo más probable es que no te permita avanzar, porque ya tiene el sistema, o debería no dejarte avanzar, porque si no, estás caendo en una cuenta y estás perdiendo la vinculación con tu usuario.
+
+27:49 - Alan Jeremy Jasso Vargas
+¿Recuerdas que la vez pasada que visité la oficina y tuve la sesión con Adrián y con Odi? Se dio cuenta que hay un caso de uso, en donde ella registró su correo, y no sé qué sucedió, pero el sistema la enlazó a la cuenta de su esposo, pero el TotalPayShop, se estaba utilizando el TotalPayShop, no le avisó de que ya existía ese enlace, se estaba enlazando con la cuenta de su esposo, Entonces, ¿podría suceder esto aquí?
+
+ O sea, ¿esto mismo podría suceder con la validación que va a hacer?
+
+28:34 - Iván López
+Mira, lo que me ha pasado, lo acabo de hacer y me ha devuelto a la página de inicio de sesión.
+
+28:43 - Alan Jeremy Jasso Vargas
+Ah, pero no te da retroalimentación, ¿no?
+
+28:46 - Alan Jeremy Jasso Vargas
+No te dice...
+
+28:48 - Alan Jeremy Jasso Vargas
+Ah, ninguna. Bueno, sí.
+
+28:49 - Alan Jeremy Jasso Vargas
+Es que sí he notado eso.
+
+28:52 - Alan Jeremy Jasso Vargas
+Hay demasiadas lagunas en cuanto a la retroalimentación.
+
+28:56 - Iván López
+Bueno, pues esto, yo creo que, a ver, no nos vamos a meter tanto ahí porque eso en realidad es un bug, pero sí tenemos que no perderlo de vista, ¿vale? Yo me voy a encargar de documentar un poco cómo debería ser esta inserción para clarificar al usuario estas dos narrativas de crear una cuenta, aunque no seas cliente, para poder hacer a TotalPlay. Y listo, va. Pues sigue documentando. Yo creo que vas bien.
+
+ Solamente ayúdame a... ¿Qué es lo que se está esperando?
+
+29:26 - Jessica Tavira
+Eso que comentas de crear una cuenta donde no seas cliente, yo he dicho ayer y hoy en la mañana, estoy intentando crear justamente una cuenta con mi correo y mi número telefónico, que no están bien cuidados, un contrato de y no me deja crear ya, y no me da ninguna retroalimentación más que dejarme en el limbo de crear cuenta, crear cuenta, Sí, aquí estoy, aquí estoy, sí, aquí está.
+
+29:56 - Alan Jeremy Jasso Vargas
+Sólo está este, pues, también este issue. Se supone que yo capturé la dirección y aquí me está diciendo que, pues, no se pudo guardar esa dirección, ¿te ves? Y creo que esto es lo que llamaban también en la sesión con Adrián, por default le está enlazando un tipo de contrato de TotalPlay. Por eso está este panel, dirección de instalación TotalPlay. Y yo no contraté ninguna instalación. Por abajo, es lo que decía Adrián, a la vez pasa a todos, les genera un ID de de contrato con telco.
+
+
+
+30:37 - Iván López
+Bueno, no se preocupen a nivel funcional, repórtenlo a nivel, oye, este usuario es nuevo y no tiene un contrato, con lo cual este módulo no tiene que aparecer. A mí me da igual lo que suceda detrás en el sistema. Yo creo que eso ya no nos corresponde a nosotros resolverlo, pero si repórtalo como que este tipo de usuario no debería tener este módulo porque no tiene contrato. Vale, ok. Super.
+
+31:04 - Jessica Tavira
+a ver, allá voy, allá voy. Una disculpa, ¿eh? El tema pasa cuando estoy en el 48 cosas abiertas.
+
+31:33 - Unidentified Speaker
+¿Multitask?
+
+31:35 - Jessica Tavira
+No sé si multitask o mis problemas mentales. ¿Segundo?
+
+31:49 - Unidentified Speaker
+Ahí ya no, ya ven, ¿verdad?
+
+31:56 - Unidentified Speaker
+Sí.
+
+31:57 - Jessica Tavira
+¿Y este lo puedo hacer de vecino, Beto? ¿No lo puedo hacer de como señora? Pues ahí yo levanté algunos cuantos. Creo que el más crítico para mí en este momento tiene que ver con la funcionalidad y cómo se hace la predicción de los resultados. Porque, por ejemplo, cuando tú ingresas cualquier palabra, aquí estoy ingresando el caso de Muestra como que estos nombres completos de SKUs. De hecho, hoy está mejor que ayer porque ayer arrojaba todo el ID del SKU y se traía parte de la descripción y demás.
+
+ El punto es que pues esto no es realmente pues intuitivo para nadie, ¿no? No te está dando, ni te está ayudando como que a mejorar buscan y nada por el estilo. Entonces, ¿qué debería de pasar? Pues, tener una experiencia justamente más predictiva, tratar de interpretar posibles, pues, construcciones, ¿no? De acuerdo, no sé si a las categorías más vendidas o productos realmente reaccionados como más vendidos con esto.
+
+ Y particularmente esta palabra, ¿por qué la pongo? Porque es de las palabras o es de las cosas que más se buscan hoy en día. No sé por qué la gente busca. Tenis en el marketplace, pero busca mucho tenis, teléfonos y zapatos. Entonces, bueno, por eso es mi ejemplo por ahí. También, pues, justo con todo esto, reducir justamente, pues, el ruido visual que hoy en día tienen, porque está como muy, muy raro.
+
+ Son muchos resultados. Más aparte, si sigues con el scroll, viene toda la parte de buscar en tiendas que, pues, también puede o podría perderse en algún momento.
+
+34:09 - Iván López
+Pero creo que necesito que nos centremos en el contenido que has redactado. O sea, porque no dudo de que sea importante, pero necesitamos validar justamente cómo lo estás documentando o qué estás documentando y cuál es la solicitud. Más que me expliques un poco cómo has llegado a esta conclusión. Porque si no, esta tarde nos vamos a desviar mucho. Entonces, aquí.
+
+34:33 - Jessica Tavira
+Vale, ya hemos identificado el problema. ¿Qué es el problema? Es que el usuario encuentre atitudes extensas y técnicos que no completan o necesariamente no haya información que ayude a identificar realmente qué quiere.
+
+34:46 - Iván López
+O sea, que tú estás buscando tenis y no te han mostrado ningún producto de tenis.
+
+34:52 - Unidentified Speaker
+No.
+
+34:53 - Jessica Tavira
+Ok. Entonces, ¿qué pasa ahí? A ver, a mí la pregunta es, ¿tenis es con dos tenis o con una M?
+
+35:01 - Iván López
+O sea, ¿qué está fallando? Quiero entender, porque te lo van a dar varias cosas.
+
+35:09 - Jessica Tavira
+Porque si tuve ese resultado de búsqueda que me da, me puede dar desde videojuegos, me puede dar justamente tenis tipo zapatos o demás. Pero realmente ninguno de estos queda como claro que es. A menos que no es correcto para mí.
+
+35:24 - Iván López
+O sea, yo busco tenis con una N y si me estaba volviendo tenis de zapatos de diferentes tipos. Entonces quiero entender si es un error de tipo porque, ¿O que estás forzándolo con un error de typo?
+
+35:37 - Jessica Tavira
+No entiendo.
+
+35:38 - Jessica Tavira
+Ah, yo estoy forzándolo con algo que es búsqueda que sí hacen los usuarios, Esteban.
+
+35:43 - Unidentified Speaker
+¿Con dos enes o con una?
+
+35:45 - Iván López
+Sí, con dos enes.
+
+35:46 - Iván López
+Y eso lo estoy forzando desde ahí. Vale. OK. Vale.
+
+35:50 - Unidentified Speaker
+Entendido.
+
+35:50 - Jessica Tavira
+Entonces, ¿qué debe hacer? Pues, justo, ¿no? Que a lo mejor tengamos una experiencia de búsqueda más predictiva que te pueda ayudar a entender y justamente a precisar la búsqueda más que todo contexto que hoy da y que no todos los usuarios van a entender. ¿Qué se propone? Pues se propone mejor un modelo más de este tipo, ¿no? Que yo comience como justo a llegar a las categorías más buscadas o productos más buscados que sí tengan relevancia con esto, ¿no?
+
+ Porque sí existen y demás. E incluso, por ejemplo, si tuviéramos estas faltas de ortografía que tú llamas o forzándolo como hoy día buscan, si ya sabemos que el resultado de búsqueda o que el usuario lo que busca son tenis en su mayoría de este tipo de calzado, que eso sea lo que no sé, ¿no? Y pues igual reducir como aquí la cantidad de opciones que te dan porque son muchas y ver cómo si tenemos a lo mejor más espacio para las tiendas que queremos posicionar y que también en ese shot se vea o se Pueda ver y ver todos los resultados para tenis, porque hoy en día no se ve, tú tienes que hacer el scroll.
+
+ Entonces, son varias cosas que hay que solucionar. ¿Qué no debe de cambiar? La búsqueda global, pues, debe de seguir permitiendo que se pueda consultar el catálogo completo. La sección de sugerencias sí debe conservar la navegación y comportamiento correspondiente al tipo de resultado. Deben de mantenerse ya como hoy se tienen los accesos a los productos y tiendas, así como diseño general y no se debe de eliminar información relevante del catálogo, ¿no?
+
+ Pero tampoco mostrar el chorizote que hoy estamos mostrando. Entonces, ¿cómo sabemos que queda bien? Bueno, pues hay buscar técnicas que autocompetar realmente ofrezca alternativas comprensibles que te ayuden a distinguir entre lo que pudieras estar buscando, que las útil para el usuario, no estas descripciones tan técnicas, que el usuario puede identificar y seleccionar la búsqueda sin tener que interpretar todos estos títulos largos, que se muestren un máximo de seis sugerencias de producto, que se conserve el acceso visible a las tiendas y que las sugerencias continúen siendo relevantes y la sección de cada resultado mantenga el comportamiento esperado, que hoy en día es, pues, en efecto, si nos lleva con una FTP si se puede navegar bien.
+
+ Entonces, eso no tendría por qué cambiar.
+
+38:27 - Iván López
+Vale. Entonces, solamente ayúdame. A mí me gusta mucho el resultado visual y cómo visualmente ya tienes como agrupados de repente categorías que podrían coincidir con tu búsqueda, productos que podrían coincidir con la búsqueda o marcas que podrían coincidir con tu búsqueda. Pero creo que eso no está, como que no se entiende muy bien en el qué debe pasar. Es mucho más descriptiva, no tanto de cómo te gustaría a nivel conceptual, sino que lo aterrices más a qué necesitas que cambies sistemas.
+
+ O sea, hace una solicitud mucho más concreta de qué necesitas que hagas sistemas. Y creo que si lo alineas con cómo visualmente lo estás visualizando, ya está mejor. Porque creo que ese es el resultado muy óptimo, pero creo que no se entiende desde un punto de vista de de las instrucciones claras de quiero que aparezcan sugerencias y que se muestren primero las categorías y que las subcategorías aparezcan en negrita.
+
+ Quiero que los productos estén destacados y se muestren como tarjetas. Quiero que si hay tiendas que coincidan con la búsqueda aparezcan también con un listado de las cuatro de horizontal, o sea, a ese nivel de descripción. Sí.
+
+39:47 - Jessica Tavira
+Y pues básicamente así es como están las que he documentado. Creo que me voy a meter al detalle de eso. Hay un asiento que sí se entiende mejor esto que dices de cómo debe quedar, pero pues en todas busquen que tuviera tanto el que está pasando versus el que se está. Bueno, en algunos casos no estoy poniendo paso uno y paso dos por ejemplificar más el que está pasando. Y pues ya lo estoy dejando, también hay que pasar con ese paso 1 y ese paso 2 para que sea más claro.
+
+ Pero ahorita, reviso que todas tengan esa congruencia.
+
+40:26 - Iván López
+Vale, perfecto. Súper. Y al resto igual, según las vayas teniendo, por fa, ya, o sea, entiendo que todas las que están para revisión para UX son para mí, porque veo que están todas y no sé si están listas para que yo las revise.
+
+40:44 - Jessica Tavira
+Tú dime. Sí, en teoría están listas, pero con este feedback que me estás dando, voy a revisar todas para que cumplen esta característica específica que me estás dando de esta de previsión de los resultados.
+
+41:02 - Unidentified Speaker
+¿Vale? Súper. Muchas gracias.
+
+41:05 - Jessica Tavira
+Listo, por ahí yo estoy compartiendo pantalla.
+
+41:11 - Jose Alberto Montoya Santander
+A ver, ahora yo tengo dudas porque, por ejemplo, también detecté este tema de el ingresar desde el header y yo no me quise Yo más bien la sugerencia que hice fue para tablet y mobile. Me voy directo a esa.
+
+41:41 - Unidentified Speaker
+OK.
+
+41:41 - Jose Alberto Montoya Santander
+Entonces, lo que detecté aquí, más allá de la lógica que hay detrás y del doble clic que te solicitan para acceder, aquí mi propuesta más fue pensada en el contraste que tenía este elemento. Entonces, creo yo que después de lo que nos compartiste, Esta ya no aplica, esta la podríamos eliminar, porque creo que tu comentario es mucho más acertado al cambio que estás solicitando. Y lo que yo, como les repito, es el tema más como de contraste, ajustar el componente en su versión mobile, que ese va relacionado con este otro.
+
+ Pero independiente, creo que este hallazgo sí va más relacionado con el que tú dejaste documentado, Iván, este creo yo lo podemos eliminar.
+
+42:35 - Iván López
+Vale, sí, yo creo que el otro lo completa ya de forma más integral, este lo podemos eliminar o archivar. Espérame, porque según yo no se escucha. Sí, sí te escuchamos.
+
+42:57 - Jose Alberto Montoya Santander
+Ah, gracias.
+
+42:58 - Unidentified Speaker
+Tarea que yo tengo registrada.
+
+43:00 - Jose Alberto Montoya Santander
+Como te decía, más era como un maquillaje de UI, corregir este contraste, pero tú lo documentaste mucho mejor ya con una lógica detrás de esa parte. Vale.
+
+43:14 - Iván López
+Archivo la tarea, ¿vale, Héctor?
+
+43:16 - Jose Alberto Montoya Santander
+Y ahora con respecto a, tengo también otro comentario con el header para la parte de tablet mobile. Lo que pasa también hoy es que la altura reduce el espacio disponible para el contenido de la página. Básicamente, no tienen un header versión light. Entonces, como ves, la pantalla está cubierta un 25% por lo que es el header. La propuesta aquí, creo yo que lo que me falta a mí es documentar cómo se debería de ver este header en su versión light.
+
+ Entonces, básicamente, lo documenté desde aquí. De la plataforma, recibiendo lo que tú ya habías dejado. Experiencia esperada, ver más contenido en tablet mobile sin perder acceso a las funciones claves del header. Reducir la altura del header y conservar sus funciones. Literal, un header light. Propuesta para validar, mantener logo y acciones en una fila y buscador visible, integrar ubicación como acceso compacto y agrupar las categorías en todo.
+
+ Básicamente, a mí lo que me falta, después de tus comentarios, ¿Cómo se debería ver este header en su versión light para poder optimizar la proporción de la pantalla? Sí, yo creo que sí. Y probablemente tengamos que diseñar.
+
+44:32 - Iván López
+Yo no veo que sea necesario el buscador presente en toda la navegación. O sea, probablemente tengamos que meter un botón de buscar y que aparezca buscador en mobile. O sea, sí, yo creo que más bien hace falta, o sea, en este tipo de cosas, definir las O sea, lo queremos así. Para que no te ocupe el 20% de tu pantalla móvil, ¿no?
+
+44:57 - Unidentified Speaker
+OK.
+
+44:57 - Jose Alberto Montoya Santander
+¿Con respecto a esto, consideras que es razonable que presente el header de lo que nosotros estamos trabajando? ¿O eso es aparte y genera una propuesta para aquí?
+
+45:09 - Iván López
+El que nosotros estamos trabajando, ya tenía resuelto esto, ¿verdad? Sí.
+
+45:14 - Jose Alberto Montoya Santander
+Ya se abrió la visión de el header en su versión light. Creo que lo resolvió muy bien. Podríamos apuntar para allá, pero si ves que mejor dejemos ese diseño para nosotros, yo genero una versión light para este portal.
+
+45:30 - Iván López
+Yo creo que es mejor que intentes replicar la versión light con lo que ya trabajó Yes. Sí, con estos parámetros de aquí.
+
+45:39 - Jose Alberto Montoya Santander
+Entonces, esta tarea, pues, igual que Yes, todavía está, ya está para revisión en UX. Lo regreso a borrador. Vale. Tengo otro comentario, igual con respecto al dragware que aparece de categorías. Actualmente dragware, este es un comentario que quise registrar porque quiero ver qué tan minuciosos vamos a ser. He detectado varios patrones de UI como este. El cerrar está en la parte de afuera del dragware.
+
+ En su header o límite visual y alineado con el contenido. Y pues básicamente nada más es la integración. Entonces, este no sé si este es el tipo de comentarios que estamos buscando o un poco más como en contrastes generales. ¿Esto aplica? ¿Esto lo llevamos una versión un poco más light?
+
+47:01 - Iván López
+No, este yo creo que sí es correcto, pero yo ahí te retaría un poquito más. Porque, por ejemplo, no No sé por qué... Más bien lo que haría es una revisión del drawer completo y qué cosas debería resolverse, por ejemplo. Aquí yo veo que este drawer tiene la X fuera. Tiene ahí un botón de login cuando en realidad no es el componente que contiene la parte de identificación. Eso está en otro lugar y no tiene nada que ver tu identificación con el propio drawer.
+
+ Creo que este contraste de transparencia extraña no permite la lectura. Lo llevaría a 100% a blanco. O sea, yo creo que lo plantearía, OK, revisa el drawer completo y define lo que serían las mejores prácticas para ya hacer el requerimiento completo del drawer en ese sentido. Porque este componente está como muy aislado. Entonces, yo creo que sí podemos enfocarlo así. Solamente complementarlo ya con todas las mejoras que tengan que ver con este componente.
+
+
+
+48:00 - Unidentified Speaker
+Entonces, me llevo ese comentario igual.
+
+48:02 - Iván López
+Sí. Y también resuelve cómo se abriría En mobile. Porque, por ejemplo, en mobile probablemente debería estar ocupando el full del móvil. ¿Vale? No sé cómo lo está haciendo ahora mismo, pero pues ahí validen esto.
+
+48:18 - Jose Alberto Montoya Santander
+OK. Igual lo reviso. Y si hay comentarios en sus responsivos, también lo agrego a esta misma incidencia.
+
+48:26 - Unidentified Speaker
+Vale.
+
+48:27 - Jose Alberto Montoya Santander
+Y el último, que este sí considero importante, es que en en su PLP no tiene un botón para agregar al carrito. Es decir, si tú en la PLP ya encontraste que está los cubrebocas, los guantes, cotonetes, pues desde ahí puedes agregar al carrito las tres cosas. Lo que ahorita te está pidiendo el sistema es que entres a su PDP y lo agregues al carrito. Tienes que regresar otra vez a PLP y agregar cotonetes.
+
+ Metes a pvp, o sea, se resuelve tan fácil con un botón de agregar. ¿Qué debería de pasar? Las personas pueden agregar desde pvp los productos que no requieren selección previa como color, variante u otra configuración. Si no tienes una configuración del producto, deberíamos poder agregarlo desde el cart para evitar muchos clics y muchas fricciones para agregar productos.
+
+49:21 - Iván López
+Y en el caso de que si tengan, ¿qué aparecería?
+
+49:24 - Jose Alberto Montoya Santander
+¿Cuál sería el debería de ser como ver variantes o el copy más bien del botón sería seleccionar o como lo hace amazon actualmente lo tiene como ver opciones y ya una vez que entras a pdp ahora sí configuras color, tamaño, en caso de que sea lo que necesitas configurar. Pero mientras, si no hay una configuración detrás, deberíamos de tener un botón para agregar al carrito de forma rápida.
+
+49:52 - Iván López
+Vale. Entonces, yo creo que aquí plantea este requerimiento, yo lo veo también correcto, plantearlo de forma integral. Es decir, ¿cómo deberían ser las cats y sus diferentes estados y comportamientos? Es decir, si tengo variante, tiene que ir con esto. Tiene que ver con esto y ya que esta regla se aplique en el PLP o en cualquier lugar donde aparezca el card, imagino, ¿no? O sea, no sé si aplica a todos.
+
+ Ahí, confírmalo y tú define en qué lugares tenemos que usarlo así. Porque si, por ejemplo, entro a la tarjeta, veo que no hay recomendaciones. No sé si hay otro lugar donde aparezcan estas tarjetas. Creo que no. Es que no hay como páginas, no veo... Confírmeme Jessica, no tenemos páginas de categoría en esta versión de Total Play Shop ¿verdad?
+
+50:44 - Jose Alberto Montoya Santander
+Sí, pero están hechas medio raras, de hecho son las cosas que ahorita voy a contarles, los sitios que dejé fueron más a nivel de home y pues o sea justo desde ese primer punto de contacto que es el home y a busca, puedes hacer o puedes navegar, son los que he reportado, no me he metido ahorita detalle a las páginas, pero si están muy... O se tienen muchas inconsistencias o cosas que no están muy con buenas prácticas.
+
+
+
+51:14 - Iván López
+Vale, ok. Vale, pues equipo, por favor, todos los requerimientos que ya tienen vayan cerrándolos para que ya la sesión de la tarde puedan estar completos. Tenemos ahí un par de horitas y yo creo que si... Yo ya les adelanto Seguro las expectativas es que tuviéramos muchos más insects, ¿vale? O sea que, bueno, vamos a intentar resolverlo. Pero ya conociéndome a Navel y al equipo, yo creo que esperaban aquí unos 200 más requerimientos.
+
+ No creo que sea viable, imposible, pero no nos detengamos mucho, ¿vale? Pongamos foco en. Yo veo que han detectado muchas cosas que todavía no están documentadas y creo que sí tenemos que aprovechar estas dos horas para ya terminar de documentarlas y tener la lista completa para la revisión. Y mañana seguimos, pero debemos que tengamos hoy ya una buena tanda, por favor.
+
+52:14 - Alan Jeremy Jasso Vargas
+Sí. Se espera entonces en esa sesión mostrar también la recomendación. Sí.
+
+52:20 - Iván López
+O sea, la idea es, a ver, hemos, bueno, a ver, Las que estén completas, sí.
+
+52:29 - Unidentified Speaker
+Las que a lo mejor todavía...
+
+52:31 - Iván López
+Por ejemplo, pongo el caso de Beto que nos ha contado ahora. Ya tenemos identificado que hay un problema ahí. A lo mejor no está documentado al 100%, no pasa nada. Pero yo creo que sí es bueno que ya tengan documentado todo eso y aunque la solución todavía no esté resuelta, si evaluemos también hoy... Pues mira, estas ya están listas y ya tienen la solución puesta. Y estas no están listas, pero dime si son prioridad o no.
+
+ Y las terminamos de cerrar y rediseñamos ese género, por ejemplo. Pero si nos dicen, no, ¿sabes qué no es importante ahora? OK, ya lo haremos más adelante.
+
+53:04 - Iván López
+La dejamos en el backlog.
+
+53:06 - Iván López
+¿Vale? Pero creo que sí es importante, al menos, que todas lleguen a la definición del problema y qué nos gustaría resolver, aunque no tengamos la solución final. ¿Vale? OK, vale.
+
+53:17 - Jose Alberto Montoya Santander
+Sí, o sea, que entiendas que bien reportado hay problemas, con su imagen, o sea, bien reportado el problema, tanto en texto e imagen, y la solución es si está detallado en texto, aunque no tengamos a nivel de visión, ¿cierto?
+
+53:32 - Iván López
+Correcto. La medida de lo posible, habrá algunas que podamos documentar en texto y otras que a lo mejor, por ejemplo, el caso de Beto, a lo mejor no sé todavía cómo lo voy a resolver, pero sí sé que no debe llegar al más del 10% del alto de la página y que deberíamos quitar ciertos elementos porque no son necesarios ok y con eso ya tenemos claro más o menos por dónde va a ir aunque no tengamos la solución final a ese nivel si conseguimos llegar todo lo que ya han descubierto a ese nivel creo que sería bastante positivo les dejo trabajar gracias equipo

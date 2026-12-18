@@ -1,0 +1,629 @@
+Daily temporary
+Tue, Dec 1, 2026
+
+0:01 - Jorge Hashley Castillo Perez
+Hola, Jorge, buenos días, ¿Cómo estás?
+
+0:04 - Jessica Tavira
+Bien, ¿Y tú?
+
+0:05 - Jessica Tavira
+También, bien, gracias.
+
+0:06 - Jessica Tavira
+Oye, pregunta de millón. Sí. ¿Qué es lo importante que tenemos en presencia ya de Asesín con Anabel?
+
+0:15 - Jorge Hashley Castillo Perez
+Este, pues, mira, yo tengo, ¿Estás aquí en la oficina?
+
+0:20 - Jessica Tavira
+No. No, ¿Verdad?
+
+0:22 - Jorge Hashley Castillo Perez
+No, es que ves que hoy se supone tenemos autorizado Ya, el último que supe con Alex es que justo no hay lugares. Y que está en gestión. Hola, Beto. Buen día. Oye, justo Jessica me estaba preguntando lo del presencial que ayer me comentaste. Pero justo el entendido es que está en gestión este tema de los espacios. De acuerdo aunque si una vez nos dijera algo pues no hay lugares pero ya está como que ahorita como no sé cómo ha entendido pues independientemente de que saliera algún tema de oigan deberían de estar aquí no hay mayor problema cierto o no debería pues pues que se puedan afigurados, o sea, no, o sea, aunque solicitar algo así pues no no hay lugares, ¿No?
+
+ Este, y Alex está en curso para eso, o sea, para conseguirles un lugar y que se puedan afigir. Pero, pues, él les tenía que dar, este, pues la eh la actualización, ¿No? Y cuando se consigan, dónde quedaríamos, etcétera. Igual me lo llevo yo para quédense tranquilos, ¿va? No debería haber tema. ¿Va?
+
+1:56 - Jessica Tavira
+Sí, nada más te preguntaba, veías como necesario, veías necesario que fuéramos hoy a la sesión o algo, pues, para lograrlo en todo caso, pero, si no, sí, este, gracias por contestar.
+
+2:08 - Jorge Hashley Castillo Perez
+Vale, pero no, no, si no, o sea, ahorita no, no sé esa vuelta necesaria, porque digo, de todas formas, entiendo que no hay espacios, no, no tendrían donde trabajar. ¿No? Y, pues bueno, me gustaría que tomemos esta sesión para alinear la presentación y ver en qué estamos. Ya estuve checando las maquetas que compartieron ayer y estaba preparando una ficha de Definition of Ready para, bueno, con las notas que teníamos.
+
+ Entonces, acá principalmente tenemos duda con el alcance, ¿no?, de hasta dónde vamos a abarcar y cuáles son los siguientes pasos que tenemos contemplados para estos mockups. Entonces, los voy repasando rápido y si hay alguno que les haga ruido o que no esté avanzado o que yo tenga dudas, también lo vamos a comentar. Sobre la arquitectura de la navegación, ya tenemos el árbol de categorías integrado y está pendiente validar las categorías que van a incluir con Nayeli.
+
+ Ahí nos comentabas, Jessica, que te preocupaba como mostrar demás, ¿No? En este caso.
+
+3:25 - Jessica Tavira
+Mira, más que demás y me voy a detener en ese punto para que abarquemos bien. O sea, yo no tengo tema. O más bien, creo que ahorita el punto es mostrar cómo quedó a nivel en navegabilidad, cómo quedó SAP a nivel componentes y cómo se comportan esos componentes, ¿no? No me gustaría que nos metamos justamente en un tema de perse de los filtros y llevaría ahorita a un tema, Anabel, de decir que proponemos crear ABC de filtro, porque creo que, número uno, no están todos los filtros en producción, ¿no?
+
+ No se los han liberado a nadie. Bajo ese entendido, no podemos hacer una auditoría real de los filtros que están. No conocemos todo el cambio de filtros de Naye. No conocemos su criterio para justamente generarlos, ni por qué, ni a razón de algunos por categorías, porque hay algunos que a lo mejor, y yo veía con Rafa, se crean por cierta necesidad particular de diseñar. Entonces, creo que tenemos todo ese espectro cubierto.
+
+ Más aparte no tenemos un benchmark o no tenemos un análisis muy robusto no de otros este e-commerce para poder llegar con algo muy muy reforzado o una propuesta muy reforzada y decir necesitamos crear estos filtros vemos que estos filtros deben de ser así y asado por categoría no creo que nos podemos quedar en una superficie como en su momento yo de arquitectura de ICP donde hablábamos. En esta parte sugerimos que los filtros que se pinten sean filtros que pueden tener todas esas categorías a medida que se va haciendo más específico que estos filtros acompañen la especificidad de cada producto.
+
+ Pero creo que hasta el momento estamos en ese punto. No creo que tengamos una madurez o una propuesta suficientemente madura para llegar a decir te propongo ni siquiera tenemos todo el entendido. ¿Me explico? Y mi temor es que abrí a Anabel una cajita de preguntas como ese día con Odi, ¿no? Que Odi nos decía, y ya lo validaste con Naye, y ¿sabes por qué Naye no ha creado esto? Si sabes que esto no está en productivo.
+
+ Es lo único, o sea, yo creo que sí podemos recomendar, pero a cierto nivel, y no abrir todavía esta cajita de Pandora.
+
+6:01 - Jorge Hashley Castillo Perez
+Ahí les dos cosas, una es de cómo ha sido su experiencia en estos meses con ella, porque, o sea, por lo poco que he tenido interacción, se levanta una solicitud con cierto alcance y al momento de evaluarlo, o sea, se rebasa esa expectativa, no es como de, o sea, si te pedí tal, pero yo ya tengo expectativa que tenga A, B, C, D, E, F y G. Entonces, todo el sentido, lo que tú comentas, o sea, yo lo que les comentaba de tener la documentación parada y nos cuestionan.
+
+ O sea, incluso si nos dice ¿por qué no pintaron los facets? Platicar esto que tú comentas, o sea, estoy de acuerdo en que no hay la madurez y que no tenemos la validación necesaria para implementar los facets finales. Sin embargo, si surge el tema y la pregunta, me gustaría que estemos blindados y decir, ¿sabes qué? Acá ya tenemos mapeados los que están operando y que nos pueden funcionar. Entonces, o sea, mi propuesta es justo que tengamos por un lado documentación, bueno, más bien los mockups que sí vamos a presentar de flujos, pero paralelamente también tengamos preparada documentación paralela de otros avances que hemos detectado.
+
+ O sea, a mí me gustaría que tuviéramos a la mano ambas cosas, tanto lo que se va a presentar de diseño de flujos como estas cosas. Pero por eso les quería preguntar cómo ha sido su experiencia porque esto que les comento lo estoy infiriendo por la reunión que tuve, que tuvimos con ella.
+
+7:30 - Jessica Tavira
+Mira, creo que ahorita experiencia en general y creo que lo has visto muy muy bien es y lo que decíamos, ¿no? No hay un levantamiento real de la solicitud, porque no la hay. No hay algo que, como tú bien lo dices, ¿no? Nos ampare a decir esto es lo que solicitaste, porque no se ha hecho ese ese trabajo. Entonces, y también creo que cuando hemos llegado a junta llegamos más deseado de tratar de explicarle, ¿no?
+
+ Toda la chamba en lugar de decir, oye, lo que nos pediste es esto y se soluciona así. Entonces, creo que, número uno, nos puede ayudar lo que tú ayer decías. Oye, nos pediste ver niveles de navegabilidad y en general cómo se comporta ese IP, ¿no? Estos son los niveles de navegabilidad, así se comporta. Si llegara a preguntar, que no creo, ¿no? Por el detalle fino de los pintados por categoría A, meramente en este punto es algo muy ilustrativo, lo que estamos documentando es que todos estos se adapten de acuerdo a categoría, estamos documentando esta recomendación de que en nivel 1 se pinten los más generales que puedan tener todos, a medida que vamos profundizando, algo más específico para cada producto, no podemos decir si es cierta en moda ¿Por qué no hemos hecho un enfoque real en analizar el catálogo?
+
+ Se nos fue Jorge.
+
+8:58 - Unidentified Speaker
+Ahí es bien.
+
+9:00 - Alan Jeremy Jasso Vargas
+Se fue.
+
+9:01 - Unidentified Speaker
+Tal vez se esconde.
+
+9:03 - Unidentified Speaker
+Ah, su compu, ¿no?
+
+9:05 - Alan Jeremy Jasso Vargas
+Tal vez se le fue la batería. Ayer también le sucedió lo mismo.
+
+9:12 - Unidentified Speaker
+Sí.
+
+9:12 - Jose Alberto Montoya Santander
+Hola.
+
+9:13 - Unidentified Speaker
+Internet inestable, sí.
+
+9:15 - Jorge Hashley Castillo Perez
+Ya sé, este, sí, mira, hay una, una pausa hasta donde me quedé, o sea, justo, no, no digamos como no llegamos a tal nivel de investigación, porque no hay madurez de esos datos, o la, quizá más bien si adelantamos la investigación, pero detectamos que, ajá, que falta esto, esto y esto, o sea, como que hay falta de ese En paso. Los siguientes pasos, ¿no?
+
+9:49 - Jessica Tavira
+A lo mejor creo que usé las palabras incorrectas de decir no llegamos, sino simplemente en esta parte, el comportamiento que vemos es muy general a este nivel. En lo que hemos visto ahorita, a lo mejor encontramos ciertos insights. Si queremos pulir este detalle de esta parte y nuestros siguientes pasos en esto son esto, ¿no? Y retomar la conversación hacia, bueno, en navegabilidad. Sí, es así, el resto de componentes se adaptan así, ¿ya sabes?
+
+ Yo justo, lo único que te digo, ¿no? No me gustaría abrir la cajita abruptamente de Pandora diciendo...
+
+10:22 - Jessica Tavira
+Sí, no, eso es lo que sale del otro lado.
+
+10:25 - Jorge Hashley Castillo Perez
+¿No queremos crear estos?
+
+10:26 - Jessica Tavira
+Porque ahí ya la perdimos, ya valió madres y sí te prometo que nos va a mandar a volar y va a decir, ¿por qué no han revisado con ellos?
+
+10:36 - Jorge Hashley Castillo Perez
+Esa misma pregunta. Sí, exacto. Justo, o sea, tenemos que identificar cuáles son los planes principales que vamos a abordar y cuáles son los que podrían surgir y en los que nos tenemos que defender. ¿Va? OK. Algo que agregar, Yemi o Beto, sobre el árbol de categoría.
+
+11:02 - Jose Alberto Montoya Santander
+De mi lado no, Jorge.
+
+11:04 - Alan Jeremy Jasso Vargas
+Bueno, yo más que sobre el árbol y la presentación de al rato, lo que me he dado cuenta es que pues el objetivo de la sesión es una, ¿no? Y de repente como que tal vez por el hilo de conversación que tuvimos con Annabelle la semana pasada, pues surja otra cosa y se me viene a la mente lo del login y registro. Entonces, pues de mi parte fue como un requerimiento que yo estoy dándole seguimiento, pero pues nada más es como mencionar que pues yo estoy apoyando para salir rápido con esta parte del CLP y el árbolito.
+
+ Entonces, pues nada más eso. Y también lo de Sellers, que también se mencionó en la sesión pasada con Anabel. Solo eso quisiera mencionar, por si sale alguna conversación. O algún cuestionamiento.
+
+12:00 - Jessica Tavira
+Y que creo que Jorge nos ayudaría mucho a que nos ayudes en ese momento tú a contener, ¿no? Y poner la querida de, oye, enfocamos esfuerzos en esto por ABCDFG, ¿no? Porque nos dimos cuenta, a lo mejor, que no era un tema nada más de vestir la página, ¿no? Sino de tener toda la lógica a cada nivel, de documentar correctamente, de sí regresarnos ya este con producto, ¿no? Para terminar de entender cómo se comporta hoy en día y algunas generaciones.
+
+
+
+12:33 - Jorge Hashley Castillo Perez
+No sé, pero que nos ayudes a contenerlo, ¿no? Va, me da acuerdo. Sí, creo que es súper necesario. OK. A ver, otras cosas que tenemos aquí mapeadas son a la lógica de ocultamiento. Cuando una subcategoría no tiene productos en stock, este nivel se tiene que ocultar automáticamente. La documentación con la que vamos a entregar, no con una maqueta, pero para tenerlo presente. Quiero consolidar todo eso también para que todos tengamos un check de los criterios que estamos abordando y cuáles tenemos mapeados como pendientes de resolución.
+
+ El diseño responsive ya vi que está correcto. Ese solo se va a entrar en la página de producto, ¿Correcto? ¿Cómo? El breadcrumb se va a integrar solo en la página de producto, o sea, no en la navegación por categorías.
+
+13:34 - Jessica Tavira
+No, en nuestra propuesta está justamente solo en el PDP.
+
+13:39 - Jorge Hashley Castillo Perez
+Ah, ok.
+
+13:40 - Jessica Tavira
+Porque en el resto de pasos, justo para poder como justificarlo, está tanto árbol de categorías, acceso constante a abrir, desde el botoncito que dice todo, al menos para esperar o regresar entre opciones de nivel 2, está la barra secundaria de navegación. Entonces no vemos necesario saturar al usuario.
+
+14:03 - Jorge Hashley Castillo Perez
+Exacto. Ya está reportada la incidencia del funcionamiento de la barra secundaria también. Entonces eso ya está en curso. Este. Aunque hay criterios de ordenamiento, esto no lo hemos puesto, verdad? O sea, qué pasa? Por relevancia, más vendidos, más evaluados, precio, ascendente, descendente, novedades, disponibilidad y métodos de envío. Eso no lo tenemos todavía incluido en la propuesta, ¿no?
+
+14:32 - Unidentified Speaker
+No.
+
+14:33 - Jorge Hashley Castillo Perez
+Son características que tampoco están catalogadas correctamente.
+
+14:37 - Jessica Tavira
+Justo, creo que van a surgir preguntas y eventualmente, digo, yo creo que sí tiene mejor marketing, el marketplace en el ordenamiento es este según yo reavance y precio que son los más comunes entonces ahí vamos que funcione de la misma manera en el que hoy en día está y en envío creo que hoy en día se está como que para este catálogo de productos este envío nacional que es gratuito y internacional y digo está también los productos on demand y cosas así, pero habrá que ver si realmente queremos comenzar a traerlo y cómo lo traemos.
+
+ Pero sí es algo que tenemos que revisar bien con negocio para darle una pulida y bien hecho.
+
+15:28 - Jorge Hashley Castillo Perez
+Oye, otra, que aquí tengo duda cómo quedaría acomodado si en los flujos de navegación que propusimos, pero en la barra del buscador, cuando el resultado de lo que buscas tiene cero productos, nos tiene que redirigir a una lista de productos destacados o a la página principal, correcto? De esto no lo tenemos mapeado ahorita. O sea, bueno, en los flujos.
+
+15:51 - Jessica Tavira
+No, es que creo que justo no nos hemos metido al buscador Jorge per se, ni a los resultados que debe de arrojar al 100 por ciento. Porque aunque ya se hizo por ahí investigación de cómo debería de estar funcionando en cuanto a lo que muestra, en cuanto a lo que arroja y demás. No ha sido algo que ataquemos ni que definamos, no. Pero si el buscador no lo hemos tocado a ese nivel ni a nivel de diseño.
+
+
+
+16:19 - Jorge Hashley Castillo Perez
+Hay algunas... Sí, porque se hablaron de algunas cosas como de que tú veas texto predictivo o que cuando empiezas a teclear te aparecen las búsquedas más relevantes, pero entonces eso lo ponemos en otra, como otro entregable. Sí, en otro entregable. Ajá.
+
+16:37 - Jessica Tavira
+Te decía, si has entrado un poquito de hybrids, creo que podemos comenzar a retomar ciertas cosillas de ahí, en cuanto a cómo funciona y ver qué hay en el mercado. Por ahí te digo, tengo varias cosas identificadas a nivel research, porque también en su momento me lo había encargado Iván, pero todo a nivel research, todo a nivel comportamiento. Sí, yo tengo varias cosas documentadas, pero no ha sido algo que ataquemos.
+
+ Si te acuerdas, en la presentación exponía que todo lo que es Search se ha quedado muy a nivel de descubrimiento, a nivel de investigación, pero no hemos atacado nada a nivel diseño, ni a nivel sentarnos justamente con producto, no, para ver si estamos entendiendo la lógica real. Entonces ese sí sería una cosa a atacar, no, así como lo ha sido Logging y Checkout, que si bien de esas dos cosas Jeremy tiene esfuerzos realizados, porque sí los tiene, no se ha tomado con esa prioridad.
+
+ Claro, sí.
+
+17:43 - Jorge Hashley Castillo Perez
+Y bueno, volviendo un poco a lo de las categorías que no tengan productos listados, ahorita no he encontrado ninguna que suceda eso, ¿no? O sea, que ya esté en producción y que esa categoría no tenga nada. Pero si surge, entonces, bueno, si llega a surgir el caso, se tiene que mandar como incidencia, ¿no? Por ejemplo, no sé, a ver tú. Me voy a ir muy, este, especulativo, pero por ejemplo, si en farmacia nos fuéramos a un tipo de medicamento muy específico o una categoría de medicamento específico y este no tuviera resultados, lo tendríamos que meter como incidencia para que nos regrese al fondo.
+
+
+
+18:31 - Jessica Tavira
+Sí, que creo que esa incidencia que por ahí ya también levantó Beto con lo de vasoscopro y que comentábamos ese día. Ah, ok. Para empezar, ¿No? Si no tengo productos es no muestres esa categoría en el árbol, ¿No?
+
+18:45 - Jorge Hashley Castillo Perez
+No lo muestres.
+
+18:46 - Jessica Tavira
+No. Que creo que era con el acuerdo que habíamos salido de vasoscopro.
+
+18:51 - Jorge Hashley Castillo Perez
+Ok. Pasemos a otro punto dentro de los componentes de las LEP, nos pidan incluir con ODI los ventos, las reglas de patrocinio y pues la documentación sobre mínimo cuántos productos, máximo cuántos. Eso va a quedar, bueno, por un lado Beto ya trabajó en la biblioteca para eso, o sea, ya les ayudó con estos componentes y faltaría la documentación para estas reglas de bajo qué condiciones van a funcionar estos componentes.
+
+ Si, ayer está, ayer se cicló. Ajá.
+
+19:25 - Jose Alberto Montoya Santander
+Para justo pedirme que documentara eso. Estoy trabajando sobre ello y comparto la documentación sobre eso. Ahorita estoy trabajando sobre mi drive. No tengo dónde documentar ese comportamiento, entonces no pasa nada. Se comparte la documentación, pero no tenemos ya un punto centralizado como lo teníamos con Notion. Nada más para levantar la mano y volver a pedirlo de la licencia.
+
+19:50 - Jessica Tavira
+Y que ahí vengo nada más a decirte y comentarte, Jorge, que justo hoy cuando ya dije esto, me dices, o sea, para mí funciona bien este A Word, no tengo problema, o A Drive, compártanme como ya hemos hecho. Pero creo que ahí es a ver en nuestra listita, ¿no? Que hemos levantado ahí para luego llevarnoslo a Notion en una vida futura. Y creo que ahí, Beto, nada más para que podamos meter el resto de documentación de la página.
+
+ Cuando habilites ese link, si me lo compartes, ahí meto toda la documentación de ACIP. Y como ya hemos hecho con todas las páginas, o creo que fue como la estructura que respetaste de iHome, ¿no? Que es como que, Beto, diagonal iHome. Carrusel y diagonal home. Entonces así voy a ir metiendo cada uno de los componentes y ahorita para detenernos un poco en eso y darte estatus Jorge, los casos de uso ya están en cuanto a mínimos, máximos y demás.
+
+ Lo que me va a ayudar Jeremy a mapear en este momento es cómo se comportan en responsivo para que no se quede ahí volando. Si ves hay una pestañita y déjese, los comparto a todos para que sepamos que se que se habilitó aquí por naturaleza. Y que creo que esto nos va a ayudar para también cuando metas estas cosas al sistema de diseño para que lo tengas ahí en cuenta. Está en el UI casos de uso justamente ¿Cómo se comporta cada uno de estos cositos?
+
+ ¿Por qué? En algunos si necesitan el estado cerrado y demás, pues están, si necesita estados mínimos, máximos, ahí están. Ahí está ya todo el detalle de cada uno. Yo que te decía, Jeremy ayer dejó el CIP default, además de todas las imágenes y demás para Naya. Aquí mismo, justo estaba pidiendo a Jeremy, hubiéramos el caso de uso de gastos mínimos y máximos por dispositivo. Lo que estoy armando en esta es la anatomía de esta CDP en general, que ya hace congruencia como con los nombres que nos estamos trayendo en los casos de uso.
+
+ Y adición aquí es donde voy a poner los clicks a cada una y el ejemplo de página que muestra.
+
+22:27 - Jorge Hashley Castillo Perez
+Vale.
+
+22:27 - Jorge Hashley Castillo Perez
+Ahí justo tengo varias dudas. Una es que, ahorita que estabas mostrando los casos de uso de los componentes, hay una chip bar que tiene un rango de uno, empezaba con uno. O sea, ¿cuál sería el contexto en el que funcionaría solo con un botón?
+
+22:51 - Jessica Tavira
+El contexto es, ya agotaste, quisiste promocionar? Supongamos que tienes seis opciones nivel 2 en alguna de las categorías. Ya votaste o pusiste algunas con estos botoncitos, pero te falta algo que quisieras tener aparte, como con otro You Can Field, por la razón que quieras a nivel negocio, se habilita ese un único. Ese único filtro o ese único botón.
+
+23:19 - Jorge Hashley Castillo Perez
+Y quedarían centro como lo tienes aquí?
+
+23:22 - Jessica Tavira
+Yo estoy pintando el centro porque creo que se ve relativamente mejor si considero que traigo todos estos centrados, pero si tienen ahorita una objeción y quieren el dinero hacia otro lugar, está bien, no hay problema.
+
+23:40 - Jorge Hashley Castillo Perez
+Vale.
+
+23:40 - Jorge Hashley Castillo Perez
+O sea, a mí me hace ruido que se quede uno así solito, o sea, porque si ya O sea, entiendo que este se tiene que replicar en todas las ILPs en función de que vayas profundizando, ¿no? Pero creo que es un componente así muy, o sea, como que serían casos muy extraordinarios.
+
+24:00 - Jessica Tavira
+O sea, ahorita, por lo que viene el árbol, no me viene a la mente alguna. No, y no hay ninguna, ¿eh? Yo literalmente lo estoy previendo desde el lado.
+
+24:10 - Jorge Hashley Castillo Perez
+Odi, muchas veces su pregunta es, ¿y si solo hay uno? OK, para ese, digamos, este caso.
+
+24:16 - Jessica Tavira
+Y si te hace ruido, digo, a mí también no me encanta centrado. Estoy siguiendo más eléctrica de ah, pues si viene de estos que están centrados y demás, pudiera verse bien centrado, ¿No? Pudiera verse bien centrado si abajo está el vento, pero si lo tiramos a la izquierda, tampoco me molestaría, no hay mayor tema.
+
+24:37 - Jorge Hashley Castillo Perez
+Ahí ustedes cómo ven Betú y Jeremy.
+
+24:40 - Jessica Tavira
+Porque creo que ustedes los están izquierda completamente, ¿verdad?
+
+24:44 - Jose Alberto Montoya Santander
+A mí también me hace mucho sentido que vaya centrado. Si los componentes de la imagen del botoncito van a ir centrados, seguiría esa línea. Aquí más bien tengo yo una duda. Ayer, Jessica, ¿recuerdas que me mostrabas el ajuste que hicieron con la medida nueva de 1460? Ahí los category chips, ahí están fijos. ¿Cuál entonces sería la regla para estos?
+
+25:11 - Jessica Tavira
+Es que creo que aquí lo que les decía es que hay dos brechas distintas. Uno es esta adaptación que se tuvo que hacer para que nadie tuviera imágenes y para ver cómo se ve. Y la otra es el trabajo que estamos haciendo para poder decir en algún momento y respaldar nuestra propuesta de a nivel de comparativo, ¿no? De esto versus esto. A lo que yo me quedé en el entendido es, nosotros vamos a terminar de trabajar esto con lo que tenemos de componentes ya hechos y lo que hemos definido.
+
+ Y ya después vemos cómo vamos a abordar esto.
+
+25:54 - Jose Alberto Montoya Santander
+De acuerdo. Entonces, nos quedamos para esta propuesta de el solo un chip con una flexible, ¿no? O sea, que sea.
+
+26:01 - Unidentified Speaker
+Sí.
+
+26:02 - Jessica Tavira
+Y eventualmente, mira, yo creo que si lo habilitan así, decirles oye la neta es que ya nos pusimos a revisar ETC, no vemos la necesidad de que éstos sean fijos, si vemos que sean flexibles porque puedo mostrar más opciones, ETC bla bla y lo apagamos ahí y les ponemos como que este versus ¿no? De cómo se ve con lo que tú me estás dando, cómo se ve con lo que te estoy este compartiendo ¿no? Cosas juntas, cómo se ve mejor, aunque otro se ve muy cuadrado y muy ordenado, me falta este dinamismo.
+
+ Y yo creo que así se ve muy maximalista y no varias cosillas. Entonces, creo que ya he entendido que había tenido eso. Vamos a documentar con lo que ya habíamos trabajado, Jorge. Y ya después, una vez que cerremos esa brecha, vemos cómo nos vamos a llevar para trabajar los siguientes con estas reglas. Que justo aquí estaría, bueno, revises esto, este Jorge, que es específicamente de adaptación que hizo Jeremy, de todo, para ver cómo se ven las cosas con las reglas que ellos nos dieron.
+
+
+
+27:13 - Jorge Hashley Castillo Perez
+Sí, eso es parte del link de ayer, ¿verdad?
+
+27:17 - Alan Jeremy Jasso Vargas
+Sí. Sí. Está justo en la página de tecnología y sí es importante entenderlo, porque los tamaños que ellos están actualmente implementando, si le mucho a la parte visual y hasta la navegación. La mayor es el banner principal. Como te puedes dar cuenta, el banner de El Buen Mes es demasiado grande, pero extremadamente grande. Entonces eso le pega a que, pues cuando entra el usuario a ese CLP, a esa aplicación de CLP, la navegación sea mucho mayor o haga más scroll.
+
+ Si tienes que scrollear un montón.
+
+27:56 - Jorge Hashley Castillo Perez
+Exacto.
+
+27:57 - Jessica Tavira
+Y eso, cosas que nos comentaba Odi, que Christy veía pasando, que pudiera haber cinco de estos a lo largo del CIP. Con cinco de estos a lo largo del CIP voy a perder completamente el foco de productos. No hay manera de que conviva o que siga, o que siga para cubrir el resto de necesidades del negocio.
+
+28:24 - Jorge Hashley Castillo Perez
+Ahí tendríamos que hacer como proponer un banner secundario, no? O sea, como más corto, tal vez.
+
+28:31 - Jessica Tavira
+No, y que de hecho nuestro banner es mucho más corto que teníamos. O sea, nuestro banner es chiquito.
+
+28:38 - Jorge Hashley Castillo Perez
+Si no solo el banner, o sea, es gigante y todo está más abajo, es más pequeño.
+
+28:45 - Jose Alberto Montoya Santander
+Los el vento con las imágenes son más pequeñas. O sea, si lo que quieren es un browsing, un descubrimiento del CLP, creo que con lo que nos compartieron de los tamaños sí va a ser medio imposible, porque el tema del scroll, pues va a terminar haciendo que el usuario se salga, porque en un mega madrazo de pantalla ya vio solo un banner y el browsing no se va a completar. Y en esta propuesta nosotros sí consideramos esos tamaños para que sea un scroll mucho más flexible y vean más cosas en en un scroll pequeño.
+
+
+
+29:18 - Alan Jeremy Jasso Vargas
+Sí, que también otra cosa es que lo que vamos a presentar, pues a Anabel lo va a ver de una manera, ¿no? Pero cuando pase a producción, lo va a ver de otra manera y pues ahí va a haber restricciones. Entonces, creo que a lo mejor es llegar y también mencionar esos disclaimers, a lo mejor.
+
+29:35 - Jessica Tavira
+Sí, sensibilizar y creo que eso sí va a ser parte importante de la junta, Jorge, y que veamos cómo llevamos. Y bueno, aquí este ejemplo con lo que él está en Page Designer. Y que muy probablemente va a salir así en un primer MVP.
+
+29:54 - Jorge Hashley Castillo Perez
+Propongámoslo como un MVP. Y creo que esto lo deberíamos pasar como los casos tangenciales que les comentaba. O sea, si nos cuestiona alguna decisión de este tipo, darle evidencia. De lo otro. O sea, le voy a decir un poco, en broma, nuestra fuente de verdad de Amazon. Que ahorita estoy viendo, digo que no es que lo vaya a hacer, pero seguramente nos va a dar esa referencia.
+
+30:24 - Jessica Tavira
+¿Pueden ver mi pantalla? Sí, si quieres dejo de compartir también, espérame.
+
+30:28 - Unidentified Speaker
+Listo.
+
+30:29 - Jorge Hashley Castillo Perez
+Mira, ahorita acabo de meterme a videojuegos y veo que hay un, o sea, que son unos banners gigantes, gigantescos y que te hacen navegar un montón. Entonces, creo que sí tenemos que estar preparados. De que si nos dicen que en Amazon está así, tengamos una propuesta, pero sí sensibilizar esta parte. Yo estoy súper de acuerdo en que no debe haber tanto scroll ni tener tantos banners gigantescos. Pero tengamos un ejemplo una página, una CLP con cinco banners, aunque se vean enormes.
+
+
+
+31:08 - Jessica Tavira
+Con cinco banners tamaño Ramps. O tamaño nosotros.
+
+31:11 - Jorge Hashley Castillo Perez
+¿Qué tal si proponemos un banner principal que es el gigantesco y cuatro como el que tenemos nosotros? Y creo que también eso va a ayudar a contrastar, ¿No? O sea, cómo se ve el que estamos proponiendo versus el que existe. Digamos esto, propongamos, o sea, les digo, tengámoslo como paralelo, si nos cuestiona ciertas cosas, tener esta documentación ya preparada. O sea, lo que no quiero es que se vea como, no es que no lo hicimos porque no quisimos, porque no nos gustaba, o bla, bla, bla.
+
+ Este, porque nos van a decir, es que nada más lo hiciste así.
+
+31:55 - Unidentified Speaker
+Este.
+
+31:55 - Jorge Hashley Castillo Perez
+Ok. No creo que les quite tanto tiempo, o sea, replíquenlo, lo más ágil que se pueda. Y seguramente es un material que yo espero que no tengamos que usar, pero si sí nos lo piden, tener esa evidencia. Nada más de una categoría, o sea, es como para identificar.
+
+32:19 - Jessica Tavira
+Creo que vamos a seguir tomando tecnología, que ahí Jeremy ya hizo el esfuerzo en hacer los gigantísimos, intercalar ahí el no tan gigante y en el otro nuestro pues intercalarios, tamaño que estamos proponiendo ¿No? Y ver cómo se comporta en el punto final.
+
+32:38 - Jorge Hashley Castillo Perez
+Oigan, el más completo que tenemos es el de tecnología, ¿Verdad? Porque ahí ya está la comparativa de cómo lo estábamos trabajando versus cómo está operando en el Page Designer. Es correcto. Para que empecemos. Ajá. Sí.
+
+32:53 - Alan Jeremy Jasso Vargas
+Justo ahí es Si la idea es proyectarle a Anabel cómo se va a ver en producción. Entonces, esto que menciona Jessica ¿En qué nos basaríamos? ¿En lo de Page Designer o digamos que en nuestras medidas? ¿No? Como que tienen un argumento sobre la navegación.
+
+33:19 - Alan Jeremy Jasso Vargas
+¿Cómo estaríamos?
+
+33:20 - Alan Jeremy Jasso Vargas
+¿Cómo sería la mejor vía para para presentarle a Ana.
+
+33:25 - Jessica Tavira
+Ajá. Vamos a presentarle a vista de page o vamos a presentarle a nuestra.
+
+33:31 - Alan Jeremy Jasso Vargas
+Que si presentamos la nuestra, hay que mencionarle que para que este, para que se comience a manejar estas vistas o este, este diseño, va a haber una especie de trabajo o de esfuerzo, no sé si grande, no sé si pequeño, no sé si mediano, para acoplar a a Page Designer, ¿no? Porque actualmente, digamos, la configuración de Page Designer es de medidas muy grandes, llamémoslo así. Entonces, ¿por qué bien nos vamos?
+
+
+
+34:01 - Unidentified Speaker
+Ya.
+
+34:02 - Jorge Hashley Castillo Perez
+Sí, esa es una pregunta clave ahorita. Para validar, todos los flujos están hechos con las medidas que ya habíamos trabajado antes, ¿no? Y solo tecnología está adaptado conforme al Page Designer. Yo pienso que lo presentemos conforme al Page Designer, pero pensemos otra vez en el Programming Principles, es abordar primero, tú nos hiciste la solicitud de incluir, esto es tal, tal, tal y tal componente, ¿no?
+
+ Que sería el menú lateral, que funcione la navbar, que tenga eventos, que tenga las cheatbars, pulir las tarjetas de producto. Y entonces hicimos un mapeo de los siete Ayer hicimos una adaptación y lo que vamos a presentar es la adaptación conforme al Page Designer. Y decirle, este sería el producto final conforme a lo que ya está existiendo. Tenemos el mapeo de los otros seis flujos de diferentes categorías con nuestras medidas.
+
+ Y entonces, si compararlo, tenemos opción A y B, por cuál nos vamos. Yo estimo que nos va a decir que nos vayamos por el A, porque es el que ya está operativo y el argumento va a ser como hay que mejorar la experiencia del cliente. O sea, pasar de lo que ya está operativo a lo que estamos proponiendo, si implica algún proceso o no. Entonces, seguramente el argumento va a ser como enfoquémosnos en lo que ya está sucediendo, en lo que ya está operando.
+
+ Entonces, primero proyectemos este, pero argumentamos también tenemos la propuesta de los otros seis flujos conforme a nuestra librería y también ya estamos haciendo un punto de contacto con UX para homologar las bibliotecas y podamos agilizar todos estos flujos también. Ahí creo que va a ser clave que sí seamos explícitos que hay tres librerías o tres parámetros. La que estamos proponiendo, la del manual del page designer que recibimos y la librería de UX que todavía no tenemos acceso y apenas...
+
+ ¿Cuándo fue el martes de la semana pasada que tuvimos reunión con ellos? Sí, el martes. Y más bien todavía no tenemos una sesión específica para ese sistema de diseño. Entonces, plantear la duda, ¿no? O sea, como estamos contemplando diferentes escenarios, pero para no retrabajar, necesitamos empezar a definir hacia qué ruta enfocarnos. De forma proactiva, estamos proponiendo esto conforme a lo que funciona en el Page Designer.
+
+ Y al final es el mismo problema que tiene la Biblioteca de UX. Ellos están proponiendo una cosa, pero es diferente a cómo está sucediendo en el Page Designer. Yo puedo dar como ese disclaimer antes de iniciar. Pero sí, arranquemos con ese, porque además es el que está más completo. Y tener la comparativa de cómo. Cómo lo estábamos proponiendo y cómo está operando actualmente.
+
+37:12 - Jessica Tavira
+Oye, entonces la pregunta del millón. ¿Con qué documentamos el CDP realmente? ¿Con el Page Designer o con lo nuestro? Porque hay una realidad que en la documentación que llevamos a ODI justamente vienen cosas como las medidas y demás. Las medidas son distintas.
+
+37:33 - Jorge Hashley Castillo Perez
+Si me preguntas ahorita, yo te diría que conforme al page designer.
+
+37:42 - Alan Jeremy Jasso Vargas
+¿Por qué? Porque.
+
+37:44 - Jorge Hashley Castillo Perez
+Otra vez.
+
+37:45 - Jessica Tavira
+Adiós. No es tan eficiente el internet. Tampoco es de megacable. Tenía duda. Jeremy está bien chido tu suéter.
+
+37:59 - Jessica Tavira
+Sí, es navideño.
+
+38:01 - Jessica Tavira
+Es que ya oficialmente ya es Navidad.
+
+38:04 - Jorge Hashley Castillo Perez
+Ya me olvidé de tener. Sí, ahora sí.
+
+38:07 - Jorge Hashley Castillo Perez
+Si me preguntas y mi respuesta ahorita sería conforme al page designer.
+
+38:11 - Jorge Hashley Castillo Perez
+¿Por qué? Porque si mandamos la propuesta con las medidas que ya estábamos trabajando, de todas formas nos las van a cambiar. O sea, en producción va a volver a cambiar y el resultado va a volver a ser diferente. ¿Sabes? O sea, tenemos que empezar a pegarnos este modelo, también para empezar a proponer medidas. Ustedes ya tienen también muy claro cuáles son las áreas de oportunidad de lo que de lo que está operando, pero creo que es mejor con evidencia mostrar por qué tenemos que emigrar en nuestra propuesta.
+
+ Si hay uno que me preocupa, pues es el trabajo que ya tiene adelantado Beto, ¿no? Este y por eso quiero poner sobre la mesa el tema de, mira, tenemos tres puentes de verdad, explicando cada una tiene sus pros y contras, y estamos buscando un flujo para hacer un proceso más lineal, en lugar de tener esta propuesta A de nosotros, pero en producción cambia a propuesta B, y en UX para ellos la expectativa era este proceso lo tenemos en curso.
+
+ Pero sí, creo que ahorita lo que va a ser más fluido, lo que nos va a ayudar a liberar estas actualizaciones de forma más fluida es apegarnos al Y conforme establecemos mejor la relación con UX y con TI, empezar a proponer más cosas. Esto ya lo chequeé con Beto. Tal vez en otro momento de la semana, en el weekly del viernes, podamos revisar ese proceso. El jueves vamos a tener reunión Beto y yo con UX.
+
+ Ahí vamos a proponer un esquema por capas, donde vamos a tener un core de la biblioteca que ellos están proponiendo. Un, llamémosle, backlog, donde proponemos componentes que son a medida de lo que necesitamos en el marketplace. Y si son replicables para ellos, o si son casos de uso mayor a dos se pueden implementar en la biblioteca. O sea, esto ahorita está como, como mapeado. Queremos ver si nos funciona.
+
+ Pero para que esto lo podamos echar a andar, primero nos tendríamos que alinear con lo que ya opera.
+
+40:23 - Jessica Tavira
+¿Va? Entonces, nada más aquí para cerrar un punto, Jorge. Porque los casos de uso, ya los trabajamos con nuestras medidas. Ya radiografié también de ICIEP, ya está con nuestras medidas. Podemos dejarlo así y la documentación que se vaya de cara diciendo se respetan medidas y comportamientos de los componentes, tal cual hoy en día Page Designer, pero la lógica por nivel es esta.
+
+40:49 - Jorge Hashley Castillo Perez
+Si nos podemos, si podemos utilizar la entrega a través de documentación con un ejemplo, una categoría, yo digo que sí. Y a lo mejor podemos poner como No sé si funciona así el proceso, pero como un anexo el flujo de las otras seis categorías. Pero como ejemplo y con el disclaimer de que no son las medidas reales y que la que se tiene que tomar como referencia es tech.
+
+41:16 - Alan Jeremy Jasso Vargas
+Ok.
+
+41:17 - Jorge Hashley Castillo Perez
+Igual, o sea, lo que no quiero es como retrabajar. Bueno, que ustedes retrabajen, porque avanzaron mucho durante la semana y al final ayer las medidas se dan otra cosa.
+
+41:27 - Alan Jeremy Jasso Vargas
+A mí se me ocurre, para sensibilizar a Anabel, pues hacer ese disclaimer que mencionas. Y solo el CLP, la primera pantalla donde aparece el banner grandote. Este, pues mostrar la navegación. O sea, digamos, las medidas reales en ese, en esa única página, en el nivel 1 ¿No? Con las medidas grandes. Solamente eso. Digo, ya hay algo avanzado, pero de ahí a a implementar todos los niveles a esas medidas.
+
+ Eso va a ser complicado. Y creo que podríamos mostrar esa idea, ¿No? Mira, con nuestras medidas se va a ver así, pero con tus medidas que están actualmente en producción, pues se ve enorme.
+
+42:14 - Jorge Hashley Castillo Perez
+Sí, ¿No? Y llevar esta duda a la reunión. O sea, plantearlo como tu punto de vista de negocio. ¿Cuál es la opción que funciona mejor? Yo estimo que va a ser la que se está más Amazon, pero eh podemos seguir checando. Voy a hacer base con con Alex sobre estos acuerdos, nada más para que estemos alineados los tres. Este y si hay algún cambio en la perspectiva de lo que estemos acordando ahorita, yo les ajusto con tiempo, pero este pues si primero alineemos nosotros, la verdad que bueno, yo esperaría que esté esta apertura de dialogar y acordar cuál camino tomar sobre las propuestas que ya tenemos, ¿No?
+
+ Y que además son propuestas que se generaron sobre los escenarios que ya hemos ido mapeando, ¿No? O sea, uno era el que, bajo el que estábamos estimando diseñar y otro es lo que está funcionando, pero realmente esos insumos nos llegaron ayer, apenas. Sí.
+
+43:14 - Alan Jeremy Jasso Vargas
+Y que también ya, una cosa extra que olvidé mencionar, lo de las imágenes, ¿No? Con, con ayer. Desde ayer se le hicieron.
+
+43:22 - Jorge Hashley Castillo Perez
+Ah, sí.
+
+43:23 - Alan Jeremy Jasso Vargas
+No, es que ahí hubo algunos problemas con el correo electrónico de Neye.
+
+43:29 - Jessica Tavira
+Somos disléxicos.
+
+43:30 - Alan Jeremy Jasso Vargas
+Lo confundimos mal. Pero pues ya a finales del día ya estaba, ya la tiene, tiene ella la carpeta con toda la, con todas las imágenes para vestir.
+
+43:43 - Jorge Hashley Castillo Perez
+Este. Ah, ya te confirmó de recibido.
+
+43:46 - Alan Jeremy Jasso Vargas
+No, pero pues si quieres la escribimos.
+
+43:49 - Jorge Hashley Castillo Perez
+Sí, porfa, este, porque Digo, si hubo este problema del correo, el typo y whatever, pues nada más asegurarse de que aquí lo tienen y nosotros respaldarnos de que sí se hizo esa entrega. Ok, va. Oigan, y tengo dudas sobre algunos componentes que tienen que ver con reglas de negocio. Veo que todas las tarjetas de producto ya tienen el botón de más, en lugar de tres puntos o la opción de más. O sea, eso lo acordamos con ODI para que en documentación quede asentado, en qué caso se agrega directamente al carrito y en el caso de donde se tengan que personalizar las medidas, las tallas, etcétera, que te mande directamente a la página de producto y tú puedas configurar esa parte, ¿no?
+
+ Entonces, esto ya lo tenemos en el mismo entendido. Luego, sobre las opciones de financiamiento de N mensualidades con el préstamo Total Play, también diferentes reglas, ¿no? Que a validar, si las entendimos igual, me parece que a partir de ciento cincuenta ya es financiable con mensualidades y menos de ciento cuarenta y nueve solo es financiable al contado, ¿correcto? Ahí nada más ayúdenme a checar que todos empaten, me parece que vi uno que no me cuadraba, pero si lo vuelvo a encontrar, les digo.
+
+
+
+45:13 - Jessica Tavira
+No te cuadran, ayúdanos a taggear y pone arroba Rafa Rocha para poder yo atender.
+
+45:20 - Jorge Hashley Castillo Perez
+Va, va buenísimo. Este. Ah, y otra duda que tengo sobre las tarjetas de productos es que veo que ya tienen el ranking y su estrellita, pero no tenemos todavía reglas de operación, ¿No? Ni dónde configurar ese input desde la, desde la compra, que el proceso todavía lo tenemos por definir, pero que hay que validar. Eso se incluyó proactivamente porque se comentó en la junta del martes, ¿No?
+
+45:51 - Jessica Tavira
+Más bien se incluyó desde tiempo atrás el ranking.
+
+45:54 - Jorge Hashley Castillo Perez
+Ya estaba.
+
+45:55 - Jessica Tavira
+Con ODI ha sido el no tenemos ranking, pero eventualmente lo vamos a incluir. A este punto ya desarrollo sabe que nosotros se ponemos ranking, aunque todavía no tengamos ranking.
+
+46:06 - Jessica Tavira
+Aunque todavía no fuera.
+
+46:08 - Jorge Hashley Castillo Perez
+Es correcto. Mi duda justo iba por eso, porque ayer que estuve revisando con Odi y contigo, Jessica, y con Cris, la incidencia de la NAVBAR secundaria, pues estábamos haciendo la trazabilidad de cuándo se levantó ese requerimiento, cómo, etcétera. Y ya Odi me ayudó a aclarar contigo que primero hicieron el envío de un requerimiento que era diferente y en TI tomaron toda la maqueta, ¿no? Entonces, replicaron todos los componentes que estaban ahí.
+
+ Incluido el NAVBAR, que no estaba documentado cómo iba a funcionar. Entonces, a mí me preocupa que ahorita estamos proponiendo cosas demás visualmente y que las vayan a implementar sin que estén operando correctamente, porque no tenemos mapeado ese estrujo de usabilidad. Entonces.
+
+46:55 - Jessica Tavira
+Eso de ranking, literalmente han regresado con nadie diciéndole, todavía no lo tenemos, Eddie, ni se puede pintar. Entonces, por esa parte, para curar tu desayuno, mental es ni siquiera la pueden pintar, pero también si mentalmente sigue, o sea, o te des inquietud, o tienes ese temor de Dios, que creo que ya tenemos todos para este punto, pues vamos a posibilidad de quitarlo. Pues enchingan, o sea.
+
+ No, no, o sea, no lo quiten.
+
+47:24 - Jorge Hashley Castillo Perez
+Yo pienso que podríamos meter en la documentación como qué componentes todavía no están mapeados y están pintados. Como ejemplo, el ranking es el footer. También vi que tenemos otro footer, pero tampoco está validado ¿No? Entonces.
+
+47:39 - Jessica Tavira
+Ah ok. Ese footer está validado por negocio.
+
+47:42 - Jorge Hashley Castillo Perez
+Ah ok.
+
+47:43 - Jessica Tavira
+Hay un ticket en Notion, porque si hay un ticket en Notion. Más bien te comento muchas de esas cosas que para ellos es nuevo diseño y que como ya viste lo catalogan como no es incidencia, sino me estás pidiendo una nueva funcionalidad o diseño. Se han ido a iBacklog, pero de ese footer en específico, sí levantó hoy un ticket en Jira, porque sí existe en Jira. Sí tiene toda su documentación en Notion y pues por eso lo hemos seguido usando así.
+
+
+
+48:17 - Jorge Hashley Castillo Perez
+Ah, ok, ok. Entonces, pues este CLP ya está completo, ¿No? O sea, ya tiene los navbars con su exigencia, el menú lateral, el vento, los banners, las tarjetas de producto, este y el footer que ya está validado. Ok. Este sí, pero si documentemos los componentes que no van a incluirse, que me parece que solamente es lo del ranking ¿No?
+
+48:44 - Jessica Tavira
+Sí. Sí, sí, sí. Sí, para curarnos de salud mental.
+
+48:48 - Jorge Hashley Castillo Perez
+Sí, eso ya lo documenté, como que no está incluido. Sí, porfa. Este. Vale, de acuerdo, pues miren, Esas eran mis dudas. Ahora, bueno, me interesa mapear cómo van a continuar el resto del día y cómo vamos a presentarnos. O sea, me gustaría que tengamos claro qué va a hacerte alguien en la sesión y que lo llevamos de la forma más fluida. Y también actualizarles dos cosas antes de empezar. Ya le cancelé la lluvia al workshop de hoy.
+
+ Me pidió moverlo mañana a las 11. Entonces, tenemos que tener para mañana a las 11. Me gustaría que cerrábamos todo lo de la entrega de la CLPB antes de la hora de la comida y que podamos dedicar la otra mitad del día al benchmarking, los tres. Pero lo otro es que Alex me pidió que busquemos un espacio con él para tener weeklys los seis, los jueves en la tarde. Entonces voy a buscar ese espacio con él.
+
+ No quiere que sea los viernes, porque es como muy de rush ese día, ¿no? Entonces, voy a buscar implementar este espacio con él, pero les agradecería si van pensando cómo, qué estructura podemos darle. Podría ser como un corte de caja con él. Y que nos dé pauta para nuestro weekly retrospectivo. No, no es cierto. Sí, el weekly de los viernes, ¿no? Pero, pues bueno, ahorita nada más lo dejo sobre la mesa para que lo tengamos mapeado.
+
+ Y lo otro es que ya nos confirmó Ana César Inóbeto para mañana a las 11.
+
+50:26 - Jose Alberto Montoya Santander
+El jueves, ¿no?
+
+50:27 - Jorge Hashley Castillo Perez
+Sí, el jueves a las 11. En esa sesión es la que más vamos a estar tú y yo con ellos.
+
+50:34 - Jose Alberto Montoya Santander
+O sea, si el team quiere acompañar. También no hay tema. Lo hacía para que no sacáramos al team de sus actividades.
+
+50:43 - Jorge Hashley Castillo Perez
+Exacto. Mañana veamos mañana cómo queda el backlog. Ya les avisamos si hay espacio para incluirlos. Si hay otros bomberazos, prefiero que avancen con otros bomberazos. Otras actividades. Si hay otras actividades, prefiero que avancen con ellas. Y de todas formas, nosotros les actualizamos esos porque sí van a ser clave para homologar el sistema de diseño, pulir este tema de Page Designer y ver sobre qué fuentes de verdad vamos a avanzar, qué cambios va a hacer Beto, etcétera.
+
+ Y ahora sí, entonces, arrancando con lo de cómo vamos a avanzar esta mitad del día, ahorita qué quedaría pendiente sobre el diseño, lo de pintar el ejemplo con los cinco banners, no?
+
+51:33 - Jessica Tavira
+A nivel diseño, sí. A nivel de todo lo que falta, lo que te decía, faltaban los casos de uso adaptados al dispositivo y falta per se la documentación de ICP. Exacto, sí.
+
+51:48 - Jessica Tavira
+Ya tenemos mapeado los clics a dónde te llaman.
+
+51:52 - Jorge Hashley Castillo Perez
+Por ejemplo, si haces clic al chevrón del vento, ¿Cómo es la vista de esa página?
+
+51:59 - Jessica Tavira
+Justo eso que estoy mapeando en la parte de anatomía y clics. En anatomía y clics está como, cómo se construye ese EP y te va a poner puntualmente el click a dónde va.
+
+52:13 - Jorge Hashley Castillo Perez
+De acuerdo. En cuanto a documentación, ahí se pueden apoyar con Beto, ¿no? Para el tema de los componentes moleculares, o sea, como los ventos, las chipbars, todo eso se puede complementar, ¿no? Sí, digo, Y este, entonces Jeremy ¿Nos puedes ayudar a pintar ese ejemplo de los cinco banners?
+
+52:40 - Jose Alberto Montoya Santander
+¿Cuánto tiempo te tomaría?
+
+52:43 - Alan Jeremy Jasso Vargas
+Sería lo de los banners y también los ajustes.
+
+52:51 - Unidentified Speaker
+Bueno, el responsive ¿No?
+
+52:56 - Alan Jeremy Jasso Vargas
+Lo que voy a apoyar a Yes es los casos de uso, llevarlos a Responsive Tablet y Mobile. Y también el ejemplo de los banners. Pues podría, tal vez, llegar a entregar antes de la comida. Si ya está viable ¿No?
+
+53:16 - Jorge Hashley Castillo Perez
+En cuanto a documentación y así. Oye, ¿Tú habías hecho el mapeo de Facet? Por categoría. Cuando nos mostraste una tabla de lo que ya existe y de lo que estaba por malidad. ¿O quién había hecho esa tabla?
+
+53:33 - Jose Alberto Montoya Santander
+Sí, yo, pero igual si quieres hay que revisarla para que estemos alineados. Eso es un ejercicio de lo que le se levantó, o sea, no es nada cerrado.
+
+53:44 - Jorge Hashley Castillo Perez
+Sí, no, no es ni es cerrado ni es exclusivo, ¿no?
+
+53:48 - Jose Alberto Montoya Santander
+¿Lo checamos una y media?
+
+53:50 - Jorge Hashley Castillo Perez
+Sí.
+
+53:50 - Jorge Hashley Castillo Perez
+¿Me mandas invite? Les digo, eso no lo quiero mostrar, pero sí quiero tenerlo como respaldo. Ok. Igual nos puede servir para cuando hagamos Básicos Naye. De hecho, voy adelantando este tema, o sea, para tener ya al menos cuadrado una sesión con ella. Y en la segunda mitad del día me gustaría que avanzáramos con lo del benchmark de servicios. Ok. Pero bueno, hacemos cortes de caja a las dos y vemos cómo, cómo arrancar esta segunda mitad del día para tener listo algo mañana a las 11.
+
+
+
+54:27 - Jessica Tavira
+Creo que hay corte de caja, mejor una 30, Jorge, para que no haya tema, para que no, no, no interfiera con la comida. Y de lo que comentas, que Beto se lleve los componentes para documentar qué ocupa realmente Beto.
+
+54:41 - Jose Alberto Montoya Santander
+Con los casos de uso y las reglas que están por caso de uso, está bien, no ocupas agua Y si noto huecos o algo que no esté cerrado, ya me acerco contigo o con Jeremy para ver cómo se cierra ese caso de uso.
+
+54:56 - Jessica Tavira
+Bueno, no sé, no sé si quiere me quiero aventarse el tiro, porque literal Jeremy más bien ha seguido mis instrucciones por más lo que sea. Entonces si quieres y revisamos, pero nada más para aquí para saber si ocupas algo más, me avisas y ya nada más. Beto, en donde abras toda la documentación, si me compartes, ayúdame para subir subir en general cómo queda y se ve cómo se comporta y me late.
+
+55:21 - Jose Alberto Montoya Santander
+Y por ejemplo, ahorita que estamos hablando de cuál es nuestra fuente de verdad, entonces yo documento sobre el ajuste que hicieron de la pantalla de mil 460 o documento nuestros componentes con nuestras medidas.
+
+55:33 - Jorge Hashley Castillo Perez
+Es que eso ya lo tienes, no? Los de nuestros componentes y nuestras medias ya lo tienes.
+
+55:39 - Jose Alberto Montoya Santander
+Faltan cerrar casos de usos, por ejemplo el vento. El vento tiene otra función. El CLP, pero sí.
+
+55:45 - Jessica Tavira
+Creo que ahí va todo. A ver si vamos a poner orden de todo. Si vamos a empezar con el racional de mostrar el Page Designer. Literalmente documenta con lo que hay de Page Designer en cuanto a medidas. Así tal cual. Y en cuanto a casos de uso, lo que ya establecimos nosotros de mínimos, máximos y demás. No veo, por ejemplo, que en algo que hay un gran hueco, y que tú llenaste muy bien en el Page Designer, no tienen, por ejemplo, este tipo de indicadores para los swipes, como que se asume que en Desk funcione igual que en tablet, ¿no?
+
+ O que en móvil. Eso no lo vamos a cambiar ahorita, creo yo. Sólo toma lo que está y ta y cual cita. Se respeta comportamiento, adaptabilidad, medidas de Page Designer. Solo por casos de uso se recomienda mínimo esto, máximo esto y listo. Y cómo ves integrado y componente en general y ya. De acuerdo.
+
+56:52 - Jose Alberto Montoya Santander
+Y lo que vas a armar tú, Jeremy, es la conclusión de los responsivos del Page Designer. Sí, exacto.
+
+57:01 - Alan Jeremy Jasso Vargas
+Ahí sí quería hacer como el disclaimer. Tengo entendido que lo que mi tarea es ajustar el responsive de este, de Yes, a ver los casos de uso y esta parte de los banners ¿No? Los tres banners, pero la parte de documentación yo no lo tenía en el radar, pero ya estoy entendiendo que tú nos vas a apoyar Beto.
+
+57:29 - Jose Alberto Montoya Santander
+Por componentes.
+
+57:30 - Alan Jeremy Jasso Vargas
+Y también para compartirles rápido.
+
+57:32 - Jessica Tavira
+Mira, Beto se lleva documentación de componentes Yo me llevo documentación de la lógica de los niveles de ICLP y por qué estamos planteando esa lógica en general.
+
+57:43 - Unidentified Speaker
+Si.
+
+57:44 - Jessica Tavira
+Y tú te llevas la cuestión de este caso de uso extraordinario de cómo se ve la CLP con cinco banners, si fueran del mismo tamaño todos de Page Designer. Y el otro o el contraste es con cinco banners, considerando que el principal es así de grande, y los otros cuatro son al mínimo.
+
+58:06 - Alan Jeremy Jasso Vargas
+De hecho, ya hay como un poquito de avance en este board, en este espacio de Figma. Aquí se menciona que es la diferencia de medidas acá. Exactamente. Y lo que cachamos del manual. Entonces tal vez para la documentación.
+
+58:31 - Jose Alberto Montoya Santander
+De acuerdo, sí, lo tomo como referencia.
+
+58:35 - Jorge Hashley Castillo Perez
+Una observación, pero en duda también. Este en el flujo de moda. Háganos que sí estén todos en moda, tecnología, etcétera. El primer menú desplegable lateral muestra las subcategorías de la categoría que se está explorando y ya los demás filtros están como genérico, ¿verdad? ¿Todos siguen esa misma lógica?
+
+58:59 - Jessica Tavira
+Sí, Jorge, todo se sustituyó de acuerdo a lo que nos decía Odi, demuéstrense una vez el genérico para que no genere mayor duda. Y si salen las dudas, ya nos iríamos con lo que dices que se tiene o que vas a terminar de revisar como con Beto para decir ya estamos en este trabajo.
+
+59:20 - Jorge Hashley Castillo Perez
+Exacto, sí, va, de acuerdo. Ya nos exprimimos un poquito, en la sesión. Yo voy a dar la introducción. Trabajamos en estos componentes, en estas maquetas para el CLP, que incluyen ciertas piezas. Detectamos que era necesario mostrar estas dos opciones. La que está operando con el page designer versus la que está hecha con nuestra biblioteca de componentes y esto nos lleva a plantear la duda de que estamos homologando o estamos viendo cómo homologar las bibliotecas del sistema de diseño y definir un flujo más continuo para facilitar la parte de desarrollo y también para nosotros facilitar las propuestas.
+
+ Ahí entra Beto para platicar más a detalle sobre lo que estamos y después Jeremy, con la primera propuesta de tecnología. Ahí vamos a mostrar, ahí les pido que se complementen, con el flujo de tecnología, vamos a mostrar el ejemplo del Page Designer, que es el que estamos proponiendo para desplegar, versus la biblioteca que ya tenemos. Y luego con Jeff exploramos los otros flujos con la biblioteca que estamos trabajando actualmente.
+
+ Más dudas, más específicas sobre los componentes, la lógica, los casos de uso, etcétera. ¿Funciona así? ¿Les parece bien? Sí. Pero entonces, todo lo que tenga que ver con sistema de diseño, con Vector, lógica y casos de uso con Jest y temas de responsividad y las diferencias entre las dos versiones con Jeremy.
+
+1:01:02 - Alan Jeremy Jasso Vargas
+Sí. Ok. Bien.
+
+1:01:05 - Jorge Hashley Castillo Perez
+Super. Así lo hacemos entonces, y si tengo alguna duda o observo algo, les voy escribiendo. Voy a seguir revisando, este, la propuesta. Ok. Va. Buenísimo. Muchas gracias. Gracias a ti. Bye.

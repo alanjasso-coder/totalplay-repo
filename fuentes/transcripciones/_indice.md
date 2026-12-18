@@ -5,6 +5,11 @@ Esta carpeta es **fuente de entrada: solo lectura**. Las conclusiones de cada se
 [`docs/`](../../docs/README.md) y en las carpetas de [`portal-web/`](../../portal-web/README.md); aquí está lo dicho,
 sin interpretar.
 
+**Están versionadas desde el 17 dic 2026** (antes solo vivían en la máquina de Alan). Son conversaciones internas
+del equipo y de Totalplay: el repo es privado, así que no las copies a otros servicios ni cites a alguien fuera de él.
+Antes de subirlas se buscaron teléfonos, correos, números de tarjeta o cuenta, RFC, CURP, contraseñas y tokens: no
+apareció ninguno. La transcripción automática puede etiquetar mal quién habla; confírmalo por el contexto.
+
 ## Cómo se nombran
 
 `AAAA-MM-DD_tema-en-minusculas.txt`: la fecha de la sesión (la que trae la propia grabación) y el título de la reunión
@@ -97,7 +102,8 @@ no se mueve (ver [`docs/estructura-del-repo.md`](../../docs/estructura-del-repo.
 ## Copias idénticas (19)
 
 Antes había las mismas grabaciones en varias carpetas (sobre todo en la del tema de login y crédito). Se conservó una
-sola copia en esta carpeta y las demás están en [`_duplicados/`](./_duplicados/), **sin borrar nada**.
+sola copia en esta carpeta y las demás están en [`_duplicados/`](./_duplicados/), **sin borrar nada**. Esas copias no se suben a GitHub: solo
+viven en la máquina de Alan, porque el original ya está aquí.
 
 | Copia (dentro de `_duplicados/`) | Es idéntica a |
 |---|---|

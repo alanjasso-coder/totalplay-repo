@@ -1,0 +1,339 @@
+Definición de salud y páginas comerciales
+Wed, Dec 9, 2026
+
+0:00 - Jessica Tavira
+de trabajar yo y tomar alguna de estas oportunidades más votadas con el viewpoint en mano y todas las otras oportunidades del mapa de oportunidades que quedaron con menos votos. Es donde pasamos a armar justamente los posibles MVP en que eso nos damos cuenta de que pudiera quedar fuera de alcance por todo lo que conseguimos visualizar dentro de es como la mecánica en general.
+
+0:27 - Jorge Hashley Castillo Perez
+Exacto, sí, bueno, ahí para retomar lo que nos comentó ayer, bueno, primero de lo de la grabación con Jeremy, quería ver si seguía siendo estratégico unirlo, o sea, si teníamos notas de calidad, pero justo como menciona Jessica, ya tenemos documentación, estuvo bastante buena la dinámica porque se sintió más controlado, o sea, como que fue un flujo muy, muy tranquilo. Y lo que sí podemos y debemos hacer contigo, Jaime, es pasarte esta información, o sea, para que le vayas echando un ojo, ya es la va a ir organizando para armar la segunda parte del taller hoy.
+
+ Sí, o sea, creo que ahorita no va a ser tan estratégico que te unas en videollamada con asistente, porque justo, o sea, quería ver como si el comportamiento estaba, nos da resultados interesantes, pero todo quedó asentado, este, notas. Ok. Respecto a eso, pues. Ajá.
+
+1:31 - Alan Jeremy Jasso Vargas
+La transcripción está en Slack, va. Ah, buenísimo, sí. Sí, está ahí. Va, gracias.
+
+1:37 - Jorge Hashley Castillo Perez
+Este, o sea, a grandes rasgos de lo que rescataría de ayer, es que hay una visión muy amplia de lo que debería incluir esta nueva variante. Falta el marco legal bajo el que se va a regir. Y lo que vamos a definir es exactamente qué va a incluir el MVP. O sea, realmente la mayor parte de los comentarios y aportaciones fueron, o sea, por sintetizarlo, como hacer una doctoralia donde la gente reserve y compre las sesiones vía remota o presencial, y pues identificar como todas las variables que podría haber ahí, ¿no?
+
+ O sea, de que cancelación de citas, solicitud de devoluciones, etcétera. Pero gran parte del diálogo se tornó hacia esta parte de la atención médica, tanto de médicos generales como especialistas. En toda esta parte de farmacia, delivery de farmacia, incluir estudios médicos, se mencionó como muy tangencialmente, pero realmente la mayor parte del focus estuvo en esta parte de servicios médicos. No sé.
+
+ Ahí sí que has agregado algo.
+
+2:54 - Unidentified Speaker
+Oye, eso complementa árbitro.
+
+2:56 - Unidentified Speaker
+Y ahí nada más.
+
+2:58 - Jessica Tavira
+No estoy echando un saco roto de transcripción. De hecho, sí está buena. Tenería para hacer el cruce de que hayan Figma y que se nos estallen.
+
+3:09 - Jorge Hashley Castillo Perez
+Oye, entonces mejor si es Sí, sí.
+
+3:14 - Alan Jeremy Jasso Vargas
+Igual, y si me pueden compartir el FICNAM, porque ayer no pude entrar.
+
+3:19 - Jessica Tavira
+Sí. ¿Por qué no pudiste entrar? Si está en, está como público ahí, ¿sí?
+
+3:25 - Jorge Hashley Castillo Perez
+Y somos algunos representados, Rafa. Ahí está, mira.
+
+3:28 - Jose Alberto Montoya Santander
+Le echas un ojito, Jeremy, si no para ver si es tema de permisos o algo, pero pues tienes acceso a todo.
+
+3:36 - Jose Alberto Montoya Santander
+Ah, ya.
+
+3:37 - Alan Jeremy Jasso Vargas
+Ah, estoy con Rafael. Bueno, ya estoy. Bueno, no pude entrar porque no lo solicitaron.
+
+3:43 - Alan Jeremy Jasso Vargas
+Sí, ojo, ahorita no puedes entrar porque deshabilité como de asesión por llamar.
+
+3:49 - Jessica Tavira
+En ese sentido no puedes dejar comentarios pues. Ah, porque soy Rafa. Y aparte, como eres Rafa, puedes hacer lo que tú quieras. O sea, no hay manera.
+
+4:03 - Alan Jeremy Jasso Vargas
+O sea, no hay manera que te bloquee.
+
+4:06 - Alan Jeremy Jasso Vargas
+Me gusta ser Rafa.
+
+4:08 - Alan Jeremy Jasso Vargas
+Igual y para no extender Yo solo quisiera compartir que está padre la iniciativa. Creo que algo que mencionaba Jessica, que es parte del FitJam, ¿no? Como los, como una especie de mapa de protagonistas, ¿no? O sea, la idea está padre, pero ¿qué sucede fuera de, digamos, el happy path? ¿No? Hay demasiadas, también lo que menciona Jorge, hay demasiadas que no están solucionadas como por ejemplo eh socios ¿No?
+
+ Por ahí Rafa mencionaba que ya existe una iniciativa o una asociación con salud digna creo un laboratorio mencionó o con farmacias de Guadalajara algo así pero eh de dónde de dónde va a caer el insumo ¿No? De los médicos eh ¿Qué pasa con las con la onda de eh los entendiendo, una solución de salud, ¿no? Tendría que estar entrando en este punto alguien de legal, ¿no? Este para que desde este punto sea ya cimentado.
+
+ También entendí que este Alex, ¿no? Mencionó que por el momento es una especie de prototipo, como una especie de prueba, ¿no? De pues muchas veces toda esta cosa es como una bola, una bola de nieve, ¿no? De repente, los stakeholders, direcciones, dicen, ah, sí, está muy padre. Y todo lo que sucede, ¿no? Todo este cimentaje, esta arquitectura, todavía no está solucionada. Creo que va a pasar lo mismo que Total Play Shop, ¿no?
+
+ Entonces, creo que si vamos visualizando este mapa de protagonistas que puedan sumar en la solución, en el inicio.
+
+6:04 - Jorge Hashley Castillo Perez
+Sí, totalmente. Para responder un poquito lo que se mencionó y la postura es que somos intermediarios este entonces un poco que se están aparando en esta en esta postura de intermediarios pero pues sí hay un marco legal que condiciona otras cosas y eso es lo que se va a revisar hoy van a llevar a alguien de legal en en teoría este en las notas, en lo que veas, en el Tick Jump, pues los actores que puedan intervenir, lo puedes ir preparando.
+
+ Creo que eso nos va a servir mucho más adelante.
+
+6:45 - Unidentified Speaker
+Ok.
+
+6:45 - Unidentified Speaker
+Vale.
+
+6:46 - Jorge Hashley Castillo Perez
+Y algo más, si quieren agregar del taller.
+
+6:49 - Jessica Tavira
+Creo que de eso que comentan del marco de la edad, por eso, ya un dito, ¿no? De decirle a Alex si puede ilegal desde ahorita, ¿no? Y como decía Cris, no por el enfoque de decir, ahorita no podemos porque es un hecho que no podemos por cómo está construido y marketplace, sino más bien desde la postura de decir, si queremos habilitar esto, ¿qué implica? ¿No? Porque eso es importante de hacer este viewpoint, tener como bien claro todo lo que implica para poder priorizar y hacer un MVP.
+
+ Decir, ¿sabes qué? Esto nos cuesta o nos puede costar. Tantísimo o no tenemos la capacidad o ABCDFG, que desde un principio son conscientes de que lo sacamos y a lo mejor nuestro ambiente se limita. Voy a surtir recetas, te voy a robar paquetes justamente, no sé, de estudios clínicos y voy a habilitar consulta general, no? Pero de ahí la intención de que para este viewpoint esté alguien adicional o de esos actores que comentaba Jeremy no para sensibilizarnos y poner ahí como.
+
+ Pues está esta nota de cállese, no de no vamos a salir o no se puede poner.
+
+8:04 - Jose Alberto Montoya Santander
+Si yo también creo que incorporar a legal va a ser importante porque al final mencionaban que puede ser mucho no, no, no y no, pero también hay que empezar a sensibilizarlos para ver cómo si podemos hacer lo que tenemos pensado. Yo ayer estuve detectando mucho este tema de la confiabilidad, la confianza del usuario hacia este tipo de servicios. Sí, sí es delicado el tema de la confianza porque salieron muchos temas alrededor de los doctores, cómo son las consultas.
+
+ Ahí sí no podemos nosotros meternos tanto, pero nosotros sí podemos generar de nuestro lado esa confianza. Ahí yo pensaba como en los perfiles del doctor, que sean bastante informativos, que sea clara la información que presentamos, pero pues todo eso va relacionado con el onboarding para el doctor, doctores, etcétera. Entonces, creo que esto que está armando Jessica, ya se lo dije, está buenísimo.
+
+ O sea, creo que no tenían ni idea de cómo se lleva un workshop así. Salieron muy perceptivos. Entonces, quiero pensar que el día de hoy, la continuación de esto, llegan con más ideas para poder refrescar lo que se avanzó ayer.
+
+9:16 - Unidentified Speaker
+Sí, correcto.
+
+9:16 - Jorge Hashley Castillo Perez
+O sea, como mencionan, la clave de hoy va a ser que más allá del no, no, no del marco legal, o sea, ¿desde dónde sí lo podemos abordar? O sea, a mí también me hace sentido que migremos ciertos, cierta parte del marketplace a esto y que sea como justo, ¿no? Tipo farmacia y de servicios médicos, o sea, que ya está incluido en la parte de los servicios de lluvia, pero de pronto se podrían migrar estos componentes hacia esta nueva vertical, desde lo que sí se puede abordar en este momento.
+
+
+
+9:57 - Alan Jeremy Jasso Vargas
+Pero bueno, eso es hipotético.
+
+10:00 - Jorge Hashley Castillo Perez
+Alguien de usted se va a hablar, ¿Verdad? ¿No? No, nada más. Este, oigan, pues, ahora sí, empezar a sacar este componente. O sea, ya en la documentación de CLP hay unos apartados sobre cómo empezamos a mapear la transición hasta esta última capa de profundidad. Pero ustedes que lo han visto con más detalle desde la documentación, bueno, desde el diseño del CLP, ¿cuál es la perspectiva que tienen de cómo podríamos arrancar.
+
+
+
+10:33 - Jose Alberto Montoya Santander
+Yo tengo muchas dudas de PLP, la verdad, porque PLP también es el Store Page, si no mal recuerdo. Entonces también en qué momento es PLP y en qué momento es un Store Page. Pero básicamente, como yo lo veo desde mi lado, es qué componentes van a vivir en esta PLP y empezar a desplegarlos para que podamos tener los responsivos claros y alineados.
+
+11:10 - Alan Jeremy Jasso Vargas
+Yo recuerdo que, bueno, también tengo esas dudas, las mismas que Beto, sobre todo por lo que nos dijo Odi, que a su vez lo entendí que Odi le pasó el mensaje a Jessica y fue el que nos compartió por WhatsApp. Si ese es el PLP, pues nos vamos por esa línea del PLP. Pero yo recuerdo que Jessica ya tenía un poquito de la estructura. Entonces, pues no sé si podríamos avanzar con esa estructura del PLP.
+
+ ¿No tenías algo?
+
+11:52 - Jorge Hashley Castillo Perez
+Es que estoy anotando este Sí, o sea, aquí la clave primero va a ser estandarizar la equivalencia, ¿no? Según la nomenclatura interna de Total Play, a qué se le llama PLP o cómo lo podemos empezar a diferenciar versus la propuesta que ya está en desarrollo. Sí hay un tema de nomenclatura que va a ser importante atacar. Y por un lado, identificar los componentes que ya están en solicitud. Me parece que ya había algunas cosas de PLP, pero como componentes aislados, ¿verdad?
+
+
+
+12:33 - Jessica Tavira
+No, ya PLP de hecho ya está resolvido justo a nivel supercomponente o con placeholders. Más bien ahora es pues entender realmente la lógica y hacer esta distinción entre un PPP que hay que normalmente llegas de ese árbol de categorías versus un SLP, que es básicamente el PPP, pero cuando realizas la búsqueda, justo va a ir buscando no de ese buscador y por tienda. Entonces estamos habiendo de Store Page y un Store Page es más parecido a una página de categorías que a un PDP.
+
+ Entender que queremos atacar.
+
+13:22 - Jorge Hashley Castillo Perez
+Exacto, y para entender que queremos atacar también tenemos, bueno, más bien el punto de partida es definir, más bien identificar cómo se está nombrando y qué equivalencia tiene conforme a la nomenclatura de Total Play. Este ahora, como está operando el nivel cinco actualmente eh pues si tiene diferentes áreas de oportunidades ¿No? O sea entiendo que está replicando componentes o funcionamiento de otras capas pero no tiene su lógica propia es correcta esa hipótesis a ver otra vez reforme yo porque no te estoy cachando cuáles son eh es sobre el nivel de madurez de O sea, si está replicando el funcionamiento de otras capas de navegación, por ejemplo, del nivel 2 o del nivel 3.
+
+ Pero todavía no tiene una lógica específica para esta capa.
+
+14:27 - Jessica Tavira
+Es que en teoría el PPP debería de ser el último nivel de tu árbol de navegación. En este caso debería ser el tendría que ser un PPP, pero un PP también puede ser este. Esta parte podría que accesas desde el buscador en el estricto sentido, eso es una SEP. Entonces entender los dos caminos. Básicamente, su objetivo es mostrarte un listado de productos que pertenecen a cierta. Hacer tu criterio de búsqueda y que tú puedas pulidos justo con los filtros.
+
+ Eso es como el racional de esas páginas. Tener, número uno, a nivel lógico no están 100% pulidos. Va a tener que llegar a una cuando llegas a otra. Y, o sea, según es, o si hay, yo creo que es un principio antes de arrancarnos a seguir con el diseño. El diseño que está a nivel placeholder, creo que número uno es, estandaricemos bien nombres y vemos qué componentes se replican y varía posibilidad si ya pueden consumirse desde un mismo sistema de diseño y que ya no estemos haciendo copy paste de todo, no para que no se nos vayan a la miniatura por ningún lugar.
+
+ Pero uno mapeo de componentes. Número dos, regresarnos para ver si hay algo particular que de de negocio necesiten ver o como prioritario o ven que debería de intentar. Incluirse para nosotros, en todo caso, traer el diseño. Lo único que yo traigo muy presente es incluir los carruseles Einstein a lo largo de cuando se muestra el mosaico de productos. Pero habrá que vaya justamente con negocios y es la única necesidad o hay una necesidad corporaria.
+
+ Es correcto, porque lo que tenemos ahorita es un template armado con lo que tiene Amazon, con lo que son mejores prácticas y con lo que serían recomendaciones nuestras, pero no contempla la capa de que necesita realmente negocio. Y ese PDP, pues ya justamente necesita ajustes, no que de cosas que hemos hecho, de cómo se están mostrando los dados, de cómo se está mostrando el nombre, cuestiones así que no están ahorita dentro de esa primera approach que se hizo de Entonces, bueno, tenemos problemas de cómo lograr la nomenclatura, de definir, o sea, falta madurez en cuanto a la definición del producto, objetivos y necesidades pendientes de cubrir.
+
+
+
+17:12 - Jorge Hashley Castillo Perez
+Ahí creo que estaría bueno tener una sesión con Chris y con Nayeli, tal vez, para empezar a identificar esas necesidades. No sé si se les ocurre a alguien más.
+
+17:26 - Jessica Tavira
+Y que suma esa audie desde ese momento en que nos vayamos a identificar necesidades de negocio, para que también haga su su lista de lo que nos está pidiendo el negocio versus lo que estamos entregando.
+
+17:44 - Jorge Hashley Castillo Perez
+Sí, correcto. Entonces yo voy coordinando eso, también me deja más tranquilo que ya está esto en Placeholder. Puedes hacer, tú me la vista de desktop. Ven que Anabel comentó que estaba muy muy ancho el árbol de categorías a la izquierda.
+
+18:06 - Jessica Tavira
+Pero como lo traemos, ya traemos en todos a tres columnas.
+
+18:12 - Jessica Tavira
+Ya es el mínimo que podemos tener. Ya dos, la verdad es que a nivel visual se acortan muchas palabras o se Ya vamos a ver todo lo demás. Ya no hay manera de recortar. Y creo que el tema es excelente.
+
+18:32 - Jose Alberto Montoya Santander
+Menos. Y como como decía, menos de tres columnas y creo que nos va a impactar en accesibilidad de los textos, se va a empezar a truncar todo el texto y eso es lo que no queremos y mandar a a dos renglones y va a ser un problema.
+
+18:52 - Jorge Hashley Castillo Perez
+Ok. Y agarrémonos de este argumento, o sea, para que estemos alineados, si nos vuelve a preguntar que por qué está muy ancho es esto, ¿No? El tema de accesibilidad, este de evitar romper los textos, etcétera. O sea, y presentar este grid, o sea, no puede haber 2.5 columnas, por ejemplo. Tiene que ser.
+
+19:14 - Jessica Tavira
+Jorge, el concern que tiene Anabel es que se hace muy largo cuando hay muy, muy largas, no? O sea, y que se pasen a dos líneas, que incluso tienes, por ejemplo, moda y luego está moda en zapatos para bebés y que entonces hay ser flexible ese contenedor y no tener delimitado, porque hoy no tiene marketplace, es decir, tanto árbol de categorías como facets ocupan tres columnas, se desborda y despierta todo lo demás.
+
+ Entonces creo que aquí lo que vamos a ocupar a nivel de Yaut, tres columnas, no puede rebasar tres columnas, no puede ser dos y media. Y en el caso que hubiera una excepción de alguna esas palabra tres que columnas supere o supera ese ancho, pues ahí sí se va a ir a dos columnas, pero serían de esas reglas que desde ahorita hay que ir cachando y hay momento de tarea ya decidido, o sea que ese trabajo ya lo revisamos, lo mejor es esto, te hace sentido y listo.
+
+
+
+20:15 - Jorge Hashley Castillo Perez
+Exactamente lo estoy mirando y lo veo súper bien, porque ya ahorita que está este mockup a nivel de placeholder, pues ya se pueden ir actualizando conforme a las necesidades que identifiquemos en esta sesión por definir. Entiendo que también hay que traer los componentes actualizados que ya tenemos mapeados y por otro lado, pues, justo, ¿No? Alinear a las personas involucradas, principalmente y pues eso, o sea, no sé si tengan alguna otra duda o algo por agregar, creo que realmente lo que nos va a dar pauta para continuar va a ser esta sesión, ¿No?
+
+
+
+21:00 - Alan Jeremy Jasso Vargas
+Pues tal vez Eso que ya aterrizamos en el CLP aquí.
+
+21:05 - Jose Alberto Montoya Santander
+Cómo lo que me dicen los componentes? Si ya podemos empezar a armar por lo menos un previo de de PLP.
+
+21:14 - Jessica Tavira
+Yo creo que hay que estabilizar a Beto ya con los componentes como los tienes. Y entonces déjame te actualizo la tabla de que componentes de CEP. Jalo a PEP para que también se vean transversal para hoy de hablar todos los tres. Retomando desde acá, no me lo estoy inventando, no, no estoy rehaciendo el hilo negro, ¿no?
+
+21:36 - Unidentified Speaker
+Sí, de acuerdo.
+
+21:37 - Jose Alberto Montoya Santander
+Sí.
+
+21:37 - Jorge Hashley Castillo Perez
+Sí, no, y es que el reto más grande que yo veo es cómo alinearnos a la operación y a las necesidades que hay, o sea, realmente eso es lo que ha hecho que se extienda esto. Entonces, antes de atacar el diseño justo, bueno, más que lo que ya tenemos identificado que hay que replicar, lo veo súper bien. Y de acuerdo, oigan, me acaba de contactar Udy, que se le pasó la sesión, y...
+
+22:06 - Jessica Tavira
+Pues qué pena. Ya sé.
+
+22:08 - Jorge Hashley Castillo Perez
+Chiquis, no, chiquis, es otra cosa.
+
+22:11 - Jessica Tavira
+Hay para eso de la una, a ver si tengo agenda.
+
+22:15 - Jorge Hashley Castillo Perez
+Pues es que me dijo que cuando tenemos chance, o sea, yo lo movería después de la comida, a las cuatro, para tener chance de preparar el workshop.
+
+22:28 - Jessica Tavira
+Baja y si quieres ahorita de PEP, creo que ya cada uno identificó como sus frentes. Este es lo que hemos visto, entonces creo que podemos. Yo puedo hacer una matriz actualizada, Beto, de decir estos son los componentes de home, los estoy arrastrando hacia ICP, se van así a PEP para que Beto pueda darle prioridad a nivel. Estos ya tienen que estar componentizados y con todas las redes definidas. Y una vez que los tengas y te hace sentido, Jeremy, ya tú haces esa actualización, Jeremy, de los responsivos con estos componentes ya curados.
+
+
+
+23:08 - Alan Jeremy Jasso Vargas
+¿Te hace sentido?
+
+23:09 - Jessica Tavira
+Sí, me hace sentido.
+
+23:11 - Jose Alberto Montoya Santander
+Pero curados, curados. Todavía estamos ocupando muchos frames sueltos. Entonces, solamente ahí con ese warning no tenemos componentes.
+
+23:19 - Jessica Tavira
+O sea, más curado en el sentido de esto ya pasó, todas nuestras reglas ya Es el último, último. Es el chido, ese usamos. Esa versión para imprimir. Qué buena nomenclatura es. Sí, me late.
+
+23:35 - Jose Alberto Montoya Santander
+Ya nada más yo quiero agregar este, porque yo tengo hoy en mis frentes, tengo que emigrar el playbook nuevo al nuevo espacio de Notion. Igual tengo pendiente compartir con el equipo de Anasessi el comparto de nuestra librería versus su librería. Y tengo que avanzar con las tres matrices para Daniela, la de incidencias, la nomenclatura y componentes por nivel.
+
+24:07 - Jorge Hashley Castillo Perez
+Exacto, sí. Sí, entonces, pues justo está en curso esta parte contigo.
+
+24:14 - Jessica Tavira
+¿Quieres que yo busque a Cris?
+
+24:17 - Jorge Hashley Castillo Perez
+¿O prefieres darle seguimiento? Bien, todo. No va a ser malo.
+
+24:22 - Jessica Tavira
+Hoy quiero estar bien. Si quieres, voy a dar el ata de una vez y lo crees.
+
+24:28 - Unidentified Speaker
+Necesitamos hacer esto.
+
+24:30 - Jorge Hashley Castillo Perez
+Notamos si quieres. Gracias, gracias a los tres y seguimos en contacto. Les confirmo cuando tenga esta sesión.
+
+24:37 - Jose Alberto Montoya Santander
+Oigan, solo para agregar hoy este es lo de la sesión, la fiesta de Año Nuevo de la consultora. Entonces voy a estar este o el resto del después de la comida. Voy a apurarme para cerrar los frentes que tengo abiertos y pues para la tarde con la sesión de ODI para lo de CLP. Ahí con el tema de las fichas por componente. No sé si este Jeremy también va a ir para allá o no, pero si no, pues díganme cómo puedo yo facilitarles para la sesión esa información.
+
+
+
+25:10 - Jorge Hashley Castillo Perez
+Ah, cierto. De la fiesta. Jaime?
+
+25:13 - Alan Jeremy Jasso Vargas
+Ahí no entendí cuando comentó lo de la ficha, pero solo Jorge, tú eres cliente telco de TotalPlay?
+
+25:24 - Jorge Hashley Castillo Perez
+Tengo una cuenta, sí, sí puedo decir que sí. Ajá.
+
+25:29 - Alan Jeremy Jasso Vargas
+Entonces no podrías ayudarme con tu celular, no verdad? Para ceder el telco de cliente nuevo.
+
+25:39 - Jorge Hashley Castillo Perez
+porque ya tengo la cuenta. O sea, me tendría que desloguear, pero como no es mi cuenta, este va a estar complicado.
+
+25:47 - Alan Jeremy Jasso Vargas
+Ok.
+
+25:47 - Jessica Tavira
+No te ha ayudado Crisa de, perdón, perdón, perdón. ¿No te ha ayudado Crisa desloguearías? No. Este Cristian. Es que me pasó.
+
+25:55 - Alan Jeremy Jasso Vargas
+Si quieres ahorita. Me pasó esto de Sheila y Sheila no me contesta.
+
+25:59 - Jessica Tavira
+Ay, ahorita voy a, ahorita si quieres, aprovecho mi turno, voy con Cris y busco Ahorita te pasa entonces el número, ¿va? Sí, pero hoy voy a aplicar ya que dijo Navi, me voy a ir a plantar episodios.
+
+26:13 - Jose Alberto Montoya Santander
+Al fin, ya sé dónde está su hogar. Muy bien. Gracias, Jessica. Te acompaño con Chris, Jessica.
+
+26:19 - Jorge Hashley Castillo Perez
+Necesito ver lo del footer.
+
+26:21 - Unidentified Speaker
+Ah, exacto.
+
+26:21 - Jose Alberto Montoya Santander
+¿Cuál es lo de la ficha? Ah, ¿lo de las fichas? Pues, si necesitan algo extra de mi lado, te puedo compartir los links de las tres fichas, la de Secundary, Navbar, Einstein, ¿O hay alguna otra forma? Si me dices, encuentras otra forma, dime y te lo comparto.
+
+26:41 - Alan Jeremy Jasso Vargas
+No, pues con la documentación, ¿no?
+
+26:43 - Jose Alberto Montoya Santander
+Ya tengo acceso a la documentación y ya.
+
+26:47 - Jorge Hashley Castillo Perez
+Y ya está todo planchado. Gracias. Ahorita que van con Cris, le preguntan también sobre la sesión que es como de Discovery y de PLP.
+
+26:59 - Jessica Tavira
+Ok. Así de Cris, oye. Necesitamos esto y luego, Cris, también tenemos estos pendientes. Vamos a divertirnos, tenemos que hablar. A mí me late.
+
+27:10 - Alan Jeremy Jasso Vargas
+Si yo no voy a la gasto de fin de año de la consultora. Se me complican las cosas.
+
+27:19 - Jessica Tavira
+No quiero.
+
+27:20 - Jessica Tavira
+Dime que te cago. La neta. La neta. Sí, sí.
+
+27:24 - Jose Alberto Montoya Santander
+No llevé con toda la esperanza de que fuera Jeremy cualquier cosa, no, él sí sabe bailar.
+
+27:32 - Alan Jeremy Jasso Vargas
+No sabes, lo estoy, lo estoy este, aguantando para de total feliz.
+
+27:37 - Jose Alberto Montoya Santander
+Ah, te estás reservando. Te estás reservando. Va a sacar los prohibidos de ese día entonces.
+
+27:44 - Alan Jeremy Jasso Vargas
+No, yo no voy a poder.
+
+27:46 - Jessica Tavira
+Pero, ¿por qué Selma?
+
+27:48 - Jorge Hashley Castillo Perez
+Selma sí va a vivir. Sí. Jorge igual, ¿no? Jorge.
+
+27:52 - Alan Jeremy Jasso Vargas
+No, yo no voy a ir.
+
+27:56 - Jorge Hashley Castillo Perez
+Bueno, pues muchas gracias. Vale, vale, vale, vale.

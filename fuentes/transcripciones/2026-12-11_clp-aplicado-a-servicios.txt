@@ -1,0 +1,357 @@
+CLP aplicado a Servicios
+Fri, Dec 11, 2026
+
+0:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Nos vemos.
+
+0:50 - Unidentified Speaker
+Y casi no hay gente, ¿verdad?
+
+0:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cómo estás?
+
+1:05 - Unidentified Speaker
+¿Sí?
+
+1:05 - Alan Jeremy Jasso Vargas
+¿Ustedes me escuchan? Sí.
+
+1:09 - Alan Jeremy Jasso Vargas
+Hola, Jeremín.
+
+1:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Hola, lluvia.
+
+1:12 - Alan Jeremy Jasso Vargas
+Buenos días.
+
+1:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Te voy a llevar a a la televisión.
+
+1:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, listo, ya estás. Que estamos viendo en la tele. Listo, ya ya estamos listos, si la pantalla y vamos explorando junto con Yuvia.
+
+1:37 - Unidentified Speaker
+Sí, un momento ¿No?
+
+1:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Aunque esta tele me sirve más ágil que la de la sala tres. ¿Ah sí? Aquí estaba proyectando y se me atoraba y eso.
+
+1:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Pues aquí nos veremos entonces.
+
+1:53 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, sí está más práctico por acá. Eh mira Jeremy nos ayudó a preparar este de servicios que, bueno, ya está renombrada como experiencias. Empezamos con el Hero Banner y ya estábamos aplicando los componentes que estamos proponiendo y que ya se encuentran en desarrollo, como estos carruseles de categorías, un bento con productos para posicionar. Sé que en tu caso puede haber algunos productos que necesiten algún comportamiento o algún naming diferente, pero ahorita lo estamos revisando tal cual lo traemos y cómo se está produciendo.
+
+ Esto te lo podemos compartir en PDF para identificar necesidades o comentarios que tú tengas más puntuales. Exacto. Tenemos un carrusel de los productos más vendidos que también ahí justo nos gustaría también empezar a identificar cuáles productos pueden tener variables. Ahorita todos tienen el botón de sumar al carrito, pero si hubiera algunos que tengan personalidad sería bueno empezar a rastrearlos, porque también de nuestro lado ya tenemos identificada esa necesidad para otras verticales.
+
+
+
+3:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Personalizantes refieres, perdóname, ¿a poder seleccionar las tiendas?
+
+3:07 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Este, no, o sea, las variantes, ¿no? O sea, por ejemplo, cuando es en moda, una playera la puedes cambiar de talla o de color.
+
+3:16 - Alan Jeremy Jasso Vargas
+Este, como algo parecido a esto. En este caso. El usuario puede seleccionar por tipo de color, no? Ese es un ejemplo en esta parte. Creo que a veces se refiere Jorge. Exacto. Desde el momento en servicios no tengo como una variante de ese tipo.
+
+3:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Lo que tengo y por eso preguntaba era si pude seleccionar la tienda, porque en Sportio puedes seleccionar la tienda y Wax Revolution, también podrías seleccionar la tienda. No sé si en el caso de servicios es lo que aplicaría en este caso.
+
+3:54 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, pero justo también ahí traemos una duda. Bueno, puedes ver que tenemos el carrusel de lo más vendido, tiendas oficiales, marcas destacadas.
+
+4:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Qué diferencia hay entre tiendas oficiales y marcas destacadas?
+
+4:06 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+En marcas, bueno, para tu vertical justo también es una duda que podríamos tener. Para otras verticales, una marca puede ser una marca oficial puede ser vendida por diferentes sellers o por diferentes tiendas ok por ejemplo tenis no sean otros marketplaces podría ser nike lo puedes comprar en innova en diferentes tiendas no es una misma marca y tiendas oficiales pues justo es eso no sé ya sea una tienda oficial de una marca o una tienda oficial que tenga diferentes marcas aquí en servicios todas serían tiendas oficiales no tengo como esa Marca destacada.
+
+
+
+4:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Para mí marcas destacadas serían como las más importantes. Sí, y entonces justo en tu caso tal vez marcas destacadas no aplicarían, ¿no?
+
+4:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Creo que no aplicarían.
+
+4:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Solo tiendas oficiales. Este, ok. Sí, porque, por ejemplo, Travel Mist, todo lo que compras en Mist, solo lo puedes comprar en Mist. Claro, y ahorita no. Y en Travel, también, las empresas solamente las puedes comprar en Travel. En Royal Vacation, pues obviamente nada más serían la tienda oficial a lo mejor de Royal, pero los productos que tenemos nosotros nada más aquí.
+
+5:14 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Digo, tomando como ejemplo las que mencionas y por lo que me comentas, no creo que ese criterio no aplicaría. Exacto, justo lo podemos ir rastreando. También entiendo que hay una limitante, que si no hay al menos 50 productos de una marca, perdón, de una tienda, no se sube como tienda, ¿no? Pero en tu caso no aplica.
+
+5:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+En mi caso tampoco aplica, porque Total Fleet Travel nada más es una membresía, y está abierta. ¿Qué otra? Acuario Michin. Solamente es un paquete que tenemos y también tiene su tienda. ¿Qué otra tenemos igual? Michin y solamente creo que esas dos. Si no, conmigo tampoco aplicaría esa regla.
+
+5:51 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, entonces también tendríamos que ver cómo abordarlo, o sea, para que sí puedas poner tiendas oficiales, aunque no cubran los 50 productos, ¿no? O sea, a lo mejor necesitas necesitan algún tipo de tarjeta más visual, lo podemos ir rastreando sobre la marcha, pero ya estamos identificando estas dudas. Luego en productos destacados son aquellos que se pueden posicionar o que les interesa darle más peso, como lo que nos comentabas de Sportium.
+
+ ¿Puedes bajar un poco más, Jimmy? Y esta sería la navegación de nivel 1. Ahorita, esta propuesta está a nivel de desktop. Todavía no vemos... Bueno, tenemos las variantes de otras verticales para mobile y tablet, pero queríamos mostrarte esta navegación. Yo no sé si es la tele o...
+
+6:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Es que la parte de arriba como que la veo muy oscura. ¿Tú escribes tus experiencias como que el rojo lo veo muy como café?
+
+6:56 - Alan Jeremy Jasso Vargas
+Pues soy yo. Esto es un... ¿Te refieres al banner? ¿A este?
+
+7:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, fíjate, como que esta sección de aquí...
+
+7:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+A ver, me voy a traer a esta pantalla.
+
+7:06 - Unidentified Speaker
+Como...
+
+7:06 - Alan Jeremy Jasso Vargas
+Sí, tal vez puedo ver que sí es la televisión, ¿verdad?
+
+7:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, porque sí. ¿Y por qué el rojo? Siento mucho predominio de rojo y me remite mucho, a lo mejor porque yo estoy muy casada con eso, pero me remite mucho a Cinemix.
+
+7:22 - Alan Jeremy Jasso Vargas
+Ah, lo que pasa es que retomamos el estilo visual del home, Home de Twitter Play Shop. Están implementando pues esta estrategia navideña y la trajimos al primer nivel. Ajá.
+
+7:33 - Alan Jeremy Jasso Vargas
+Sino en cuanto está, como lo ves pintado, es una propuesta, pero realmente la línea vendría desde Design.
+
+7:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, exacto. Yo dejo como para el ejemplo y así. Exactamente.
+
+7:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, pero a mí ahorita, te digo, a lo mejor yo estoy muy casada con el tema, pero yo a mí dije Cinemix, porque está en todos lados.
+
+7:54 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+que justo son reglas que también tendríamos que ir mapeando para tu vertical, ¿no? O sea, que de pronto hay marcas que ya tienen cierta tendencia. O sea, si ves palomitas y rojo, piensas en Cinemex.
+
+8:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, yo luego me fui para allá. Aunque está la maleta y todo, no alcancé como a... Como a cachar esa diferencia. Eso lo tendríamos que ver más con comercial, pero creo que está bueno.
+
+8:15 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, también si en algún momento hay una campaña que sea muy azul y pones palomitas, pues vas a pensar en Cinepolis.
+
+8:22 - Unidentified Speaker
+Justo.
+
+8:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Es que aquí creo que en esta vertical habría que encontrar a lo mejor como algo muy neutro, un color a lo mejor no sé, muy neutro para que pueda ser como, no te remite solamente a una marca, sino como a una identidad como tal de experiencias, creo yo. Porque conviven demasiadas categorías diferentes como en un solo rubro, siento, ¿no?
+
+8:47 - Alan Jeremy Jasso Vargas
+Entonces. Ok, sí.
+
+8:48 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Yo creo que se va a checarlo con marketing y comercial. Sí, yo soy comercial. Ah, bueno, con marketing, ¿no? Con diseño, para que tengan presente esta parte. Luego, ya cuando nos vamos a nivel 2, pues puedes ver que tenemos un banner de subcategorías. Aquí se pueden posicionar tiendas o otras. Bueno, ahorita las tenemos como subcategorías, pero podrías poner, por ejemplo, cines, experiencias, salud, etcétera.
+
+ Hay un vento de productos que se pueden posicionar también. Y puedes escribir un poquito más. Acá también estábamos proponiendo otros carruseles, pero justo tenemos este tipo de dudas de los namings, ¿no? De tiendas y marcas, ¿cómo aplicaría contigo? Yo ya lo tenemos ahorita más rastreado, pero si encuentras que hay necesidad de cambiar estos componentes de naming, pues lo podemos ir también subiendo con UX para que andan personalización adecuada.
+
+ Y finalmente tenemos el nivel 3.
+
+9:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Sí, verdad?
+
+9:51 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Es el último nivel, Jeremy? Sí, exacto.
+
+9:54 - Alan Jeremy Jasso Vargas
+Es donde ya el usuario, el ejemplo de este flujo es donde el usuario ya localizó la tienda, que es Sportium. Y esta es como la página vestida o diseñada de acuerdo a la marca de la tienda, Sportium.
+
+10:10 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, y justo esto es lo que ahorita estamos posicionando, o sea, como vertical para todas las categorías, pero a ti te justo ayudaba y son otras necesidades las que tenemos que atender de este lado, entonces creo que ya con este ejemplo puedes darte un panorama más claro, ¿no? De las posibilidades que tiene. Claro.
+
+10:39 - Unidentified Speaker
+Y ajustes que puedas necesitar.
+
+10:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Cambió muchísimo.
+
+10:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, se ve súper diferente.
+
+10:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Porque aquí ya le estás dando nada más al cliente, no solo la oferta que yo traigo, sino como que también estás dando como el contexto de todo lo que puede encontrar dentro de Sportium, si adquiere alguno de estas, alguna de las ofertas nuestras, ¿no? Sí, exacto.
+
+10:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Si estoy diciendo bien la lectura? Sí, sí, exacto.
+
+11:03 - Alan Jeremy Jasso Vargas
+Sí, digamos que una situación real.
+
+11:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Le estás dando más información. Contexto.
+
+11:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Perdón Jeremy, te interrumpí.
+
+11:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No.
+
+11:09 - Alan Jeremy Jasso Vargas
+Si digamos que en una situación real, o sea, el usuario o el cliente llega a la tienda, ¿No? Al establecimiento y pues se va enterando este, de qué es lo que está ocurriendo con ese, con ese establecimiento. En este, en este caso Sportium. Digitalmente, pues entra a la página específica del seller que es Sportium y navega y comienza a enterarse cuál es la oferta de Sportium, cómo, cómo mencionaste.
+
+
+
+11:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Si no es como la lectura de que entras, ves que es como de lo, siento como que vamos a lo general a particular.
+
+11:42 - Alan Jeremy Jasso Vargas
+Exacto.
+
+11:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Como todo esto, tú puedes tener acceso y hasta abajo viene la oferta en donde tú ya puedes decidir, ya que viste y te enamoraron, ya decides la compra.
+
+11:53 - Alan Jeremy Jasso Vargas
+Exacto. Sí. Y esa sería la misma lógica de tus otros. A todas las.
+
+11:58 - Unidentified Speaker
+Exacto.
+
+11:58 - Alan Jeremy Jasso Vargas
+Las otras ahora experiencias. Creíamos que ya no iban a ser servicios, experiencias. De hecho, ya viene nombrado la categoría de esas experiencias. Digamos que en belleza, si el usuario entra a belleza, a lo mejor pues entra a una estética de acuerdo a los sellers que tú tengas ahí ubicados y entraría aquí a particularmente al establecimiento de esa estética. Y navegaría sobre toda la oferta o valor de la estética.
+
+ Patética. En este caso, como te digo, maquetamos es por ti.
+
+12:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, la verdad, eso se ve súper padre.
+
+12:37 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, y esto también ya empieza a resolver la necesidad que tengamos identificada de darle más contexto, este valor visual, que sea más inmersivo, que te invita a descubrir las experiencias, este, y realmente de ahorita lo que estoy pensando también es que a la par que profundicemos en estas propuestas, lo que viene para nosotros es la PLP, pues también implicaría ajustes para tu vertical. Exacto. Vamos a hacerte esta presentación y cuando lleguemos a PDP, también mostrarte cómo se podría ver una PDP de la vertical de servicios y los ajustes.
+
+ Que justamente iba para ella, porque sé que esto aplica para CLP, ¿no?
+
+13:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Exacto. Va a cambiar muchísimo, entonces va a ser como un contraste muy cañón entre que el cliente entre y vea esto y vea la aplicación, va a decir... También así son... Me refiero a cómo está actualmente, ¿no? A tu cuenta, liberamos esto, ¿no? Y ya entra el cliente y lo ve y dice, wow, está increíble. Y entro a la aplicación y voy a ver como algo súper diferente. Y la intención sería que vieran lo mismo, ¿no?
+
+ Sí.
+
+13:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Nada más que con otra construcción.
+
+13:42 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, la misma. Pues, mira, ahorita también estamos mapeando cómo empezar a homologar las dos experiencias. Este también es un proceso que traemos un poco, que nació esta semana esa necesidad. Bueno, ya existía la necesidad, más bien ya ya se planteó cómo podemos empezar a homologar las dos propuestas, los dos productos. Estamos en curso de eso, realmente ahorita no, en cuanto a homologación no te puedo dar como un avance de cómo lo podríamos empezar a abordar, porque es otro equipo de diseño, pero pues sí, digo lo que sí te podría ayudar más adelante es ver cómo queda el responsivo para teléfono.
+
+ Claro. Y también nuestra idea un poco es que eso de pauta para para el tema de app, pero ahorita no tenemos en curso un mecanismo para homologar. Es que hay alguien que dice cualquiera en Tepego, no sé quién sea cualquiera.
+
+14:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No, pues la verdad es que se ve muy padre. Siento que ya tiene como vivo y aparte es el primer approach, pero siento como que tiene personalidad, ya tiene como como cara, como cuerpo, como que ya dices, ah, ya estoy llegando a un lugar estoy viendo marcas ahorita como se trata en el CLP, no están siendo marcas y ofertas, nada más, sino que ya tienen como presencia y personalidad cada una de las marcas dentro del CLP.
+
+
+
+15:03 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Exacto, sí, sí que es lo que nos interesaba, ¿no? Esta parte de que fuera navegable, explorable, que te invita a descubrir, este, digo, también de nuestro lado hacía falta hacer este ejercicio de cómo quedaba con tu vertical. Sí.
+
+15:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Pero pues eso. Le daba miedo, ¿verdad? Servicios. Es que es grande.
+
+15:20 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Es como muy diferente, pero sí veo que empieza a cubrir estas necesidades.
+
+15:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, ya empieza a tener como forma, ya empieza a tener como estructura, ya empieza como a tener hasta cierto sentido también. Es muy padre.
+
+15:34 - Alan Jeremy Jasso Vargas
+Muchas gracias, Jeremy. No, gracias a ti. La retro que nos compartes, como menciona también Jorge, otro pendiente que tenemos es el PLP. Esa página creemos que es importante para explicar la vertical de experiencias. Yo creo que pues la siguiente semana estaríamos trabajando con eso, el equipo, y podríamos también presentártelo. A mí lo que se me ocurre es compartirte la URL. La vez pasada nos platicaste que sí trabajas con Figma, entonces puedes entrar a Figma y hacer comentarios.
+
+ A lo mejor se te viene a la mente alguna otra corrección en los diferentes niveles y nos apoyas con tus comentarios y nosotros entramos y hacemos el refinamiento. ¿Te parece? Claro, con mucho gusto, sí.
+
+16:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, sí, pásenme la URL, yo lo reviso. Creo que esto ya lo vi yo. ¿Quién seguiría ahora de verlo? Digo, ahorita van a ser como los ajustes, por ejemplo, de que marcas destacadas no, sino que no vamos a ir por tiendas oficiales.
+
+16:32 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ahorita estamos en handoff de este entregable. Ya se están desarrollando algunos de los componentes. Entonces, también la siguiente semana podríamos darte visibilidad de en qué vamos, cómo se están implementando estas mejoras y que puedas hacer pruebas de este ya productivo o en preproductivo dependiendo de cómo sea el proceso, pero si en realidad esto también ya está sucediendo, pero digamos a nivel de componente, al nivel de lógica de que tú veas esta pantalla bonita, todavía está en curso, pero damos mis ideas la siguiente semana.
+
+
+
+17:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Les pregunto porque me gustaría también si pudieran verlo Cristina nuevamente, no sé si tuvieron oportunidad de tocar base con la información anterior.
+
+17:10 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No, con Cris en específico con este tema no. Pero también lo que estamos haciendo, bueno, estamos haciendo un piloto de que los jueves tenemos una alineación de nuestra célula y el producto de Marketplace. Queremos traer a stakeholders para hacer validaciones, revisiones sobre la marcha, ¿no? Ah, sí. Si quieres, te podemos incluir en la siguiente semana. Y ya sea, Vances, los presentamos contigo, con Cris, con Alex, y los debatimos.
+
+
+
+17:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, porque les reitero mucho a Cris, porque en su momento haberse lo encargó a Cristina, entonces sí me gustaría que estuviera totalmente como inmersa en esta parte y si también se pudiera como incorporar Faustino, estaría fabuloso. Ah, ok. Sobre todo porque Faust trae como otra visión, trae como los ojos mucho más frescos. Cris y yo, o sea Cris porque se lo pidieron yo, porque soy la encargada, ¿no?
+
+ Pero pues ya estamos yo siento como muy viciadas con todo el tema y él con ojos nuevos a lo mejor podría identificar algo que yo a lo mejor no estoy viendo y creo que podría aportar mucho. Eso por una parte y el tema que sí les encargaría Yo sé que ahorita lo están enfocando mucho a Navidad y así, pero si pueden ir explorando y ya para ese momento pudieran tener algo más neutro en el color de la parte de arriba del baño del giro, si se puede.
+
+ O sea, como decir, esto ahorita es como la propuesta por Navidad, por todo el arte que ya traen. Sin embargo, hemos pensado que podría haber algo más neutro.
+
+18:31 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿En qué instinto en esa reunión estaría bueno definir bajo qué reglas va a aplicar marketing? Este, pero sí, o sea, lo veo bien que partamos de este ejemplo, para identificar esta, o sea, sí me gustaría representar este ejemplo en rojo, porque estamos identificando que a partir de esto se pueden dar interpretaciones diferentes.
+
+18:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Bueno, también podríamos, ok, perfecto, entonces a tu punto a lo mejor también podríamos ver si reaccionan como reaccioné yo. Y dicen, ¿qué hace Izinemex?
+
+18:59 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, sí, justo, o sea, creo que antes de vestir diferente, mejor plantemos este escenario, porque justo O sea, las necesidades de esta vertical van a requerir otras reglas de marketing, por ejemplo, para las imágenes.
+
+19:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Perfecto.
+
+19:14 - Alan Jeremy Jasso Vargas
+Está bien. Súper. Súper, chicos. Vale.
+
+19:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pues creo que también ese mismo jueves, Jorge, podríamos llegar con el PLP y también ya.
+
+19:23 - Alan Jeremy Jasso Vargas
+Ah, un PLP aplicado, estaría bien.
+
+19:26 - Unidentified Speaker
+Sí.
+
+19:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí. Me late.
+
+19:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Vale.
+
+19:28 - Unidentified Speaker
+Y lo mostramos el jueves.
+
+19:30 - Alan Jeremy Jasso Vargas
+Jueves dieciséis. Sí.
+
+19:32 - Alan Jeremy Jasso Vargas
+Dieciséis. Diecisiete.
+
+19:33 - Unidentified Speaker
+Diecisiete.
+
+19:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, súper. ¿Por qué?
+
+19:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Qué creen?
+
+19:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Me voy de vacación. Qué bueno.
+
+19:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cuándo te vas?
+
+19:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Voy el 18 y regreso el 4 de enero.
+
+19:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ay, qué padre.
+
+19:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Entonces se van a librar de mí unos días. Va. Espero que avancen mucho.
+
+19:49 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Pero entonces, si podíamos verla antes. Va, mientras te subo a la sesión del siguiente jueves. Va. Ok. Perfecto. Y Jeremy, ¿puedes mandarle este link y la descripción del avance en el mismo correo que hemos compartido? Ok. Que no me acuerdo si está en la cadena. Ahorita checo. Va. Sí.
+
+20:05 - Alan Jeremy Jasso Vargas
+Lo agrego allí en ese iglo.
+
+20:07 - Alan Jeremy Jasso Vargas
+Va.
+
+20:08 - Unidentified Speaker
+Gracias, Jeremy.
+
+20:13 - Unidentified Speaker
+Gracias.

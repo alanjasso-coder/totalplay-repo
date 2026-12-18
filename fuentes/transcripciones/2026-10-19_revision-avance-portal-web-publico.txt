@@ -1,0 +1,1263 @@
+Revisión Avance Portal Web Público
+Mon, Oct 19, 2026
+
+0:04 - Rafael Rocha Castellanos
+Hola. Ahora, ¿qué tal?
+
+1:07 - Unidentified Speaker
+¿Cómo están?
+
+1:09 - Rafael Rocha Castellanos
+Bien. Creo que estamos tú ahorita y yo apenas. Creo que está, sí, en el asistente.
+
+1:22 - Iván López
+Sí, se va a conectar.
+
+1:26 - Rafael Rocha Castellanos
+¿Vamos a hacerlo en sala o no? No, porque es lunes.
+
+1:33 - Iván López
+Sabes que el lunes, este, la, para la sala comercial.
+
+1:40 - Unidentified Speaker
+No sabía eso.
+
+1:42 - Unidentified Speaker
+Bueno, tal como, tal como.
+
+1:45 - Unidentified Speaker
+Bueno.
+
+1:46 - Unidentified Speaker
+¿Qué tal nubre hoy? Tu vestimenta.
+
+1:50 - Iván López
+Sí, ¿verdad? Hoy vengo más elegante.
+
+1:54 - Iván López
+Ha muerto mi paciencia.
+
+1:57 - Iván López
+Estoy de luto por mi paciencia.
+
+2:00 - Unidentified Speaker
+Estoy ya...
+
+2:02 - Iván López
+Estoy pensando en multiplicar porque está cañón. Creo que hubo una sesión con contrast, ¿no?
+
+2:11 - Rafael Rocha Castellanos
+Me dijo que iba a ver, pero no me ha dicho todavía. Que también me quedé esperando a Mario. Cuando me dijo lo de cómo se llama el desglose, entonces también le encargué a Bárbara y a Pablo que lo harán con compras. Ya la negociación ya fue hecha y tienen desglosar.
+
+2:37 - Iván López
+De hecho, te tengo que pedir, no se me olvidó totalmente.
+
+2:42 - Rafael Rocha Castellanos
+Tengo que pasarlo del prototipo. Ahorita te lo paso. Sí, porque yo recuerdo en mi cabeza tenía 200.000.
+
+2:51 - Iván López
+Ahora me echas crítica con otros temas pero ni lo miro.
+
+2:57 - Rafael Rocha Castellanos
+Pero ahorita hoy te lo mando sin falta. Oye, ¿me acuerdas que el otro día no te llevaron a ver el fantasma en la ópera? Ya he ido ya una vez. Sí.
+
+3:14 - Iván López
+Sí, ya se acabó, pero sí fue una vez, estuvo bueno.
+
+3:22 - Rafael Rocha Castellanos
+Nunca he ido y no sé.
+
+3:27 - Iván López
+Nunca me llamó la atención.
+
+3:30 - Jeremy
+¿Qué onda Jeremy? ¿Cómo estás? Hola, buenas tardes. ¿Qué tal?
+
+3:38 - Unidentified Speaker
+Buenas tardes.
+
+3:39 - Iván López
+Ya estoy ¿Cómo les fue, Rafael, con la sesión de revisión de diseño?
+
+3:47 - Rafael Rocha Castellanos
+De lo de la Home, me refiero. Sí, lo que, fíjate que de las observaciones, igual a lo mejor voy a explicarnos mejor ya sobre eso, porque si ni platicábamos nosotros es que, una, los colores escogidos, dependiendo de la pantalla en la que lo vieras, en unas pantallas sí se veían bien chingándose los ojos.
+
+4:10 - Iván López
+Ok.
+
+4:11 - Rafael Rocha Castellanos
+Lo que le decía es que a ver si jugábamos con una versión, nada más por comparar y que la vean a ver, un poquito menos brillante. Los veíamos en la pantalla de Beto y se veía bien, incluso entrábamos cada quien en su máquina y se veía bien, pero en la pantalla sí se veía desvomilado.
+
+4:39 - Iván López
+En la de la pantalla de televisión, ¿te refieres? En la sala de juntas.
+
+4:47 - Rafael Rocha Castellanos
+Sí, normalmente está bien complicado regular un poco esos colores, pero bueno, sí podemos buscar una gama más. Y la otra es el tema de tipografías, ¿no? Como la estábamos usando, parecía que había más tipografías, pero aparentemente todo se va a esclavar en dos en diferentes grosores y eso, pero por como se estaban usando parecieran tantas, parecen más. De hecho fueron solamente dos, la estándar y la otra.
+
+ Y la corrección de copy tú sí teníamos de acuerdo con 10, ¿no? En las propuestas estaba revisando con con el más este y yo sí le dije sabes que una vez porque estábamos lo que estábamos proponiendo es que en los banners de tiendas oficiales como que homologar un poquito para tratar de poner una línea para que no brinque tanto entre uno una marca y otra en el tema de colores y la verdad es que en la realidad en la práctica es que las marcas van a poner lo que quieran ahí porque justo es el icono de tienda oficial e incluso si vendemos ese espacio con mayor razón van a querer poner lo que les dé la gana.
+
+
+
+6:22 - Iván López
+Te refieres al carrusel del logo de marca o al carrusel de componentes con la portada de la tienda de las marcas?
+
+6:30 - Rafael Rocha Castellanos
+El carrusel de tienda oficial.
+
+6:31 - Iván López
+Sí, o sea que él tiene una imagen de la tienda.
+
+6:36 - Rafael Rocha Castellanos
+Hay que tenerle el device.
+
+6:37 - Iván López
+Lo que le comentaba el equipo, yo creo que ahí lo que importa es una imagen potente, pero no la distorsionemos con nada, pues es el loguito abajo y lo que pongan. Lo que hay que definir ahí, que es algo que igual lo podemos ver después de lo del brief, un manual de uso, de que si está permitido y que no, porque si no va a ser el mal, no?
+
+7:06 - Rafael Rocha Castellanos
+Que si a lo mejor podemos, o que si no, a lo mejor colores, eso a lo mejor, pues este, el tipo de tamaños, este, eh, cortes, no? O sea, más, más como una recomendación.
+
+7:18 - Iván López
+Sí, yo creo que está, está importante. Vale, súper, súper bueno.
+
+7:22 - Rafael Rocha Castellanos
+Me gustaba además la idea, lo que sí, y si no brinco, no sé dónde está Cristina, porque no sé dónde están los demás.
+
+7:31 - Iván López
+Al equipo de diseño ya les avisé, ya les mandé la liga por acá, de todos modos.
+
+7:37 - Rafael Rocha Castellanos
+Pero no lo esperan en ese lugar, se han debido a la sala.
+
+7:42 - Iván López
+Igual están esperando ahí la sala, a ver si terminan los detalles.
+
+7:47 - Rafael Rocha Castellanos
+No, es que la mañana no la usaron, entonces a lo mejor no la están usando ahorita, No sé si está apartado pero no veo ni a Beto ni a ¿Y a Jess?
+
+8:24 - Unidentified Speaker
+¿Y a Cristina tampoco?
+
+8:26 - Rafael Rocha Castellanos
+Cristina está como acá en una zona de apuntes, pero me da la impresión que son sellers. ¿Y a Alejandro? A ver.
+
+8:42 - Iván López
+A lo mejor les han absorbido a todos al guardanavel.
+
+8:50 - Rafael Rocha Castellanos
+No, no, estaba vacío también. No sabes que creo que había una reunión a las cuatro y media a la que no estoy invitado. No sé por qué es presidente que están en eso. Bueno, eh?
+
+9:04 - Iván López
+Igual podemos avanzar con otro tema, porque ya he visto trabajando más en el tema del login.
+
+9:11 - Rafael Rocha Castellanos
+A ver si quieren, igual lo revisamos, no? Mientras.
+
+9:15 - Iván López
+Si quieres, hablamos por ahí. Lo que no sé es si el equipo de Alejandro tampoco.
+
+9:23 - Iván López
+O sea, igual está con Alejandro también en esa reunión.
+
+9:28 - Iván López
+Es lo único que se me ocurre. Pero ya no está contestando.
+
+9:34 - Rafael Rocha Castellanos
+Ya Jess acaba de decir ok, ok, pero no sé muy bien dónde están.
+
+9:50 - Iván López
+Es que dicen que ya estaban en la sala, Es que dicen que ya estaban en la sala, pero ya han pasado. Pero si está libre, la pueden usar o qué hacemos?
+
+10:16 - Rafael Rocha Castellanos
+Quieren reubicarse en la sala, Rafael?
+
+10:19 - Iván López
+A ver a este. Perdón, es que pudieron piso 2. No sé qué pasó. Igual es que tú eres quien te va a decir que tú no estás en la sala. Sabes que yo soy el bicho. Es verdad.
+
+10:34 - Rafael Rocha Castellanos
+En tres días en la sala del piso 2? Pero pues tampoco se conectaron ellos. Qué turros. Me llevo la bocina porque seguramente ni va a tener pantalla esa cosa. A ver, vale. Piso 2. Piso 2 a la. Sí, sí, sí.
+
+11:26 - Jeremy
+Y ahora una pregunta, del prototipo de registro y el login oculto, la imagen del panel esperado? No, no esperamos. Estamos explorando.
+
+11:39 - Iván López
+A mí me gusta, es lo que te digo, pero...
+
+11:45 - Jeremy
+¿Sabes cuando me dijiste que la idea era como poner en primer plano el objeto que presente por dentro del usuario? A lo mejor podría darle más realismo a ese...
+
+12:01 - Jeremy
+Yo creo que es una cuestión del estilo.
+
+12:05 - Iván López
+A lo mejor es una cuestión de hacerlo realista para que no haya tanto choque. Por eso te digo que yo creo que de momento quedamos así y validamos. Ya nos regresamos porque estaba ocupado. Rafael, me dices...
+
+12:22 - Rafael Rocha Castellanos
+¿Puedes hacer la prueba de esto que acabamos de contar con la imagen de la tarjeta y de seguridad?
+
+12:50 - Iván López
+Tienes pensado que proyecte tal cual el prototipo y que clique o que solo muestre las pantallas?
+
+13:01 - Jeremy
+Navegación de pantalla está bien, lo que tú prefieras.
+
+13:07 - Iván López
+Yo creo que navegación se entiende mejor porque son muy simples y es más fácil, así que no te preocupes. Hola Nallely, ¿nos escuchas?
+
+13:28 - Unidentified Speaker
+Hola Selma, ¿también?
+
+13:30 - Iván López
+¿Qué tal? Igualmente. Selma, ¿tú también? Hola Iván, buenas tardes. Sí, aquí estoy.
+
+13:37 - Selma Cervantes
+Buenas tardes. Buenas tardes.
+
+13:39 - Unidentified Speaker
+Buenas tardes Beto.
+
+13:40 - Iván López
+Vamos a esperar a que se una todo el mundo porque hay de confusión con las salas.
+
+13:59 - Unidentified Speaker
+Hola, Jess, ¿cómo estás?
+
+14:08 - Unidentified Speaker
+¿Nos escuchas?
+
+14:14 - Unidentified Speaker
+Listo.
+
+14:15 - Iván López
+Entonces, Rafael, ¿ya estamos todos o esperamos? Me falta del equipo de producto y todo el mundo.
+
+14:22 - Rafael Rocha Castellanos
+Y de Cristina creo que está solamente Nallely, no sé si se vaya a preguntar.
+
+14:28 - Iván López
+No, del show, que está teniendo gente en una sala. Ok, de acuerdo. Vale, ¿y de Alejandro y Adrián, Odilia, etcétera?
+
+14:37 - Rafael Rocha Castellanos
+Alejandro ya es allí conmigo, Odilia Ok, entonces, ¿estamos listos para empezar? ¿Igual está escondido atrás de la pantalla?
+
+15:16 - Unidentified Speaker
+Sí, sí hay.
+
+15:20 - Unidentified Speaker
+¿Sí?
+
+15:21 - Rafael Rocha Castellanos
+Sí, sí. Ok, entonces sí, ya están perdidos. Están en retroceso. ¿Sí? No, pues yo tengo que comentar. Cuando conozco, yo como que aquí le traje esta bocina, igual. Está cambiando. ¿Viste tu economía? Sí, sí, están conectados. No, por cierto. ¿Con qué sesión estamos? Para entender. ¿Es para visitar la cuenca? Acá en la cuenca. ¿Tenemos dos? Tenemos dos aparecidos. ¿Lista?
+
+17:18 - Unidentified Speaker
+¿Listo?
+
+17:20 - Iván López
+Sí. Vale, gracias. Ahí está, perfecto. Sí, lograron caerse un trozo, la verdad.
+
+17:41 - Iván López
+Ahí está. Bueno, pues comenzamos si quieres por la… vamos a comenzar por la home. Creo que es uno de los requerimientos que más urgente trae por lo que me comentó Nave en la semana pasada. Entonces el equipo está trabajando… el viernes cerró de hecho ya una nueva versión de la home con diferentes elementos visuales. Así que, Beto, si quieres cuéntanos un poquito qué se ha concluido hoy, porque creo que han tenido una revisión interna y cuáles son los siguientes pasos.
+
+ Y ya está listo todo para documentar y enviar a sistemas.
+
+18:15 - Unidentified Speaker
+Porfa.
+
+18:16 - Beto Santander
+Claro, yo creo que si vale la pena que platiquemos sobre esto, porque hubo algunos comentarios sobre lo que se entregó. Quiero hacer un pequeño recap rápido de lo que se entregó el día viernes para que tengamos como claridad y tengamos como este punto de partida. Entonces, para esto les presento este primer versión, que es lo que cerramos el viernes. Se concluyó la modificación de algunos como lo son el banner secundario que tenemos en la parte de abajo después del giro banner.
+
+ Se amplió el tamaño para que podamos darle un poco más de protagonismo al producto que tengamos en esa sección o productos. Enseguida tenemos los cards de categorías. Seguimos con un banner. Esa lógica va a continuar. Ya nada más fue un ajuste visual, un ajuste del componente. Se definieron los colores para esta sección. Que van a ser configurables por parte del equipo de marketing. Y en la parte de abajo tenemos también esta sección donde tenemos estas categorías.
+
+ Aquí, como ven, el componente ya tiene una presentación diferente. La idea es que podamos presentar por color las categorías y tener como bodegones para estas secciones. El clic de este componente te manda a explorar el Y como ven, aquí tenemos un pequeño cambio con el tema de la tipografía. Estamos ocupando Manrope en todo el sistema, en estos componentes. La idea es que para estos componentes podamos tener opciones de incluir la tipografía que Marketing vaya a ocupar también para sus runners, para unificar el lenguaje y unificar la comunicación.
+
+ Enseguida tenemos Los carruseles funcionan para conectar hacia las tiendas, las tiendas oficiales, marcas destacadas y entrega express. En este caso, la idea es que tengamos niveles de jerarquía para los componentes. Tenemos un pequeño ícono para presentar la marca. Enseguida tenemos el nombre de la marca y si es necesario, un subtítulo de apoyo. Entonces, para esta sección definimos que podríamos tener tres componentes en sesión con con Cristina determinamos que era importante incluir más elementos en este carrusel y cómo se verían.
+
+ También me hicieron un comentario sobre el picking, que es cómo se ve este componente cuando llega al extremo de la derecha. La idea es que el usuario vea que hay más elementos sobre el carrusel y podamos seguir explorando las diferentes tiendas oficiales. Para marcas destacadas, en esta versión se decidió que el color marcas represente por sí solo a cada una de las marcas. Es decir, Samsung, el color azul, es el que va a presentarse para la marca destacada de Samsung y así con cada una de las marcas.
+
+ Maybelline, como notan, tenemos este otro apartado donde el color de la misma marca es el que presenta la marca. Aquí también hubo otro comentario de este tema en la sesión con Rafael y con Cristina. Se determinó que todo fuera en blanco y negro para tener como descansos visuales. Y este otro carrusel que es un car un poco más pequeño.
+
+21:32 - Conference Room (p2a3) - Speaker 1
+La idea es también tener un acceso. Por descanso visual, sino como al final la idea también es de que las marcas no resalten una más que otra, sobre todo si se venden en los lugares. Es que, por ejemplo, el azul de Samsung, por ejemplo, resalta ante todos los demás, al estar en sexta posición.
+
+21:56 - Beto Santander
+Así es.
+
+21:57 - Iván López
+Sí, pero ahí yo tengo una pregunta, Rafael. O sea, en realidad en la marca debería poder cambiar su logo y poner lo que quiera, porque ese mismo logo va a ser el mismo que aparezca arriba en la tarjetita, igual que le he visto opacar. Entonces la realidad de eso es algo que puede decir la marca. No sé por qué estamos condicionando a que todas sean de negro, porque el mismo logo que esté aquí debería estar en el thumbnail del de la puerta de tienda o en la misma tienda.
+
+ O sea, lo que no podemos es cargar cinco lobos diferentes en lugar de donde funciona, donde esté. Es un solo lobo que aplica a todo el ecosistema de Samsung, de Apple o de Maybelline.
+
+22:34 - Conference Room (p2a3) - Speaker 1
+A decirle gratularnos que un ambiente nada más.
+
+22:36 - Nallely Velasco Flores
+Eso es que la parte de marcas destacadas es. Recuerden que es genérico para todos los sellers. O sea, la tienda de arriba si es la tienda oficial y es el logo que la tienda nos pasa. Pero la parte de marcas destacadas incluye a todos los sellers. Por eso lo quieren aplicar. Final le va a aplicar a todos.
+
+22:54 - Iván López
+Pero al final qué decir?
+
+22:56 - Nallely Velasco Flores
+No es lo que nos pasa el seller, sino lo que nosotros decidimos tener en el logo, porque ese logo funciona para todas las tiendas que tengan Samsung, para todas las tiendas que tengan Apple. Y la de arriba, si es específicamente lo que nos comparta la tienda. Es lo que entiendo que quieren hacer, en diferencia en la parte de tiendas oficiales y marcas destacadas, por eso es que no quieren que tengan a color en marcas destacadas.
+
+
+
+23:22 - Conference Room (p2a3) - Speaker 1
+Es que hoy te cargan un logo, no dos. Es lo que creo que va a ser. Sí, o sea, yo lo que quiero entender es cuál es la diferencia.
+
+23:33 - Iván López
+Imaginemos que tenemos una tienda oficial de Apple arriba en el lugar de Ledis, por ejemplo, y abajo tenemos marca destacada Apple. ¿Cuál sería el sentido de tener dos logos diferentes de Apple?
+
+23:47 - Nallely Velasco Flores
+Ahí no, no, no cambiaría. Ahí sería el mismo logo, como tú dices.
+
+23:52 - Nallely Velasco Flores
+En qué?
+
+23:53 - Iván López
+En qué casos?
+
+23:54 - Nallely Velasco Flores
+Sí, en el caso de Samsung, por ejemplo. Si ellos tienen algún tipo de logo muy específico. Qué cambia? Si tendríamos la tienda de Samsung, pero por ejemplo, Samsung la tiene lo que le explicaba la vez pasada Telmo o cualquier seller. A lo mejor quieren que sea Samsung en negritas. O sea, como tienen aquí el de Nike y el de Apple. Entonces, si nos manda uno en Samsung que rojo con no sé, no ni siquiera sé cómo es el logo con otra información, si serían su tienda oficial, pero en la parte de marcas destacadas sería el logo que nosotros decidamos poner.
+
+ Es lo que entiendo que quieren hacer. Hasta ahí me quedé, Rafael. No, no, no sé.
+
+24:43 - Conference Room (p2a3) - Speaker 1
+es lo que entiendo que quieran hacer. Lo único es que justo para decirme que de pensar en lo que comenté, si realmente entonces pues si se suben los logos.
+
+24:54 - Nallely Velasco Flores
+Si pasa que un seller nos manda un logo distinto en el caso de tiendas oficiales a lo que nosotros queremos poner de logo oficial, no debería.
+
+25:05 - Conference Room (p2a3) - Speaker 1
+Pero si no sé ni voy a abandonar mi peso. No, si yo fuera, device este y quisieras ponerme el fondo negro no sé si te dejaría no te entendí rafa sí que sí si yo fuera del marketing de este device este yo no sé si permitiría que pusiera mi logo en blanco y negro?
+
+25:39 - Nallely Velasco Flores
+Si pasaría, si con tiendas muy como Max Torch nos pasó. Digo a mí, a mí me funciona de la misma manera, o sea si a mí me pasan un logo en la parte de marcas destacadas para mí es independiente, o sea para mí si tengo tengo dos espacios diferentes. Lo que explicaba más era que entendía que en esos sentidos los querían homologar diferente, pero realmente para mí si son dos espacios diferentes. Una parte es la parte de tiendas oficiales.
+
+ Ahí mi logo viene de un apartado y la parte de marcas destacadas viene de otro apartado. Si lo quieren unificar, si se puede hacer la función y si lo quieren mantener por separado también. Y esos son los casos en los que pasa.
+
+26:27 - Iván López
+Yo creo que más bien es definir un poquito la necesidad. Y entender cómo esto va a impactar al usuario. Es decir, me queda claro que las de arriba, tiendas oficiales, las de abajo, Entrega Express, ellos deciden su imagen representativa, digamos, y el logo de su tienda, ¿no? Para homologar un poco términos. Entonces ahí, digamos que esos van por un camino y eso se viste al cual nos diga la tienda oficial, digamos, ¿no?
+
+ Y ahí no hay otra nuestra regla, ¿vale? Entonces, lo único que entiendo es que en marcas destacadas, para diferenciarnos o incluso para bajarnos de nivel, lo que queremos es homologarnos todos a blanco y negro y formato vectorial, imagino, o todos con fondo blanco, imagino, o sea, algo de ese tipo. Lo que se me ocurre que podríamos hacer es que solamente fuera un elemento visual, es decir, que aparezca en blanco y negro, pero que al hacer rollover o algo así, sí podamos ver la marca original.
+
+ Que sí creo que es importante conservar colores de marca, o sea, es que es gran parte de la identidad. Entonces, bueno, yo creo que podemos llegar a ese punto intermedio y eso que ya sea un tema front, que ustedes carguen el logo tal cual se los den y a través del front lo pongamos en blanco y negro.
+
+27:46 - Iván López
+¿Les parece o prefieren otro modelo?
+
+27:48 - Iván López
+Y ahí estarían independientes. Cosas del logo de la tienda y otro el logo de la marca.
+
+27:54 - Unidentified Speaker
+Yo creo que por mí está bien, o sea, que sea lo hago derecho, pero creo que igual los trenos de ambos.
+
+28:02 - Nallely Velasco Flores
+Y que sea totalmente elegible, como dice Iván, o sea, por si habrá marcas que decían que tenemos que poner forzosamente su logo. Entonces, si solo es una imagen, ya sea que queramos o no, algún momento todas las marcas o no?
+
+28:20 - Iván López
+Y ahora hay una pregunta un poco creativa. En algún momento esas marcas se van a pintar del color de temporalidad. En fin, por ejemplo, imagino fondo rojo y todas las marcas en blanco.
+
+28:36 - Iván López
+Cosas de ese tipo pueden pasar.
+
+28:39 - Conference Room (p2a3) - Speaker 1
+O siempre van a ser oficial.
+
+28:42 - Iván López
+No, no, no, no vamos a tocar y tal cual lo paguen, digamos, y lo vamos a poner. En marcas destacadas yo creo que quizá debemos encontrar una regla que nos sirva de cara a unificar. O sea, por ejemplo, logo vectorial y que tenga siempre blanco de fondo y negro como color primario, pero que de repente podamos pintarlas de otro color, que de repente, si hacemos contemporaneidad, se puedan adaptar a lo mejor a, yo te digo, a Hot Sale, que me parece lo más de que es fondo rojo, luego en blanco.
+
+ Cosas de este estilo, pues si sí, adelante. O sea, digo, obviamente hay que tratarlo con cuidado, pero entonces sería más bien que luego se adapta un poco a la página, a la neutralidad de la página. Y si toda la página está de rojo, pues también pintamos de rojo el fondo de esos elementos, por ejemplo. Y de esa forma ya tenemos dos niveles completamente garantizados. Está bien. Yo creo que puede funcionar.
+
+ Lo mantenemos así y listo para que va.
+
+30:10 - Beto Santander
+Entonces, ¿vamos con la versión en blanco y negro? Si no me estoy perdiendo.
+
+30:16 - Iván López
+Sí, sí. La versión en blanco y negro, a ser posible, Nallely, se pueden, y también por temas de optimización de performance, ¿esto luego se puede subir un SVG al sistema? ¿Archivo SVG?
+
+30:32 - Nallely Velasco Flores
+¿Es vectorial? No.
+
+30:35 - Conference Room (p2a3) - Speaker 1
+No se puede. Sí, exacto. Vale, entonces es un requerimiento que vamos a tener que cambiar, Beto.
+
+30:41 - Iván López
+Primero, para que pesen menos. Y segundo, para que también podamos tener la posibilidad de pintar o cambiar fondos, colores, cuando sea necesario. Y de esta forma homologamos de forma automática. No hay que hacer ningún ajuste a nivel front. O sea, nos pasa el logo en SVG y automáticamente el sistema lo tiene que pintar del color tengamos definido. De acuerdo.
+
+31:03 - Beto Santander
+Y una cosa, antes de avanzar con otro tema, solo para confirmar.
+
+31:08 - Iván López
+Entonces, ¿sí se ha probado que cada color es una categoría? Porque a mí eso me parece un súper complejo de llevar de aquí en adelante.
+
+31:21 - Conference Room (p2a3) - Speaker 1
+¿Lo dices técnicamente?
+
+31:23 - Iván López
+Lo digo a nivel conceptual, porque la realidad es que la campaña normalmente tiene un color diferente y yo no me imagino una semana el bebé que siempre sea del mismo color, porque la categoría sea de un color determinado. Me parece súper complejo y súper difícil de llevar.
+
+31:43 - Selma Cervantes
+Es que a lo mejor aquí podemos jugar con la parte de los elementos 3D que traemos atrás, como a lo mejor en la que nos puedes mostrar, Beto, en la otra donde dice el mundo del perro. En donde a lo mejor tenemos un color neutro y solamente en ciertos elementos son los que adornan como la parte de atrás del producto para hacer como esta relación con la categoría y creo que es lo que podemos hacer y que se me ocurre que puede funcionar haciendo relevancia a esta parte de las categorías y los colores.
+
+
+
+32:18 - Iván López
+Yo veo muy peligroso eso porque al final lo que vamos a tener es una página llena de grises que va a ser la solución fácil a todo esto. Y no sé si yo no estoy muy a favor de esa decisión, la verdad. Así que lo revisamos y definimos un poco de estrategia más aterrizada, pero creo que es muy complejo mantener un color por categoría.
+
+32:43 - Unidentified Speaker
+Muy complejo.
+
+32:44 - Iván López
+Es que al final lo que va a pasar es que siempre que vendamos teles van a ser en azul, por ejemplo. Vendamos bicis van a ser en un color, pero en realidad no están conectadas a nivel oferta. Puede ser que tengamos un 40% en una marca, por ejemplo Samsung, y de repente, no sé, las televisiones sean en azul y los celulares sean en verde y la campaña se desconecta completamente.
+
+33:13 - Selma Cervantes
+Es que justo lo que yo estaba pensando es que los elementos, ya sea de texto, ya sea los elementos 3D, jugar con esos colores dentro de esos componentes. Y no siempre tendría que ser color gris, como dices. Puede ser a lo mejor meter un contenido lifestyle y dentro de ese contenido ver cómo jugamos con los elementos 3D en color azul o de la categoría que corresponda. Y creo que eso puede ayudar a que se identifique qué categoría es sin perder, pues sí, vernos todos como mencioné.
+
+
+
+33:51 - Conference Room (p2a3) - Speaker 1
+Distintamente de eso, Selma, porque sí puede ser que en el momento en que digamos cómo le damos la vuelta a esto, la realidad es que también ahorita yo creo que se resolvería mucho si pudiéramos cambiar los fondos a descripción o poner imágenes de fondo, pero ahorita no lo soportamos.
+
+34:17 - Iván López
+Son los requerimientos que vamos a solicitar, de hecho. ¿Te refieres al evento box, a los banners de colores? ¿Te refieres a este tipo de elementos?
+
+34:30 - Conference Room (p2a3) - Speaker 1
+No, no, no. Incluso a los de abajo también.
+
+34:34 - Iván López
+O sea, lo que pasa es que...
+
+34:38 - Conference Room (p2a3) - Speaker 1
+Justo eso es lo que te va a documentar. Por ejemplo, nadie puede... Y no puede configurar nada. Entonces, ahorita lo que está haciendo IT es que hay un diccionario de colores dependiendo de categoría y se está pintando diferente por la categoría que está.
+
+35:01 - Iván López
+Y justo el punto de este rediseño, Rafael, es precisamente validarlo internamente y hacer el requerimiento para que todo esto sea personalizable. Exacto. Sí, estamos en línea. El tema es... Creo que a nivel conceptual yo creo que estamos todos de acuerdo. Es decir, hay que solicitar que todo esto que estamos mostrando se pueda hacer. Y eso es lo que está ya documentando el equipo. Ahora, el qué hagamos cuando esté disponible es parte de esa estrategia importante del uso del color y del uso de los materiales visuales para la parte de marketing.
+
+ Entonces, yo lo que propondría es lo siguiente. Porque no es que esté mal la idea, puede funcionar, pero... Yo creo que sí hay que articularla bien. Yo lo que haría, Rafael, es definir claramente un brief a Selma, que en este caso es la responsable justamente de definir cómo se va a hacer el uso de elementos gráficos en las promociones y campañas, tanto en las de Alwayzone como en las que tienen que ver con temporalidades.
+
+ Entonces, definamos muy bien el requerimiento, lo que hace falta, qué necesita el equipo comercial para que también Selma pueda hacer una propuesta ya integrada. Decir, bueno, pues así se va a utilizar en campañas, así se va a utilizar en Alwayzone y que esto parta de un requerimiento común tuyo de Cristina, incluso validado por el equipo, ¿no? Y que con eso ya trabaje y planteé una propuesta. De acuerdo.
+
+ Sí, porque eso ya, yo creo que lo importante es asegurar que ya sabemos que con esto tenemos bastante juego. De hecho, hay más variantes que no sé si nos mostrará Beto, pero esto que estamos viendo en amarillo, en rosa, etcétera, también puede ser incluso con imágenes de fondo, ¿no, Beto?
+
+36:41 - Unidentified Speaker
+Teníamos por ahí.
+
+36:43 - Beto Santander
+Justo les les platicaba hace rato y les presenté las variantes. Justo para que tuvieran como claridad de qué tanto podemos hacer con el ya sea para una campaña con una marca, algún degradado, y como bien dices, alguna imagen que podamos incrustar en el fondo. La imagen si tengo algunas observaciones muy puntuales, mucho la lectura, entonces evitaría, en medida de lo posible, ocupar contrastes que dificulten la lectura.
+
+ Pero en realidad estas son las variantes que estuvimos explorando y podrían funcionar bien en el COM.
+
+37:20 - Iván López
+Sí, y ahí para que también todos tengamos claridad de cómo vamos a pedirle a sistemas es al final. Este es un componente que se ubica en tal sitio y puede tener estas opciones y todo esto es configurable. Y de esta forma ya se le pues va a poder hacer uso de ellos y explotar al máximo la creatividad que tengan en el equipo y con las campañas para poder vestir esta página de diferentes formas. En Halloween, en temporalidades, en promociones especiales, etcétera.
+
+ Entonces justo eso es lo que estamos cerrando.
+
+37:54 - Nallely Velasco Flores
+Sí, justo en la parte de categorías, Rafael, yo creo que la mejor idea es que sea como lo que proponían abajo de poner imagen y un abierto a colores, o sea, como lo hacemos con tiendas, que tenemos un campo de hexadecimal. Y al final nosotros solo ponemos el hexadecimal y así, ¿no? O sea, como decía Iván, si tenemos una campaña, pues nosotros decidimos ahí que hexadecimal, y Selma ya obviamente nos pasaría que hexadecimal y que tenga relación con el banner de fondo que tenga.
+
+ Porque si no, o sea, si lo hacen en relación a las categorías, cuando a mí Cristina me pida repetir categorías, vamos a revolver muchos colores, los componentes si están asociados al final a la categoría, entonces va a ser azul, azul, amarillo, rojo, o sea una combinación medio extraña. Creo que si debe ser totalmente configurable para mí lo que vamos a poner aquí en colores, no en relación a la categoría.
+
+
+
+38:48 - Iván López
+Y yo creo que recuerden que ahora mismo es bastante manual, pero en algún momento será personalizable y de repente vamos a tener que ir viendo muchas campañas de forma automática que hay que ver cómo pintar. Entonces, cuanto más flexible sea, yo creo que mejor en ese sentido. Vale, perdón Beto, te estamos interrumpiendo, pero dale, adelante. Estás en mute ahora. Perdonenme.
+
+39:17 - Beto Santander
+Justo la idea también era presentarles las combinaciones y las variantes que tienen los componentes. Como se puedan el componente es similar en todo. La diferencia son sus variantes. Las variantes, con esto quiero decir que algunos elementos pueden contener cierta información que pueda ayudar al usuario a entender mejor la categoría, el elemento, etcétera. Y todo eso, la idea es que sea configurable.
+
+ Voy a documentar todo lo que se puede configurar, tanto en los cards de esta sección, los cards de esta sección igual. La idea es que todo lo que estemos poniendo aquí sea configurable y también pasar esas reglas de cómo van a ser esas configuraciones, tanto en Resizing. Ahorita también voy para allá con esto. Y con respecto a las imágenes que tenemos, por ejemplo, para este tipo de secciones de temporalidades.
+
+ La idea es que es el mismo componente, como ven. Lo que cambia aquí es cómo presentamos el componente. Aquí lo presentamos con una imagen de apoyo con texturas. Encima tenemos los cards y le da como esta variedad, le da mucha riqueza al diseño. Y les presento estos ajustes que estuvimos platicando la tarde en sesión con Rafael y Cristina. Aquí platicamos acerca de también esto con Selma del uso del color.
+
+ Me compartió el banner en color gris para dar respiro a los elementos. Se hizo un ajuste en el color de las cartas en pantalla.
+
+40:49 - Conference Room (p2a3) - Speaker 1
+Pero bueno, se hizo en las dos, ¿verdad? Porque en las dos ya no los ves. ¿No los ves porque esta tela tiene colores más apagados?
+
+40:59 - Beto Santander
+Sí. Aquí los colores que me pasó. Selma, como platicábamos, iban a ser un poco más opacos. La idea es que en las diferentes pantallas se perciba el color menos, menos vibrante, menos chillón, pero creo que en las dos o como original.
+
+41:16 - Conference Room (p2a3) - Speaker 1
+Perdón, creo que está igual como lo vimos en la mañana.
+
+41:21 - Beto Santander
+Este es el original que vimos en la mañana y ese es el ajuste ya que me compartió esta selva.
+
+41:29 - Iván López
+El problema, Rafael, el gusto que me comentaba Rafael antes de que se conectaran todos, es que en la versión de la mañana, la de tu lado izquierdo, esa tal cual estaba en las pantallas que se habían visto, se veía demasiado brillante, pero parece que ahora en la pantalla que están ellos se ve normal, se ve correcto, ¿no? Entonces ahí es donde que tanto nos han Porque yo esto lo veo bastante pálido.
+
+ O sea, yo lo veo súper bajo de color y no es Total Play. Para mí esto no es Total Play. Es demasiado pastel, demasiado apagado. Pero yo no pondría riesgo porque es una excepción donde se ven esas pantallas colores demasiado brillantes. Los demás yo creo que se ven... Vamos, yo lo he visto en mi computadora, aquí en la pantalla ahora mismo en dos diferentes y lo veo bien el original. No sé qué opinen, no sé.
+
+ Yo veo que es muy arriesgado. A mí se me pasa de una visual que es mucho más Total Play, colores vivos, cercanos al logo, a una versión pastel reducida, mami de Polanco.
+
+42:38 - Unidentified Speaker
+Que nada tiene que ver.
+
+42:40 - Iván López
+No sé qué opinen, pero sí me parece un poquito romper.
+
+42:44 - Conference Room (p2a3) - Speaker 1
+Entonces, vayamos con la primera, porque sí. Sí, en la primera, en la mañana sí se vería muy, muy, muy ¿Serán molestos?
+
+42:54 - Conference Room (p2a3) - Speaker 1
+Sí, hay un tema con la pantalla, pero no sé.
+
+42:58 - Beto Santander
+Y justo por eso decidimos tener como una versión alterna de color. Pero yo también coincido, creo que podríamos dejar esta primera versión. Habría excepciones, como dice Iván, con respecto a las pantallas, pero serían focas. De ahí en fuera, la mayor parte de las pantallas percibirían y captarían el color como lo estamos pintando actualmente.
+
+43:24 - Iván López
+Yo creo que merece la pena, pienso, es que no está en la sesión de hoy, pero yo pienso, como va a ser configurable, definamos yo creo que los colores iniciales que creo que funcionan y si en algún caso vemos que uno de forma repetida presenta problemas, ajustamos ese color. O sea, pero como van a ser configurables, yo creo que si de repente, oigan, esto se ve muy brillante, pues se cambia en el momento.
+
+
+
+43:55 - Iván López
+O sea, tampoco tiene mayor impacto.
+
+43:57 - Selma Cervantes
+Y justo también aquí también va mucho de la mano de cómo tengamos configurado nuestro monitor, no? O sea, también los colores se ven diferente en diferentes marcas de computadora y como lo tengamos definido. Entonces creo que ahí sí yo también coincido con Iván y con con Beto en los a los colores. Que definimos desde un principio, y justo es ajustar como lo mejor el color que sea muy chidante. O sea, aquí veamos como repetidas ocasiones.
+
+ Justo lo que acaba de decir Iván, que sí, o sea, si nos vamos a ver, todas las pantallas, en todas las pantallas se van a ver diferentes incluso en los celulares también. Entonces, creo que es un tema que sí hay que establecer como estos son los extra y con eso nos vamos a ir, que es como el color original general. Y ya de ahí podemos lo que podemos hacer.
+
+44:47 - Iván López
+Hay como parte de ese. Esa propuesta no que hablábamos en Selma. Yo creo que sería hacer a lo mejor una prueba de color, o sea, una, una, digamos, una matriz de colores de los que hayamos elegido y probar los diferentes pantallas y descartar los que quizá pueden ser tener más riesgo. Vale, pero creo que podemos hacerlo ya un poquito más avanzado y que tengas un poquito la propuesta más estructurada.
+
+
+
+45:12 - Iván López
+Me parece.
+
+45:13 - Selma Cervantes
+Sí.
+
+45:14 - Iván López
+Y así ahorramos cualquier problema o identificamos cuáles son los colores de riesgo e intentamos evitarlos lo menos posible o descartarlos si en un futuro presentan problemas. Yo creo que es fácil de resolver en el futuro.
+
+45:30 - Conference Room (p2a3) - Speaker 1
+Bueno, yo solo para entender los colores, ¿cómo serían configurables? Porque no es Miracase Designer, ¿cierto? No, no.
+
+45:38 - Iván López
+Esto sería, creo que Nallely lo ha explicado, muy bien, o sea, al final es cuando ellos configuran uno de los módulos, lo que hacen es definir cuál es el título, en este caso sería un campo de texto donde pones lo más vendido en deportes, cuál es la posición, en este caso sería, pues en primer lugar, a qué categoría o a qué búsqueda o a qué parámetro apunta, digamos, esta flechita o el acceso a lo más vendido, el valor de arriba, la parte de arriba, y luego cuáles serían los productos que aparecen, pues en en el grid, digamos, o las categorías del grid.
+
+ Todo eso tiene que ser configurable, así como un color hexadecimal, que sea como parte del componente. Es como un parámetro más adicional al componente.
+
+46:25 - Nallely Velasco Flores
+O una imagen, una junta a ese componente, que también es algo que tenemos que configurar.
+
+46:33 - Conference Room (p2a3) - Speaker 1
+Sí, es un page designer.
+
+46:35 - Nallely Velasco Flores
+Sí, es un page designer. Es como lo hago ahorita para, pero en otra página.
+
+46:42 - Iván López
+Sí, sí, sí. Y tienes parámetros de configuración de ese país? Sí, correcto.
+
+46:48 - Nallely Velasco Flores
+Cómo lo explicabas ahí? Justo tengo yo para mandar una categoría o si quieres especificar qué subcategoría quiero que se muestre en cada uno de los apartados. No aquí deportes, bebé, 45 minutos o experiencias.
+
+47:03 - Iván López
+Ok, justo lo que Está identificando ahora mismo Beto, ya con esta validación, es qué parámetros nos faltan para agregar a ese componente en Page Designer para que podamos configurarlo a la medida. Probablemente sean dos, tres parámetros adicionales y con eso ya debería estar.
+
+47:24 - Unidentified Speaker
+Sí, correcto.
+
+47:24 - Iván López
+Gracias.
+
+47:25 - Unidentified Speaker
+Adelante, Beto.
+
+47:26 - Beto Santander
+Pues nada, creo que le han dado el clavo. La idea es como presentarles qué tan configurable puede ser el Home, más allá de ahorita definir un color. Entonces, lo importante de esto es cómo estamos redistribuyendo los elementos, los componentes, cómo van a interactuar cuando se presente, por ejemplo, para este ejemplo de tiendas oficiales, cómo va a funcionar cuando traigamos al componente cuatro tiendas oficiales, qué va a pasar con tres tiendas oficiales, oficiales, dos tiendas oficiales y una tienda oficial, que es lo que me estaban platicando en la mañana, que suele pasar que en algunas ocasiones tienen solamente un elemento para el carrusel.
+
+ Evidentemente hay componentes que van a desaparecer. La idea es darle prioridad a la imagen, al nombre de la marca, tener como los controles para avanzar sobre el carrusel y sobre eso estaríamos explorando las diferentes variantes para esta sección. Solamente cuatro, cuatro cartas. Quitaríamos los controles para el carrusel. Aquí solamente tendríamos estas cuatro tiendas oficiales, tres y dos y uno, como les decía.
+
+
+
+48:36 - Iván López
+Entonces, eso es un entender algo. Sería cuando son más de cuatro. Ya pasa a modelo carrusel.
+
+48:43 - Beto Santander
+Cuando son más de cuatro, pasa justo a este modelo carrusel que estamos que les estoy presentando.
+
+48:49 - Iván López
+Ok, y entonces y además también pierde el logotipo de la marca.
+
+48:54 - Beto Santander
+Exacto, para darle espacio a la fotografía que respire mejor si le dejo el componente aquí por ejemplo con cuatro cáps ya se siente apretado con cinco cáps o más como ven se siente todavía mucho más apretado y depende mucho del nombre de la marca entonces para evitar una que se colapse el componente en cuestión visual preferí tener esta regla como bien clara de cuando sea un carrusel determinados elementos vamos quitando elementos o vamos sumando elementos para poder ir acompañando la navegación.
+
+
+
+49:28 - Iván López
+Vale, aquí tengo una pregunta a nivel técnico, Nigel, igual tú lo sabes, pero si es diferente un componente de grid como estos de 4, 3, 2 o 1 de un carrusel, o sea, si automáticamente el sistema te lo pasa de un componente de un carrusel, porque para mí son dos componentes diferentes.
+
+49:47 - Nallely Velasco Flores
+No, si es de tiendas es lo mismo.
+
+49:50 - Nallely Velasco Flores
+De hecho, para, lo tengo muy similar nada más me da justo para mí la opción de poner por tamaño los en al la opción de tamaño. Yo pongo una imagen diferente, no poniendo el ejemplo que da Beto. Yo cambio la imagen a una imagen chiquita, a una imagen más extendida. Pero realmente mi componente es el mismo. Ahora, si es para temas de ajuste de posición, también tengo la opción de vertical, horizontal y modo brillo.
+
+ Vale. OK. De acuerdo.
+
+50:19 - Iván López
+Entonces, solamente un ajuste a nivel visual, Beto, en el de una sola tienda. Ahí yo creo que tendríamos que buscar un modelo más similar al que nos presentaba Jess el otro día en la sesión. En la que la mitad es la imagen y la otra mitad es el contenido que a lo mejor hay pues aprovechar para posicionar bizarros, subtítulos de apoyo, el logo y el acceso sería pues ya sea lo pongas la imagen o en el propio bloque de color pero creo que si tenemos que ocupar el full, el espacio completo más tipo gran banner digamos ¿no?
+
+ De tienda oficial y así replicamos completamente como el de las tiendas, el portal de tiendas, algo similar. Y ahí ya sí se van a definir máximos y mínimos, porque a ver, quiero entender algo, por ejemplo. Puedes irte hacia la derecha, y creo que esto es importante tenerlo en cuenta de cara al responsivo, porque entiendo que a lo mejor cuando estamos en un desktop, tenemos cuatro elementos y ahí funciona como un grid de cuatro elementos que es el de arriba.
+
+ Sin embargo, cuando pasamos a mobile, de repente esos cuatro elementos, ¿qué va a pasar? Se van a convertir en carrusel directamente, entiendo. Pierden elementos y se convierten en carrusel y se muestran dos, tres, creo que esa parte es lo que hace falta terminar de definir.
+
+51:56 - Beto Santander
+Aquí yo lo que podría hacer es presentar cómo yo visualizo tablet y mobile, poder rebotarlo con ustedes y sobre eso tomar la decisión. Como yo lo veo, es un comportamiento muy similar. Tendría un carrusel de una sola línea, evitaría tener un carrusel doble o de dos líneas. Y el mismo comportamiento, si tenemos un solo elemento cero, se adaptaría al ancho de la pantalla, en caso para mobile, y de ahí vamos haciendo las adecuaciones para las demás tiendas que se vayan agregando al carrusel.
+
+ Vale.
+
+52:34 - Iván López
+Sí, yo creo que puede estar muy interesante. Solamente tenerlo en cuenta a la hora de documentar el componente, que así ya lo tengamos para desktop y para otros sistemas, y ver cómo cada uno de esos se adapta. Porque entiendo que, mientras que en desktop a lo mejor sí funciona este modelo de mitad, mitad, 50-50, contenido y foto, luego en mobile probablemente se convierta en un componente de un...
+
+ Del ancho completo, ¿no? Probablemente. Entonces sí necesitamos definir claramente cómo se ajusta a cada uno de ellos.
+
+53:08 - Unidentified Speaker
+Ok.
+
+53:09 - Unidentified Speaker
+También me lo llevo para hacerlo en response.
+
+53:13 - Unidentified Speaker
+Super.
+
+53:13 - Beto Santander
+Gracias, Walter. Y pues nada, también este componente se adaptó actualmente ya en el Marketplace. Ya tenemos estos componentes. Me ajusté al tamaño de lo que existe actualmente. Y aquí también falta el tema de los artes, pero es independiente de este integrable. La idea es presentarles cómo cambia el componente una vez que tenemos estos elementos por dentro del card, que también van a venir desde el sistema.
+
+ Y por último, se hizo un pequeño ajuste también con esta imagen del final. Solamente me compartieron el arte y ajusté el color los cartes que también retomando el color de los cartes tiene que ser configurable para que si la imagen tiene más o menos opacidad el componente pueda tener un poco más de protagonismo dependiendo de qué imagen se ponga en la parte posterior.
+
+54:07 - Iván López
+Ok, yo creo que ahí lo importante, Selma, en este caso es más tuyo, yo creo que si te que revisar muy bien qué tipo de imágenes para encajar aquí porque aquí yo creo que son demasiados elementos demasiado detalle de imagen entonces imagino que es una prueba pero si tenemos que definir un poco el estilo no para todo lo que buscamos aquí era hacer un poco el contraste que buscaba rafa en competición pero si justo yo creo que sería ajustar los elementos para que todos coordinen con la línea que estamos llevando.
+
+
+
+54:47 - Unidentified Speaker
+Y tal, exactamente.
+
+54:48 - Conference Room (p2a3) - Speaker 1
+Qué gustan ayer y los carruseles de producto? Ah, eso también tenemos que meter la verdad, Rafael.
+
+54:53 - Iván López
+O sea, los carruseles de producto. Creo que es verdad que no lo estamos considerando porque estamos más centrados en temas de marketing, pero no sé si valen la pena que lo que están llamando.
+
+55:04 - Conference Room (p2a3) - Speaker 1
+Lo digo porque están viendo que ya se lo entregaron y creo que ya funciona, pero igual. Para fines de cerrar el rima y que pueda poner los dos carruseles.
+
+55:16 - Iván López
+Sí, sí, creo que va a ser ya bueno homologar un poquito los carruseles, porque si no, como que empezar a intentar homologar elementos de los sistemas, no como eso.
+
+55:29 - Conference Room (p2a3) - Speaker 1
+Y sobre todo porque justo la que salía en la plática ese rato era de las zonas de descanso visual. Entonces también decíamos, no sé, va a ver tan cargado cuando le metan ya los carruseles del otro.
+
+55:44 - Unidentified Speaker
+Yo coincido.
+
+55:45 - Iván López
+Por ejemplo, abajo del de la bici hay un bar, hay un carrusel de productos.
+
+55:51 - Nallely Velasco Flores
+Está a por ahorita fijo, digamoslo así. O sea, no lo he quitado, pero no lo veo ahí considerado. Lo digo porque si mueve un poquito los tamaños de los planes, ese se va a quitar o más bien no se consideró.
+
+56:08 - Iván López
+Yo creo que. Ya sé cuál te refieres. Puedes proyectar dentro tu que tienes la pantalla en la web virtual.
+
+56:15 - Conference Room (p2a3) - Speaker 1
+Y es que no sabemos por qué. Si estás loggeado, si lo muestra y si no estás loggeado, no lo muestra.
+
+56:21 - Iván López
+Si yo lo vi, pero pero y si queremos mantener eso, porque o sea, yo creo que se puede. Tiene que quitar espacio al normal.
+
+56:29 - Conference Room (p2a3) - Speaker 1
+Yo también lo dudé y le dije que estaba, estaba segura que lo quería y dijo que sí, que si lo quieres, diga eso. Yo lo veo medio raro y además no tiene ni precios, ¿no? Entonces, pero dice que si lo quiere...
+
+56:45 - Iván López
+Pero si lo quiere, ¿con qué objetivo? Es que el tema es...
+
+56:49 - Conference Room (p2a3) - Speaker 1
+Es el top de productos de ventas.
+
+56:52 - Conference Room (p2a3) - Speaker 1
+Ya sé quién lo sabe.
+
+56:54 - Iván López
+Pero hay que decir, ¿cómo se lo explicamos al usuario? ¿Cómo diferenciamos los productos de las categorías? Es que creo que hay un montón de decisiones ahí que no deberían ser simplemente un capricho de oye, lo quiero así. Más bien es el objetivo. Qué sentido tenemos que darle a eso? Porque si lo tenemos que dar, lo diseñamos. Pero si no hay algo claro ahora mismo, para mí estos productos se confunden con las categorías que están dentro de las cajas de arriba.
+
+ No hay mucha diferencia.
+
+57:23 - Conference Room (p2a3) - Speaker 1
+Cuando se conectó, crees? A mí la verdad es que tampoco me gusta conocerlo y eso de que no tenga.
+
+57:29 - Nallely Velasco Flores
+Porque como dices, no hay precio.
+
+57:31 - Unidentified Speaker
+Ajá.
+
+57:31 - Nallely Velasco Flores
+Y como la imagen al final es como de categorías, parece todo o no sabes si todos los productos o todas las categorías.
+
+57:40 - Conference Room (p2a3) - Speaker 1
+Aquí, en el mini de Amazon, al final pues estamos poniendo productos, pero de Amazon sí son categorías. Si tú eres Amazon, sí existe ese carrusel de productos, pero son categorías. No, no, no son. O sea, yo creo que puede funcionar, pero debe haber un sentido.
+
+57:59 - Iván López
+Yo no sé si debas, deba utilizar ese espacio del bloque de banners o más bien debajo un carrusel de los productos destacados y lo ponemos como tarjetas de producto. Pero quiero entender bien, por eso insisto, o sea, no sé si está mal o bien. No soy capaz de identificarlo, salvo que entendamos cuál es el objetivo que percibe Cristina, porque igual está buscando algo y tampoco lo está consiguiendo porque quiere destacar categorías y no le estamos dando el componente necesario para destacarlas.
+
+ Entonces, quizá llevémosnos de eso para entender qué necesita, y con eso plantear si va ahí o si debería ir abajo y es más fácil de administrar, o si del pleno a lo mejor queremos ahí poner un cárcel de categorías más relevantes, que puede ser interesante, pero pues sí, entendamos un poquito el objetivo. O si no le damos nosotros sentido desde nuestra perspectiva de UX, como ustedes lo digan.
+
+59:04 - Nallely Velasco Flores
+A mí no me suena mal lo de las.
+
+59:06 - Nallely Velasco Flores
+Yo creo que no, y si no hay que verlo con Cristina, porque ahorita estábamos justo viendo una con Rafael que tienen un poquito más de sentido. O sea, va como conforme a los componentes de arriba en la misma estructura y son productos. Pero si te dice que son productos que viene con precio y promoción y ya te dicen cómo son destacados. O sea, si quiere como algo así, Cristina, a lo mejor que esté más acorde con lo que ya está en los componentes de arriba, si no, pues yo también sería como mejor categorías ahí.
+
+
+
+59:35 - Iván López
+Ok, bueno, pues no llevamos con Gris esa parte.
+
+59:39 - Unidentified Speaker
+Venga, perfecto.
+
+59:40 - Iván López
+Ahí Beto lo revisas con ellas y definimos ahí un poco cuál es el sentido, si siempre está o no, porque le va a hacer que se convierte que aparte y desaparezca.
+
+59:52 - Jess
+¿Sí? Perdonen que les interrumpa. Poner en teoría, si no me suena como. ¿Usted qué está haciendo? Mira otro punto de entrada, o sea, ya tengo el de todo. Ya tengo todos estos que están como como categorías. Entonces, cambiar ese carrusel por otras categorías, honestamente, no hace más sentido. ¿Quién está hablando? Escúchame, papá.
+
+1:00:13 - Conference Room (p2a3) - Speaker 1
+Está hablando Jess. Les resumo.
+
+1:00:15 - Iván López
+O sea, que lo escuchamos muy leve, pero si quieres resumo rápido. Lo que comentaba Jess es que no hace mucho sentido, porque efectivamente poner ahí categorías estaría compitiendo con las propias categorías que estamos destacando en lo que llamamos el ventobox, que son estas titulares más categorías.
+
+1:00:34 - Conference Room (p2a3) - Speaker 1
+Yo propongo no revisarlo con la intención de Cristina poner categorías a más o más. Aquí realmente Cristina se quiere poner producto y cuando al final entiendo que este carrusel es el de más vendidos.
+
+1:00:48 - Iván López
+Bien, entonces igual metemos un carrusel estándar de más vendidos y vemos cómo destacarlo, pero igual debajo del segundo, el primer bloque de banners, no como un carrusel estándar.
+
+1:01:00 - Conference Room (p2a3) - Speaker 1
+Ya se. Ya llegué. ¿Dónde están?
+
+1:01:05 - Cristina Taboada Acevedo
+¿Están en la sala?
+
+1:01:07 - Cristina Taboada Acevedo
+Estamos en el piso 2 a 3.
+
+1:01:12 - Conference Room (p2a3) - Speaker 1
+¿Piso 2? Pero si quieres conectarte, hay más gente conectada que...
+
+1:01:20 - Cristina Taboada Acevedo
+Ah, bueno.
+
+1:01:21 - Cristina Taboada Acevedo
+Ok, me quedo conectada entonces.
+
+1:01:25 - Iván López
+Hola Cristina, ¿cómo estás?
+
+1:01:28 - Cristina Taboada Acevedo
+Hola, hola, Iván. Bien, ¿y tú?
+
+1:01:30 - Iván López
+Bien.
+
+1:01:30 - Iván López
+Aquí estamos revisando y de repente ha saltado un tema que está solicitando en la página y queremos entender muy bien cuál es el objetivo. Es este tipo de... Si te fijas, tenemos como este módulo. Yo lo estoy empezando a llamar con Beto, Beto, Box, porque al final es como, pues eso, cajitas con productos, etcétera, y promos destacadas. Pero vemos que en la parte de abajo estás solicitando meter ahí vemos que son los productos más vendidos.
+
+ Pero a nosotros se nos queda un poco confuso porque en realidad ahora mismo está compitiendo mucho con las propias categorías que promocionamos. Porque si te fijas, es un producto y debajo, o sea, un producto que representa la categoría y el nombre de bajo, que es básicamente un poco lo que parecería si no hacemos una lectura muy profunda de los elementos. Nosotros estamos proponiendo quitarlo de ahí y ponerlo como debajo un carrusel completo de carrusel estándar de productos con el detalle del producto, el precio, etcétera, pues como los de Einstein, ¿no?
+
+ Que tú configuras y decides qué poner ahí, si de repente es el top 10 o si de repente los más vendidos o los más visitados o los últimos que visitaste tú. O sea, más bien que sea un componente inteligente que se nutra de productos conforme a la lógica que ustedes definan. Pero cuéntanos un poquito por qué lo quieres ahí o cómo lo necesitas ahí.
+
+1:02:52 - Cristina Taboada Acevedo
+Yo no lo solicité, más bien dicho, así está la página de Amazon. Y entonces lo que hizo el equipo de sistemas es puso el carrusel como Amazon. Ese carrusel sí es inteligente, es de Einstein. Y ese carrusel son los productos más vendidos, literal, tal cual. O sea, la pantalla es la número uno, el teléfono es el número dos y así. Tal cual, el carrusel son los más vendidos. Y va a estar rotando si algún producto llega a performar mejor o no.
+
+ Ese es el carrusel que sale ahí y lo puso sistemas. Yo no lo puse. A mí no me molestaba porque, a ver, yo conozco muy bien esos productos y para mí lo veo, veo esos productos y sin que me dijeran que traía, yo ya sé luego que son los más vendidos. Si aportaría más valor por separado que ahí, o sea, como un carrusel como los que tenemos abajo, ahí sí, no sé. Honestamente, pero no es algo que yo haya pedido que esté ahí.
+
+
+
+1:03:53 - Cristina Taboada Acevedo
+Vale, vale, vale.
+
+1:03:54 - Iván López
+Entonces, con ese entendimiento, yo creo que la recomendación sería sacarlo para que puedas configurar eso. O sea, lo que me preocupa de los productos es que no creo que varíen tanto de un día para otro, de una semana para otra. Entonces, creo que eso va a ser muy repetitivo. Con eso yo creo que más bien propondría fuera de este bloque, que es completamente personalizable y es un poco la visión que estamos teniendo para ofertas y promociones, sacarlo como un carrusel completo de productos con toda la información de los productos de precio, incluso variantes, etcétera, y que se muestren como un carrusel debajo de este bloque de banners.
+
+ Y ese puede ser uno de los carruseles, pero si de repente un día quieren que sea en lugar del top 10, Los últimos visitados o los que compraron personas como tú, por ejemplo, pues eso ya es una cuestión de que se configure en el sistema. Pero a nivel visual creo que simplifica tener como un cartel estándar de productos. ¿Funcionaría algo así? ¿O quieres que mantengamos los productos siempre en este espacio más reducido?
+
+ ¿Cómo lo ves tú?
+
+1:05:09 - Cristina Taboada Acevedo
+Pues mira, o sea, lo que les comentaba antes. A mí no me molesta el carrusel. Tienes toda la razón. La variación de productos va a ser mínima. O sea, ¿por qué varía? Porque se nos acabe, pon tú, alguno de los productos, la pantalla, el Motorola, entonces se recorren. Pero te puedo decir que esa licuadora ninja lleva en ese carrusel desde como el año pasado. Porque sigue siendo y seguirá siendo el top de Entonces si tienes razón, el top de ventas varía casi nada.
+
+
+
+1:05:43 - Iván López
+Vale, yo creo que entonces yo creo que si es mejor que lo manejamos en esa parte y que puedan ustedes configurarlo y personalizarlo incluso por tipo de usuario o incluso por categoría o esta semana vamos a destacar el top 10 de electrónica o esta semana vamos a destacar el top 10 de entretenimiento. O sea, no sé, yo creo que si merece la pena. Vale la pena que tengan esa flexibilidad y que se muestre el producto completo?
+
+ O sea que que mostremos el detalle del precio, por ejemplo, no?
+
+1:06:15 - Cristina Taboada Acevedo
+Sí, o sea, a mí, por ejemplo, eso es lo único que sí me hace ruido. Como es nuestro top de ventas, es nuestro top de ventas porque los precios que tienen en particular sus productos. Son una locura. Entonces eso para que es que si me causa un poco de conflicto que no se ve el precio, La Ninja lleva todo el año en el top de ventas porque prácticamente regalamos la Ninja. Te cuesta mil y cacho de pesos esa Ninja, que es un precio regalado.
+
+ Si no viene el precio, pues poner la imagencita de la Ninja, ¡buah! O sea, eso a mí sí me causa un conflicto, que no traje el precio. Vale.
+
+1:06:57 - Iván López
+Yo creo que ahí, Beto, vamos a hacer un ejercicio de salida. Carlos para que tengamos como en un nivel siguiente, digamos un carrusel, pero si igual podríamos recuperar la portada de carrusel. ¿Te acuerdas que en el sistema del app teníamos como una imagen principal que incluso ahí podemos destacar el top 10 de ventas o lo que queramos destacar y luego mostrar el carrusel? Vamos a hacer ahí algunos ejercicios, lo presentamos a Cristina y que nos confirme que le funciona, porque yo creo que es muy importante lo que lo que está, pero tenemos que a lo mejor ayudar que visualmente sea más potente, digamos.
+
+
+
+1:07:32 - Iván López
+Ya con el estándar de...
+
+1:07:34 - Iván López
+Digamos que solo sería un banner de intro, digamos, o de presentación, y luego carrusel de productos estándar, o sea, de los mismos que vamos a encontrar en cualquier componente carrusel de producto.
+
+1:07:48 - Beto Santander
+De acuerdo, me lo llevo para poder levantar el componente y ver las variantes también que tiene.
+
+1:07:55 - Iván López
+Venga, genial.
+
+1:07:56 - Iván López
+Gracias, Guto. Gracias Cristina. Este ajuste, eso nos estaba como lo teníamos ahí en duda, pero ya que nos aclaraste, proponemos y vemos que les parece mejor o que aprueban. Adelante Beto.
+
+1:08:09 - Beto Santander
+Sí, no sé si nos queda algo por ver de esta parte. No, de mi lado ya nada más era presentarles las, la propuesta que bajamos el viernes y los ajustes que resolvimos hace rato con Cristina y Rafael.
+
+1:08:23 - Iván López
+Perfecto. Súper, pues yo creo que terminamos esto y a ver si mañana en la sesión podemos resolver cualquier otra duda que pueda haber y ya lo cerramos y lo presentamos al equipo de sistemas. No lo documentamos para enviárselo.
+
+1:08:40 - Unidentified Speaker
+De acuerdo, gracias.
+
+1:08:41 - Unidentified Speaker
+Vamos con.
+
+1:08:42 - Iván López
+No sé si quieres avanzar tuyes a esta parte. Cómo lo llevas? Si quieres, avanzamos con Jeremy en la parte del log en el registro. Qué? ¿Qué tanto has podido avanzar hoy?
+
+1:08:55 - Jess
+Y justo continuamos con Jeremy, porque justo estoy terminando hoy de poner bien el requisito.
+
+1:09:02 - Unidentified Speaker
+Entonces, ya.
+
+1:09:03 - Unidentified Speaker
+Vale. Gracias.
+
+1:09:04 - Iván López
+Jeremy, adelante. Vamos a revisar el flujo de lo que ni registro y nos cuentas un poquito qué has identificado y qué decisiones tenemos que tomar, por favor.
+
+1:09:19 - Jeremy
+Bueno pues lo que estuvimos trabajando fue el login, pues este nuevo acomodo y esta nueva propuesta. Hicimos una mejora en cuanto a los copies. Esta sería la primera pantalla de contacto. Por medio de estos copies le estamos mencionando al usuario que capture su número telefónico. Como la vez pasada les platicábamos, cuando el usuario capture su número telefónico, el sistema tendría que identificar...
+
+ Bueno, le detona el OTP o el token, tendría que registrarlo. Aquí ya vienen todas las pantallas de cómo se comportaría la propuesta, cómo las capturaría. Por aquí es un pequeño interacción rápida, captura el número telefónico, tendría que dar clic en continuar, capturaría el OTP, el sistema valida y pues arroja coincidencias. En este escenario el sistema identificó que ese teléfono tiene este contrato o esta cuenta El usuario tendría que seleccionarlo.
+
+ En este otro escenario, el sistema está arrojando varias coincidencias, varios contratos. Tendría que seleccionar alguno para continuar con esa cuenta a seleccionar.
+
+1:11:18 - Iván López
+Primera pregunta en este momento, equipo. ¿Vamos a necesitar que cada vez que el usuario entre seleccione un servicio o podemos establecer uno y meter una casilla de seleccionar por defecto para que no le tengan que preguntar cada vez que entra el, digamos, el servicio al que quiere desde el que quiere navegar. Cómo? Cómo? Cuál es?
+
+1:11:43 - Conference Room (p2a3) - Speaker 1
+Cómo es un regimiento? Qué es lo que han comentado? Sabes por qué se tiene que forzosamente encarar o inspeccionar uno de los servicios del Etero? O el primero que se seleccione se puede quedar para toda la vida, porque sí o porque es importante si está mostrando que tienes, pónganlo también.
+
+1:12:02 - Conference Room (p2a3) - Speaker 2
+Aquí, pues, no sé por qué lo hicieron así, porque como lo teníamos definido más bien en la superapp, es que una vez nada más asocias tu perfil y ya cada que entres automáticamente te tendría que jalar ese que tú asociaste. Si tú quieres cambiar tu servicio o tu contrato telco, lo podías hacer en cualquier momento, pero la idea era que solo lo hiciera en la primera vez que entraras. Aquí lo están haciendo pues casi que siempre, pero es para mí es como la descripción, porque al final, pues, todo el tiempo te tienes que estar seleccionando.
+
+
+
+1:12:40 - Conference Room (p2a3) - Speaker 1
+Entonces, ¿qué? Porque está así, ¿verdad? Los tres, uno está así. En la actual, sí, está.
+
+1:12:46 - Conference Room (p2a3) - Speaker 2
+En la actual, que era el de ahí, no fue predeterminado en su edad, uno está así. Nada más en la primera vez que entras, te lo pido.
+
+1:12:55 - Conference Room (p2a3) - Speaker 1
+Pero en los siguientes ya, pero te voy a decir algo bien bien incómodo hermano este... Lo que nos dimos cuenta la semana pasada el jueves o viernes es que ya el equipo del técnico hizo un Frankenstein y está empezando a meter cosas del técnico en la página de... ¿cómo se llama?
+
+1:13:20 - Iván López
+de todo el Playmobil, si ya lo vi De hecho, es lo que platicábamos. Yo creo, de hecho, perdón, Odilia.
+
+1:13:29 - Conference Room (p2a3) - Speaker 2
+No, o sea, no sé si tú viste en la sesión pasada, pero era lo que platicábamos, que nosotros levantamos una incidencia porque estábamos viendo direcciones de telco. Cuando eso no sucede, no deberíamos ver direcciones de instalación, solamente las direcciones que tú tienes para usar la imagen 3. Y lo que Mariana nos contestó es que no va a ser exclusivo ¿Qué es lo que creo que?
+
+1:13:57 - Conference Room (p2a3) - Speaker 1
+A ver y y es que el viernes en la tarde entramos a otra sesión y presentó la marketing el motivo de la reunión era cómo íbamos a hacer lo que estábamos solicitando a que pusieran los vínculos que nos llevaran a la tribunal desde el home de Total Play. Y estos representaban a Marketing un franquicen donde no solamente eso, sino que revolvían Total Play Shop con paquetes.
+
+1:14:36 - Conference Room (p2a3) - Speaker 2
+O sea, lo que nos dijeron es, en Total Play Shop tú ya puedes ver todo lo que tengo, incluso viene tu Wi-Fi, incluso...
+
+1:14:46 - Conference Room (p2a3) - Speaker 1
+Exactamente, pero no tienen que tiene que ver con la tienda. No, pero su idea es. Claro, o sea, es que yo no sé encargar con el visto bueno de que.
+
+1:14:59 - Conference Room (p2a3) - Speaker 2
+Porque porque tampoco lo veo normal que tiene. Ah, eso sí, no sabemos tampoco, que no se lo platicamos, lo que más que dijimos y que que decíamos que al final él iba a saber nosotros.
+
+1:15:14 - Conference Room (p2a3) - Speaker 2
+Así es.
+
+1:15:15 - Cristina Taboada Acevedo
+Yo creo.
+
+1:15:16 - Cristina Taboada Acevedo
+Ay, perdóname. Ay, a ver, yo digo, o sea, a ver, si ves en tu cuenta todo lo relacionado, y eres cliente de DotaPlay, todo lo relacionado a tu cuenta de Telco no está mal. Pero a mí la verdad es que cada vez que entres a la plataforma, aparte de que no están respetando el flujo de que no te pide iniciar sesión hasta que llegas al checkout, si no te lo está pidiendo desde antes.
+
+1:15:41 - Conference Room (p2a3) - Speaker 2
+Desde que eres cliente de DotaPlay.
+
+1:15:44 - Cristina Taboada Acevedo
+Ajá, que eso está mal. Pero bueno, a mí la verdad es que se me hace un poco molesto que cada vez que te vas a loggear, te estén pidiendo, selecciona tu dirección de telco. Porque lo que selecciones es la dirección de telco. Sí, sí lo deben de hacer por lo menos una vez, forzoso. ¿Por qué? Porque eso te detona el crédito. Dependiendo la dirección que selecciones, es si vas o no vas a tener crédito, pero si ya lo seleccionaste una vez, porque cada vez que entras, te va a estar pidiendo que lo selecciones.
+
+ Tal vez en mi cuenta podría cambiar. O sea, si yo lo seleccioné una vez, se queda como predeterminada la cuenta de Telco. Si yo entro a mi cuenta, podría cambiar la cuenta predeterminada de Telco, pero que cada vez que entres te pida que selecciones la dirección, a mí honestamente.
+
+1:16:40 - Conference Room (p2a3) - Speaker 2
+Me genera un conflicto, me da coraje.
+
+1:16:44 - Cristina Taboada Acevedo
+Déjenme intentar poner en orden ideas, a ver qué les parece.
+
+1:16:49 - Iván López
+Vamos a empezar con las direcciones. Las direcciones, lo que estamos planteando, justo les hacíamos esta pregunta, porque hablándolo con Jeremy, pues es un tema que nos preocupa. O sea, yo creo que sí definitivamente no debería suceder que el usuario, salvo que quiera, cada vez que entre, tenga que seleccionar una dirección. Ese es el primer punto. Entonces, aquí lo que tenemos que conseguir es que, de alguna forma, en este momento, o se tome ya como predefinida cada vez que haga login, aquí podemos agregar una casilla abajo de utilizar esta dirección predeterminada para mi siguiente acceso, por ejemplo.
+
+ Cosas de ese tipo. Podemos revisarlas para que ya solo pase una vez y no tenga que entrar hasta que quiera hacer un cambio de dirección y quiera aplicar otra. Parámetros, digamos, a sus compras, a sus pagos. Eso yo creo que resuelve ya una primera parte. Segunda parte que queremos resolver, que también ahorita nos mostrará Jeremy, es si es una dirección de telco, lo que nos comentaba Odi es que tiene que pasar por un proceso de transformación de alguna forma o validación a dirección de entrega.
+
+ Entonces eso también lo está diseñando Jeremy y ya lo tenemos, así que si quieren ahorita lo vemos. Pero antes Antes de entrar ahí, Jeremy, quiero hablar de otro tema. No sé si estaban todos el otro día en la sesión, pero lo que comentamos es que este espacio que está mostrando Jeremy, si se fijan, tiene una visión mucho más neutral. Y creo que es el acceso universal a TotalPlay. Es decir, cuando llegue desde TotalPlay Shop, accederé por aquí para loguearme en mi cuenta y luego de ahí me regresará a mi TotalPlay Shop.
+
+ Si lo hago desde cualquier desde cualquier otro servicio de TotalPlay debería pasar lo mismo. Entro por aquí y regreso a mi espacio. Pero yo creo que por lo que están comentando de ahora, de la cuenta ya metida en TotalPlay Shop, creo que tendríamos que diseñar un ecosistema central de cuentas, de gestión de mi cuenta, con que sería un sustituto probablemente de mi TotalPlay. Pues lo que hace, funciona igual.
+
+ Es decir, es como Google, que tienes tu Gmail, que sería la equivalencia TotalPlayShop.mx, pero cuando quiero acceder a temas de mi cuenta accedo desde Gmail a cuenta Gmail y entonces accedo al espacio de Account Google.com, que sería todo lo que tiene que ver con la gestión de mis servicios. Entonces yo creo que tenemos que empezar a pensarlo así y hacer que los cambios que solicitemos al sistema vayan en esa dirección para separar lo que es la experiencia de tienda y todo lo que sucede en la tienda de la experiencia de mi cuenta y de mi servicio.
+
+ Y ahí en esa cuenta y en mi servicio parece todo el ecosistema neutro de telco y todo lo que tenga que ver con telco. Pero creo que si vamos a tener que hacer esta división para que no nos metamos a configurar desde mi total presión temas que afecten a la cuenta. O sea, yo creo que más bien es un espacio neutral que ni siquiera es total presión y habrá que pedírselo también así a sistemas.
+
+1:19:47 - Conference Room (p2a3) - Speaker 1
+No sé si les hace sentido.
+
+1:19:48 - Conference Room (p2a3) - Speaker 1
+Sí, sí, sí. Yo creo que creo que va a ser inevitable que ocurra eso. Yo. A como estaba. Y si el currículo abarca, así va a quedar.
+
+1:19:59 - Iván López
+Ok, pues entonces yo creo que lo que vamos a plantear es ese ejercicio de dos plataformas, si quieren, la tienda y el espacio de cuenta, que incluye el login, gestión de cuenta, direcciones, servicio, lo que tenga que ver, mis pedidos incluso. Ya veremos ahí si aplica. Pero digamos que ese es un ecosistema que probablemente viva con otro menú principal y podrá regresar a la tienda o incluso te saca de mi Total Play y te lleva a otro espacio que se llame Mi Total Play, no lo sé.
+
+ Yo creo que ahí hay que pensar muy bien a nivel estratégico y pensarlo cómo estructurar y qué páginas pertenecen a cada uno de esos ecosistemas. Y ya presentarle a sistemas ese concepto. Porque no se distancia de lo que quiere Kuri. Simplemente para el usuario tenemos que dividirlo, porque él no va a entender que dentro de TotalShock.mx esté gestionando su cuenta. O sea, a nivel conceptual no tiene mucho sentido para el usuario.
+
+
+
+1:21:00 - Conference Room (p2a3) - Speaker 1
+Oye, que debería ser considerado. La verdad. Pero es muy importante que en el momento de que seleccionen la cuenta aquí, el usuario tenga algún distintivo o iconito para identificar que es una cuenta donde tienen crédito. Ah, qué buen punto.
+
+1:21:18 - Iván López
+De hecho, entonces vamos a tener dos, Rafael. Uno cuando tiene crédito y otro cuando esa dirección ya ha sido ¿Validado o confirmado para entrega?
+
+1:21:30 - Conference Room (p2a3) - Speaker 1
+Sí, está validado. Nada más que diga, bueno, que se puede identificar, esta es la meta que tiene que dar. Vale, perfecto. Sí, es que ya lo tiene. ¿Tiene una oferta? ¿Tiene una oferta?
+
+1:21:45 - Cristina Taboada Acevedo
+Yo tengo duda. ¿Cómo ven este flujo? O sea, me hace sentir En nuestro flujo, o sea, entrando a Total Play Shop, en el flujo correcto, que es una vez que entro al checkout, te voy a mandar que te registres. Sí o sí, cuando te registras, lo que hace el sistema, que eso yo no lo veo mal, es identifica por tu correo, digo, por tu teléfono, si ya tienes una cuenta de Total Play. Y lo que te dice, te pide es que confirmes que es tu cuenta de Total Play.
+
+ Tú te logueas y te dice, ¿ya cuentas con una cuenta de Total Play? Es correcta, ¿no? Ahorita está muy feo porque es justo lo de la dirección, que selecciones una dirección. Pero yo creo que más bien dicho es, tú tienes que decir sí, tienes razón, si es mi cuenta de Total Play que tiene ese número de cuenta y esa dirección, ¿va? Porque eso es lo que detona que ahora sí, cuando continúas en el salga la opción de pago a crédito.
+
+ Ese flujo no lo podríamos quitar 100% porque si no, nunca tendrías... O sea, ¿cómo podrías tú elegir que sí tienes crédito?
+
+1:23:01 - Iván López
+Pero dices que siempre lo realizas cuando te logueas, o más bien que tengas la opción de cambiarlo, ¿no?
+
+1:23:10 - Cristina Taboada Acevedo
+Ajá, o sea, no me refiero a que cada vez que te loguees los selecciones, pero la primera vez que te subes a la plataforma, la primerita, que te subas y que te tengas que ya registrar, que ya llegas al checkout y te tengas que registrar y te pide el teléfono, la primera vez sí debe de pedirte que confirmes si es que encontraron una cuenta telco relacionada a ese teléfono. Porque eso es lo que va a detonar que en el siguiente paso, método de pago, te aparezca la opción de pago con crédito.
+
+ Si es que tienes un crédito asociado, ¿no? Si no tienes un crédito asociado, nada. Solamente va a relacionar tu cuenta.
+
+1:23:56 - Conference Room (p2a3) - Speaker 2
+Pero si necesitas un crédito asociado. Porque cuando tú metes tu dinero, te queda igualidad. Sí. Justo lo está haciendo, Di.
+
+1:24:04 - Cristina Taboada Acevedo
+Pero a lo que me refiero es que con esta opción que estaban diciendo de separarlo por completo, o sea, sí podemos separar. El administrar la cuenta de telco eso sí es 100% a partir. Pero lo que sí no podemos quitar es que el cliente sí confirme que esas cuentas o bueno, una de esas cuentas o una cuenta que le aparezca relacionada al teléfono, confirme que es la de la de Total Play para que entonces detone el crédito.
+
+ O sea, no lo podemos quitar del flujo porque si no hay forma.
+
+1:24:38 - Iván López
+Independientemente de dónde suceda este flujo tiene que que Sí, por lo menos la primera vez. Sí, sí. Exacto. Sí, sí, sí.
+
+1:24:45 - Cristina Taboada Acevedo
+Y lo que sí estoy totalmente de acuerdo contigo es la administración de la cuenta de telco. Eso sí, no tendrían por qué hacerlo dentro de Total Play Shop, eso lo hacen en la cuenta, o sea, en la página de Total Play per se. Pero lo único que se quedaría sería que selecciones tu cuenta.
+
+1:25:02 - Iván López
+Vale, perfecto. Ahora una pregunta adicional a todo esto. Ahora mismo en el flujo Jeremy, cuéntanos cómo está el tema de la contraseña, porque de repente, Justo Jeremy y yo andábamos un poco discutiendo entre los dos de dónde quedaba la contraseña y tampoco entendemos por qué está ahí y para qué sirve.
+
+1:25:21 - Jeremy
+Cuéntame un poco cómo funciona ahora y cuáles son las dudas que traemos. Actualmente lo que sucede es que un usuario telco captura el código, el sistema lo valida y le muestra los contratos o el contrato. Lo selecciona y tiene que capturar su contraseña después de que captura contraseña pues tal cual, lo inicia sesión y lo lleva al paso donde retomó el inicio de sesión si se quedó en el carrito pues ahí lo retoma o si se queda en el home pues lo regresa al home nuestra duda es ¿cuál es el objetivo?
+
+ De solicitar la contraseña en este flujo, si en un primer momento nosotros entendemos que por medio del OTP o el token se valida ese usuario. ¿Hay alguna razón por la cual después de que seleccione el contrato se le pide la contraseña? ¿Por qué hay estos dos tipos de mecanismos de seguridad para el usuario, tanto el token, el OTP, como esta parte de la contraseña.
+
+1:26:38 - Unidentified Speaker
+¿Se sabe?
+
+1:26:39 - Conference Room (p2a3) - Speaker 1
+Sí, lo vamos a ver.
+
+1:26:41 - Conference Room (p2a3) - Speaker 2
+Porque al final, lo malo que te hace ahí es que también tú metes el número de celular, aunque tú ya tengas una cuenta, si tú pones una contraseña diferente a la que tienes a la app, te deja. O sea, te deja crear una contraseña diferente. No se vincula con el de tu app. Debería decirte, Pues que no, que tienes que meter la contraseña en A, pero no lo estás haciendo. Entonces, más bien ahí pareciera que están creando una cuenta nueva por atrás.
+
+ Lo asocian a una existente, pero son contraseñas diferentes en A
+
+1:27:19 - Conference Room (p2a3) - Speaker 1
+A mí me ha sentido hacerlo al revés. Porque, de hecho, en su momento cuando presenté la maqueta que vimos a mí, realmente era, que te preguntara la contraseña y si sí estaba bien la contraseña, te mandan el OTP. Sí, yo entendí eso también al principio.
+
+1:27:38 - Iván López
+Por eso, por eso tuvimos varios comentarios peleándonos. Y yo porque no entendía uno bien, porque después, o sea, había sentido antes para confirmar que efectivamente eras tú y que podíamos sacarte las cuentas. Pero la realidad es que si pudiéramos en el flujo puedo poner olvidar mi contraseña, me envía al OTP la nueva contraseña, la creo y adiós, seguro. La idea es que el celular sea lo único, ¿no?
+
+ ¿O hay algo que nos estemos perdiendo?
+
+1:28:05 - Cristina Taboada Acevedo
+No, pero, por ejemplo, eso que decía Odi, a mí sí me funcionó, Odi. Yo cuando entré, puse mal mi contraseña, no me fijé que estaba todo en mayúsculas y no me dejó entrar. Me marcó error que mi contraseña estaba mal. No me dejó crear otra. Tuve que meter la contraseña que tengo en la app y lo que tiene razón, en razones, el orden, debería ser primero la contraseña y luego el OTP, si no, no tiene caso.
+
+ Pero si estás respetando, si ya tienes una cuenta y la tienes en app y no pones la misma contraseña, sí te manda una leyenda de error.
+
+1:28:44 - Conference Room (p2a3) - Speaker 2
+Bueno, por lo menos a mí sí me pasó. No, a mí no, pero creo que en mi caso es especial, entonces no nos basamos en eso.
+
+1:28:54 - Cristina Taboada Acevedo
+Y van, sí, o le impierten o la quitan.
+
+1:28:57 - Iván López
+Sí, es que necesitamos definir, o sea, como nosotros no estamos decidiendo el proceso ni las reglas de negocio de validación, nos las tienen que dar para poder diseñar nosotros el flujo. O sea, el tema es quién está definiéndolas. Si es sistema, porque hay que preguntárselas. Si son ustedes, pues entonces tienen que definir las reglas, pero alguien tiene que definir para que podamos concluir este tema.
+
+
+
+1:29:21 - Conference Room (p2a3) - Speaker 2
+Pues yo creo que deberíamos basarnos incluso en cómo está en la app, ¿no? En la definición de la nueva app. Pero es que no se ha tenido...
+
+1:29:31 - Iván López
+O sea, yo por mí, sin problema, lo puedo pintar así. Pues la realidad es Eso que nace con base a otros requerimientos. Si quieren pintarlo así, go on, vámonos, y así lo hacemos hoy. Y que nos digan que hay unos sistemas.
+
+1:29:46 - Cristina Taboada Acevedo
+Yo diría, honestamente, o sea, no sé si ellos lo hayan hecho por las recomendaciones que tienen con DCI, pero a mí no me hace ningún sentido el orden. Yo creo, y eso es lo que me pasa, que podríamos homologarlo un poquito más a cómo lo hace el mercado. O sea, por ejemplo, Amazon, le pido tu contraseña una vez y también la validación de tu teléfono en ese orden.
+
+1:30:11 - Iván López
+Pero el problema, Cristina, digo, estamos intentando alinear con el estándar, pero Amazon no tiene la problemática de servicios asociados con un telco. O sea, es que el proceso de TotalPay es bien complejo porque lo estamos vinculando. Estamos creando una cuenta, una identidad digital asociada a un servicio que ya tiene su propia contraseña y código de acceso. Entonces es muy complicado encontrar algo similar en el mercado, honestamente.
+
+ Entonces ahí es donde está. Quien tiene que definir esto es o bien, como dice Oli, lo cerramos con base a lo que se diseñó en el app, o bien nos confirman cómo es el proceso para la web, en concreto para la web. Está autorizado y con eso diseñamos o vemos que podemos ajustar o mejorar. Pero la realidad es que ahora mismo y si nosotros estamos bloqueados, porque si ¿Quién tiene que definir eso?
+
+1:31:02 - Unidentified Speaker
+¿O cómo quieren resolver esto?
+
+1:31:04 - Iván López
+¿Les pintamos las diferencias? ¿Quieren que pintemos el proceso de la nueva...? Bueno, de hecho, el de la nueva app está pintado de completo, incluso para invitaciones con usuarios y un montón de cosas. Eso ya lo tenemos. Pero no tenemos la instrucción de hacerlo así, sino más bien de mejorar lo que existe. Entonces ahí entramos, nos damos comparar que lo que existe no nos hace sentido.
+
+1:31:31 - Cristina Taboada Acevedo
+¿No valdría la pena ahí, sobre todo, Alex, averiguar con sistemas por qué rayos lo pusieron así? Porque no es igual ni siquiera al flujo que tenemos en la app.
+
+1:31:47 - Conference Room (p2a3) - Speaker 2
+Sí, sí, de acuerdo.
+
+1:31:49 - Cristina Taboada Acevedo
+Si lo hicieron porque sí, pues ahí lo podemos mover. ¿Tiene alguna razón de ser? ¿Por qué va en ese orden? Pues entonces ahí ya se toma una decisión.
+
+1:32:03 - Conference Room (p2a3) - Speaker 2
+Sí, verlo si hay necesidad de alguna limitante técnica o un tema con DCI, ¿no? Porque incluso si fuera así, pues también nos aprieta en el nuevo acto.
+
+1:32:13 - Conference Room (p2a3) - Speaker 1
+O sea, incluso en la... Porque no lo ha visto DCI. Sí. Ha venido a la inspección y en vez de...
+
+1:32:21 - Conference Room (p2a3) - Speaker 2
+Ah, sí.
+
+1:32:22 - Jeremy
+Entonces la idea es ir a preguntar con líder técnico o alguien técnico el por qué agregaron esta etapa de la contraseña. Si existe una razón fundamentada de la arquitectura del sistema o que un doble check en cuanto a la seguridad si existe esa razón pues lo dejamos y a lo mejor podríamos ahí refinar estos pasitos y ser los más coherentes y si no existe ninguna razón pues podríamos eliminar este paso de la contraseña porque tal cual ya tenemos el El OTP, ¿no?
+
+
+
+1:33:17 - Jeremy
+El token.
+
+1:33:18 - Unidentified Speaker
+¿Podríamos hacer eso?
+
+1:33:20 - Jeremy
+Sí, yo creo que sí, ¿no?
+
+1:33:23 - Iván López
+Alex, ¿cómo ves?
+
+1:33:25 - Conference Room (p2a3) - Speaker 1
+Sí, lo confirmamos de todas maneras. O sea, lo ideal debe de ser distinto, pero... Es que en la aplicación solamente está la prueba realización del teléfono.
+
+1:33:42 - Iván López
+Claro, pero en la aplicación... Es que la diferencia de la aplicación es que la aplicación solo tiene una cuenta. Aquí estamos vinculando una cuenta existente con una cuenta digital que abre al mercado. Entonces ahí es donde creo que algo se nos está escapando. Igual es Mariana con quien tenemos que verlo.
+
+1:34:05 - Conference Room (p2a3) - Speaker 1
+Y ahorita lo que estaba yo haciendo es un ejercicio de regímenes registrarme desde cero, y te mantiene lo mismo. De hecho, sale una pantalla en donde dice, selecciona tu servicio. O sea, ya me creó una cuenta Telco, pero la crea Donnie. Y me dice, el nombre del servicio que me asigna es Pruebas Intel o una cosa así. Está súper rara. Ya se me está reportando a Cristina para que primero le baje también esta incidencia.
+
+ Porque no debería de haberse eso.
+
+1:34:40 - Unidentified Speaker
+Si quieres, aquí Alex, lo pido.
+
+1:34:41 - Conference Room (p2a3) - Speaker 1
+Sí, tengo que estar patiente.
+
+1:34:42 - Conference Room (p2a3) - Speaker 2
+No, no, no, y tener una sesión con ella, porque seguro ella ni siquiera nos va a poder dar información, va a tener que preguntarle a César.
+
+1:35:15 - Iván López
+Sí se puede, pero es que yo creo que ahí tenemos que ajustar un poco la misión nuestra, honestamente, porque la realidad es que si cada cosa tenemos que estar rascando con sistemas, o sea, a nosotros nos tendría que llegar el requerimiento ya consolidado, es decir, oye, se está haciendo así por esta razón, y entonces de ahí optimizamos la experiencia. Pero estamos entrando a un terreno mucho más de definición de flucos y procesos operativos y de negocio.
+
+ Entonces, no tenemos un Product Owner que gestione esto con sistemas o que levante el requerimiento. Estamos trabajando a ciegas, haciendo mejoras a ciegas. Yo creo que ahí tenemos que resolverlo de otra forma. Porque si no, ya no podemos estar centrándonos en cómo optimizar la experiencia. Tenemos que adivinar cómo está la experiencia y eso no funciona. Yo creo que ahí sí necesitaríamos que ustedes definieran muy claramente cuáles son las experiencias, por qué lo están haciendo así y que tuvieran el requerimiento.
+
+ Por estas limitantes y ya con esas variables podemos diseñar. Pero si no, estamos haciendas.
+
+1:36:24 - Conference Room (p2a3) - Speaker 1
+Estamos dando palos de ciegas desde hace cuatro días en el tema Estoy pensando ahorita, dándole más cuentas, es que la autenticación actual, este vas a ver primero, ya van a los servicios, va a quedar en ese orden. Por eso nos respetaron aquí, tal cual como está en la aplicación, para que te genere ya un token de acceso por atrás. Pero eso es algo que nos tienen que confirmar. Si es así, realmente no va a ser que nosotros podamos cambiar fácilmente.
+
+ Al menos no hasta que regamos para emplear la aplicación también, para que no nos vaya pena. Sí, lo tomamos. Sí, y ahí...
+
+1:37:09 - Iván López
+O sea, nosotros lo que podemos hacer, Álex, y creo que ahí eso sí no tenemos ningún stopper, digamos, sería pintar el flujo como está el superapp nuevo. Y eso sí lo tenemos. Y podemos intentar adaptar ese flujo a la realidad. Eso sí es algo que ya está. De hecho, ya hemos identificado cosas que nos estaban fallando.
+
+1:37:36 - Conference Room (p2a3) - Speaker 1
+Está clarísimo. Como definición existe otro, ¿no?
+
+1:37:38 - Iván López
+Pero también te digo, y ese es el gran problema que tenemos, incluso ese flujo que se ha diseñado no ha sido validado por sistemas. Entonces, creo que ahí sí tenemos un... Un tema de mucha negociación con sistemas, con DSI, con un montón de elementos. Pero más bien es... ¿Qué queremos? ¿Adaptarnos a lo que nos digan y diseñarlo y optimizarlo de la mejor forma? ¿O bien plantear nosotros la mejor forma para que ellos se adapten a lo que diseñemos?
+
+
+
+1:38:09 - Conference Room (p2a3) - Speaker 1
+Esa es un poco la decisión que hay que tomar. Sí, el gran tema de esto es una conversación que he tenido la alguna vez. Es tratar de... Ya que eso suceda, obtener el producto como nos lo entregaron y empezar a modificar distinto. O sea, a final de cuentas, lo que estamos haciendo mientras son las validaciones y definiciones que en algún momento debieron haber ocurrido. Nada más que está en un orden también descompuesto.
+
+ Es más bien decidir qué es lo que nos conviene más. Y la venta creo que lo que ganó es conviene más que la página fuera. Además, Sí, o sea, o hacerlo superficial.
+
+1:38:58 - Iván López
+Vale, de acuerdo. Pues sí, es que esto yo creo que entonces lo pausamos de momento ya debía, hasta que nos den línea de por dónde, porque ya tenemos definido pues eso, preguntas. Lo que podemos hacer, Jeremy, es para ayudar a Alejandro y al equipo a documentar esas preguntas. O sea, oye, pues mira, ¿por qué esto? ¿Por qué esto? ¿Por qué esto? Para que ellos también se lo lleven y que puedan ayudarnos a entender cuál es el flujo que ha organización, digamos.
+
+
+
+1:39:38 - Jeremy
+la compartirles este prototipo y que a lo mejor lo puedan presentar?
+
+1:39:45 - Iván López
+Sí, yo creo que sí está perfecto. Todo lo que compartamos el equipo les va a ayudar adelante, claro. Nosotros seguimos terminando... Perdón.
+
+1:39:57 - Conference Room (p2a3) - Speaker 1
+Y también justo teníamos el de Rafael, que es gordo.
+
+1:40:04 - Iván López
+Bueno, hay algunos ajustes. De todos modos, lo que podemos hacer es normalizar temas de diseño y eso seguimos depurándolo. Y ya que se detone esa conversación, Álex, lo terminamos de finalizar.
+
+1:40:19 - Conference Room (p2a3) - Speaker 1
+En cualquiera de las direcciones que nos digan. De acuerdo. Vale, súper. Listo.
+
+1:40:24 - Iván López
+Pues yo creo que por hoy son los temas que teníamos más... Más importantes. Hay un tema que, solamente para confirmar, porque quiero que Yareni también se ponga con el flujo que nos solicitó el viernes, o el jueves, Anabel, Alex, que es el de los célebs. Entonces, ¿pausamos Login por ahora y empezamos con el de célebs?
+
+1:40:52 - Conference Room (p2a3) - Speaker 1
+Sí, por mí está lento. Vale. De hecho, entendería que No, no, no, no tengo manos.
+
+1:41:00 - Iván López
+Entonces, como tenemos todo el tema por bloques, digamos que para asegurar, o sea, digo, lo podemos reactivar cuando se active, pero digo, para que también el equipo sepa por dónde camina.
+
+1:41:15 - Conference Room (p2a3) - Speaker 1
+Sí, está bien. Y ahí, en ese sentido, ¿había alguna manera de hacer una realización o perseguir una fecha objetivo porque eso es algo que para generar un landing que estamos haciendo con ellos desde la entrega de sales, obviamente hay una dependencia que se está entregando.
+
+1:41:44 - Iván López
+¿Lo que intentas es una fecha para la parte de sales? ¿De la landing o del proceso?
+
+1:41:52 - Conference Room (p2a3) - Speaker 1
+No de la landing, del proceso. En realidad ya lo estamos revisando nosotros. Pero eso me pidió Anamel que lo revisara. Si quieres nos sentamos en alguna sesión a ver porque eso es algo que nosotros ya estamos revisando a nivel pantallas, desde la presentación y atracción hasta completar el onboarding. Y ahí lo que le hemos comentado al equipo de TI es que el diseño va a cambiar, pero en función de diseño, pues, no de funcionalidad.
+
+ Ahora, si quieres, revisamos primero entre nosotros lo que está. Eso es algo que el equipo se puede sentar contigo en algún momento a hacer un flujo. Y utilizarlo ya en la herramienta que ya estamos probando. Ok, de acuerdo.
+
+1:42:51 - Iván López
+Pues la parte de la landing no me preocupa tanto. Yo creo que esa puede quedar esta semana. Lo que me preocupaba más es todo el flujo, porque justo estaba viendo con Cristina y con Bárbara todos los módulos y las prioridades. Entonces, lo que podemos hacer es terminar de aterrizarlo y priorizarlo. Y me dices por dónde continuar, si vamos por un camino, por el otro o seguimos por la web.
+
+1:43:20 - Unidentified Speaker
+Muy bien.
+
+1:43:20 - Conference Room (p2a3) - Speaker 1
+La landing, entonces, ¿te parece que le pongamos fecha 26?
+
+1:43:23 - Unidentified Speaker
+¿26 es el...?
+
+1:43:24 - Iván López
+Sí, o sea, ¿entregarle nosotros el diseño? Sí. Sí, yo creo que no hay problema antes de 26, espero. Sí, sí, sí, porque en realidad es más bien el storytelling y cómo alinearlo con el look and feel de la web. Entonces, no entendería que eso no es muy complejo desde nuestro lado, es más la ejecución. Lo priorizo con el equipo y te doy una fecha, pero sin duda el 26 creo que puede estar.
+
+1:43:49 - Conference Room (p2a3) - Speaker 1
+Si no hay muchos cambios en el camino, yo creo que sí. Ya te entendí, Wallace. Oye, y en paralelo, Odi te mandó un correo, porque parte del proceso de un boarding también es el diseño de los correos. Sí. Que se le mandan al CNL. Entonces, ¿tu propuesta amargaría también También son dos correos que no entenden.
+
+1:44:11 - Iván López
+Sí, porque entiendo que estarían dentro del flujo de onboarding del seller, automatizado, digamos, o autónomo, mejor dicho, en el que van sucediendo diferentes etapas y en cada una de esas etapas tiene que recibir un feedback. Entonces, yo creo que sí podemos considerarlo. Pero por eso te preguntaba un poco, ¿para cuándo? Porque la landing sí, pero ese flujo creo que va a ser más complejo.
+
+1:44:35 - Conference Room (p2a3) - Speaker 1
+OK. No, yo decía en técnicas de diseño. Solamente los correos, pero lo basamos en el mismo landing page, si quieres. ¿Y cuándo vamos a sentarnos a revisar el truco? Pues si quieres, mañana te confirmo.
+
+1:44:50 - Iván López
+Déjame planificar un poquito con el equipo y revisamos prioridades y bloques de prioridad, y tú nos dices si estamos en línea.
+
+1:45:00 - Conference Room (p2a3) - Speaker 1
+¿Tú tienes el acceso, Bernardo, ahí? Sí. ¿El portal de P2M de Salesforce?
+
+1:45:07 - Conference Room (p2a3) - Speaker 2
+¿En TED?
+
+1:45:07 - Conference Room (p2a3) - Speaker 1
+En TED, sí, sí, en TED.
+
+1:45:09 - Conference Room (p2a3) - Speaker 2
+Y me dijo...
+
+1:45:10 - Conference Room (p2a3) - Speaker 1
+Aquí estuvimos viendo cómo se hace la vuelta.
+
+1:45:13 - Conference Room (p2a3) - Speaker 2
+Ajá, pero me dijo que le confirmaron.
+
+1:45:16 - Conference Room (p2a3) - Speaker 1
+Si le vamos a mover algo, le confirmaron. Sí, le dicen. Le decimos que lo vamos a cambiar. Lo que tiene que suceder es que el CEDER que quiera formar parte de nuestro ecosistema tiene que tener una página en donde sea traído. Le contemos cuáles son todos los beneficios y ahí algunos costos añadidos. Proceso de aplicación y está pausando cada uno de los pasos que seguro que les estábamos pidiendo cerrar para verificar que se funcionaba bien.
+
+
+
+1:45:49 - Iván López
+Y ahí el punto que yo entiendo, y por eso lo de los mailings que me envió Odi, lo veo más conectado con eso, es que necesitamos entender bien los pasos para poder rediseñar ese correo y que cuente lo que tiene que contar. Como ahora mismo, o sea, podemos hacer un rediseño tal cual con la información que viene, pero creo que van muy conectados con el flujo que tiene y en qué momento, o qué triggers vamos a tener por correo.
+
+
+
+1:46:20 - Conference Room (p2a3) - Speaker 1
+Pero yo lo haría todo junto, digamos, para entendernos al cien por cien. ¿Cómo se llama la plataforma? También con inteligencia artificial, pero está conectado ya a los servicios del CRM desde discourse por atrás.
+
+1:46:48 - Conference Room (p2a3) - Speaker 2
+Es portal de afiliaciones, se llama portal de afiliaciones.
+
+1:46:52 - Iván López
+De hecho, es lo que hablábamos, Cristina, esto es lo que hablábamos el otro día del CRM, ¿verdad?
+
+1:47:00 - Unidentified Speaker
+Sí.
+
+1:47:00 - Unidentified Speaker
+Vale, ok.
+
+1:47:01 - Iván López
+Vale, ok, pues analizo un poco lo que hablamos en la sesión, estructuro un poquito ese proyecto, lo divido en en bloques y lo validamos internamente. Alex, te busco para validarlo y ver si vamos con esas prioridades o quieres ajustarlas por algún criterio que te haya dado Anoel.
+
+1:47:20 - Conference Room (p2a3) - Speaker 1
+A mí ninguna, en realidad, es más bien el feeling del diseño que hay que rotarlo con una nave.
+
+1:47:26 - Unidentified Speaker
+Más bien.
+
+1:47:27 - Conference Room (p2a3) - Speaker 1
+Este es el que yo quiero y ya me gustó, estoy de acuerdo. No lo pasas y no me encanta. Y que no abundan en el ambiente importante.
+
+1:47:41 - Iván López
+De acuerdo. Vale, listo equipo, pues muchísimas gracias.
+
+1:47:49 - Conference Room (p2a3) - Speaker 1
+A ustedes, gracias. Gracias. Gracias, nos vemos.
+
+1:47:55 - Unidentified Speaker
+Subtítulos por la comunidad de Amara.org Subtítulos realizados por la comunidad de Amara.org

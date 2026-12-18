@@ -1,0 +1,850 @@
+Revisión Avance Portal Web Público
+Mon, Oct 26, 2026
+
+3:38 - Nallely Velasco Flores
+Hola a todos, buenas tardes. Chris me dijo que en un ratito se va a subir porque está en otra sesión. Rafa me parece que está de vacaciones y Odilia no sé si creo que Alejandro tampoco iba a estar.
+
+3:52 - Iván López
+Sí, Alejandro no va a estar. Yo ya estoy buscando al equipo para que se suban y podamos seguir ahora.
+
+4:05 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Igual la sala 3 del piso 2 está reservado, Iván, no sé si estén allá.
+
+4:12 - Iván López
+Vale, que se conecten mejor. Hola, Jeremy.
+
+4:18 - Jeremy
+Hola.
+
+4:18 - Iván López
+Subtítulos por la comunidad de Amara.org Les estoy buscando. Si quieren, en lo que se conecta hoy, y para cerrar un poco lo que estábamos hablando con Jeremy, entonces mañana nos ayudas a buscar una sesión con el equipo. Nosotros ya vamos a ir analizando ese flujo, ¿vale? Y con eso, seguro que Jeremy se va a llevar tarea y posibles propuestas. Pero sí es importante que cerremos este tema para que podamos identificar ahí qué cosas tenemos que hacer, cuál es la información súper importante, otra que se puede descartar y qué puede suceder después.
+
+
+
+5:33 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Entonces, sí, ayúdame con la sesión mañana, por favor.
+
+5:37 - Iván López
+Sí, sí, ya estoy buscando.
+
+5:39 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Y de la parte de la vista de Chris, del equipo de hunters o de mesa de control y de bárbara y todo eso o sea esa vista si se las están entregando o no han visto nada todavía o sea cómo estás en el tema si ya lo hemos estado viendo ya tenemos todas las vistas de todos los los roles por así decirlo este solo que como lo tienen en su ambiente ellos controlan como el usuario porque la idea es que a nivel de si tú pidas el rol que quieres no ya cuando esté en producción entonces ellos están controlando todo eso, pero si queremos el flujo no los pueden enseñar.
+
+ Se podemos pedir que nos hagan como una demo. Y lo y lo vemos con todo lo y con todo el con todos los usuarios que ellos ya tienen en su ambiente.
+
+6:29 - Iván López
+Vale, mira, yo creo que nos vamos a enfocar primero en la experiencia del seller y de ahí que ya la tengamos cerrada. Sí, creo que igual sería bueno tener esa demo para ver cómo cada uno de los pasos se van reflejando en la parte del back, digamos.
+
+6:45 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, porque incluso tú lo hasta donde vas a poder llegar con el link que les mandé es solamente hasta el registro ya y cuando y cómo cargan sus documentos y demás. Lo que ya no vas a poder ver es todo el flujo. Cuando Mesa y control les solicita una corrección, cómo les llega, cómo vuelven a cargar el documento y lo vuelven a mandar. O sea, toda esa interacción.
+
+7:08 - Iván López
+Pero es que si nos interesa mucho, porque justamente ahí es donde, en donde tenemos que crear los diferentes escenarios para que el seller en este caso pueda cargar la información pendiente o terminar algún proceso que sea la corrección. Exacto.
+
+7:23 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Por eso te decía de la demo. Si lo necesitas, porque incluso tiene que ver toda la información. Por ejemplo, el seller, una vez que carga toda esa información, ya no ve todo lo que realmente cargue. O sea, cómo consultar lo que ya puse, no lo tiene. Entonces eso también se los solicitamos que cualquier persona, cualquier rol que tenga, puedan visualizar toda la información agregada y su falta, por ejemplo.
+
+ Vale.
+
+7:52 - Iván López
+¿Cómo ves? ¿Ya le pedimos la demo? Es que yo tengo una duda.
+
+7:58 - Jeremy
+Bueno, ¿no crees que nos va a pasar lo mismo que con Marketplace?
+
+8:03 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Porque esto ya hay un avance en el hay un avance y no aunque pues a diferencia de marketplace pues está en una instancia de debe no está en producir una parte porque hay una parte que también está en producción yo no tengo la liga la tiene creo que fris y alejandro pero según yo ya hay una versión productiva que no este que no está igual que la dd o sea debe estar muy avanzado y producción está muy chiquito y no tiene todos los cambios.
+
+ Pero ya hay.
+
+8:37 - Iván López
+El problema de Jeremy es el siguiente. O sea, el sistema no está avanzando con base a requerimiento, pero no se está preocupando por la experiencia del seller, básicamente. Entonces, nosotros estamos metiendo esa capa intermedia de optimizar la experiencia del seller y también lo tendremos que hacer con la experiencia que viven los diferentes usuarios desde el lado intermedio. Eso es lo que se nos está pidiendo.
+
+ Es un lío, la verdad. Porque estamos en medio y sin estar presentes en muchas de las conversaciones que suceden. Con lo cual, sí, ahí yo di... No sé, es que no sé cómo trabajar con estas circunstancias, la verdad, porque es que estamos un poco a ciegas sobre los procesos que están cambiando sobre la marcha y sin que estemos absolutamente nada involucrados. Entonces yo creo que si entendamos la demo, realicemos el proceso con base en nuestro entendimiento, Jeremy, y de ahí veamos qué se puede implementar y qué no.
+
+ Es un poco como lo que estamos identificando ahora en la web.
+
+9:44 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, yo puedo pedir la demo incluso te digo hay un firma pero no se han apegado 100% tampoco a ese firma o sea han hecho lo que han querido y las pocas son veces que a mí me han integrado en las sesiones porque tampoco he estado en todas este les he pedido cambios y así conforme al flujo que están viendo entonces podemos podemos este si solicitamos la demo, que hagan todo el flujo completo y aprovechar si han hecho algunos cambios y a ver si a ustedes les quieren compartir el Figma.
+
+
+
+10:17 - Iván López
+Claro, pero es que esa demo y ese Figma van cambiando cada hora.
+
+10:22 - Unidentified Speaker
+Sí.
+
+10:22 - Iván López
+Entonces, ¿qué hacemos? ¿Cómo lo enfocamos? O sea, lo único que podemos hacer es redefinir el proceso y que ustedes nos lo autoricen y ya vean que hay que pedir los sistemas. Pero es que no podemos entrar en una validación. O sea, no podemos entrar a la plataforma, tenemos que lanzar una demo que en dos días se va a quedar obsoleta.
+
+10:44 - Jeremy
+¿La demo va a ser de parte de sistemas o de desarrollo?
+
+10:48 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Sí, sí, sí.
+
+10:49 - Jeremy
+O sea, ellos tienen su ambiente. ¿No crees que esa demo nos pueda servir para alinearnos todos? ¿No? Nuestro rol en este proyecto es priorizar la experiencia del sailer, vamos a hacer unos ajustes, tal vez hoy planificar esta comunicación entre nosotros y Dev, ¿no? Sí, o sea, le podemos solicitar.
+
+11:10 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+No hay tanto tema. Más bien es como lo que decía Iván, como cada cierto tiempo están haciendo actualizaciones y nos los van presentando conforme lo van implementando. A veces les pedimos algo y no lo hacen y lo hacen a su manera. Entonces, eso es lo que ha pasado.
+
+11:29 - Iván López
+Yo creo que... ¿Quieren pedir la demo, Jeremy? Para entender la visión completa del proceso, ¿vale? O sea, lo que se está haciendo. Pero no tomemos esa demo como que sea algo sólido. Simplemente es, bueno, este es el esfuerzo que se está haciendo, pero la realidad es que la experiencia es lo que prima. Y tenemos que asegurar que la experiencia del seller... Que le facilitamos la vida al seller. Y eso significa, probablemente, un wizard en el que le vamos dando seguimiento a los pasos, y sabe lo que tiene que hacer y le llega una notificación.
+
+ Y todo ese pensamiento es el que tenemos nosotros que inyectar en el proyecto. Entonces, independientemente de que luego se haga o no se haga, tenemos que diseñar el flujo completo y todos los outputs que tenemos de ese flujo. Pero sí me parece interesante entender cómo están imaginándose la parte del back para ver cómo debería reaccionar el front, o sea, del seller. Si de repente imagínate que a la mesa de control le solicitan que cargue otra vez cierta documentación porque no es válida, cómo es que lo mostramos en iFrame y qué debería suceder.
+
+ Yo creo que si tengamos la demo hoy, la grabamos como una referencia, Jeremy, para que lo tengamos claro, pero tú sigue trabajando en el flujo ideal.
+
+12:57 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ustedes en qué horario les acomoda más o nos adaptamos al horario que me den?
+
+13:03 - Jeremy
+Ah, sí, yo no tengo tema. Cualquier horario. Qué? No te escuché.
+
+13:07 - Unidentified Speaker
+Sí, perdón.
+
+13:08 - Unidentified Speaker
+Digo, yo no sé si voy a poder estar en sesión, así que agéndala en el horario que puedan o que te den.
+
+13:17 - Iván López
+Y yo intento subirme, si no, pues me quedo con la grabación y la revisó más tarde. ¿Cuántos?
+
+13:24 - Unidentified Speaker
+¿Cuántos?
+
+13:50 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+¿Cuántos Oye, de lo del home que ya me han pasado como las historias para empezar a hacer como todas las historias para las mejoras que hay que hacer, hay algunas que ya tienen como pues la funcionalidad, o sea, de acuerdo a lo que ellos me ponen, por ejemplo, no, unas recomendaciones que sean que solamente acepte cinco y si cinco van a irse en el giro y si pones una sexta y entonces más Cositas así que ya están funcionando actualmente y que ya tú puedes configurar la imagen y tú ya puedes saber a dónde te redirecciona y eso que actualmente ya funciona.
+
+ Eso ya no es necesario ponerlo en la historia.
+
+14:36 - Iván López
+¿Estás de acuerdo o tú consideras que sí? Yo creo que sí, por evitar que no quede registrado. Si ya funciona, fantástico, pero entonces plantearlo como como punto de Entendiendo que el componente funciona con esto, con esto, con esto, pues nos gustaría agregarle esto otro. Pero si no te cumple alguna de esas, te lo cambian durante la marcha, que es lo que está pasando, quedarías un poquito desprotegida.
+
+ Ah, es que no lo pediste.
+
+15:06 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Es lo único que estaba pensando y sobre todo porque Cuba necesita hacer sus escenarios, pero me quedé pensando en eso y dije, no sé si sea necesario.
+
+15:16 - Iván López
+Yo lo haría con todo para que no te quede la duda.
+
+15:21 - Unidentified Speaker
+Si está, pues fantástico y la van a poder resolver más rápido.
+
+15:25 - Iván López
+Vale, pues en este punto y retomando un poco de la Home, ya que está por acá Beto, ¿qué nos queda? Ya les entregaron la Home, ya tenemos los componentes. Odilia, ¿cuándo quedarían todos los requerimientos de la Home subidos para que esa información a Cristina y a Nallely.
+
+15:45 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Yo creo que mañana por la tarde ya van a estar. Estaba como viendo ahí lo que te decía, si los o sea, estaba aquí tan filtrando todo lo que ya existe, no existe, pero bajo esa premisa, pues entonces no. Ahorita en bando Beto, que como cinco, no, Beto?
+
+16:06 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Cinco, seis.
+
+16:06 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Sí, entonces este operación.
+
+16:08 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Sí, yo creo que yo creo.
+
+16:10 - Iván López
+Es que la primera vez que yo tenía odio es que quedaron ya hoy encadenado. O sea, de hecho, lo antes posible para que ya asistirá a trabajar en ellos.
+
+16:20 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Conforme igual, igual, conforme los vaya terminando, se los voy asignando. O sea, más que todo es que ellos y ahorita es eso lo que voy a ver con Mariana. Si lo van a jalar de allí y van a ir haciendo las mejoras o si nos van a tener incidencias, porque yo lo estoy metiendo en una separadas las incidencias. Entonces más bien yo ya se los voy asignando. Depende de que ellos lo vayan haciendo.
+
+16:46 - Iván López
+Podemos hacer la carga de todo lo que ya el equipo documentó y preparó hoy en gira, o sea, independientemente de que lo atienda o no el equipo de gestor, pero sí debería quedar cargado.
+
+16:58 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, o sea, si copio y pego y no lo hago tal cual una historia de usuario, hoy puede quedar.
+
+17:07 - Iván López
+Y te lo aceptan así?
+
+17:08 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Así, pues al menos así me han hecho los que me mandaron para la búsqueda, el buscador.
+
+17:14 - Iván López
+Vale, pues yo te diría, o sea, es que ya sabes la prioridad que tienen en este tema. Pues yo te diría que sí. Y salvo que te digan lo contrario de esos temas, pues entonces se lo redactamos de otra forma, pero al menos cargárselo ya todo, que quede todo en gira con la información que tiene el equipo y complementa. Obviamente el equipo no se ha dedicado a registrar la lista del usuario, simplemente ha registrado un poco el comportamiento del componente, pero yo creo que tomala como punto de partida, complementarla con lo que tú necesites, pero lo importante es que quede registrado cómo es el componente, cómo son las variaciones, cómo funciona un responsivo y qué se espera desde el punto de vista de configuración o de edición.
+
+
+
+17:58 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, sí, entonces con esa, con esa premisa, entonces sí, hoy queda.
+
+18:02 - Iván López
+Ok, va, pues sí, por favor, que yo creo que lo van a estar preguntando.
+
+18:07 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, o sea, porque lo que intentaba hacer es hacerlo forma historia de usuario, las reglas, los criterios, y que en cada criterio cuáles son los casos que puedan ir probando. Pero si lo copio y lo pego y ya después lo voy ajustando, pues es lo de menos.
+
+18:24 - Iván López
+O sea, si te lo aceptan, yo diría que sí. Entonces, Es que no sé muy bien qué necesitan y qué te están pidiendo, pero entendería que este tipo de solicitudes van por la vía rápida y tampoco necesitan demasiada definición, sino más bien el componente y las instrucciones.
+
+18:41 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, el componente, el comportamiento, a dónde me dirige, qué fue lo que le dije a Beto, o sea, no es que me diga el comportamiento, cuántos banners o así aceptan, a dónde me va a redirigir cuando les doy ver todo, si le doy click en una carta, o en una categoría donde me tiene que mandar.
+
+19:00 - Iván López
+Pero es que eso es que eso lo define la configuración. Nosotros no podemos definir eso. Más bien es si es una car de una tienda que es, no sé, Levi's o Levi's, pues la que configure el equipo en el sistema.
+
+19:15 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, sí, sí. No, más bien. Estás por aquí, verdad? Me refería más a otra cosa. Vale.
+
+19:21 - Iván López
+Estábamos comentando el tema de la Home solamente para darte un poco estatus. Lo que me preguntaba, ya el equipo tiene todos los componentes, ya ha preparado en Notion un poco el resumen de cómo es el comportamiento de cada componente de la Home, variaciones, perdón, variantes y cómo se comporta en responsivo, pero obviamente no ha estado redactada una historia en el usuario y eso es un poco lo que estábamos hablando con Odilia, porque al final es, entiendo que con esa información pues ya se puede lanzar a sistemas, porque la realidad es que nos están desarrollando historias visuales como tal, sino más bien, que bueno, queremos pues que cambie, como queremos que funcione.
+
+ Y yo le digo a Odilia que no esperemos mucho, porque me comentaba que si lo depurábamos y redactábamos la historia, probablemente hasta mañana en la tarde no quedaría subida al sistema. Gira. Y le he dicho pues yo diría que vámonos por la vía rápida, copiar, pegar, ajusta lo que necesites para que se entienda y la y mándaselo porque debería quedar ya hoy todo enviado de la home.
+
+20:22 - Cristina Taboada Acevedo
+De acuerdo, de acuerdo contigo. O sea, a ver, no, no, porque aparte no estamos cambiando ahorita tan a detalle como a función, por decirlo así. O sea, son como más cambios superficiales si lo quieres ver de alguna forma, donde si lo ponemos Como ustedes lo pasaron, nada más con ciertos ajustitos, yo creo que jala. Si ya, por ejemplo, cuando manden login, checkout y eso, seguro ahí sí tendríamos que entrar más a detalle porque ya estamos cambiando como tal el flujo de la compra.
+
+ Pero ahorita para el home, la verdad es que, pues, no.
+
+20:59 - Iván López
+Entonces, yo también te diría, no hay que ser tan exquisitos. ¿Cómo va?
+
+21:04 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Ajá. No.
+
+21:05 - Cristina Taboada Acevedo
+en que no me lo fuera a rebotar pero lo voy a mandar así ya si me piden algún ajuste pues ya lo validamos porque ya están haciendo muchas cosas al vuelo ya por fin este ya pusieron bien el cómo le llaman el vento no el vento este ya por fin lo pusieron bien ya no se ve todo desalineado bendito dios este resulta que lo del carrusel lo podía quitar están ayer y ya lo quito. Entonces, son cosas que creo que las pueden hacer rápido.
+
+ Si ya cualquier cosa que te aturas, nos avisas.
+
+21:41 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, super. No, más bien lo que me vayan a decir, ¿no? Ajá, por eso.
+
+21:47 - Iván López
+Sí, sí, sí. Entonces, digamos que de la home ya está subido el requerimiento del header, del footer, que creo que solo falta ya revisión final. Están todos los componentes de la home. Entonces, todo eso, Odilia, Dale duro y que esté todo en gira lo antes posible. Y lo que estamos trabajando también, que está también en proceso de validación y yo creo que quedará ya hoy, cerrando el día, son todos los componentes que tienen que ver con las category page, las brand page, todas estas que ya son...
+
+ ¿Se acuerdan que lo revisamos en la sesión? Entonces, eso ya es... Beto ya está, ¿verdad? Ya quedó... Solamente falta validar algunos puntos conmigo de comportamiento responsivo, ¿verdad?
+
+22:29 - Jessica Tavira
+No, también falta, te decía, el PHP. O sea, está el category y está el store page. Esos dos ya están. Lo único que no está para poder meter un poco de look and feel a the sellers es el PHP.
+
+22:46 - Iván López
+Vale. Ese es el único que tenemos un poquito más bloqueado. Pero las otras componentes ya nos permitirían armar category y run pages.
+
+22:56 - Jessica Tavira
+Eso ya estaría. Sí.
+
+22:57 - Unidentified Speaker
+Vale.
+
+22:58 - Iván López
+Entonces, aseguremos, Odilia, que esos también quedan listos, porque son poquitos componentes. Y ya con eso podemos... ¿Cuál? ¿Cuál, cuál? Están preparando como en Ocean ya tenemos los componentes que valen las Category Pages y los que valen las Brown Pages. O sea, son esos tipos de componentes que revisábamos recientemente en una reunión con Jessica. Y entonces ya están documentados, con lo cual también los podríamos dar de alta hoy.
+
+
+
+23:26 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ah, OK. ¿Esos cómo le están llamando? ¿Cómo ve tomando los links directo? ¿Son los mismos que mandó Beto? No, son diferentes.
+
+23:33 - Beto Santander
+No, ahorita te comparto y lo voy a hacer específico para que no nos confundamos y te comparto los los links.
+
+23:41 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Ah, sí, para que no se me pierda. Vale.
+
+23:44 - Iván López
+Y ya nosotros nos encargamos de cerrar el tema del PLP, porque entiendo que ahí todavía hay decisiones que tomar. Entonces yo reviso con el equipo y vemos qué falta para bloquearlo y que mañana esté listo y lo podamos subir. ¿Vale? Entonces, de esa parte, Cristina, ¿algo más urgente? Porque esos eran los temas que teníamos más críticos con Anabel y contigo, ¿no?
+
+24:07 - Unidentified Speaker
+Ajá.
+
+24:07 - Unidentified Speaker
+Sí, no.
+
+24:08 - Cristina Taboada Acevedo
+Yo les debo... Ya lo estoy revisando y, perdón, hoy sin falta les dejo contestado lo de los copies que nos mandó Jessica. Perdón, es que no lo pude revisar, pero ya lo estoy revisando. Entonces, hoy se los dejo. Ya contestado. Vale, genial. Ahí creo que el equipo igualmente ha estado avanzando.
+
+24:27 - Iván López
+Entonces, si quieres, Díaz, cuéntanos un poquito cómo van con la parte de la landing de sellers. Y ahorita yo les explico cómo vamos con Jeremy con la parte del onboarding, del proceso de afiliación. Pero si quieres, avancemos con la parte de la landing comercial de sellers, por favor.
+
+24:47 - Jessica Tavira
+Sí, digo, aquí, ojo, todavía no está terminado. Pero hay algunas cosas, este, Beto y yo, a nivel visual, creo que ya ven mi pantalla.
+
+24:58 - Beto Santander
+Sí, por ahí la vemos, Luis.
+
+25:01 - Jessica Tavira
+Bueno, justo si recuerdan, pues ya habíamos cerrado, habíamos cambiado un wayframe. Lo que estamos haciendo, pues es, número uno, ampliamos un poquito el espectro de colores, partiendo de este morado que hoy tenemos en el header. Aquí hay header, pues, Si vemos, ya se simplificó, a diferencia del que tengo en el Marketplace. Y ya vamos a acordar el White Frame. Y bueno, seguimos estandarizando este Call to Action, que ya lo definimos por ahí y demás.
+
+ Como les digo, metimos otros colores para poder jugar un poco con el look and feel de esta página. Todo se ha desprendido este morado. Esta es más o menos la paleta que tenemos. Ya revisamos a nivel de accesibilidad y todo, y nos funciona correctamente. La intención es que no sea todo sobre blanco, sino que podamos vestir estos grises, no de otros, este de otros colores y demás. Y si tener una base no de un blanco puro ni de un negro puro, sino de charcoal y hay un gris muy, muy claro.
+
+ Si van, estamos respetando este juego que ya traemos en los pantalones de hijo. Estamos respetando la incorporación que ya hicimos de Sofía y el juego con Manro. Las espacios que ya tenemos, pero pues estamos también jugando un poco más con el layout en general de la página. Y así, imagínense, estamos empezando a generar un poco con el build and fill que trae Jeremy para el login. Pues habrá que apoyar eso un poco, o si de pleno decimos, es que esto no nos funciona y lo podemos cambiar.
+
+ Pero justo estamos retomando todos estos botones que ya definimos como muy redondeados, y vemos cómo se puede comportar de distinta manera como que esta estructura de texto incluso dentro de los ventoboxes para la parte informativa y realmente pues así es que traemos este armado, por llamarle, y también por ahí traemos el texto, el texto de los ventoboxes para la parte informativa, y también por ahí traemos el texto, el texto de los ventoboxes para la parte informativa, y también por ahí traemos el texto, el texto de los ventoboxes para la parte informativa, y también Así que esto es algo que nació de algunas cosas que colapsamos en el fútbol dentro de la casa.
+
+ Así que ya estamos respetando los estilos y demás que establecimos allí. Y también estamos haciendo una exploración como tal de este fútbol específico para este landing, ya que vemos que no nos conviene tener ni el mismo header ni el mismo fútbol que el mismo fútbol. Porque llenar el usuario de información que en este momento no necesitan aquí en este momento en específico entra justo a revisar qué onda para poder vender dentro de dentro de total y pues esto es lo que llevamos ahorita ya nada más estamos bajando todas nuestras cajitas y estructuras para darle forma y wayframe que han visto y pues básicamente lo que se hacían las imágenes se comportan igual y sólo tengamos pues un poco esa apertura que esta página nos no va a ser completamente blanca, sino va a estar jugando nuestra paleta de colores en blancos y grises para que se vea también bastante más llamativa y bastante más de captar la atención del usuario, que es el objetivo de esta página versus el Marketplace.
+
+ Igual ya todos estos componentes están pensados también para comportarse de manera correcta y hacer la parte responsiva. Y pues listo, ¿no? Y no sé, por ahí ven, Silvia. ¿Quieres que veamos? Vamos a ver primero el tema de sales.
+
+28:39 - Iván López
+Gracias, Jessica. Yo creo que aquí, Chris, todavía estamos, como estás viendo, en modo exploración. O sea, viendo cómo ajustar elementos y, digamos, mantener elementos de la identidad. Yo todavía no me he metido a revisar eso, pero quiero darle al equipo espacio para que pueda jugar y probar y hacer ejercicios. Pero algo que sí me gustaría que tomáramos en cuenta es la dimensión de los textos. Cortarla al 50%.
+
+ O sea, es mucho, es demasiado pequeño. O sea, es una landing de captación. Entonces yo prefiero dejarte primero a ti que tú construyas las ideas clave y yo luego ya voy a meter ahí recorte del contenido lo más posible, porque lo que queremos conseguir es que se entienda, se lea rápido, o sea, que no sea un contenido demasiado extenso. Pero creo que es importante que tú al menos, tú y el equipo, que puedan expresar todo lo que necesitan y ya ahora desde fuera yo con una visión un poquito más crítica, le diga esto sobra, esto sobra, esto ya está dicho, esto se puede quitar y les ayude como a tomar decisiones de contenido, ¿vale?
+
+
+
+29:43 - Iván López
+Ok, ok, me parece.
+
+29:44 - Iván López
+Y yo con el equipo, en paralelo, a que ustedes validen esa información, pues vamos validando qué cosas sí, qué cosas no, si la paleta entra así, si hay que hacer algún ajuste, yo creo que hay cositas que todavía faltan, pero creo que todavía hay que darles un poquito de de chance de jugar porque están en ese momento. Sé que este tema trae bastante prisa, bastante urgencia. Entonces, a mí me gustaría, yo creo que hoy va a ser imposible cerrarlo, siendo honestos, pero yo creo que mañana, cerrando el día en la sesión de las cinco, sí podríamos tener algo ya bastante más aterrizado a nivel contenido y a nivel visual.
+
+ Entonces, ¿les parece si ponemos ese deadline? Vamos muy apurados para mañana, sobre todo para darle a Anabel una fecha concreta. ¿Cuándo podríamos tener esto?
+
+30:35 - Unidentified Speaker
+¿Cómo ven?
+
+30:37 - Unidentified Speaker
+Ok.
+
+30:37 - Iván López
+¿Tú llegas a tener hoy el contenido, por ejemplo, Cristina?
+
+30:43 - Iván López
+Pues, sí, sí, hoy lo puedo terminar.
+
+30:48 - Cristina Taboada Acevedo
+Sí, sí, sí, creo que hoy cualquier cosa, o sea, yo espero hoy, sí, mandártelo a lo mucho mañana, por ahí de la de la mañana exagerado, pero mi ideal sería hoy, porque mañana con los comités se me va a ir el día, entonces prefiero enviárselos hoy. Vale, perfecto.
+
+31:11 - Iván López
+Pues sí, si puedes estar hoy de tu lado, fantástico, porque yo lo que ya mañana puedo hacer con el equipo es terminar de depurar una primera versión, con contenido ya reducido, con base en tus ideas principales. Porque eso sí es importante, es decir, ahí ya se te ha pasado un poco un storytelling, define tú si te funciona, si hay algo que quieres cambiar o darle la vuelta. Justamente para eso es el documento.
+
+ Así que trabaja tú eso, nos lo mandas, y yo mañana con Jessica el equipo hago depuración y vemos cómo hacer que todo conecte.
+
+31:45 - Unidentified Speaker
+Va, hecho. Venga, súper.
+
+31:46 - Iván López
+Vale, y Jessica, de tu lado, yo creo que hoy podrías seguir jugando con esto y haciendo ejercicios de componentes y ver.
+
+31:54 - Jessica Tavira
+Y ya mañana, si quieres, por la mañana hacemos revisión y empezamos a tomar decisiones de esto si esto no esto hay que ajustarlo o esto se queda te parece si de hecho es lo que estamos haciendo con metano primero ponernos bien creativos bien hay ocadillos ahí para vestir ya considerando que ya tenemos y ya de ahí estamos no hemos entendido de ser pura y copy y también tú nos temporas a nivel creativo pero sí fantástico pues así le hacemos Gracias.
+
+
+
+32:24 - Iván López
+Y vas a comentar otro tema, ¿verdad, Jessica?
+
+32:28 - Jessica Tavira
+Pues no sé si quieres que veamos la CDP y el Store Page, los componentes o...
+
+32:34 - Iván López
+Sí, si quieres de una vez para que ya los cuentos conozca Odilia y confirmemos por el equipo adelante, sí. Vale.
+
+32:43 - Jessica Tavira
+Justo pues intenciones reciclar, yo más posible de lo que ya traemos en iHome, de lo que traemos en iCity y demás. El primero que tenemos aquí es este CDP. Vemos la aparición de los breadcrumbs, que si bien hoy en día pues ya están en sitio, no hacen como todavía mucho match con Nikon Oscura, sino que traíamos ahí, esos veíamos un poco. Aquí estamos reciclando esta idea de un Hero Banner, solo que más reducido, no tan amplio como Idea Home.
+
+ Sigue las mismas reglas, ¿no? De tener un mínimo de una imagen, un máximo de cinco imágenes. Que ya estábamos viendo por ahí. Después de poder presentar este Hero Banner, tenemos este espacio que parte básicamente de las cartas que traíamos de tiendas oficiales, solo que en una versión vertical, para hablar un poco de las categorías principales que, o más bien, el siguiente nivel de hijitos que tenga esta categoría, que en este caso, por ejemplo, Modano, Y aquí hay el resto de categorías.
+
+ Estos, por ejemplo, también son reciclados ya de iHome. Son estos cuadritos que teníamos en los ventos para las categorías. Ya estamos utilizando acá y adaptándolos a las categorías. Y aquí tenemos el resto de categorías. Aquí tenemos el resto de categorías. Y aquí tenemos el resto de categorías. Y aquí tenemos el resto de categorías. Un poco a disposición de la página. Luego nos traemos... Perdón, Jace.
+
+
+
+34:22 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Esos cuatro principales que pusiste ahí, ¿es aleatorio o es algo que Chris tendría que definir qué categoría va a poner para cada uno? O sea, es decir, tiene 22 categorías. Para cada uno tendría que definir cuáles son los principales amparos.
+
+34:45 - Jessica Tavira
+Sí, tendrán que definir de algo comercial cuáles son las principales o cuáles quieres volver con algún descuento. Por eso he hecho de que visualmente sean más grandes y aquí entrarían como que el resto o no. O sea, estábamos habiendo todo esto. Es el category page de moda. A lo mejor es cuatro grandes. Estamos sabiendo que son mujeres, hombres, niños y bebés. Y pues acá abajo quedan, no sé, accesorios, ropa deportiva, etcétera.
+
+ Pero tenemos este espacio como o para posicionar o para poner más visitados y aquí poner el resto igual de este mismo componente pues eso estamos dejando como que los usos que recomendamos de el mínimo y el máximo es todo para que puedan pues coexistir también con este mínimo y máximo de el otro componente que siguen vaya y que no se rompa la estructura y esto es súper importante porque al final 10 y el equipo no están definiendo el contenido, simplemente qué contenedores vamos a tener para poder configurar cada una de las categorías.
+
+
+
+35:47 - Iván López
+Entonces, todos estos elementos tienen que ser 100% configurables. Y pueden aparecer o no aparecer. Esto es la lección de, en este caso, Nallely. Nallely dirá, ah, pues en esta voy a meter los cuatro de descuento y no voy a meter otras categorías, por ejemplo. Y en la otra voy a meter solo categorías y no voy a meter los cuatro principales. Esas decisiones, Digamos que ya corresponden a Nallely. Nosotros estamos dando simplemente la base de estructura y elementos.
+
+ Y cómo es la recomendación de uso?
+
+36:17 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, más bien era eso. Justo que con la recomendación se pueden implementar estas reglas, porque esas habrá. Según yo, esas no existen. Esos son nuevos. Y aparte que si nadie va o Chris va a querer configurar no solo las categorías, sino luego hacen potseil o semana de que dice Chris semana de o algo así y que pueda poner uno que no sea categoría. Esa es mi duda.
+
+36:43 - Nallely Velasco Flores
+Sí, en función si es diferente porque como dicen ellos lo están agregando configurable y actualmente no lo es. Ya te trae todas las categorías de la categoría padre adicional al componente de arriba que está agregando que yo le pondría justamente configurable para las imágenes. Si estás dando cuatro categorías importantes en vez de traerte la misma imagen de siempre, se puede poner la imagen para que sean promocionales o algo así.
+
+
+
+37:09 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+O sea, que tú puedes configurar la imagen y lo puedes redireccionar a la categoría que tú quieras.
+
+37:16 - Nallely Velasco Flores
+Sí, las cuatro categorías principales, correcto.
+
+37:18 - Iván López
+Vale, entonces, ojo, porque ahí sí es importante el naming y creo que ahí ya te caché, Oli, gracias. La parte de las categorías chiquitas, entiendo, Jessica, que sí son categorías sí o sí y tienen un comportamiento de categoría y salen de lista de categorías. Pero las de arriba como tal no son categorías, son contenidos destacados. Pueden ser categorías, pueden ser productos, pueden ser búsquedas, pueden ser ofertas, campañas.
+
+ Entonces es importante que al poner el nombre del componente no se llame men categories, por ejemplo, ni abajo de descuento aparezca men category, porque la realidad es que esos contenidos pueden variar, pueden ser lo que Nallely quiera y son completamente abiertos. Así que simplemente hagamos, yo creo que conceptualmente está correcto, pero simplemente el texto o el nombre del componente quizá está creando confusión.
+
+ Entonces, mejor tratémoslo neutro. Y la idea es que el de arriba es neutro. Puedes meter lo que nadie le quiera, conforme a ciertos parámetros, obviamente. Y el de abajo sí es sí. Viene de las categorías y tiene que estar enlazado con una categoría. Y el comportamiento es con la cajita pintada en el color del vento, probablemente. No sé. Eso todavía no sé cómo está a nivel visual, que tiene un comportamiento muy orientado a ser una categoría seleccionada del menú.
+
+
+
+38:36 - Jessica Tavira
+Sí, me llevo ese cambio para que aquí en la documentación quede más, más neutra y no causar confusiones.
+
+38:45 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Eso es la navegas. Esto funciona solamente para la primer, la categoría principal, por así decirlo. Si van navegando hacia categorías abajo, o sea, por ejemplo, si le das clic en la categoría del primerito y que sea, como dices, moda y luego niños o algo así, ¿ya la navegación es distinta? ¿No es el mismo formato?
+
+39:11 - Jessica Tavira
+De hecho, pudiera pasar este ODI porque sí lo hemos visto. Depende mucho del nivel de árbol y si quieres hacemos ejercicio. Ahí estoy, por ejemplo, Seleccionó este primer cart y supongamos que es este niños. O mujer, creo que eso es que tienen moda. Y luego mujer. Aquí, internamente, si el equipo comercial de un CDO necesita, pudiera tener campañas orientadas o no tenerlas y simplemente quedarse con eso este o juego.
+
+ Volver Ahí a quedarse depende con el este nivel de profundidad del árbol, ¿no?
+
+40:02 - Iván López
+Si te manda a otra página como de categoría o te directamente ya un pp pero en realidad eso es configurable o sea más bien yo creo que esa es yo nada más configura el primer nivel o sea la serie es su clp de primer nivel moda ejemplo no todos los niveles hacia abajo según yo no los configurados y nadie el requerimiento aquí odio y digo esta decisión depende de negocio pero el requerimiento el requerimiento, digamos, desde el punto de vista de diseño, es que Nallely pueda utilizar cualquiera de estos componentes en cualquier nivel de categoría.
+
+ Porque si ella decide, Nallely decide hacerlo a primer, segundo y tercer nivel, porque la estructura de tecnología, por ejemplo, que es más compleja, lo requiere, que Nallely pueda hacerlo en todos los niveles y categorías que necesite. O sea, digamos que eso igual hay que documentarlo así en el requerimiento para que estos componentes pueda usarlos en cualquier nivel de categoría. Y si esa categoría tiene esta especificación de componente, ahí tiene que aparecer.
+
+ Pero es una decisión completamente ajena a nosotros, dígamos. Sí.
+
+41:13 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+O sea, nada más lo que me preocupa es, ponto que si haga la configuración del primero y el segundo nivel, pero si los siguientes niveles ya no los configura, ¿cómo cuál va a ser el default?
+
+41:25 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+¿A eso me refiero?
+
+41:27 - Unidentified Speaker
+Un PLP.
+
+41:27 - Jessica Tavira
+Ah, sí.
+
+41:28 - Jessica Tavira
+El siguiente nivel es un PLP completamente.
+
+41:30 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Pero en todo momento vas navegando en el árbol de categorías. O sea, siempre va a haber categorías. Las categorías siempre van a estar arriba.
+
+41:39 - Jessica Tavira
+Las subcategorías, me refiero.
+
+41:41 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+O sea, ¿qué pasa con las demás subcategorías?
+
+41:44 - Iván López
+Si tienes, y creo que tienes por ahí la pantallita. Si tú ya llegas a un tercer nivel, imagínate que no tienes esta estructura. Tú ya accedes directamente al PLP y en el menú lateral, donde tienes los filtros, también ves las categorías y puedes volver a las cartas. Puedes navegar en transversal a las categorías del mismo nivel o volver al anterior.
+
+42:08 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+O sea, digamos que es un comportamiento estándar del pelete. Sí, sí, sí. Pero las siguientes, o sea, no sé si no me explico. A ver, tenemos moda, tenemos mujer. Luego de mujer tenemos suéter, pantalones, etcétera. Y entonces cuando tú tienes configurado moda y mujer y te vas a los siguientes, todavía tienes más árbol de categorías. Hacia abajo hasta que llegues a la última, ¿no? Si en todo momento, así como funciona ahora en todo momento, te va llevando a la PLP de cada categoría.
+
+ Y de ahí puedes navegar a una subcategoría y ya no es sub, ya no es sub, y así hasta que llegues a lo último donde ya no tienes nada. Esa es mi duda.
+
+42:50 - Jessica Tavira
+Allí ya hay una por default cuando nadie no configure nada.
+
+42:54 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Que no va a haber ni giro, no va a haber ni cuatro categorías nada más las subcategorías siguientes.
+
+43:01 - Iván López
+Sí, pero es que eso sigue siendo... Pero desde mi punto de vista, Jessica, entro el PLP de cualquiera que sea el nivel y en el lateral voy a tener el árbol de navegación chiquitito para poder ver las que están en esa categoría, volver a la categoría anterior o cambiar de categoría, ¿no?
+
+43:23 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Pero entiendo que hay que ir a esa dirección, ¿no?
+
+43:27 - Jessica Tavira
+lateral ya van a venir todas las demás subcategorías que pueda yo navegar entonces faltaría esa pantallita pero si va a estar este odi y digamos que ahorita está sobre listo cp star page y para mañana van a tener el pp ya con esa parte que que justo tienes esa pregunta vale De todas formas, bien y bueno, es el que voy a revisar.
+
+43:57 - Nallely Velasco Flores
+Justo a lo que se refiere Odilia, es que siempre vienen dos componentes por default en cada categoría, independientemente del nivel.
+
+44:05 - Iván López
+En nosotros no hay equipo, o sea, justamente lo que, a ver, este es un poco el ejemplo, o sea, imagínense que estamos en B, aquí tenemos los componentes que en este caso tienen otro formato y aquí tenemos los productos que presentamos en esta categoría y esto que comentan del el menú de navegación, con todas las demás categorías y completas, va a estar aquí en el lateral, igual que los filtros. Entonces aquí, si de repente dentro de BB quiero entrar en, no sé, lactancia, pues me meto en lactancia.
+
+ Si lactancia tiene elementos, pues aparecerán por acá. Pero la realidad es que yo voy a poder navegar independientemente de que esos componentes se hayan configurado con esas categorías. No tienen por qué estar todas las categorías aquí, solo las destacadas. La duda yo creo que viene, y ahora entiendo a dónde va, es... ¿Vamos a tener siempre este menú de navegación fijo? Es decir, ¿estas páginas, en qué momento se va a decidir si el componente que tú estás planteando es a full page o a página con sidebar y contenido?
+
+ Por ejemplo, porque en este caso, ¿te fijas? Si tenemos contenido dentro del resultado, y puede seguir navegando en categorías. Y aquí, en este caso, pues a lo mejor no tienen destacados o sí. Por ejemplo, aquí se te los está poniendo porque a lo mejor es una categoría súper importante. ¿Cómo lo ves eso?
+
+45:32 - Jessica Tavira
+¿Qué tienes pensado? Yo te engancho. Creo que justo falta tener este ejemplo y especificar a qué nivel de árbol es cuando empieza a aparecer independientemente de si se transforma en un este, en un Bueno, y hasta dónde se mantiene. Pero déjame, yo espero, creo que va a quedar más claro con el PLP y ya ver cómo incorporamos acá y así bien en qué nivel queda cada cosa.
+
+45:57 - Iván López
+Vale, entonces equipo, si les parece, yo todavía bloquearía, digamos, la carga de especificaciones de estas páginas. Igual esperemos mañana tener el PLP con estas decisiones y con eso ya hacemos la carga completa. ¿Les parece?
+
+46:12 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, ya cuando esté ya nada más me avisan y la carga. No vale, pero si yo lo que voy a cargar es lo único que Beto me vaya pasando los links para que no nos confundamos.
+
+46:26 - Iván López
+Vale, perfecto. Pero sí, yo creo que esta edición nadie. Vamos a ver mañana el comportamiento completo. Vale. Incluso con algún ejemplo específico para que veamos justamente esto. Porque, por ejemplo, aquí en bebé primer nivel si me está mostrando digamos, el contenido promocionado, destacado dentro del PLP, por decirlo de alguna forma. Pero luego en otras era moda, creo. Creo que era moda, ¿verdad?
+
+ Moda. Más bien, ¿sabes qué pasa, Iván?
+
+46:59 - Jessica Tavira
+Que uno es el comportamiento que tiene Amazon versus el que tiene MercadoLibre. MercadoLibre lo que hace MercadoLibre lo que hace en el nivel 1 y en el nivel 2 no te muestra el menú lateral, porque no te muestra justo por eso yo pone en Cards y demás el resto de categorías y te deja los breadcrumbs para poder regresar. Ya una vez que entras en un nivel 3 es cuando si ves todo este menú y justo nos está mostrando mucho ese modelo porque aunque más el proceso Hay algunas cosas que se vuelven un poco repetitivas y que justo nos quitan visibilidad para que buscan otros componentes o demás.
+
+ Entonces lo que puedo hacer, y si quieres y revisamos mañana, es vemos cómo se adapta a nuestro modelo. Ahorita estoy adaptando completamente a como a manejo marcado libre. Hago exploración adaptada a Amazon y tomamos la mejor decisión. Te parece?
+
+48:01 - Iván López
+Yo creo que podemos tomar la hora con el equipo para Que tengamos claridad de decisión, porque efectivamente, o sea, hay dos modelos que yo creo que son completamente válidos. Como bien lo explica Dios, tenemos mercado libre, que en este caso, por ejemplo, yo me estaba, yo me estaba haciendo ahí buenas tiendas. Esta es moda y de repente en moda aquí como verán las que los no hay como las categorías de moda.
+
+ Digamos que puedes navegar en todo caso a través de aquí, verdad? Y tampoco me parece. No, aquí no se podía. Entonces, accedes directamente a estas y te va guiando, en este caso la experiencia de uso, te va guiando hacia lo que te interesa, en este caso. Y digo, pues me voy a hombre, por ejemplo. Entonces, aquí ya me salta a un PLP, aquí ya pierdo la posibilidad de meter contenido, digamos, estructurado, con estos componentes que nos estaban mostrando ya.
+
+ Pero, digamos que las páginas landing tienen mucha más presencia. Es decir, O vamos hacia la presencia y en la que no hay tanto producto, sino orientamos la venta hacia lo que nos interesa vender. Recuerden que luego la búsqueda te da los resultados y llegas al producto que tú quieras llegar. Pero aquí digamos que es como una orientación muy a venta. Quiero promover los tiendas oficiales, quiero promover el calzado, quiero promover el tenis o ver el 40% mujer hombre.
+
+ Exactamente. Y entonces ahí te lleva directamente a una subpágina que creo que estaba alguna de estas, ¿verdad, niñas? No teníamos ninguna subpágina, ¿verdad, niñas?
+
+49:33 - Iván López
+En mujeres.
+
+49:34 - Jessica Tavira
+Mujer entra a una subpágina. Es que ya la quitaron. Ah, sí. O sea, es que juegan justo de acuerdo al nivel o de acuerdo a lo que tienen en promociones, pero sí es en ese juego. Sí.
+
+49:47 - Unidentified Speaker
+Entonces tenemos esta opción.
+
+49:49 - Jessica Tavira
+Y justo creo que, perdón y me que te interrumpo, justo creo que eso es importante de la flexibilidad que planteabas de los que comercialmente puedas tomar decisiones muy basadas en datos de qué quieres hacer con cada cosa y que no cerremos todo a paso 1 este paso 2 este paso 3 este, sino más bien tengo todo este juego eventualmente de punto A tengo que jugar a punto C, que es el PPP, pero puedo tener esos intermedios y puedo jugar con estos componentes que es lo que hace este mercado libre.
+
+
+
+50:24 - Iván López
+Entonces esa es la primera decisión que yo creo que les corresponde a Chris y Nallely. O sea, lo ven más orientado o creen que espera más el equipo de Anabel. Orientación. Mercado libre en el que es muy orientado hacia gestionar esa experiencia completa y luego ya llegas al PLP. Es decir, es como una landing de presentación de productos principales y ofertas principales. Hoy nos vamos a un modelo más Amazon que combina un PLP con estos módulos un poquito más orientados a presentar productos destacados o categorías destacadas.
+
+ ¿Con qué se sienten más cómodas?
+
+51:01 - Cristina Taboada Acevedo
+Porque yo creo que hay que tomar una decisión hoy, sí, allá mañana diseñando en esa en esa dirección a las dos son válidas insisto pero es diferente enfoque es un poquito más yo creo que como lo de amazon más o menos si porque vamos orientado hacia el producto directo y si las categorías pero generales pero más hacia los productos recomendados y demás y adicional o sea justo la parte en que se ha configurado es que como son tantas categorías, por eso les decía, siempre va a haber dos parámetros a tomar siempre por default, sus subcategorías y todos sus productos como aleatorios que vayan a mostrar.
+
+
+
+51:44 - Nallely Velasco Flores
+Con eso, ya en nosotros en categorías como particulares o nuestras categorías más destacadas, ahora sí ya hacemos un diseño un poquito más personalizado. Pero al final, por default, siempre necesitamos que si nosotros abrimos cualquier categoría nos arroje algo, porque si no, no vamos a poder estar configurando cada categoría o cada página. Por eso es que ahorita lo tenemos así y está yo creo que más orientado a Amazon.
+
+
+
+52:11 - Iván López
+Vale, ok, pues entonces reajustamos un poquito los componentes de esta visión y mantenemos siempre, pues al final entonces ya entendería que es un PLP, siempre es un PLP. Lo que pasa es que es un PLP que va a tener O bien tenemos un PDP estándar en el que solamente mostramos, por ejemplo esto seguramente, que solamente mostramos producto o un PDP con esteroides en el que podemos meterle diferentes módulos para pues dar más visibilidad a ciertos contenidos, banners, promociones, etcétera, etcétera.
+
+
+
+52:49 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, que esas son las que nadie configura. Y cuando no pueda configurar nada, porque la operación no tampoco se lo va a permitir, tenemos un default.
+
+53:01 - Unidentified Speaker
+Correcto.
+
+53:01 - Iván López
+Perfecto. Ya lo di. Entonces lo bloqueamos. O sea, no te vamos a pasar nada de esto hoy, Odilia. Pero está fantástico que hayamos tomado esta decisión juntos, porque ya mañana alguien tiene una claridad sobre dónde va y qué tenemos que tener.
+
+53:18 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, me confirman. Yo igual los voy subiendo.
+
+53:21 - Iván López
+Perfecto. Gracias, Odilia. Dudas?
+
+53:22 - Jessica Tavira
+Y es para mañana abordarlo de esta forma?
+
+53:25 - Iván López
+No, no, no. Queda, queda.
+
+53:27 - Jessica Tavira
+Quiero el modelo que queremos seguir y demás. Y de todas formas, este pues no voy a echar en saco roto nada. Esto por si en algún momento queremos esperar otra cosa, pues que se quede ahí documentado y que ya tengamos pues un camino, no una base de dónde partir.
+
+53:46 - Iván López
+Vale, lo que sí me gustaría. También sacar a la mesa. Para ver si estamos todos en línea, es lo siguiente. Este es un cambio que tiene que ver con... ¿Cómo se llama? Con los breakpoints. Si se fijan, Chris y Naye y el equipo de diseño, en mercado libre, lo que sucede es que tenemos un ancho fijo. ¿Ven que tiene un límite en los lados? Voy a ponerlo un poco más pequeño para que sea más evidente el cambio.
+
+ Si se fijan, tiene... Un poquito más. Ahí está. Una cosa es que el banner de arriba nos olvidamos de ese, pero digamos que todo el contenido se está metido en un grid, digamos un grid de columnas, en el que no salimos de ahí. Y esto es muy importante porque a nivel categoría, los componentes están siempre dentro de este grid. Pero cuando nos vamos a la mujer, por ejemplo, todo lo que tiene que ver con el PLP, que es esta nueva vista que estamos hablando, se va a full page completo.
+
+ Es el único espacio dentro del mercado libre que rompe esta estructura y se va a todo lo que quepa en la pantalla. Esto es importante porque te permite tener mayor visibilidad. No tienes, digamos, limitantes. La limitante es tu pantalla o tu navegador, digamos, y te puede meter incluso más espacios. De hecho, me voy a hacer una demo con la pantalla grande aquí arriba. Un segundito. Y así lo van a ver más fácil.
+
+ Aquí, ahorita. Pueden ver mi pantalla de nuevo, ¿verdad?
+
+55:21 - Unidentified Speaker
+Sí, Iván, sí, se ve bien.
+
+55:24 - Iván López
+Vale, entonces yo puedo esto, en teoría, vamos a ver. No me da el 100%, pero sí amplía como al siguiente breakpoint. Es decir, sí tiene una limitación, pero ya es como al ancho, súper ancho, máximo que te da, digamos, las pantallas recomendadas. Y según voy reduciendo, ahí ven, es ancho máximo, ancho normal, y ya nos vamos reduciendo el espacio y, de repente, ya va saltando. Ya vamos bajando a dos tarjetas.
+
+ Entonces, yo creo que vamos a replicar esto. Vamos a romper el grid que teníamos establecido hasta ahora y llevarlo a un nivel máximo, que sería un poco como lo están haciendo tanto Amazon como MercadoLibre, y replicar ese mismo modelo, precisamente para que tengan mayor espacio para los espacios publicitarios y mantengamos mayor espacio también para el grid y tengamos siempre una comuna fija del lado izquierdo.
+
+ Es la única... Página que va a romper ese grid estándar que tenemos. Están de acuerdo con ese ajuste?
+
+56:21 - Unidentified Speaker
+Y si me gusta.
+
+56:23 - Nallely Velasco Flores
+Sí, sí, vale, pues vamos a
+
+56:25 - Iván López
+Yo creo que ahorita que vamos a replantear este diseño, lo vamos a pensar así para que efectivamente todas las de categoría, las de Brand. Bueno, las de Brand creo que si no llevan esta estructura, verdad? Y es la de Brand. Si se saltaría este tema del Saiba de Brand, Se queda así, normal.
+
+56:45 - Unidentified Speaker
+OK, perfecto.
+
+56:46 - Iván López
+Vale, entonces las de Brand serían estructura fija, las de PLP y Category Pages y etcétera van a tener esta estructura privada. Exacto, para romperlo y ahí meter todos los componentes que estamos diseñando.
+
+57:01 - Unidentified Speaker
+Vale, listo.
+
+57:02 - Iván López
+Con eso también trabajamos mañana para ahorrar decisiones en la sesión de las 5. Listo, Jessica, de tu lado, creo que ya estamos, ¿no?
+
+57:16 - Unidentified Speaker
+Sí.
+
+57:16 - Unidentified Speaker
+Venga, súper.
+
+57:17 - Iván López
+Y del lado de Jeremy, pues si quieres, hazme un resumen, Jeremy, de los temas que se han documentado y que ya ha subido Odilia, de las mejoras que hemos identificado en el flujo de direcciones, compra. Y mientras tú buscas información, confirmarte, Chris, Jeremy ya está trabajando con Odilia, todo el flujo de afiliación de los sellers, ¿vale? Ya hemos tenido la aprobación, estamos revisando un poquito cambios en el proceso, pero le comentaba a Audi, la realidad es que tenemos una posición bien complicada porque, digamos que ya están dando instrucciones a mi equipo de sistemas y obviamente ellos van cambiando cada rato cositas de ese proceso, entonces nosotros nos vamos a ir a las buenas prácticas, vamos a intentar entender el proceso, definir cómo debería ser de cara a la experiencia del seller, En la primera instancia vamos a centrarnos en el seller solamente, no en el CRM y lo que hace tu equipo o el equipo de mesa de control, etcétera.
+
+ Solamente lo que ve el seller y cómo se le transmite esa información, que significa pantallas y flujo de esas pantallas y comunicaciones o correos que le dan notificación de eventos importantes, ¿vale?
+
+58:29 - Unidentified Speaker
+Sí.
+
+58:29 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Mañana vamos a agendar una demo con Odilia y el equipo de sistemas para entender un poquito cómo funciona pues lo que están diseñando y entender un poco qué pasa del otro lado pero pero vamos todavía estamos en ese proceso de análisis ok oye que es lo que tienes allí del poder le puedes decir a mariana que no me contesta si nos puede hacer la demo de esto de afiliaciones aunque no tenga los cambios que hemos pedido ok bien hecho no a la que es hombre no o sea lo que queremos es que Iván y Jeremy también lo vean porque ellos al final se quedan con una parte nada más que es el registro del seller pero ya no esa interacción con mesa de control de los rechazos y demás y eso no lo puedo hacer porque ellos ya tienen usuarios específicos para eso para esos roles para ¿Cuándo lo necesitan?
+
+ Pues lo más pronto posible de ser.
+
+59:37 - Iván López
+¿No tienen grabada la sesión anterior, por casualidad?
+
+59:41 - Cristina Taboada Acevedo
+Es que según yo sí la grabé, pero son del sistema.
+
+59:47 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, y la última sesión fue en la sala de no sé qué, pero...
+
+59:57 - Unidentified Speaker
+No, no, así la graba Mariana.
+
+1:00:01 - Unidentified Speaker
+Ajá, exacto.
+
+1:00:03 - Unidentified Speaker
+¿Cien o cien? Espérame. No. Ya le pregunté, le estoy preguntando a Marina, a ver si tiene el video que me lo pase.
+
+1:00:16 - Cristina Taboada Acevedo
+O sea, la demo o el video, lo que le sea más fácil que me lo pase, porque todas las sesiones las grabábamos, porque con eso ellos supuestamente hacían sus historias de usuario con IA, entonces sí las grababan.
+
+1:00:36 - Unidentified Speaker
+Ok.
+
+1:00:36 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Oye Chris, y lo último que le decía a Iván es de los sellers que tienen dos RFCs y esos al final no están dentro del flujo que mapeamos con MyLoop y vamos a hacer como ajustes en el flujo y también con lo que platicamos tú y yo de algunas cosillas y nada más le puedes explicar de rápido a Iván eso de los RFCs para que quede claro.
+
+1:01:00 - Iván López
+Yo le expliqué, pero no A ver si me lo sé, a ver si entendéis la lección. O sea, sí tenemos que dar de alta a sellers, digamos, como persona física, por decirlo de alguna forma, o como humano, con correo electrónico y con sus datos de acceso, pero cada uno de esas personas puede iniciar diferentes procesos de alta de comercio y cada uno de esos tiene que ver con un RFC diferente. Entonces entendería que por un lado tenemos el login de ese usuario y por otro lado el inicio de los diferentes procesos de alta de cada uno de esos RFCs y on sellers, etcétera, etcétera, ¿no?
+
+
+
+1:01:46 - Cristina Taboada Acevedo
+Correcto. Sí, o sea, al final nosotros cuando damos de alta a un seller, o sea, su número de acreedor va en referencia al RFC, entonces un acreedor puede tener más de dos o sea, si lo unen así, por ejemplo, Alcea, creo que es nuestro mejor caso. Alcea por marca, o sea, Vips, Starbucks, cada uno va a tener su propia razón social. Pero yo necesito que Alcea pueda ver en el portal todas esas razones sociales.
+
+
+
+1:02:22 - Iván López
+Entonces, Yannemi, yo creo que ahí te voy a Hay mucho ruido por allá, discúlpame.
+
+1:02:30 - Iván López
+Entonces, digamos que...
+
+1:02:31 - Iván López
+Y un poco por intentar alinear con las conversaciones que hemos tenido previamente. Y para alinear a Jeremy. Por un lado, es el alta de acreedores. El acreedor es el que consigue, digamos, de alguna forma, el login en el sistema de Miracle. Es la persona que nombramos acreedora, digamos. Y seguramente necesitamos nombre, apellidos, electrónico, contraseña, y eso está relacionado con el acreedor. Pero una vez que tenemos el acreedor dado de alta en el sistema, ahí puede iniciar la afiliación, incluso en simultáneo, de varios comercios al mismo tiempo, y cada comercio es un RFC.
+
+ Entonces yo me doy de alta, creo mi cuenta como acreedor, y empiezo a registrar, iniciar el proceso de afiliación de mis 20 tiendas, que son 20 comercios diferentes, y cada una de ellos, voy a ponerlo más mis tres comercios con cinco sucursales cada uno. Entonces estoy dando de alta mis tres RFCs, inicio tres procesos de afiliación diferentes, cada uno por cada RFC, slash, marca, comercio, etcétera, y luego ya inicio con el alta de cada una de las sucursales y los productos de esos comercios.
+
+ Pero nuestro proceso de afiliación tiene que contemplar eso, el acreedor, y cada inicio y estatus de afiliación de uno o varios comercios en mi cuenta de acreedor. Que luego son los que yo voy a poder administrar desde Miracom.
+
+1:03:59 - Cristina Taboada Acevedo
+¿Correcto? Sí, a ver, es que sí tengo un conflicto. Si ponemos como llave el número de acreedor, vas a tener que estar cambiando entre entre accesos, vamos a decirlo así. Y hasta ahorita platicando con Javi, por eso es que creo que nuestro mejor caso actual es Alcea. Si yo lo dejo que la llave sea el acreedor, Alcea tendría que estar saliendo y entrando por cada número de acreedor, porque el RPC va ligado a un número de acreedor.
+
+ En todo lo de VIPs, sé que esta es la afiliación, pero de la afiliación nos seguimos con todo el proceso. Que al final, no es que sean diferentes portales, es que van siendo como cachos del mismo portal, ¿no? O sea, la primera afiliación, una vez que ya estás afiliado, debería de llevarte a este, tú puedes ver toda la parte administrativa, conciliación y demás. El punto es que si yo le hago al sea, número de acreedor al sea, para poder ver los estatus de cada uno va a tener que meterse con el acreedor de Vips, luego salirse y meterse con el de Starbucks.
+
+ Si la llave, y no sé, si la llave...
+
+1:05:21 - Iván López
+Pero la llave, perdón, la llave del acreedor, o sea, yo entiendo que la llave del comercio sí es el RFC, pero la del acreedor no tiene por qué serlo, más bien la llave del acreedor sería el correo, ¿no?
+
+1:05:35 - Cristina Taboada Acevedo
+El teléfono. No, no, no, la llave, el acreedor va ligado siempre al RFC.
+
+1:05:41 - Iván López
+¿Pero hay un RFC por comercio? ¿Entonces una creadora puede tener varios RFC?
+
+1:05:48 - Unidentified Speaker
+No.
+
+1:05:49 - Cristina Taboada Acevedo
+Una misma persona, más bien dicho, haz de cuenta. Yo, Cristina, tengo una tienda con un RFC que se llama Chuchito Pérez y luego tengo otra marca que se llama Coca-Cola con otro RFC. Por cada marca yo tengo un número de acreedor. El acreedor va ligado no a mí, no a mi correo, sino a la razón social. Entonces Chuchito Pérez S.A.B.C.B. Tiene su número de acreedor. Coca-Cola S.A.B.C.B. También tiene su número de acreedor.
+
+ Por eso te digo que si lo pones así realmente a mí se me haría más eso. Un correo, o sea yo tengo un correo, un usuario con contraseña, lo que sea, ese usuario, ese correo puede tener varios acreedores. Entonces, creo que sí.
+
+1:06:44 - Iván López
+Usuario no es lo mismo que acreedor. ¿A qué llamamos acreedores?
+
+1:06:49 - Cristina Taboada Acevedo
+Acreedores, literal, aquí es el número que dan de alta en gobierno de proveedores, porque así tal cual se llama, es el número de acreedor, el número que te dan de Una vez que metí todos tus documentos, te dan un numerito. Ese es el número de acreedor.
+
+1:07:10 - Iván López
+Entonces, tenemos tres niveles, ¿no, Cristina? Uno que es usuario, otro que es acreedor y otro que es comercio y RFC con el RFC.
+
+1:07:20 - Cristina Taboada Acevedo
+Exacto. O acreedor con RFC, mejor dicho. Acreedor con RFC. Ese es idéntico. Y el comercio sí es aparte. ¿Por qué? Porque yo puedo tener, por ejemplo, restaurantes, igual. Ahí, no me acuerdo cómo se llama, creo que es la Universal. El nombre del comercio es igual a Universal, nada más cambia el número de sucursal. Cuatro sucursales pertenecen a un RFC y cuatro otras sucursales pertenecen a otro RFC, pero el nombre del comercio sigue siendo la Universal, nada más que es la Universal, Polanco, Coapa.
+
+ Entonces, lo único que es 100% el RFC y el número de acreedor. Esos sí van a ser 100% relacionados. No puedes tener uno diferente al otro.
+
+1:08:10 - Unidentified Speaker
+Vale.
+
+1:08:10 - Conference Room (Odilia Gomez Vasquez) - Speaker 1
+Pues yo creo que aquí igual sí me gustaría, Odilia, que nos ayudaras a concretar qué es cada uno y cómo se relaciona entre sí para que ya Yereni pueda información empezar a trabajar como que lo hacemos con el flujito que dijimos con mario o quieres que te haga una tablita o sea esto es con lo que dice una tablita o una un documento explicativo para que se entienda que es el usuario que tienes el usuario como interactúa es la universal y cada ese se le puede tener de uno en el RFCs y cada RFC va en función de un acreedor, ya sé.
+
+
+
+1:08:58 - Iván López
+Y luego ya después del comercio entiendo que son las sucursales. Entender muy bien ese modelo de relaciones para nosotros es clave para entender el flujo y entender qué estamos creando realmente porque probablemente en la etapa inicial del flujo solamente estemos dando de alta al usuario. El usuario es el que tiene el login y el acceso y luego ya inicia con el alta de los acreedores. O la vinculación con la creadora existente, etcétera, etcétera.
+
+ Pero sí necesitamos entender muy bien eso para que Jeremy pueda, a partir de ahí, empezar a pensar el flujo.
+
+1:09:32 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, les hago un ejemplo con... Alcea, por ejemplo, que dice Cristina, ¿no?
+
+1:09:36 - Unidentified Speaker
+Vale.
+
+1:09:36 - Unidentified Speaker
+Vale, buenísimo.
+
+1:09:37 - Unidentified Speaker
+Súper.
+
+1:09:37 - Iván López
+Gracias, Cristina, gracias, Oli. Jeremy, ¿alguna pregunta más de las dudas que has tenido hoy analizando la información? No, eso es.
+
+1:09:44 - Jeremy
+El Earth creo que es la sesión que tengamos y es lo que nos va a compartir.
+
+1:09:50 - Cristina Taboada Acevedo
+buenísimo creo que también estamos entendiendo que lo que están haciendo desarrollo no no tienen toda esta información yo creo no porque apenas está saliendo quién sabe mejor la tienen pero no sabemos qué tanto nivel de entendimiento tienen sobre esas relaciones justo porque no si de hecho tuvimos una sesión donde literal en pantallita les expliqué cómo era la relación como cómo era el cruce pero de lo que les expliqué les expliqué a lo que al final mapearon y entendieron ahí sí no lo sé pues estaría bien Cristina, que revises la información de Odilia, ¿vale?
+
+
+
+1:10:37 - Iván López
+Porque este entendimiento mismo que le diste a sistemas, lo podamos tener nosotros y sobre todo Jeremy, ¿vale? Porque yo sí lo tengo muy superficial, no me he metido nunca en ese tema de los seres tan profundo. Entonces sí, ese glosario de términos, ese glosario de relaciones, qué es cada cosa, cómo, qué hace qué o qué vincula a qué, va a ayudar muchísimo. Si se complica mucho documentarlo, tengamos una sesión nos lo cuentan así, a viva voz, y tomamos nota, Jeremy, y metemos a la IA, que nos ayuda a estructurar la información.
+
+ Lo que sea más rápido. No quiero detenerles en que prueben ese documento, sino hacemos sesión de preguntas-respuestas y con eso nos quedamos.
+
+1:11:20 - Cristina Taboada Acevedo
+Mira, yo creo que es rápido. Si mañana viene Marilu, yo creo que nos juntamos, literal, unos 20 minutos, Odilia, Marilu y yo, les hacemos un mapa, literal, con flechitas, de éste y equivale a éste y se cruzan así. Se los compartimos y ya sobre eso creo que sí valdría la pena ya que ustedes analicen y cuál sería la mejor forma de atacarlo porque mi principal planteamiento hacia sistemas es entiendan que es complejo y yo yo Cristina negocio no sé cómo debería de ser entrada para no hacerle la vida tan compleja al seller.
+
+ Justo pensando, por ejemplo, te digo como un alcea, no? O sea, seguro alcea me va a decir de cosas y yo le voy a estar pidiendo que cada vez que quiera consultar la información, loguéate, desloguéate por marca. Me va, pero me va a mandar bien lejos. Entonces nosotros les hacemos el mapita con flechitas y todo lo demás y ya ustedes lo analizan y ustedes proponen cuál sería la mejor opción.
+
+1:12:22 - Iván López
+Sí, porque yo creo que esa va a ser ya de mí un poco contestado. Las dudas de antes de la sesión, pero que eso va a ser nuestro diferencial realmente. Entender muy bien qué hace cada cosa y ver cómo resolvemos este nivel de vínculos y este proceso de alta, creación del acreedor, creación de los comercios y relaciones en el propio proceso de afiliación. Yo te pediría, Jeremy, que en paralelo a lo que esté haciendo Pris con el equipo, échate un clavado a la documentación de Miracle, porque probablemente esté más que documentado.
+
+ Eso es un estándar de la plataforma y no creo pero dudo mucho que lo hayamos cambiado. ¿No, Cristina? Yo creo que son los básicos de Miracle, digamos.
+
+1:13:02 - Cristina Taboada Acevedo
+Sí, o sea, a ver, yo también. Yo también pienso que debe de ser algo básico. La verdad es que no sé cómo funcionan en otros lados, pero al parecer para los sellers es muy natural que puedan facturar diferentes razones sociales, misma razón social, con diferentes empleos. Tienda... O sea, yo también no creo que estemos inventando el hilo negro.
+
+1:13:27 - Unidentified Speaker
+Vale.
+
+1:13:28 - Iván López
+Le echamos un clavadillo por ahí, sobre todo a la documentación de Miracle. Porque, insisto, seguro está súper bien armado y de ahí podemos tener un entendimiento. Y ya la contrastamos con lo que nos dé Chris y ya validamos un poquito ahí el punto de partida.
+
+1:13:45 - Jeremy
+¿Vale?
+
+1:13:45 - Iván López
+Ok. Vale. Entiendo. Y eso en paralelo, Odilia, pues ya ustedes hacen... Con Mariló los ajustes a día de hoy, o sea, tal y como está ahora mismo con los cambios que ya se solicitó a sistemas. Seguramente lo vayamos evolucionando, pero si partamos de una versión última, estamos en lo último que ya sea validado.
+
+1:14:07 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Sí, sí, sí, sí. Nada más a ver si en el marito mañana ya les contaré. Hoy no me contesta.
+
+1:14:16 - Unidentified Speaker
+Vale, ok, de acuerdo. Pues así, así le hacemos equipo.
+
+1:14:19 - Conference Room (Odilia Gomez Vasquez) - Odilia Gomez Vasquez
+Eh, pues listo, ya está también todo de edad, Iván. Ok, creo que lo que mandamos el día de hoy, lo que me mandó Beto del Home, que es todo lo del Home, es eso ya está. Nada más me falta uno que vi que venía algo de un Placeholder para para promociones, algo así que está en el header.
+
+1:14:39 - Iván López
+Nada más eso para ver si sí también lo meto de una Entonces ahí Beto, ya te confirmó Selma los tamaños de las promociones y los estándares de contenido.
+
+1:14:50 - Iván López
+Aún no, eso más bien es del querer.
+
+1:14:53 - Beto Santander
+Igual estoy viendo ahorita con Jessica esa parte, pero le pregunto a esta también a Selma para confirmar los tamaños.
+
+1:15:01 - Iván López
+Vale, ahí déjame que dé un poquito de contexto a Cristina. Cristina, yo creo que voy a necesitar tu ayuda por ahí. Ten en cuenta que nosotros estamos diseñando, es que Selma y el equipo de marketing debería establecer los tamaños estándar de los hero banners en versión desktop. Nosotros podemos dar orientación, pero la realidad es que deberíamos teñirnos a lo que el equipo de marketing y el equipo de venta de espacios publicitarios defina.
+
+ Entonces ahí ayúdame para que lo podamos tener listo y poder documentarlo con esas medidas.
+
+1:15:36 - Cristina Taboada Acevedo
+Yo te voy a decir qué pasa. Al final, en teoría, sistemas, como está toda la estructura, sistemas nos pasaba las medidas, las medidas que pasó a esta niña, a ese sí, todas están mal, todas, o sea, no tiene ningún sentido lo que nos mandó unas medidas microscópicas, entonces, literal lo que estamos haciendo, porque ni siquiera es que tengamos ciencia cierta, es, le estamos casi poniendo inspeccionar a la página y vemos qué nos da el tamaño y con eso lo estamos sacando.
+
+ Yo creo que para los nuevos espacios que ustedes están creando, ahí sí, como tú me digas, ya sea que Selma proponga las medidas o que ustedes propongan las medidas. Para los actuales, sí debería de ser del lado de Selma, porque los pasos sistemas no tienen ningún sentido.
+
+1:16:26 - Iván López
+Sí, no, el deber ser sería que Selma, que es la responsable de preparar los master graphic y los formatos publicitarios en sus diferentes dimensiones, que nos dé cuáles son nuestros formatos, en qué tamaños, resolución, etcétera. Ella lo tiene que marcar. Lo que podemos hacer nosotros es que ya que lo vayamos implementando en las vistas, si algo nos genera ruido o un formato no nos hace mucho sentido, ahí podemos levantar la mano y decir, este seguro que es así, porque no nos cuadra, se está descompensando esto, o sea, les puede generar problemas y ahí podemos analizar casos puntuales.
+
+ Pero el deber ser sería que Marketing estableciera tanto formatos publicitarios internos Es decir, para las propias campañas que ustedes quieran hacer. Y externos, desde el punto de vista de esto es un espacio publicitario y aquí va a meter un banner la marca y estos son los programadores estándares para marcas. Va a ser 1.200 por 200, no lo sé, me lo invento.
+
+1:17:23 - Iván López
+Pero ahí ya tiene que definir porque ustedes son los que comercializan esos espacios.
+
+1:17:29 - Iván López
+Ok. Quien calla otorga, quien calla otorga ya. No, ok.
+
+1:17:33 - Cristina Taboada Acevedo
+hablar entonces con con selva para que nos propongan este y las medidas super si quieres hay que las tengas ahí avísame y lo revisamos con Beto vale y le echamos una un vistazo todos y validamos y contrastamos y damos recomendaciones pero creo que si esa estrategia viene de marketing oye que ahorita las medidas que ustedes necesitan necesitan, son de las nuevas espacios que ustedes están proponiendo, de las que actualmente tenemos, son de los nuevos espacios, verdad?
+
+
+
+1:18:07 - Iván López
+Pues mira, por ejemplo, es del giro, porque nosotros sabemos del ancho, porque obviamente está en la página, pero el alto, pues no sabemos muy bien cuál es el que quieren establecer, no? Y ahí les podemos ayudar a definirlo. Lo de lo que aparece, por ejemplo, en el en el carrusel de productos, el primero que vimos de Samsung animado, pues igual nos estamos definiendo un estándar ahí, pero la realidad es que Usted nos tiene que decir cuál sería el que quieren pedir o si quieren que les pasemos una sugerencia.
+
+ O sea, se puede trabajar en equipo, pero creo que la directriz o la responsabilidad y el ownership lo tiene que tener Selma en este caso.
+
+1:18:41 - Cristina Taboada Acevedo
+Yo te voy a decir. A ver, de lo que ya exista, le pido a Selma que les pase las medidas de lo que ya exista, ya las finales de todo lo que exista. De lo nuevo, que es, por ejemplo, este banner justo en el carrusel, debería de ser del tamaño del espacio del carrusel porque si no va a quedar arriba o abajo del carrusel entonces creo que con la medida que tenemos del carrusel de ahí lo podemos sacar y más bien dicho es de los espacios nuevos que ustedes vayan proponiendo creo que ahí sí lo ideal yo creo sería que lo hagan en conjunto para que ya ustedes le pasen este es el nuevo espacio que ella defina la medida y así ya ustedes lo puedan entregar Vale, ok, de acuerdo.
+
+
+
+1:19:26 - Iván López
+Ok.
+
+1:19:27 - Beto Santander
+Me siento yo con para revisar un elemento. Sí, porfa.
+
+1:19:31 - Cristina Taboada Acevedo
+Y de los actuales le digo a Selma que hago un pequeño como manualito de giros van de esta medida, ventos van de esta medida, este tiendas oficiales de esta medida, marcas de esta medida para que ya ustedes ya lo tengan.
+
+1:19:50 - Iván López
+Sí, y sobre todo, eh? Adaptaciones. Es decir, porque el por Bento, ejemplo, ayer veíamos, bueno, ayer veíamos que hay vertical, pero luego también tenemos versión doble. Entonces, esas dos medidas, ver cómo son siempre, o si hay cambios de repente en el banner de Este es el formato grande, pero cuando lleguemos a un formato mobile, obviamente no va a quedar así. Seguramente tendrá que ser mucho más alto.
+
+ Entonces, esos cambios son los importantes. Yo creo que Beto puede hacer ahí un poco de ser apoyo y asegurar que tengamos todo el formato y que todos tienen sentido. Pero la realidad es que eso es con estándares publicitarios o de formatos que ella maneja en el día a día. Lo digo también porque, al final, la idea no es tener que hacer 50 banners De lo mismo, intentemos también adaptarnos con respecto al tamaño que tenemos en mobile, en la aplicación, para no tener que hacer dos tamaños diferentes para una versión mobile, por ejemplo.
+
+
+
+1:20:48 - Cristina Taboada Acevedo
+Sí, correcto. Porque si ya lo hacemos como funciona dentro del app, da lo mismo si es responsivo o es para la app, debería ser la misma medida. En final, debería tener igual.
+
+1:20:59 - Iván López
+Es decir, un banner, imaginemos un giro banner en el app debería tener, teóricamente, El mismo tamaño que un giro para la web, para que sea correcto. La misma imagen que se utiliza en dos lugares diferentes para no tener que hacer dos versiones de la misma imagen.
+
+1:21:16 - Cristina Taboada Acevedo
+Correcto. Sí, sí, sí, sí. Totalmente de acuerdo.
+
+1:21:18 - Iván López
+Pues eso que se lo lleve Selma y que cuente con el apoyo de Beto para revisarlo.
+
+1:21:24 - Cristina Taboada Acevedo
+Vale. Vale, Tim, pues no le robamos más tiempo.
+
+1:21:27 - Iván López
+Seguimos trabajando para cerrar la entrega de hoy y mañana nos vemos en el nuevo.
+
+1:21:33 - Unidentified Speaker
+Gracias a todos. Gracias.

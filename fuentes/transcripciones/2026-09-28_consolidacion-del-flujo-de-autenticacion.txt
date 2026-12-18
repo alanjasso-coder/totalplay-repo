@@ -1,0 +1,264 @@
+Consolidación del flujo de autenticación
+Mon, Sep 28, 2026
+
+1:23 - Iván López
+¿Qué tal, Jeremy?
+
+1:26 - Unidentified Speaker
+¿Cómo estás?
+
+1:28 - Iván López
+Muy bien. ¿Y tú? Muy bien.
+
+1:34 - Alan Jeremy Jasso Vargas
+Aquí de pleno pulmón dándole.
+
+1:39 - Unidentified Speaker
+Un momento, déjame cambiar de red.
+
+1:45 - Unidentified Speaker
+Hola, hola.
+
+1:47 - Alan Jeremy Jasso Vargas
+¿Me escuchás?
+
+1:49 - Iván López
+Escucho perfecto.
+
+1:52 - Alan Jeremy Jasso Vargas
+Bueno, pues obviamente te quiero compartir el avance que llevo. Quisiera saber si he alineado a esto que me solicitas. Bueno, en este feed ya estoy bajando pues toda esta etapa como de investigación, de lectura de la documentación que me compartiste. Estas sesiones que tuvimos con Cristian y comenzando a bajar la diagramación de Login y Registro, que tiene que ver esta experiencia que va a tener el usuario o la persona que es un cliente nuevo y no tiene relación con TotalPlay, desde la versión web.
+
+ Entonces, pues por aquí está toda la diagramación. Si quieres te lo comparto.
+
+2:49 - Unidentified Speaker
+¿Vale? ¿Y?
+
+2:52 - Unidentified Speaker
+No sé dónde estoy.
+
+2:56 - Unidentified Speaker
+Aquí está.
+
+2:59 - Alan Jeremy Jasso Vargas
+Este es el signo, ¿no? Que te comparto por chat.
+
+3:11 - Alan Jeremy Jasso Vargas
+También ya viene en el trélogo. Por ahí Beto me ayudó a subir una tarea que tiene que ver con eso, con el login y registro. Y pues ahí subí esta URL y también este avance que tiene que ver con la interfaz de usuario. Mi intención por comenzar a avanzar, es por la sesión que tuvimos con Israel el día viernes. Ahí notamos que estamos siendo un poquito stoppers o tenemos este bloqueo para que continúe pues haciendo tareas Israel que tiene que ver con la versión web.
+
+ Entonces, ahí lo que localizábamos en la sesión del viernes es cómo va a ser la demo, ¿no? Que tú vayas, o que el equipo vaya a presentar con dirección o con alguien de Total Play. Y lo que dirigimos es, bueno, si lo que se va a presentar esta demo es el proceso de compra dentro de la versión web, pues hace falta este call to action ¿No? Donde el usuario da clic en comprar. ¿Y qué sucede en la versión web?
+
+ En la parte del registro o el login. Entonces, por eso comencé a maquetar esta interfaz de usuario con base al diagrama de flujo que acá está plasmado. Entonces, igual y también esto está dentro de Trello, esta URL. Esta, esta maquetación o este Figma ya tiene los componentes del Design System. De hecho, este archivo me ayudó a crearlo Beto. Beto, el equipo está fijando esta nombre, nomenclatura. Entonces también ya está respetando toda esta nomenclatura.
+
+ Son pantallas estratégicas ¿No? Son cuatro. Tiene que ver con el inicio de sesión. Bueno, ¿Qué es lo que sucede cuando el usuario da click en comprar dentro de la versión web de Total Play? ¿No? En el caso en donde el usuario no es cliente de Total Play. Y después la, el recabado de información personal la parte de legales, términos y condiciones y la creación de una contraseña. Entonces son pantallas estratégicas.
+
+ Mi único objetivo es, en esta sesión contigo, es saber si todo esto va encaminado a lo que tú esperas ¿No? Del sprint ¿No? En el entendido que estamos priorizando la versión web de la demo ¿No?
+
+6:06 - Unidentified Speaker
+Ok.
+
+6:07 - Iván López
+A ver, vamos primero con el flujo. Entiendo que estás... A ver, para entender tu modelo mental. Entiendo que estás... Primero quieres tenerlo en un flujo sin pantallas para entender el proceso completo. Sí. De hecho, aquí... Y este flujo de pantalla lo has extraído de lo que hay en el app ahora mismo, ¿no? El figma del app. Exacto.
+
+6:30 - Alan Jeremy Jasso Vargas
+Ah, sí. Pero también teniendo en mente todo esto que recabamos con Christian. Pero este flujo de Christian va a la basura, que no nos sirve de nada.
+
+6:40 - Iván López
+Sí, exacto. ¿No? Vale, entonces, yo lo que quiero es no reinventar algo que ya ha habido un equipo de ocho personas trabajando, ¿vale? Entonces, el flujo que tenemos ahora mismo en el app, quiero saber, entiendo que es el flujo que tienes ahí marcado. Tal cual, o sea, si yo me voy ahora mismo, van a ver dónde estamos, si me voy ahora mismo la página de Figma. Si quieres abrir el Figma, tienes el Figma ahí abierto.
+
+ Abre el archivo Sprint 1. Y en la página donde tenemos... En el Sprint, en Registro y Inicio Sesión, si abro esa, es tal cual lo que acabas de pintar.
+
+7:31 - Alan Jeremy Jasso Vargas
+Sí, digamos lo que sí, pero adecuándonos al flujo del usuario que no tiene ningún registro en TotalPlay.
+
+7:40 - Iván López
+Déjame entender esa parte porque esa no te cacho. ¿A qué te refieres?
+
+7:47 - Alan Jeremy Jasso Vargas
+En el flujo web estamos priorizando aquellos usuarios que no tienen una cuenta dentro de TotalPlay. ¿Cuál es la diferencia con este flujo?
+
+8:00 - Iván López
+aquí porque éste también lo tiene así.
+
+8:03 - Unidentified Speaker
+Los copies.
+
+8:04 - Alan Jeremy Jasso Vargas
+Exacto, sí, pero la estructura, sí, la lógica, la estructura, sí, en cuanto a los copies, no.
+
+8:13 - Iván López
+¿Y los copies van a cambiar en función del usuario o depende del...? Dame un segundito que me están marcando. Sí, ¿Lo escuchas? Sí. Hola, hola. A ver, habla de nuevo. Hola, hola.
+
+8:54 - Alan Jeremy Jasso Vargas
+Creo que no están conectados tus AirPods.
+
+8:58 - Iván López
+Creo que tampoco. Hola, hola.
+
+9:11 - Alan Jeremy Jasso Vargas
+Hola, ¿Listo? ¿Ya no?
+
+9:13 - Alan Jeremy Jasso Vargas
+Ahí no te escucho.
+
+9:16 - Alan Jeremy Jasso Vargas
+Bueno, creo que no se escucha a los audífonos, pero ya te escucho.
+
+9:23 - Unidentified Speaker
+Ok.
+
+9:24 - Iván López
+¿Listo? Sí, dale.
+
+9:25 - Iván López
+Me decías que ¿Qué es lo que podría estar cambiando?
+
+9:31 - Alan Jeremy Jasso Vargas
+Pues justo como los copies. La experiencia que tiene que ver con en los textos. Esos son los ajustes que estoy haciendo de este lado.
+
+9:44 - Iván López
+Vale. Lo que me preocuparía, o sea, esta experiencia, tenemos que ver hasta qué punto tener copies específicos por usuario, o ver en qué momento, o si es genérico. Porque debería ser el mismo flujo, debería ser prácticamente para un usuario que está registrado, que no está registrado. Porque en realidad, la cuenta digital siempre va a ser la misma, ¿vale? Entonces, me preocuparía hacer un cambio de copies.
+
+ O sea, quizá lo que hay que hacer es mucho más claro el mensaje para que sirva para todos los usuarios.
+
+10:20 - Alan Jeremy Jasso Vargas
+Eso sería un poco mi miedo.
+
+10:23 - Iván López
+Vale, y aquí igual entiendo que esto debería ser tal cual una réplica de la otra pantalla que acabamos de ver, ¿no? Esta que estamos usando aquí.
+
+10:34 - Alan Jeremy Jasso Vargas
+por el logo de TotalPlay. Ok. Sí. Aquí lo que estuve detectando es que había, existe otra pantalla. Que tiene este logo de TotalPlay. En este, por aquí, no recuerdo exactamente dónde está. Pero entonces mi intención por este acomodo, es que se parezca tal cual a un Login ¿No? Con el, con el logo en la parte superior. Y pues de este lado, pues en la aplicación se vería de esta manera, en la versión web de esta manera.
+
+
+
+11:19 - Unidentified Speaker
+Vale.
+
+11:19 - Unidentified Speaker
+Ok.
+
+11:20 - Alan Jeremy Jasso Vargas
+Pero entonces no sé si para no tener esas fricciones en un futuro. Respetar tal cual como está la interfaz. Bueno, Bueno, construido la maquetación, el diseño en el flujo.
+
+11:33 - Iván López
+Sí, o sea, yo creo que el tema es, este flujo ya está pensado y repensado. Puede tener errores, no significa que esté perfecto, simplemente que ya ha habido varios procesos de depuración. Entonces yo entendería que este es el flujo que deberíamos estar replicando bajo ese modelo web, justamente como lo tienes aquí en el componente lateral, y que debería servir tanto para usuarios exploradores, es decir, que no tienen cuenta, o que son usuarios de Intel Pay y están entrando por primera vez.
+
+ Entonces, para mí, ese flujo... Ponte en mis zapatos. Para mí, ese flujo está correcto. ¿Vale? Salvo que me digas tú lo contrario. Ese sería el disclaimer. Si hay algo en ese flujo que no esté correcto o que sea necesario cambiar, precisamente porque hay un gap, o hay un texto que no funciona porque como identificas, oye, es que este texto no lo entiende el explorador, porque no es usuario de TotalPay, entonces está perdido.
+
+ Salvo esas excepciones, este flujo debería estar correcto. ¿Qué le falta a este flujo? Conectarlo con los demás. Conectarlo con el de invitaciones, que está muy relacionado. Conectarlo con el onboarding, que está muy relacionado. Ahí es donde falta depurarlo, ver si tiene sentido, ver qué gaps requiere y conectarlo ya que se han construido en otras pantallas secuencialmente. Lo que falta es verlo unificado para que la persona que lo desarrolle, incluso tú mismo, lo puedas ver todo integral.
+
+ Es decir, que si yo estoy iniciando el registro de nuevo usuario, ya en estas pantallas vea el flujo de perfilamiento, por ejemplo. ¿Cuándo salta el flujo de perfilamiento? Porque ahora mismo es una página completamente al margen en Figma. Más bien hace falta integrarlo para que al final construyamos el megaflujo, digamos, interviene todo el proceso de registro, de login, de prestigiamiento, de invitaciones, porque igual esas invitaciones conectan con ese flujo principal.
+
+ Cuando yo te invito a ti, a mi red, pasas de nuevo por el flujo completo, pero con una pequeña variación y es que te identifico como un usuario, como alguien que ha sido pero lo demás del flujo es exactamente lo mismo. Entonces, eso es un poco lo que hay que ver cómo sintetizar, bueno, sintetizar no, más bien condensar en una sola página para que se entienda completamente cómo es la diferencia entre los flujos.
+
+ Entiendo que puedas necesitar a lo mejor verlo primero a nivel estemático, estoy en desacuerdo con eso, pero al final todo lo que no me gustaría es que, y es un error común, o sea, que de repente sobreanalicemos un flujo actual del usuario en total, porque ese es desastro. Es un desastro, no nos lo vamos a llevar y por eso se ha rediciado completamente el flujo desde la aplicación. Entonces, ¿cómo lo veo yo?
+
+ Mira, voy a presentar pantalla y te guío en el Figma. Un segundo. No, no, no, no. Tenemos este film, ¿vale? Este film... Lo primero que tenemos es un onboarding. Este onboarding ya, digamos, que está afectando en la app, y yo creo que sí deberías pintarlo completo, porque de momento tu pensamiento no está en web. Tu pensamiento de momento tiene que estar en app. No saltes todavía a web, porque igual estás intentando saltar a web muy pronto y no es el ejercicio, ¿vale?
+
+ Pensando en app, cualquier usuario en el app y que descargue el app por primera vez, empieza por aquí. Es esto en Word. De hecho, aquí lo tienes. Usuario, abre aplicación. Si no es primera vez, a lo mejor pasa a otro lugar. Aquí ya te conecta con otra parte del flujo. De hecho, te salta seguramente. Debería saltarte el registro. ¿Primera vez en app? Sí. Empieza por aquí. Te presento todos los módulos del app.
+
+ Todo esto forma parte del flujo del app y ya formaría el inicio del flujo app base, que es el que estás trabajando. Cerrando este flujo, ya pasa al inicio de registro. Ya conecta, si te fijas aquí, en lugar de ser todo un flujo único, se desalta a otra página. Es aquí. Ya inicia el flujo de aquí. Ya ha pasado por el onboarding, viene de onboarding y te lleva a la primera. Ahora, aquí tenemos que entender si el copy, que eso es lo que ya creo que estás detectando, nos sirve para todos los tipos el usuario, con lo cual está bien, no tanto que creemos una pantalla diferente para cada usuario, sino que a lo mejor el copy aquí tiene que ser sutilmente diferente, porque tenemos que tener en cuenta todos los usuarios.
+
+ Esto se queda igual. Seguimos por todo el... Por ejemplo, aquí tenemos, si omite, que tenemos aquí este botoncito de omitir, si omite, salta a la pantalla de explorador, pero efectivamente ahí no puede hacer nada, no puede comprar, solamente puede explorar cosas, ¿no? Si no omite, inicia el proceso de registro. Y aquí tienes todo el proceso de registro, con sus diferentes variantes. En el caso de que valida un código, en este caso el código es válido, con lo cual ya creo una cuenta.
+
+ Quizá aquí el nombre de la cuenta no es tu cuenta Totalplay, es cuenta digital Totalplay. Ahí es donde sí tenemos que revisar súper bien, con ojo muy crítico. No, esta cuenta no es la cuenta Totalplay, esta es la digital de TotalPay o la cuenta digital TP. Y aquí sigue todo el flujo. Tienes acceso a todas estas pantallas como bien comentas. Y digamos que aquí es cuando empieza el flujo de vinculación al contrato.
+
+ Aquí ya tenemos otra parte del flujo que es completamente específica para los que sí tienen o si identificamos un contrato vigente O si no lo identificamos, ¿en qué momento le estamos dando acceso a que pueda vincular su contrato? Imagínate que tu esposa tiene cuenta, pero por cualquier cosa, el número de registro, que es la clave que estamos utilizando, el número de teléfono, ha cambiado el teléfono.
+
+ Entonces, no podemos identificarlo en este momento. Hay que ver ese paso de uso. ¿Qué pasaría cuando un usuario vincula un teléfono, pero el que tiene con su cuenta no es el mismo? Entonces, aquí esto no le aparece. ¿Cómo le hacemos para vincular? Si es que es el lugar, ¿no? Este sería un flujo, pero de repente, luego tenemos, una vez cerrado ese flujo, inicias proceso de validación de identidad, que no sé, que estoy entiendo que es otro proceso que tenemos que tener por alguna otra pantalla, ¿vale?
+
+ Que no sé si es por aquí mismo. Creo que no. En algún punto tendremos ese proceso de validación de identidad que no sé en qué momento, en qué parte está del Figma. Seguro está en alguna pantalla. Sí. Luego tenemos caso de invitados. Primero tenemos Spring 2. De hecho, por aquí aparece una parte. Si es el Total Play Kids Link, entra por aquí. Y entonces escaneas un QR y aquí hay todo un flujo para ver todas las cuentas infantiles que están en Spring 3.
+
+ Entonces está todo. Si te fijas, está todo. Pero está como partido en cachitos y es difícil entender el flujo completo. Entonces, la misión que tienes es básicamente que este flujo esté completo, o sea, que esté integrado en una misma página para cómo entender funciona. Puedes hacerlo con pantallas, si ahora mismo se te complica con pantallas y quieres hacerlo con un esquema para que sea más sencillo mentalmente, adelante, pero al final el objetivo es que tengamos una página en Figma con todo este flujo bien conectado y con sus flujos bien conectados entre sí, para tener una perspectiva completa de todo lo que tiene que ver con login, registro, invitación a infantiles, invitación a otros usuarios, a tu cuenta, la vinculación de cuenta.
+
+ Todo esto que estamos viendo, que esté en una sola página. Y ahí ya solo con eso, sin analizar todavía la app actual ni nada, ya vas a identificar, estoy segurísimo, muchos gaps. Muchísimos gaps. Entonces, empieza por ahí. No te lies todavía con la web, porque yo entiendo que estás pensando en la web, pero igual es pronto. Vamos a primero asegurar este flujo está todo conectado y sin huecos, ¿vale?
+
+ Y los huecos los identificas y los vas a identificar tú. Pero esa sería un poco la primera misión.
+
+20:48 - Unidentified Speaker
+OK.
+
+20:48 - Iván López
+Ya. Sí.
+
+20:49 - Alan Jeremy Jasso Vargas
+Bien. Entonces, olvido lo de web. Me encargo de crear un solo Figma con todos estos flujos, ¿no? Correcto. Esto sería lo que se le presentaría a Rafa, ¿no? Con todo este entendimiento. Correcto. Decirles alcance, dime en qué punto estamos, qué necesitas o tal vez esa sesión también tendríamos que aterrizar una estrategia de trabajo con él, con su equipo.
+
+21:17 - Iván López
+La verdad es que no tengo todavía claro, y esas son conversaciones que yo creo que han tenido en total play en estas semanas previas o meses previos, cómo se imagina imaginan o qué cambios quieren hacer a nivel técnico o a nivel de identificación. Entonces, la conversación con Rafa va a ser, mira, este es el flujo, ya que tengas la página con todo integrado, mira, este es el flujo de la aplicación.
+
+ Así es como funciona completo y sobre todo que tú lo conozcas bien y que resolvamos esos gaps que a lo mejor ha dejado el equipo anterior. Ese es el flujo, se lo presentamos completo y sobre ese flujo, que tomar notas y decir, a ver, si nos está faltando... Mira, no, pero es que para la web lo que queremos es que la identificación no sea teléfono, sea, no sé, el e-mail, por ejemplo. Entonces, eso nos va a afectar al flujo, ¿vale?
+
+ Pero tenemos que identificar si ese cambio es solo para la web o va a ser a futuro también para el app. ¿Vale? Porque ten en cuenta que como estamos ahora en un limbo, estamos... El problema es técnico y tú lo vas a entender muy bien. Al final, nosotros estamos diseñando Eso es lo que nos gustaría en la app, pero para poder llegar a eso, hace falta muchísimos temas técnicos por detrás, que todavía no sabemos si están listos o no.
+
+ Entonces, ¿qué pasa? Desde donde estamos ahora, hasta que esos temas técnicos estén resueltos, hay un limbo intermedio, que es la web. Mientras tenemos el Tubi, ¿qué va a pasar con él ahorita? ¿Qué vamos a hacer con la web? ¿Vamos a hacer el mismo flujo? ¿Vamos a omitir partes del flujo? Cambiar el flujo temporalmente, ¿lo vamos a hacer temporalmente o va a ser definitivo ese cambio? Es decir, que de repente el identificador sea...
+
+ Imagínate que Rafa dice, no, es que ahora para la web vamos a tener el identificador el correo solamente. Entonces esto nos cambia completamente el flujo, porque nosotros estamos basándonos en el teléfono. Sí. Entonces ahí es como, ok, entonces tenemos que rediseñar el flujo con base a un correo en lugar de un teléfono. ¿Cómo nos afecta? ¿Se va a pedir un teléfono momento o no se va a pedir el teléfono.
+
+ Ese sería un poco el tema que hay que resumir. Pero para eso, primero es presentarle el cuadro completo de cuál es el to be. Así es como se estaba imaginando, qué quieres cambiar, qué cosas no vamos a llegar. Ese sería un poquito la misión con Rafa. Y él conoce perfectamente este flujo, él ha participado en la definición incluso. Por eso te digo que si lo ponemos en orden, le refrescamos la memoria y ahí él mismo te para decir, oye, pues aquí esto te vamos a hacer cambiarlo para web.
+
+ Esto se acordó en no sé qué mes que iba a ser otra cosa. ¿Ok? Sí. Y lo que sí me gustaría, no sé si nos va a dar tiempo, pero de cara a la sesión con Rafa, sí sería bueno que revisaras el backlog de cambios que nos pidieron en los workshops. ¿Te acuerdas que te pasé un notion? Ahí hay algunas cosas del flujo que probablemente sean grandes preguntas para Rafa. Entonces, creo que de ahí, incluso lo puedes revisar en la sesión, mira, en los workshops se trabajó esto.
+
+ ¿Qué se va a hacer al final? ¿Lo implementamos o no lo implementamos? ¿Por qué se implementó? ¿Qué se solicita? Etcétera, etcétera. ¿Vale? Eso sería un poco... Serían como las bases de las preguntas con Rafa. Yo creo que esas dos herramientas van a ser claves, ¿vale? O sea, primero, lujo va a ser completamente integrado, ¿vale? Conozcas para que tú lo conectes y para que identifiques gaps. Y dos, que hagas una revisión antes de la junta con Rafa de todos los temas de los workshops, todo el backlog, para ver qué cosas pidieron.
+
+ A lo mejor no implementarlas todavía. Simplemente saber qué pidieron y con eso ya sentarnos con Rafa y decir, mira, Rafa, el flujo base es así. Esto es lo que salió de los workshops. Ahora, ¿cuál es el requerimiento? ¿Qué vamos a hacer? ¿Qué necesitas? ¿Qué se requiere? Esa ha salido un poco el hilo de conversación.
+
+25:15 - Alan Jeremy Jasso Vargas
+Bien.
+
+25:16 - Alan Jeremy Jasso Vargas
+¿Has sentido?
+
+25:16 - Alan Jeremy Jasso Vargas
+Sí, pero ahora, el último acercamiento contigo nos platicabas que la prioridad era web por esta demo que se tiene en cuenta, ¿no? Y de hecho, la alineación de esfuerzo en el sprint era porque estábamos priorizando web. Yo así lo entendí. Entonces, ahorita... Menos en tu caso. Recuerda que menos en tu caso.
+
+25:38 - Iván López
+En tu caso tenías que centrarte en el base. O sea, Ahí está, yes. ¿Y Beto? Sí, 100%. Pero recuerda que en tu caso, el primer paso era, vamos a pintar primero el flujo base up, ¿vale? Y ya una vez que tengamos eso, empezamos a tomar el requerimiento con Rafa de no te evacuar. Por eso, en tu caso, cambia un poquito. Y es importante que cierres esta parte. Igual eso te generó confusión, pero... Está bien, para eso está la comunicación y me parece perfecto que levantes la mano.
+
+
+
+26:11 - Alan Jeremy Jasso Vargas
+Entonces ya tengo el entendimiento. Solo voy a mandarle mensaje a Beto y a Israel. Porque el canal, bueno, el objetivo era tocar base contigo, dialogar sobre el avance que tenía de web ¿No? Para que pues Israel tuviera este insumo ¿No? Pero pues, la experimento con ellos. Les voy a comentar que voy a dedicarme a la app, a localizar esta Pues documento base, ¿no? Para tenerlo listo y dialogar con Rafa.
+
+ Vale, perfecto. De hecho, te voy a enseñar algo que le compartí el fin de semana a...
+
+26:50 - Iván López
+¿A Hydra? Ah, estoy compartiendo yo, ¿verdad? Todavía. Vale. Creo que sí, ¿no? Sí.
+
+26:56 - Alan Jeremy Jasso Vargas
+De cara a tu...
+
+26:58 - Iván López
+No sé si se ve bien. Creo que sí, ¿verdad? Sí, sí. De cara a tu flujo... O sea, no es tu pantalla de registro, pero al final lo que le pedí a Aira es básicamente justo lo que estás diseñando tú. O sea, yo ya le estoy indicando que para todo lo que son subprocesos, que son login, selección de ubicación, cambio en selección de cupones, hay un montón de subflucos que normalmente se abren como una sheet en el app.
+
+ Todos esos nos los vamos a llevar a un modelo similar a esto, Igual, el mismo tamaño de la app, no hay modificaciones, y lo único es que se recomponen algunas cosas. Entonces tenemos la X para cerrarlo, eso es una vista, un sidebar que se abre, inicias aquí el proceso, y aquí tienes los mismos componentes. Si te fijas, no he tocado absolutamente nada, solo he quitado la barra de navegación de arriba, la he sustituido por una X, o sea, más que el driver, o sea, como el deslizador que tenemos en la pantalla en un chip, y se ha sustituido por una X, porque se cierra el proceso.
+
+ Sí. Esto se compone exactamente igual, no he tocado absolutamente nada y lo único que he hecho ha sido bajar los botones de acción hasta abajo del todo, de la vista. Esta es la red general que le he pasado a Aira para varios procesos, incluido el login. Por eso te digo que por ahora ni te preocupes en web, por ahí lo podemos seguir implementando. Y luego ya haremos una versión mejorada, pero ahora mismo lo importante es que lo que suceda en esta pantalla, que es exactamente lo mismo que nos va a suceder en la aplicación, Así que, si tú diseñas ese flujo, ya con esta regla se puede aplicar en web sin problema.
+
+ Ok, va.
+
+28:40 - Alan Jeremy Jasso Vargas
+Para que también estés tranquilo en ese sentido.
+
+28:43 - Iván López
+Lo importante ahora mismo es que tú consigas traer el flujo bien y que le podamos sacar a Isra, perdón, a Rafa, toda la información de qué cosas cambian o qué cambios necesitamos hacer y a qué nivel, si es temporal o si es final.
+
+28:59 - Alan Jeremy Jasso Vargas
+Ok, vale. Tengo entendido que Jess logró algunas sesiones con Rafa y, me parece, con Alejandro. Entonces, me voy a alinear a ver si puedo entrar a esas sesiones de manera presencial. Y me parece que era miércoles o jueves. Entonces, alineado a eso, pues voy a entrar a esas sesiones. Vale. OK.
+
+29:23 - Iván López
+Súper. Ahí intentemos a ver si es posible la sesión con Rafa mañana. Es que todo esto sí es muy urgente, porque si no, no podemos implementar el flujo. Entonces, si no, acércate tú directamente con Rafa para validar este flujo y buscar un espacio, aunque sea virtual, aunque sea en llamada, no hay problema.
+
+29:42 - Alan Jeremy Jasso Vargas
+Rafa está bastante abierto a eso, así que con Rafa no vas a tener problema, ¿vale?
+
+29:48 - Iván López
+Entonces ahorita le mando un mensajito una vez. Venga, perfecto.
+
+29:51 - Alan Jeremy Jasso Vargas
+Si no te contestan por correo, avísame y te paso tu WhatsApp. Súper. Vale, Iván. Ya para última, ¿cómo ves el avance? ¿Lo ves lógico? Bueno, ahí hubo como un malentendido, pero estamos mirando, ¿no?
+
+30:03 - Iván López
+Yo creo que lo importante es que los tiempos de racismo porque no tener algo el viernes significa que no puedo avanzar el lunes, eso sí es superimportante. Entiendo que me parece bien que estén saliendo tus dudas, porque son parte del proceso, y está bien que las hayas levantado conmigo y que hayamos aclarado cuál era la misión y que no te desvíes hacia web. Entonces, creo que eso es un avance muy positivo.
+
+ Así que sigue por ahí, cierra bien el flujo en app, y si tienes dudas, de verdad, creo que la facilidad de los canales de Slack es, oye, Iván, esto voy por aquí, aquí estoy yo en lo correcto y porque entiendo perfectamente que ahora mismo puedes estar un poco perdido entonces no tengas miedo de preguntar y de tocar base antes de caminar demasiado en una dirección que igual no es segura.

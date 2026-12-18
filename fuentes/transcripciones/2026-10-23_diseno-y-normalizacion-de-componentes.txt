@@ -1,0 +1,1053 @@
+Diseño y normalización de componentes
+Fri, Oct 23, 2026
+
+0:00 - Conference Room (Iván López) - Speaker 1
+Vale, pues sigue con esto y cualquier cosa me vas diciendo. Si tienes dudas, igual me escribes por Slack y la resolvemos. Oye, ¿lo de Notion tú lo revisas o ya lo paso con...? No, yo lo reviso. Pásamelo a etiquetarme o lo pasas en el status y yo se lo paso a este muchacho. Ok, va. Vale. Gracias. Tim, ¿cómo van? Yes. Beto.
+
+0:26 - Jose Alberto Montoya Santander
+Yo ya tengo, perdón, si quieres dale Jeffs.
+
+0:30 - Jessica Tavira
+Como quieras. Ya están los cambios de header y de footer, ya nada más para que los revises. Hay cosas en, bueno, de footer, de header en específico, lo del botón pasario a outline en cuando te yogueas. La verdad es que no se ve nada bien y creo que.
+
+0:53 - Conference Room (Iván López) - Speaker 1
+Lo vemos, lo vemos y revisamos de una vez para que no sean conscientes. Sí, de una vez.
+
+1:07 - Jessica Tavira
+A ver.
+
+1:09 - Jessica Tavira
+Déjame descomparte de pantalla.
+
+1:13 - Jessica Tavira
+Ya no creo que ella me ve.
+
+1:19 - Unidentified Speaker
+Sí, vale, pues.
+
+1:23 - Jessica Tavira
+Justo aquí este ejercicio que dice, más bien lo hizo Beto, porque decía que a mí me genera un poco de issue, porque uno se ve como muy desbalanceado, si voy a tener el avatar ahí, como que ya no, algo no funciona. Y la otra, yo te decía que por homogeneidad de hacer ese cambio, creo que es muy, muy brusco. Y además, considerando que quitamos la opción de mis pedidos de esa primera vista, yo creo que este botón sigue siendo como muy de, muy de primer peso visual, porque no se vive en tu cuenta, no, vive en tus pedidos, vive que cierres tu sesión, o sea, vive todo.
+
+ Entonces, no le quitaría el peso visual. Eso por un lado.
+
+2:13 - Conference Room (Iván López) - Speaker 1
+Por el otro, ya está el Rectangular no es botón, es una imagen tamaño. Vale, vale.
+
+2:22 - Unidentified Speaker
+Aunque. Y con respecto al avatar, recupera los avatares que tenemos, eh?
+
+2:29 - Conference Room (Iván López) - Speaker 1
+Que traspasen. Bueno, están en el diseño, en el flujo de la nueva app y avatares.
+
+2:38 - Jessica Tavira
+OK, pues está bueno, porque es identidad en general de totalidad. Y si estamos consumiendo telco, pero, bueno, sin tema.
+
+2:48 - Conference Room (Iván López) - Speaker 1
+Y por lo general, bueno, en el app nuevo estábamos poniendo los abatados en cuadrado, que ahí es mi siguiente pregunta. ¿No sería conveniente si...? A mí me parece que no lo veo como un botón. O sea, para mí es un acceso al menú como podría ser el tema de las direcciones. En todo caso, Podrías poner algo así como mi cuenta y yo la Jessica y el avatar a un lado, al ladito del carrito a lo mejor. Pero yo creo que no está funcionando para mí un botón ahí.
+
+ Es que no es como tal un call to action. Entonces, más bien, si te mueves a la izquierda, igual sería más similar o hay que homologar un poco la parte de tu ubicación y tu cuenta, que es un poco lo que hace... Este... No sé si me fue un nombre. Amazon.
+
+3:41 - Jessica Tavira
+Pero si lo vamos a usar entonces, aquí voy a tener que quitar como botón, como oye está. Ahí se queda. Es que es muy abrupto el cambio. Y por ejemplo, Amazon. Amazon es esa homogeneidad. O sea, si lo tiene como texto cuando no tienes el login o cuando tú tienes que identificar. Yo dije guay que cuando ya tienes el login, o sea. Es una cuestión muy de darle esa homogeneidad a las cosas. Yo lo hago, pero visualmente salta y no creo que sea o no es una buena práctica estar cambiando así los botones.
+
+ O sea, ven, aquí estoy sin identificarme y por ahí debo tener mi cuenta identificada. Entonces yo por homogeneidad no lo hago. A ti te hace sentido que hagamos ese juego visual, lo hacemos, pero tengo mi razón. Y yo creo que son de esas cosas que sí van a saltar si hacemos ese cambio así. ¿Me explico? Sí, sí, te explicas. Déjame ver.
+
+5:00 - Unidentified Speaker
+O sea, es homogéneo.
+
+5:04 - Jessica Tavira
+Y lo mismo pasa con el señorito marcado libre. Entonces, si vamos a decidir que no no sea texto o botón simple o lo que dice, si se va a ir con esta onda de adicción, está bien. Solo yo me acuerdo que el objetivo de haber hecho Call to Action es porque van a vivir todas estas opciones que hoy tienen Marketplace, que están de inicio de cuenta, como aportar mis pedidos, etcétera, que sí son acciones inspiradas para el usuario.
+
+
+
+5:37 - Conference Room (Iván López) - Speaker 1
+Sí, lo que pasa es que Amazon y MercadoLibre ya son ampliamente conocidos y nosotros tenemos que motivar el registro. Entonces perder ese culto de acción tan importante es lo que me genera tanta problemática.
+
+5:51 - Jessica Tavira
+Sí, yo por eso digo, no lo perdamos, sino que educas justamente al usuario. Eh? Seamos consistentes, no? O sea, porque también ahí justamente no somos tan conocidos, entonces hay que educar a nuestro usuario de haber en ese botón. Una vez que te veas, están todo el resto de opciones en tu en tu vida. O sea, todo lo que no ves ahí, que tu carrito, que más bien que tus pedidos, que administraciones, instituciones, etc.
+
+
+
+6:22 - Jessica Tavira
+Vive acá.
+
+6:24 - Jessica Tavira
+Entonces yo por eso no perdería. Ni daría ese cambio tan abrupto, porque entonces perdemos eso que estamos tratando de hacer, de tener consistencia, de sistematizar, etcétera. Y perdemos el mismo patrón que queremos enseñar al usuario, ¿no? Si yo le quiero enseñar que ahí es donde haces inicio de sesión o donde ahí termina viviendo tu cuenta, lo pierdo si yo doy ese peso.
+
+6:53 - Conference Room (Iván López) - Speaker 1
+Sí tienes razón, pero voy a asumir ese riesgo yo. Si te dicen algo, Iván me lo ha dicho. ¿De qué? Es que mantener el botón en el primero y mantener un menú en el segundo, en registrado. Es que sí es importante en este caso el tema del ingreso. Lo siento de más secundario cuando el gran motivador de este cambio Total Play es generar nuevos registros y nuevos usuarios. Entonces entiendo que hay un salto, entiendo que a nivel sistémico pues deberíamos mantener los mismos componentes en el logo y ya una vez lo veado, pero creo que aquí merece la pena, por lo menos en esta etapa, verlo así.
+
+ Porque de verdad insisto, no queda claro quién puede comprar el TotalShop. TotalPlay hasta el día de hoy ha sido un ecosistema cerrado. Entonces, de repente, que esto esté abierto requiere que para mí haya un proceso de logging consciente y de registro consciente, que es un poco el que estamos resolviendo con Jeremy. Entonces, yo te diría que por ahora, y vamos a probar qué tal funciona, en el logging tenemos el identifícate con botón azul y ya que estés identificado, nos vamos a un modelo más sencillo.
+
+ Si quieres, puedes quitar el botón, quítalo, quítalo alrededor del botón. Pero creo que sí... Sí me iría más en esta dirección. Lo que podemos hacer es aquí poner tu cuenta, que quede más claro. Igual que ponemos tu ubicación o el lugar de envío, poner mi cuenta y Jessica debajo, que sea el desplegable. Pero entonces ahí tenemos que también homologarlo, Jessica, O sea, en el caso de las direcciones, usemos lo mismo y creo que puede funcionar con esto que planteas.
+
+ Es un punto intermedio. En el caso de... ¿Puedes irte al de la dirección? Aquí probablemente tengamos que poner laguna misteriosa, sería en azul y con una flecha, porque es desplegable, porque es un elemento que puedo abrir y que puedo seleccionar otra dirección, al igual que si fuera un submenú de Jessica. Entonces creo que tenemos que encontrar ese punto y probablemente necesitemos algún icono que nos ubique en esa dirección.
+
+ Y eso te lo llevas también aquí, enviar a la laguna misteriosa abajo en el mobile seguramente también tenga una flecha porque es un componente que puedes desplegar y abrir. Sé que no es lo que a lo mejor fuera más correcto desde el punto de vista de consistencia, de diseño a nivel pero yo creo que lo vamos a aprobar así.
+
+9:46 - Jessica Tavira
+Ya lo sé, busca cómo homologarlo y el salto...
+
+9:51 - Conference Room (Iván López) - Speaker 1
+Bueno, si nos dicen algo, regresamos a un modelo más Amazon, como tú dices, pero de verdad sí creo que ahora mismo se vuelve muy confuso el login tampoco es que el proceso de login sea el mejor ahora mismo hasta que lo podamos tocar, entonces sí creo que va a ser.
+
+10:17 - Jessica Tavira
+Esto me lo dijo Iván y así, si te dicen algo así, me pediría Iván que lo hiciera.
+
+10:24 - Conference Room (Iván López) - Speaker 1
+Si Anabel lo quiere distinto, pues ahora hay que cumplir lo que pide Anabel, pero vamos que si te dicen algo o te rebaten esta decisión, Oye, pues es que lo vi con Iván y Iván decidió plantearlo así.
+
+10:40 - Jessica Tavira
+Y Iván se lo come, exactamente. Y esto que es ese menú, ¿cómo se vería desplegado? Literal es ordinario así. Aquí es donde cambia. Que en lugar del menú de hamburguesa, porque el menú de hamburguesa lo estamos usando acá, es el chabrón. Que ahí también va otro cambio interesante. O sea, para un buen hogar. Yo cambiaría aquí que tenga el Chevron o la Fiecha en lugar del menú de hamburguesas. No sé en qué punto nos casamos con que hay hamburguesas para categorías.
+
+
+
+11:16 - Conference Room (Iván López) - Speaker 1
+Es más, parece que lo tiene Amazon y no lo tiene así Mercado Libre.
+
+11:22 - Unidentified Speaker
+No.
+
+11:23 - Conference Room (Iván López) - Speaker 1
+¿Cómo lo tiene?
+
+11:24 - Jessica Tavira
+Según yo, tienen Fiecha. O hasta la semana pasada había una fecha. Porque estos señores de BP hacen A-B Testing conmigo. Pero en Mobile si tiene fecha.
+
+11:35 - Conference Room (Iván López) - Speaker 1
+En Mobile si es súper chiquito.
+
+11:38 - Jessica Tavira
+Justo aquí estés y tienen fecha, no tienen hamburguesa. O sea, a lo que voy es este de cambio. Y eso todo debería de ser una fecha, no un menú de hamburguesa. Para que el menú de hamburguesa cuando comprimo las opciones de esta barra de navegación, justamente tenga sentido y yo pueda hacer este cambio.
+
+12:03 - Conference Room (Iván López) - Speaker 1
+Pero todo, pero todo desaparecería de ahí.
+
+12:07 - Jessica Tavira
+¿Pero todo qué?
+
+12:08 - Conference Room (Iván López) - Speaker 1
+En tu menú desplegado todo desaparecería.
+
+12:11 - Jessica Tavira
+Sí y no, porque eso de todo realmente. Mercado sí pone, pone afuera sus principales y las otras que a mí me Y las otras categorías, yo pongo así como categorías y están dentro de hecho.
+
+12:34 - Unidentified Speaker
+Contigo no puedo trabajar.
+
+12:37 - Jessica Tavira
+Lo abres. Si están las cuatro principales, ya no las ocho que quedan. Y están sus categorías.
+
+12:51 - Unidentified Speaker
+No se muestran todas.
+
+12:53 - Conference Room (Iván López) - Speaker 1
+Pero eso es lo que vamos a pedir ahora, porque ahora mismo, si yo hago clic en la hamburguesa, me salen los más vendidos, lo nuevo y todas las categorías.
+
+13:05 - Jessica Tavira
+Ok, o sea, si queremos eso, que nos salgan todas las categorías, pero entonces se ve para abajo mi espacio comercio y tendría que estar arriba para que Ponlo arriba y debajo sale todo el menú.
+
+13:21 - Conference Room (Iván López) - Speaker 1
+Tiene sentido. En este caso tendría que ocupar el ancho completo. Sí. Y el cuadradito. Pero aquí lo único que te digo es, si presentas esto, estás cambiando el estilo de menú que ya está en el sitio. Entonces intentaría replicarlo para que no haya que estemos viendo un menú nuevo, digamos, que funcione igual, ¿no? Y lo único que nos quedaría decidir es si mantenemos la hamburguesa o no en desktop.
+
+
+
+13:54 - Unidentified Speaker
+¿No?
+
+13:55 - Jessica Tavira
+Yo sigo creyendo que no, que a lo mejor es el chevron. El chevron, ¿a qué te refieres con chevron?
+
+14:02 - Conference Room (Iván López) - Speaker 1
+Ya sería frechita. Sí, ya ponen, ¿no?
+
+14:04 - Unidentified Speaker
+El chevron, o sea, el chevron. Ah, la flechiza para abajo.
+
+14:08 - Conference Room (Iván López) - Speaker 1
+Pero el tema es que no te lo abre para abajo. Nuestro menú es lateral.
+
+14:13 - Jessica Tavira
+No, pues entonces, de todas formas aquí van a estar todas las categorías y aquí van a estar todas las categorías. O sea, ahí abajo es entendido, ya no me hace, no me da tanto toque.
+
+14:26 - Conference Room (Iván López) - Speaker 1
+Vale, pues es que en el nuestro, y digo aquí igual, o sea, replica, ahorita sí que este pasa a pantallazo, y replica tal cual, o sea, de momento no vamos a meter cambios de diseño de cómo abre el menú ni nada, organizamos el header. Si detectamos que hace falta hacer cambios ahí, pues lo cambiamos.
+
+14:47 - Jessica Tavira
+¿Aquí completamente redondo y cuadrado o si puedo dejar este border-radius?
+
+14:52 - Conference Room (Iván López) - Speaker 1
+Es una imagen totalmente cuadrada. Es una imagen, es lo que nos pasen. Si nos la pasan con PNG con bordes rondeados, fantástico. Si nos la pasan en una imagen cuadrada, cuadrada.
+
+15:07 - Jessica Tavira
+Eso no lo vamos a decir nosotros. Eso es por el señor Jader. Entonces yo nada más cierro ahorita el logueado con esta exploración que me dices. Y tomándose el riesgo de deshomogeneizar esta situación. Y otras en poder. Ya reales.
+
+15:36 - Unidentified Speaker
+Vámonos por el futuro.
+
+15:39 - Conference Room (Iván López) - Jessica Tavira
+Ya me revisó.
+
+15:40 - Jessica Tavira
+el copy Chris. Literalmente me dio así el copy. Estamos buscando una opción más cortita para este, porque ahora justo creo que se lleva el protagonismo sobre estos.
+
+15:53 - Unidentified Speaker
+Sí.
+
+15:53 - Jessica Tavira
+Ya está más grande el logo, tanto el de Total Play Shop como el de Total Play y las otras versiones. Ya están alineados para tu salud y mi salud mental. Y al respecto, todos hay que estar aquí. Me respetan todos las columnas, ya están esas coincidencias y demás. Y aparte que nos faltaba era que vamos a hacer con el contacto y la aplicación en en y las redes sociales. Las redes sociales ahorita no las estoy colocando porque de esta iconografía que por ahí tienes un comentario que se haga más grueso el orden.
+
+ Más bien vienen así del sistema, viene, o sea, yo cambio el ingreso, pero estaríamos deshomogeneizando lo que ya tenemos, por ejemplo, en el MÁS y cosillas así de IJOM o de IJEDAR. Entonces, no sé si queremos tomar ese riesgo. Y la otra es, ahorita ustedes están, justamente estamos por ayudarte y descargar Porque la librería que tenemos no tiene nada de redes sociales. Estarían entrando en esta parte y bajo la concurrencia de decir ok, eh, hago un copy, no sé, de síguenos o continúa por acá algo de sus copies y poner ya la respectiva botonera.
+
+ Esta es la opción que me sigue gustando de las cajitas grises. Y aquí está de opción con los botones azules, no homologando un un poco a lo que ya tenemos como Primario, este sería el secundario que también eh pues ya está homologado lo que trae Beto de y demás pero si me preguntas a mí me estoy gustando más este y creo que esta cajita en particular nos da la suficiente flexibilidad para que si queramos poner los iconos de las distintas redes como De hecho, el uso de WhatsApp así no es un uso correcto.
+
+
+
+18:07 - Conference Room (Iván López) - Speaker 1
+Vamos con el de arriba, pero recuerda que hemos comentado poner primero el teléfono arriba, igual que lo que tienes en la parte de la cajita de todo lo que buscas en un solo lugar. Teléfono arriba vinculado al icono y abajo en otro color. Es llamarnos. Ajá, es llamarnos, que sería la acción que estás provocando. Un poco con la misma intencionalidad que traigo de arriba.
+
+18:32 - Jessica Tavira
+Hagas todo homogéneo, Jessica. Estás pediendo homogeneidad y haces un desastre. ¿Ya ves?
+
+18:37 - Conference Room (Iván López) - Speaker 1
+Y entonces el teléfono, el teléfono tiene que alinear y al icono. Sí, sí, sí. Los márgenes tienes que ajustarlos tantito, tanto con el titular como dentro. Entonces, vamos con esa opción, pero sí ajusta.
+
+18:51 - Jessica Tavira
+Ajustar este detalle que ya se rompió.
+
+18:53 - Unidentified Speaker
+Exacto, ¿vale?
+
+18:55 - Jessica Tavira
+OK.
+
+18:56 - Conference Room (Iván López) - Speaker 1
+Y los copies ya los autoriza entonces, ¿verdad? Esos son los que van.
+
+19:04 - Unidentified Speaker
+Ajá.
+
+19:04 - Jessica Tavira
+Y, bueno, y entonces sobre esta versión ya montaré el resto consigo.
+
+19:12 - Unidentified Speaker
+Ajá.
+
+19:13 - Jessica Tavira
+Y la otra es ya mandé y debió de llegarte un correo con el documentito de la matriz de contenido. Ya se lo mandé a Cris y también me dijo que se lo compartiera a Les. Y básicamente viene tal cual, una explicación de cómo está, qué onda con esta clasificación de contenido. Esto más, igual, por si en algún punto lo revisa SEO, estamos haciendo, ¿no? Y si nos conviene o no. Viene dividido por secciones y después ya viene como tipo de contenido, el copy que estamos proponiendo.
+
+ Y aquí hay espacio o para que comenten, o para que validen, o para que nos den Ahorita me voy a acercar a Cris para explicársela. Ya estaba sobredentendido de lo que le íbamos a mandar y qué se esperaba. Pero hoy me voy a acercar para que lo veamos a detalle. Y básicamente esto ya es un reflejo de la versión que tenemos aprobada de el último WaveRain. ¿Vale?
+
+20:33 - Unidentified Speaker
+El copy es un reflejo, da igual.
+
+20:36 - Jessica Tavira
+Y tiene también ese ajuste, ¿No? De que no solamente son los suscriptores, sino que estamos abriendo el ecosistema digital a todo México, en general. Entonces, ahí para que se dé la idea comercial. No he entrado ahorita al detalle visual de esto, porque justo me quedé cerrando el footer. Pero, pues, por ahí ya tengo, antes que ya tengo mucha idea de qué quiero hacer.
+
+21:00 - Jessica Tavira
+Y tengo componentes ahí como que pienso que funcionen.
+
+21:04 - Jessica Tavira
+Entonces, ajá. Y te dejaba ahí en ese DAG de la duda de qué faltaba por compartir el audio. Yo hoy en día tengo muy documentados mis gaps de que me faltan. Tengo mi tableta muy bien de que onda con los componentes, pero creo que para estas páginas me esperaría tener cerrado ya a nivel visual, porque muchos son ajustes de las variantes del home. Más bien, muchos son variantes de los componentes de home.
+
+ Entonces si quisieras errores así para que no nada más nos habilite a lo menso, sino ya que vaya reflejado, a menos que tú me digas el contrario.
+
+21:45 - Conference Room (Iván López) - Speaker 1
+O sea, yo le puedo compartir por el listado y listo. No tenemos UI todavía ahí porque son componentes. ¿De qué tanto de esos componentes tienen que ser diseñados por nosotros. Porque entiendo que casi todos son muy similares a lo que hemos hecho con Beto de la Home.
+
+22:09 - Jessica Tavira
+Justamente son variantes ya de todo eso, porque son variantes. ¿En qué sentido? Tengo... Estoy utilizando, por ejemplo, los cards que hoy día tienen para tiendas. Yo los estoy ocupando para dar más power, como el primer nivel de categoría, si estoy haciendo de una variante horizontal a una variante vertical. O sea, estoy haciendo ese tipo de ajustes. ¿Me explico para qué nos puede funcionar? En lugar de tener un banner nada más que, o la opción de dos banners que hoy tienen nada más como imagen, me estoy trayendo esa versión que comentábamos que sea responsivo por código y que tenga la opción de texto crudo más imagen.
+
+ O sea, son esas variantes que sí necesito armar. Sí las tengo identificadas, sí tengo ya ahí mi desmadrillo en porque sí lo tengo, pero todavía no tiene orden suficiente para decirle a Odin, hazlo y tómalo así.
+
+23:04 - Conference Room (Iván López) - Speaker 1
+Vale. Yo creo que para estar más tranquilos, Jessica, mira, ya has entregado, digamos, el copy y la estructura de la landing, ¿ok? Y ahora mismo necesitamos feedback de Chris y del equipo. Entonces yo creo que igual podemos pausar eso y que puedas cerrar lo que te falta de esa parte de las Category Pages y los módulos en conjunto con Beto para que ya hoy quede documentado todo eso. Al menos de nuestro lado en Notion, aunque no lo levanten en Jira, pero al menos de nuestro lado que ya tengamos en Notion las solicitudes para que Odilia lo pueda empezar a registrar.
+
+ Y de esa forma, hoy podríamos, de nuestro lado, cerrar todo lo que tiene que ver con Home y páginas de categorías, ¿vale? Y ya el lunes retomamos el tema de la landing, ya que tengamos feedback del equipo de Cristina.
+
+24:01 - Unidentified Speaker
+¿Cómo ves?
+
+24:02 - Unidentified Speaker
+¿Te suena?
+
+24:03 - Jessica Tavira
+Me suena, solo me... O sea, ya lo vamos a levantar bajo ese criterio y bajo este entendimiento que te estoy comentando de, si estoy resiquiando componentes de Beto, pero estoy haciendo variantes, entonces, lo vamos a levantar sin que pase completamente todo tu feedback y ajuste fino? ¿O vamos a ir a un interno por el armario de alguna manera?
+
+24:29 - Unidentified Speaker
+En Notion, sí.
+
+24:31 - Conference Room (Iván López) - Speaker 1
+Yo creo que tiene que estar ya todo, digamos, preparado desde un punto de vista visual. Lo que no quiero es que pierdan el tiempo documentando el Notion. Yo creo que al menos tengamos identificado en Notion todos los componentes y cómo varían y cómo son sus cambios, y eso al menos ya lo puedo revisar yo, y si está ok o tiene la descripción mínima y se entiende, se lo pasamos directamente a Odilia.
+
+ Eso es lo que yo tenía pensado, para al menos quitarles a los dos esa parte ya esta semana, y que la semana que viene podamos ya orientar otra cosa. Que si no, vamos a ir acumulando deuda y nos va a colapsar.
+
+25:18 - Jessica Tavira
+Pero ayer entendí que el PES y todo eso no iban a entrar como prioridad de cierre esta semana. Era más la cuestión de cerrar.
+
+25:26 - Conference Room (Iván López) - Speaker 1
+Anabelle quiere que cierren las dos. De hecho, la landing y este tema de las páginas. Pero o sea, ¿cómo te gustaría manejarlo?
+
+25:34 - Jessica Tavira
+Yo te apoyo, pero como tú digas, si vamos a confiar en eso y en que a final de cuentas, o sea, si vamos a mandar yo diría de ok, esto es lo que tenemos, pero Después, cuando entremos en esa ronda de revisión contigo y de detalle fino, ¿vamos a formar ajustes o lo vamos a dejar ya así?
+
+25:54 - Conference Room (Iván López) - Speaker 1
+No lo sé, no lo he visto. O sea, para mí, la ronda es que ese es un tema que tenemos que resolver en equipo. No debería tener tantas rondas de ajustes conmigo. El tema es tenemos que conseguir...
+
+26:08 - Jessica Tavira
+No, pero es que eso es lo que tenemos que conseguir.
+
+26:12 - Conference Room (Iván López) - Speaker 1
+O sea, yo entiendo que ahora con el caos que traemos y que nos tienen detrás pues obviamente pues estoy sirviendo de capa de contención para que a Anabel de repente no le salte, pero la realidad es que la mayor parte de mis ajustes ya se han visto en sesiones, ya se han hablado y no deberían llegar a mí, entonces yo creo que ustedes tienen que conseguir llegar a un nivel de calidad y de entrega que no requiera más que mi ok, pero no entrar a oye esto ya habíamos dicho que no, oye esto te faltó verlo y homologarlo con Beto.
+
+ O sea, eso es lo que tenemos que conseguir. No estamos llegando y, por tanto, existen estas rondas de ajuste. Entonces, dime tú cómo te gustaría resolverlo, porque yo estoy de acuerdo contigo. No quiero que lo documentes y que no te hagas cambios.
+
+27:00 - Jessica Tavira
+No, te digo, reitero, yo estoy ya con esa perspectiva y estoy tomando dos componentes de la última ronda de Beto. Y mis variantes, en todo caso, son muy acotadas a la realidad. O sea, son variantes a nivel, no sé, disposición, cosas de ese tipo. Pero no tendré que ser otra cosa. Entonces, yo me puedo sentir segurísima de mandarlo, pero realmente el punto sería ese. ¿Qué va a pasar con esa parte? Pero si lo hacemos así y listo.
+
+
+
+27:37 - Conference Room (Iván López) - Speaker 1
+Podemos cerrar hoy el diseño, aunque no lo documentamos en Notion, podemos cerrar hoy el diseño para que tú puedas concluir eso.
+
+27:47 - Conference Room (Iván López) - Speaker 1
+Venga, pues hagamos eso.
+
+27:49 - Conference Room (Iván López) - Speaker 1
+Cierra el diseño. Va, ya. Cierra el diseño ya homologado con Beto, eso sí, así tiene que estar homologado y Y incluso... Sí, ciérralo así y ya voy a identificar. Entonces es CLP, ¿cierto? Todos los componentes que habíamos presentado de catálogo, de páginas, de marca, todos los que tú habías identificado, modulares.
+
+28:15 - Jessica Tavira
+Entonces no es nada más una página. Es CLP, es PHP, es Store y es Brown.
+
+28:24 - Unidentified Speaker
+¿Cuántos componentes son?
+
+28:27 - Jessica Tavira
+¿Tengo identificados 10 componentes distintos o 10 componentes adaptar? Esos son los componentes que hacen falta.
+
+28:33 - Conference Room (Iván López) - Speaker 1
+Me da igual las páginas. Lo que importa es que con esos componentes se pueden armar las páginas. Pero todos deberían ser casi lo mismo por lo que vimos en la sesión.
+
+28:45 - Jessica Tavira
+OK. Bueno. ¿No? Pues sí. La teoría indica que en su mayoría sí, pero no son lo mismo. Pero a ver, Karen. Va a haber que hago con variantes. Venga.
+
+28:57 - Conference Room (Iván López) - Speaker 1
+Hay varios de ellos que ya están resueltos con Beto. Entonces, eso es lo importante. Y si quieres, lo que te recomendaría es, en una sola página, mete todos esos componentes que ya tienes identificados en una misma página de Figma. Figma.
+
+29:13 - Jessica Tavira
+Ah, ya.
+
+29:14 - Jessica Tavira
+Yo dije... ¡No!
+
+29:15 - Conference Room (Iván López) - Speaker 1
+Una misma página de Figma, mete todos los componentes y haces las adaptaciones responsivas y validamos sobre Porque ya el concepto ya está revisado más bien a nivel estructura. Tú ya mételos todos ahí y los revisamos todos juntos. No creemos las páginas, pero no hace falta. Y te diría, para no complicarnos la vida en este momento y debido a lo que hemos visto, utilicemos placeholders. Ahora mismo, para tu documentación y para que se lo entreguemos a Audilia, no necesitamos diseñar los elementos o poner la imagen bonita.
+
+ Aquí va una imagen. Sí.
+
+29:51 - Jessica Tavira
+Ya, me da igual lo que haya. Me da igual lo que haya. El 3 ya tengo y Beto sabe que tengo una parrilla talla de productos y demás. O sea, eso sí que me da sorpresa.
+
+30:03 - Conference Room (Iván López) - Speaker 1
+Vale, pues a ver si conseguimos sin imagen, simplemente con los placeholders. Comentar el interfaz. ¿Cómo es el interfaz y cómo son los elementos que tenemos que habilitar en el interfaz? Con eso te va a simplificar mucho, porque no vas a tener que pensar visualmente. Simplemente es, vale, esto es el prototipo y el siguiente paso es, ahora sí, títulos, cuerpos de texto, bordes, eso sí tiene que ser de interfaz y tiene que estar normalizado, pero las imágenes me dan igual.
+
+ No quiero ver nada de imágenes de marketing. Simplemente una gris.
+
+30:37 - Jessica Tavira
+Ok. Vale.
+
+30:38 - Conference Room (Iván López) - Speaker 1
+Y yo voy revisando con Cristina y voy presionando a Cristina para el tema del copy de la landing. Vale. Vesto, dale.
+
+30:50 - Jose Alberto Montoya Santander
+A ver, igual me quiero adelantar. Ahorita revisamos home, levanto responsivos y empiezo a documentar, ¿no? La siguiente semana, ¿cuál sería mi responsabilidad? Porque empiezo a ver huecos con el sistema que podría yo empezar a atar la siguiente semana. Es decir, todo lo que construya. Y es que tenga duda. Yo soy esa capa extra que llega a revisar los componentes, refinarlos y empezar a construir este nuevo sistema.
+
+ Porque si hay cosas que estamos ocupando del sistema pasado, pero que en este nuevo proyecto no están machando. Entonces lo ideal es construir esta capa nueva que nos ayude a liberar estos componentes. Y lo digo así. Explícito, los componentes son nuestra pilar de todo. Entonces, si me dedico a componentizar todo lo que levante Jessica, libero esa carga para el equipo y voy resolviendo junto con ellos todos los elementos.
+
+ Por ejemplo, también Jeremy ayer se acercó conmigo y me platicó acerca de algunos componentes que ya está definiendo. Me dio como el vistazo de lo que está levantando de botones y así me hace sentido.
+
+31:57 - Conference Room (Iván López) - Speaker 1
+Entonces, yo así lo veo, pero pues tú, Indi, Sí, yo creo que el lunes, a mí me gustaría que fuera el lunes tu foco en eso, en empezar a documentar y normalizar todo lo que hay, porque ya con esos componentes ya debería poder armar gran parte de la landing, por ejemplo.
+
+32:14 - Jose Alberto Montoya Santander
+Sí, y vamos con componentes base, un UI kit sencillo, pero por lo menos para que el equipo tenga un poco más de seguridad con lo que está construyendo, para que no se necesiten decisiones aisladas.
+
+32:26 - Conference Room (Iván López) - Speaker 1
+Yo creo que sí, o sea, libérate de la home, hoy y documento todo el notion para que ya pueda subir a productivo y el lunes empiezas a hacer una revisión y una estandarización para que... Lo que me preocupa es que cambien cosas el lunes. Ese es el punto.
+
+32:41 - Jose Alberto Montoya Santander
+Van a ir cambiando, pero por lo menos ya tengo una primera versión un poco más estable que puedo ajustar desde ahí.
+
+32:48 - Conference Room (Iván López) - Speaker 1
+Sí, pero a lo que voy es que de repente Jessica haga un componente que se esté saliendo de la norma y lo estemos solicitando. De base mal al sistema. Eso es lo que me preocupa. Entendido.
+
+33:00 - Jose Alberto Montoya Santander
+Pues ese tipo de componentes, cuando llegue esa necesidad, lo podemos remotar entre los tres o los cuatro y ya una vez definido, ya nada más cerramos, hago el ajuste en Figma y levantamos el cambio. ¿Te da ese sentido?
+
+33:16 - Unidentified Speaker
+Sí.
+
+33:17 - Conference Room (Iván López) - Speaker 1
+A nivel diseño, sí. A nivel sistema, no sé si te lo van a autorizar. Porque de repente, ah, es que ya me lo pediste así. ¿Sabes? Ese es el tema. Vamos un poco a contracorriente, ya lo sé, pero ese es el riesgo que podemos tener. No me parezco tan crítico, pero tenlo en cuenta.
+
+33:39 - Jose Alberto Montoya Santander
+Va, de acuerdo. A ver, si quieres, vamos por partes. Voy levantando todos estos comentarios que me habías dejado. Y este es el primer comentario relacionado con el degradado que viene el giro banner para el comp. Ya también ya está documentado en el del placeholder, aquí en este. Ya también dejé documentado ese degradado. Enseguida tengo este otro comentario que es la alineación. El primero es este, el de enable para el descuento.
+
+ Estaba muy pequeño. Ajusté el tamaño y lo hice componente y ya lo disparé en los demás cards que tenemos registrados. Entonces este es el ajuste que quedó. ¿Cómo ves?
+
+34:20 - Conference Room (Iván López) - Speaker 1
+Bien, dale.
+
+34:21 - Unidentified Speaker
+Venga.
+
+34:21 - Jose Alberto Montoya Santander
+Ahora, con respecto a este, es la alineación de los componentes. Aquí lo que decidí, si recuerdas, la etiqueta estaba por debajo del precio tachado para que no se hiciera una fila más de elementos y se terminaran descomponiendo toda esta línea que tenemos de los productos. Decidí componentizar de nuevo y ajustar este el precio tachado en frente de nuestra etiqueta. Así ahorro un espacio y pues tenemos ya más control en el componente.
+
+
+
+34:55 - Conference Room (Iván López) - Speaker 1
+Bien, lo único que vamos a tener que ahí es establecer escenarios. De repente, pudiera ser que la promoción fuera una etiqueta muy larga y el precio y no te van a caber. Entonces ahí, ¿qué le vamos a pedir al Sistemas que haga?
+
+35:12 - Jose Alberto Montoya Santander
+Es que bajo esa sugerencia, si la idea es este elemento, el precio, viva solo y esta etiqueta en un renglón aparte. Pero si pasa eso, visualmente se descompensa todo.
+
+35:26 - Conference Room (Iván López) - Speaker 1
+La distinción es correcta, pero hay que entender los casos. ¿Cuántas veces vamos a tener este escenario? ¿Cuántas veces vamos a tener un precio de 12.000 pesos, por ejemplo, o de 14.000 pesos? ¿Y cuántas veces tener una promoción que, a lo mejor, se extienda y nos impida poner los dos precios o se rompa el precio o qué sucede. O sea, digo, a nivel decisión está bien, yo lo veo coherente, pero hay que darle una instrucción a sistemas para ver cómo resuelve.
+
+ Si en esos casos salta, está bien, pero entonces debemos saber que en esos casos nos va a romper siempre la estructura. Entonces analiza el caso simplemente.
+
+36:07 - Jose Alberto Montoya Santander
+Sí, ahí levantaría un aparente extra que sí sería bajar la etiqueta y mandar la de que cuando sean los casos de precios muy largos, más aparte una etiqueta larga, pues sí, se tendría que bajar esta etiqueta al siguiente reglón, sacrificando cómo estamos organizando estos elementos. No lo va a poder hacer el sistema.
+
+36:27 - Conference Room (Iván López) - Speaker 1
+Eso es a nivel front y ahí las reglas va a ser que quepa o que salte automáticamente. O sea, no sé, digo, evalúalo y véanlo también con No sé si lo más natural, el tema es no van a poder controlar, que no puedes controlar lo que ve el usuario, no. Si cabe o no cabe. Si no cabe, ¿qué pasa? Pues entonces baja el precio, ok. Pero no cabe, simplemente no es... Si los dos componentes, el ancho no te da, pues entonces el que baja es...
+
+
+
+37:01 - Jose Alberto Montoya Santander
+Permítanme que me estoy quedando sin batería en los audífonos, voy a desconectar. Ya, disculpen.
+
+37:07 - Conference Room (Iván López) - Speaker 1
+¿Nos escuchas mejor? Sí. Vale. Digo, define las reglas con Odilia. Lo que te va a pasar es que no vas a saber si el precio es alto o la etiqueta es alta. Más bien es o caben o no caben en el ancho establecido. Y ya, si no caben, define tú la regla. Pero probablemente lo que haga sistemas no es bajar la etiqueta de precios. No es bajarte la etiqueta de la compra, baja de la etiqueta del precio, porque de forma natural bajará abajo por un tema de espacio, se comprime y el componente de la derecha baja al siguiente lugar.
+
+
+
+37:46 - Jose Alberto Montoya Santander
+Sí, ese es el deber ser, pero sí lo reviso con ODI para ver qué casos son como los más grandes para esta sección y determinar cuál sería la regla. Eso por un lado, igual otro de los comentarios es este que las imágenes por alguna razón son pequeñas que la categoría dentro del componente esto no estoy seguro si es de nuestro lado y van a ir más bien creo que es del lado de selma no o sea las imágenes al final no es el igual no lo expliqué bien no es el producto es la caja la caja en la que tienes de categorías de 138 creo que era y la otra era 130 118 118 ya lo arreglas entonces listo es que antes era 10 es que soy un crack es lo que no sabes y si lo sé pero todos los cracks de repente se les pasan cosillas bueno pero quedó ajustado ok ese es otro comentario que ya está también planchado ahorita lo cierro también por acá estuve bueno para el tema de los cards hay varios temas primero vamos por los comentarios que me dejaste hay puntos Sí, ya hice más grueso el ícono.
+
+ Ahí, con respecto a la iconografía, y algo que también mencionaba Jessica, la iconografía que estamos ocupando actualmente es muy delgadita. Entonces, carece de elegibilidad. Ahí la sugerencia. Actualmente, ¿te refieres a en el app?
+
+39:16 - Conference Room (Iván López) - Speaker 1
+Ajá. Vale. Pero yo creo que aquí, pues, entiendo que vamos a tener que asumir la iconografía que tenga la web, que entiendo que el carrito no es el mismo que el app, porque teníamos arriba en el Y ahí, en todo caso, hay que investigar cuál es, Iván, porque no hay cargado como un fundóson o algo así, o una referencia material.
+
+39:38 - Jessica Tavira
+No hay. Y los íconos están pegados como SVGs. Entonces, ahí sí podemos conseguir el dato y estaría buenísimo.
+
+39:45 - Jose Alberto Montoya Santander
+Sí, ahí podemos revisar eso, porque estaría buenísimo que si ya tienen una librería de íconos que están ocupando actualmente, para mí sería lo ideal para ya instalarla también en nuestro Figma.
+
+39:57 - Conference Room (Iván López) - Speaker 1
+¿Ustedes no tienen el Figma?
+
+39:59 - Jessica Tavira
+Sí, pero no tenemos acceso a editor, solo tenemos acceso a ver, ni siquiera a nivel desarrollo.
+
+40:05 - Conference Room (Iván López) - Speaker 1
+Ni siquiera a nivel desarrollo, del icono, por ejemplo.
+
+40:09 - Jessica Tavira
+No, y realmente, yo que te digo, los iconos están sueltos como SDGs, no están vinculados a ninguna librería.
+
+40:15 - Conference Room (Iván López) - Speaker 1
+Vale, entonces yo creo que todo eso te lo llevas tú para la próxima semana por el tema de la librería y la normalización. Ok. Vale, entonces no sé si tengas ya alguna en mente, si quieren, tú decías la de material, a mí se me hace más vista que te veo, o sea, la verdad, pero no sé.
+
+40:33 - Jose Alberto Montoya Santander
+Sí, pero tenemos la flexibilidad de que te Tenemos una iconografía tan amplia que seguramente nunca nos va a faltar ningún icono, ¿sabes? Pero sí entiendo también el otro lado de la moneda, que es una iconografía vista en todos lados. Ahí es unas por otras, pero igual lo podemos revisar. Yo reviso opciones y te comparto cuáles encontré. Vale.
+
+40:53 - Conference Room (Iván López) - Speaker 1
+Y sí, y luego poco a poco íbamos. Hasta ahora, ponlo así, y vamos normalizando este tema de la librería de iconos para que también la podamos aplicar en cualquier lugar que haga falta. Actualizarlos en footer, etcétera, porque lo que siento es que tenemos una librería para el footer, otra para el header, otra para... Y al final no nos funciona así. Yo creo que avancemos por bloques y entonces ya ahorita ya entregamos esto y la próxima semana vamos a normalizar la librería y lo aplicamos donde haga falta.
+
+
+
+41:28 - Jose Alberto Montoya Santander
+De acuerdo. Luego tengo este comentario, el del patrocinado. Me hacen mucho sentido que viva del lado derecho para desmarcar todas las etiquetas de internacional, las mensualidades. Entonces, al momento de desmarcar hacia el lado derecho tiene mucho más sentido y más, le da, sabes, como que hay una simetría axial bastante interesante. Entonces, a mí me gusta cómo se ve. Ahí más bien, ¿cómo ves, Iván?
+
+
+
+41:51 - Conference Room (Iván López) - Speaker 1
+Yo lo veo bien, pero veo el texto muy grande, patrocinado, y creo que también te faltaría en el módulo izquierdo de Samsung.
+
+41:59 - Jose Alberto Montoya Santander
+Este también tendría que llevar Este, entonces, por regla de lo que habíamos definido ayer, el patrocinado de los banners va a ir por fuera.
+
+42:08 - Conference Room (Iván López) - Speaker 1
+Ok, pero este no es un banner. Esto es una publicidad dentro de un componente. No es un banner. Ok, pero... Puedes tener ahí una imagen... Para mí lo mismo es como, ok, ese componente que tienes ahí de Samsung puede ser un banner o no, que sería lo mismo que te pasa con la cámara. Entonces probablemente tengas que buscar alguna solución diferente porque si lo pones abajo parecería un banner tal cual una imagen insertada en el body digamos ¿no?
+
+ ¿si te funcionaría igual?
+
+42:42 - Jose Alberto Montoya Santander
+Si me preguntas la verdad es que me hace mucho sentido que mantengamos este estilo o sea el patrocinado fuera de los elementos que constituyen la publicidad. Así no ensuciamos lo que el cliente comparta.
+
+43:01 - Conference Room (Iván López) - Speaker 1
+Pero pues igual no lo aplicamos en los productos solamente.
+
+43:08 - Jessica Tavira
+Dentro de los productos hay patrocinado fuera en todo lo que sean videos, banners, o sea, independientemente de que vean un componente como esa es una imagen plana, te vayan por fuera y patrocinan.
+
+43:29 - Unidentified Speaker
+Ok.
+
+43:29 - Jose Alberto Montoya Santander
+Exploro las dos opciones, tanto como se vería por dentro del componente y por fuera y tomas la decisión. ¿Te parece igual?
+
+43:39 - Unidentified Speaker
+Ok, vale.
+
+43:40 - Unidentified Speaker
+Venga.
+
+43:41 - Jessica Tavira
+A ver, ahora con respecto a esa decisión, ¿Cuándo queda tomada o cuándo se van a tomar esas decisiones? Porque Yo ocupo ese patrocinado, sí o sí lo ocupo en el category page y en el PDF. OK. Entonces, si quieren, definamos la horita. Hago el ejercicio rápido de cómo se ve.
+
+44:03 - Jose Alberto Montoya Santander
+Pero sí, yo creo que tienes que reducir el tamaño del patrocinado un poco más pequeño.
+
+44:10 - Conference Room (Iván López) - Speaker 1
+Siento que está más grande incluso que nueve meses. Es que es otra tipografía incluso, parece.
+
+44:16 - Unidentified Speaker
+Sigue siendo.
+
+44:17 - Jose Alberto Montoya Santander
+Ay, mira. Está en 12.
+
+44:19 - Unidentified Speaker
+Bájalo.
+
+44:20 - Jose Alberto Montoya Santander
+¿Cuál es la mínima que tenemos en el sitio?
+
+44:25 - Jose Alberto Montoya Santander
+12.
+
+44:26 - Conference Room (Iván López) - Speaker 1
+¿12 es la mínima?
+
+44:28 - Unidentified Speaker
+La mínima que recomienda Figma es 10.
+
+44:32 - Conference Room (Iván López) - Speaker 1
+Yo creo que patrocinado debería ser el texto más pequeño que tengamos de todos. Entonces, ¿podemos dejar patrocinado siempre a 10? Y así que no moleste en ningún sitio. De hecho, te diría incluso más ligero de color. Al final, el patrocinio es un tema que tiene que estar, pero que no debe ser relevante. Entonces, yo creo que lo puedes bajar tanto al gris como al tamaño, a 10 y un poco más ligero.
+
+45:05 - Jose Alberto Montoya Santander
+La tipografía yo lo siento adecuado en ese tamaño. Ya nada más es ajustar el tono en todos lados donde esté este patrocinado. Y la norma para que también esta vez no se quede con ese pendiente, sería todo lo que es panel, el patrocinado va por fuera y todo lo que es encar de productos iría por dentro. ¿Están de acuerdo con eso?
+
+45:26 - Jose Alberto Montoya Santander
+¿Y se queda alineado a la izquierda siempre?
+
+45:29 - Jessica Tavira
+¿A la derecha o va a haber esa variante a la izquierda, derecha?
+
+45:33 - Jose Alberto Montoya Santander
+Yo creo que hay más por criterio. Yo lo decidiría de la siguiente forma. Si la imagen está a la izquierda, el patrocinado va la izquierda. Si en este caso el componente lo tengo a la derecha, lo pondría hacia la derecha, pero pues igual lo podemos dialogar.
+
+45:55 - Conference Room (Iván López) - Speaker 1
+Y en la y en la derecha. En cambio, se dividiría. Tendría sentido sacar el patrocinio del CAR y ponerlo abajo.
+
+46:10 - Jessica Tavira
+No, porque habíamos dicho que si era producto, se quedaba adentro. Si era banner, se iba para afuera.
+
+46:17 - Conference Room (Iván López) - Speaker 1
+Acabamos de hacerlo ahora, eso. La decisión la podemos tomar ahora.
+
+46:21 - Jessica Tavira
+Bueno, entonces, lo mismo, si es un producto, así es una campaña patrocinada. Correcto. O sea, digo, para normalizar.
+
+46:29 - Conference Room (Iván López) - Speaker 1
+Al final, la tarjeta está patrocinada, pero no tenemos que poner el patrocinio dentro de la tarjeta. Igual que hemos puesto la promo exclusiva afuera, El patrocinio podría ser, siempre el patrocinio es abajo a la derecha. Por ejemplo, no sé.
+
+46:45 - Unidentified Speaker
+Pregunto.
+
+46:45 - Conference Room (Iván López) - Speaker 1
+Para que también no rompa un poco la estructura del CAR. O sea, el CAR es patrocinado o no, pero la estructura del CAR siempre es la misma. Patrocinado es una etiqueta que se le pone adicional.
+
+47:00 - Jose Alberto Montoya Santander
+Abajo, fuera, como ven.
+
+47:02 - Unidentified Speaker
+Ahora, estoy justo haciendo el ejercicio para que...
+
+47:05 - Jose Alberto Montoya Santander
+Si estamos tomando mucho... Amazon, Amazon lo tiene afuera.
+
+47:10 - Unidentified Speaker
+¿Afuera?
+
+47:10 - Jose Alberto Montoya Santander
+¿Tanto en cartas como en banners? Les voy a compartir. Ayer solamente localicé esto.
+
+47:19 - Unidentified Speaker
+Pero los comparto por Slack, ¿no?
+
+47:22 - Alan Jeremy Jasso Vargas
+Sí.
+
+47:23 - Jose Alberto Montoya Santander
+Porque, a ver, vamos, ahorita ya que hicimos el ejercicio, me hace sentido que la regla sí sea el patrocinio. Fuera de los elementos y alineado a la derecha.
+
+47:41 - Unidentified Speaker
+Se vería así.
+
+47:43 - Conference Room (Iván López) - Speaker 1
+Yo lo veía bien, pero lo apuntaría aún más. Y no sé si lo alinearía con la esquina o con el inicio de la curvatura. Sí, del borde.
+
+48:00 - Jose Alberto Montoya Santander
+algo así y un poquito más arriba algo así en cuatro algo así ¿les parece?
+
+48:08 - Conference Room (Iván López) - Speaker 1
+se me hace bastante cuidado la posición entonces yo sí yo sí voy con esto yo creo que funciona ok vamos con eso solamente más light pero vamos con eso y así lo Es la etiqueta adicional, que está o no está.
+
+48:32 - Unidentified Speaker
+¿Vale?
+
+48:32 - Unidentified Speaker
+OK.
+
+48:33 - Unidentified Speaker
+Listo.
+
+48:33 - Jose Alberto Montoya Santander
+Ahorita también ajusto entonces el carro, porque eso rompe un poquito la estructura que traía. Bueno, a ver. Ahora, con respecto a este, bueno, esto es relacionado al patrocinado, que ya definimos que va a quedar abajo a la derecha, respetando el espacio del borde. Y tengo este otro caso de uso que no teníamos registrado. Es cuando el producto tiene variantes que se tienen que seleccionar. Es decir, el usuario, cuando le da click al más, lo agrega en automático al carrito.
+
+ Pero este comportamiento, cuando le da click aquí, lo manda a PDP para revisar las variantes. Aquí puede ser variante de color, variante. Me estaba explicando, Dick, hay otro tipo de variantes en los productos, pero por eso mismo se definió que este cart de producto tuviera estos tres puntos. No lo teníamos identificado.
+
+49:36 - Conference Room (Iván López) - Speaker 1
+Lo estoy levantando y te comparto cómo es el raciocinio y la lógica detrás de.
+
+49:41 - Unidentified Speaker
+Amazon. ¿Cómo lo hace
+
+49:42 - Jose Alberto Montoya Santander
+Según yo...
+
+49:45 - Unidentified Speaker
+Busca playeras en el PLP. Personalizar o agregar.
+
+49:55 - Conference Room (Iván López) - Speaker 1
+No te cambia el icono. No lo estoy viendo personalizado.
+
+50:08 - Jose Alberto Montoya Santander
+La primera es personalizar, la segunda es agregar.
+
+50:16 - Conference Room (Iván López) - Speaker 1
+Y en versión mobile es igual, ¿verdad?
+
+50:24 - Unidentified Speaker
+Sí, no te cambias. ¿Y en Amazon o en el mercado?
+
+50:37 - Conference Room (Iván López) - Speaker 1
+No te puede nada, ¿no?
+
+50:39 - Jose Alberto Montoya Santander
+No.
+
+50:40 - Conference Room (Iván López) - Speaker 1
+A ver, déjame ver si hay otras opciones. Es que te pasa directamente por el PLP. Pues, no veo mal diferenciarlo.
+
+50:50 - Unidentified Speaker
+Pero no sé si el icono es lo mejor. ¿Hay alguna otra alternativa?
+
+50:57 - Conference Room (Iván López) - Speaker 1
+O sea, porque si no, lo que podemos hacer de momento es dejarlo con más para no complicarnos de momento, Beto, y luego ya resolverlo en el proceso que está viendo Jeremy. Déjalo con más por ahora. OK. Nos quedamos con este tema en el backlog, porque Jeremy, este creo que lo tienes que traer tú, con todo el tema de agregar al carrito y el Express Checkout, ¿vale?
+
+51:23 - Jose Alberto Montoya Santander
+De momento, mantenemos el más. OK. Sí, porque hay comportamientos que podríamos cambiar también respecto a lo que pasa. O sea, no es por su suma de la PDP, podemos mandar un splash que que le ayude rápido a seleccionar desde la misma página lo que hace Amazon.
+
+51:41 - Conference Room (Iván López) - Speaker 1
+Exacto. De momento, buena notación, pero lo sacamos de este alcance para que no nos bloqueemos con la decisión.
+
+51:48 - Jose Alberto Montoya Santander
+Ahora, con respecto a este de préstamo Total Play, aquí sí hubo una modificación importante al cart. Aquí es todo un texto, no son dos textos independientes como yo lo tenía mapeado. La idea es poderle decir al usuario Ojo aquí, es usuario logueado. Aquí también tengo duda con respecto a esos homes. Dividir el home de no logueado versus el home de un usuario logueado. Ahorita tenemos este mix de componentes, pero bueno, regresando al punto.
+
+ Es una frase que dice los números de meses, la cantidad que queda, y es compré esta motota Play, pero sí es importante destacarlo. Comentado que este tema sí es algo que quiere, no entendí muy bien quién, Salinas, no entendí bien quién quiere que esto sea muy destacable. Entonces, actualmente en NAP, déjenme les presento rápido, tienen así, tienen un degradado. Entonces, podemos homologarnos con una variante en el degradado, el degradado como lo estamos manejando actualmente, es a 45 grados.
+
+ Y le agregué un ícono para al resaltar más. Vale. Pero ahí, aquí tenés permiso. Perdón. Síganme. Está hablando Chris. Sí, aquí está. OK. Este Jeremy me comenta, está Chris, que ya solucionaron el tema de las tarjetas, que si puedes revisar, ¿Vale?
+
+53:29 - Unidentified Speaker
+Gracias.
+
+53:30 - Unidentified Speaker
+Sí.
+
+53:30 - Conference Room (Iván López) - Speaker 1
+Súper. Te comentaba, Beto, que yo creo que está bien. Creo que conseguimos aclarar la duda esta que teníamos. Pero creo que a nivel diseño deberíamos mantener solamente préstamo Total Play con este efecto degradado que tú planteas. Solamente préstamo Total Play. Lo demás debería ser un copy. Es a nueve meses, o sea, sería paga en nueve meses de tal y con préstamo Totalplay. Hay que encontrar la forma, pero son dos elementos.
+
+ Lo que es la marca préstamo Totalplay es lo que hay que poner en negrita con el degradado, pero lo demás es un texto que creo que puede quedar en otro color o un poco un color más, no sé, ver cómo conectarlos. Porque siento que todo eso ya pierde relevancia la marca del préstamo. Digamos que hazte cuenta que el préstamo Totalplay es la marca.
+
+54:22 - Jose Alberto Montoya Santander
+Sí, de acuerdo. Entonces, si es una marca, tendríamos que ocupar tal cual se está ocupando aquí. Digo esto, me platicaba esta ODI que esto ya se había solicitado que se cambiara, no es crédito, es préstamo. Entonces si me pidió no lo pongas como crédito, tú ya por favor ponlo como préstamo, pero si es marca debemos traer la estética de lo que ya definieron. No, no hace falta.
+
+54:46 - Conference Room (Iván López) - Speaker 1
+Yo creo que con que hagas lo que acabas de poner tú del degradado, incluso si solo lo ponemos verde, pero grita o sea como que se no sé incluso si llevarlo a la tipografía de primaria que hemos puesto o sea creo que tendría que ser más por ahí no es que tengamos que poner tal cual el logo pero sí que lo trates como si fuera el nombre de una marca vale ahora con respecto a esto otro en creando una tarjeta con todos los posibles porque aquí ya hice el ejercicio de todo todas las cartas, con todas las variantes ya activadas que tenemos.
+
+
+
+55:26 - Jose Alberto Montoya Santander
+Tenemos el cart producto normal, el cart producto variantes, que es el nuevo que incorporamos con los íconos que ahorita va a quedar de precado. El cart producto patrocinado, que este también tiene modificaciones conforme a lo que hemos estado hablando ahorita. Y el cart producto exclusivo, que es el que tenemos como en el degradado azul. Y también hay comentarios relacionados el título y a la iconografía, que ya también ajusté.
+
+ Ahorita te presento. Pero bájalos.
+
+55:57 - Jose Alberto Montoya Santander
+Te están faltando cosas.
+
+55:58 - Conference Room (Iván López) - Speaker 1
+A lo que yo me prefería es... Este es el que tiene absolutamente todo. No hay ningún componente. ¿Puede haber múltiples ofertas?
+
+56:07 - Jose Alberto Montoya Santander
+Sí, pero ya en cart ya no se va a presentar más. La idea es que dejemos lo más limpio y clean el cart para que en PDP si podamos cargar toda la información relevante.
+
+56:23 - Conference Room (Iván López) - Speaker 1
+Vale, entonces, en el primero tienes que quitar las variantes, porque es producto normal. Es decir, los tres circulitos de color ya no están, porque es producto normal. Entonces, ahora me faltan versiones anteriores. Quiero uno sin promo. Quiero uno sin promos, sin internacional, sin precios, sin intereses. O sea, creo que tienes que llegar a lo que Iba es... Necesitamos entender desde el mínimo, es decir, cuál es el producto, una cara de producto que no tenga absolutamente nada, es decir, no tenga oferta, no es internacional y no tiene a meses y no tiene precio tachado, y entonces tu componente se queda solamente en el título y el precio.
+
+ Y luego de ahí cómo va escalando y cómo se consiguen los máximos. Porque tú eso lo tienes que tener en cuenta a la hora de cuando convivan, porque no todos van a ser con todos los elementos. Puede ser que tengas precios, puede ser que no, puede ser que tenga afecto o no. Necesitamos que pintes todas las variantes para que identifiques, para que a la hora de levantar, cómo tienen que funcionar las cards, se lo podamos explicar claramente al equipo de sistemas.
+
+
+
+57:33 - Jose Alberto Montoya Santander
+De acuerdo.
+
+57:34 - Conference Room (Iván López) - Speaker 1
+Entonces, me llevo el ejercicio y también lo documento aquí mismo. Perfecto. Y sobre todo, ve cómo aplica, porque claro, en el momento, imagínate Vete otra vez a la página de la home. Aquí tenemos... ¿Cuál es el elemento que condiciona el alto del primer banner de tu izquierda?
+
+57:56 - Jose Alberto Montoya Santander
+Este lo va a determinar el card más grande que tengamos en carrusel.
+
+58:03 - Conference Room (Iván López) - Speaker 1
+Vale, pero eso es peligroso. Entonces, ¿cuál es el formato que voy a solicitar? Imagínate... Haz un ejercicio mental. Imagínate que solamente tenemos cards con el mínimo necesario. Es decir, solo tengo el título y el precio. ¿Significa que ni van en escuadrado?
+
+58:22 - Unidentified Speaker
+Sí, ya te sigo.
+
+58:23 - Jose Alberto Montoya Santander
+¿Te parece que levante el ejercicio de todos estos cards y también levante un carrusel con el mínimo y el máximo y podamos...? Es que, ¿sabes qué? A mí lo que no me gustaría es que si yo defino un tamaño, después quede... Chaparrito cortado por la parte de abajo. O sea que no se relacionen los cards como lo tenemos ahorita que se ve muy homogéneo. Este se rompería si definimos un tamaño. Y entiendo que la medida sí debe ser estándar para que el arte no se complique con las áreas seguras, el producto quede en una posición coherente, etcétera.
+
+ Pero si quieres ahí podemos definirlo en una línea y media pero con el comentario de que con esa solución podríamos tener como un río aquí un espacio en blanco que no se matche con el los demás cartas o al revés, aunque tu espacio de banner sea más grande que todos los cartas y se quede por debajo de todos los cartas un espacio pero sí justo es el ejercicio que hay que hacer porque ahora mismo estás yéndote al happy pad de todos miden igual pero eso no va a pasar salvo que tú lo obligues, o sea decir...
+
+ Si yo lo obligo, se cropearía el contenido.
+
+59:41 - Conference Room (Iván López) - Speaker 1
+Entonces hay que ver eso, porque entonces quien te manda aquí es una combinación entre tu card más grande y el formato estándar que establezcamos para el banner. Ok.
+
+59:52 - Jose Alberto Montoya Santander
+O la otra es que sigamos la línea que se quedó en app. En app, lo que pasa con las cards es que sí tienen tamaños con variantes. Es decir, si hasta aquí llegó el card con la información, hasta ahí llega. Llega hasta acá, hasta aquí. ¿Me entiendes?
+
+1:00:12 - Conference Room (Iván López) - Speaker 1
+O sea, si hay como estas montañas de...
+
+1:00:17 - Conference Room (Iván López) - Speaker 1
+Bueno, eso es lo que toca decidir. Por eso te digo que eso es importante, porque si no sistemas, no te lo va a poder resolver a nivel requerimiento.
+
+1:00:39 - Unidentified Speaker
+Listo.
+
+1:00:40 - Unidentified Speaker
+A ver.
+
+1:00:41 - Unidentified Speaker
+Esto ya, esto ya.
+
+1:00:43 - Unidentified Speaker
+Aquí vamos creando una tarjeta con todos los que acabamos de hablar.
+
+1:00:50 - Jose Alberto Montoya Santander
+Este color genera dudas. También lo hablamos. Creo que de esto era todo. Y por acá está otro comentario de, ah sí, el banner. El banner, estábamos hablando de este tipo de composición. Muy mitad y mitad. Aquí lo que estoy sufriendo es destacar el banner, el componente de la información más pequeño y tener una composición vertical. Y abrir el espacio entre el componente y el banner, justo como los espacios que tenemos en el resto de la interfaz.
+
+
+
+1:01:28 - Conference Room (Iván López) - Speaker 1
+Pero yo creo que aquí hay efectos, o sea, es que yo entendí aquí, igual yo no entendí bien Pero para mí es una imagen todo. Tú lo estás viendo como componentes, pero yo no lo he visto como una imagen.
+
+1:01:44 - Jose Alberto Montoya Santander
+Yo también pienso que esto debería ser full imagen. Entonces hago el ajuste y lo dejamos documentado como imagen, no como componente.
+
+1:01:52 - Conference Room (Iván López) - Speaker 1
+Exacto, entonces déjalo así como lo tienes. A nivel diseño está bien y es válido, pero consideralo una imagen completa.
+
+1:01:59 - Jose Alberto Montoya Santander
+Sí, prefiero.
+
+1:02:00 - Jose Alberto Montoya Santander
+Sí, porque estos elementos después nos puede complicar en qué vive aquí adentro, qué variantes va a tener y se nos va a salir de las manos ese componente que se puede resolver bien en una imagen.
+
+1:02:13 - Conference Room (Iván López) - Speaker 1
+Este... Don, estos, el slider y los elementos de desplazamiento del slider, ¿lo vas a replicar en el hero también a la izquierda?
+
+1:02:22 - Jose Alberto Montoya Santander
+Es una propuesta, digo, también si va al centro, no tengo tema. Aquí quería limpiar un poco esta zona y que las marcas de los slides quedaran alineadas para pues compensarlo del patrocinado que tenemos acá.
+
+1:02:35 - Conference Room (Iván López) - Speaker 1
+A mí me parece bien, pero mi pregunta es con el giro. ¿Cómo lo resolveríamos? ¿Igual?
+
+1:02:41 - Jose Alberto Montoya Santander
+Al centro. No, yo sí dejaría en el centro este para justo balancear el diseño. Y en este que tenemos un elemento de patrocinado.
+
+1:02:49 - Conference Room (Iván López) - Speaker 1
+Es que no lo sabemos. A veces va a estar patrocinado y otras veces no. Eso sí no lo sabemos.
+
+1:02:56 - Jose Alberto Montoya Santander
+OK, entonces definámoslo al centro para no complicar. Venga.
+
+1:02:59 - Conference Room (Iván López) - Speaker 1
+A mí me gusta más. Pero sí, o sea, intentaría complicarnos lo menos posible.
+
+1:03:06 - Unidentified Speaker
+Luego tengo este comentario también que es relacionado con el ícono.
+
+1:03:11 - Jose Alberto Montoya Santander
+Aquí te doy un poquito más de contexto, Iván. Aquí lo que me expresó Cris y Rafa fue que este tipo de promociones duran un par de horas. La propuesta inicial era tener un countdown, un contador, de regreso porque dura un día esta super promoción, entonces decidí yo que fuera un icono de flash para darle esa idea al usuario de que va a ser rápida esta promoción y que tiene que actuar ya. Esa es la propuesta que yo bajé.
+
+
+
+1:03:46 - Conference Room (Iván López) - Speaker 1
+Pero perdona, es que eso no es lo que hablamos ayer con Rafa, para mí son precios exclusivos de Total Play, no están sujetos a un tiempo ¿El precio exclusivo?
+
+1:03:58 - Jose Alberto Montoya Santander
+Sí, las promociones exclusivas van a durar un día, dos días, es lo que nos estaban platicando. Por eso cuando levanté la propuesta, la primer propuesta que pensé dije pues un contador.
+
+1:04:12 - Jose Alberto Montoya Santander
+¿Quién te pensó el de contador?
+
+1:04:14 - Jose Alberto Montoya Santander
+No recuerdo si fue Rafa o Cris, pero porque por tiempos el contador le iban a poner peros y que no iba a quedar vale pero si ese bueno digo se generó la propuesta puse por aquí el contador se validó no que no entonces aquí la pregunta es qué opción dejamos la que tenías entonces es que para mí no me ha llegado en ningún momento el requerimiento que eso sea una promoción con tiempo limitado pero si quieres para no entrar en dejémoslo como lo tienes y ya lo resolvemos más adelante.
+
+
+
+1:04:55 - Conference Room (Iván López) - Speaker 1
+Me late.
+
+1:04:56 - Jessica Tavira
+No, es que inicialmente si era algo con tiempo limitado, Iván, más bien bajo la premura de lo que querían implementar como un parche y demás, fue no nos van a dar el contador. Pero ya ahorita, como no va a ser un parche nada más, sino es todo un componente y todo un racional detrás. Yo creo que por eso estaba Iván no levantaría manos, Rafa, del contador. Pero en un principio si no tenían pensado así.
+
+
+
+1:05:22 - Conference Room (Iván López) - Speaker 1
+Como yo no tenía ese contexto y creo que requiere varias conversaciones, no entramos en debate, lo dejamos como lo aprobaron ayer con el rayito y ya estás. Ayer no salió ese tema, por eso le pregunto a Beto el tema.
+
+1:05:43 - Jose Alberto Montoya Santander
+Para mí exclusivo es pertenece exclusivos solo es de total play con lo cual el rayito no aplica aplicaría más el logo de total play o algo así como más pero si hay una regla por ahí que no nos han dicho clara mejor no nos metamos en líos luego tengo este otro comentario de la card que se fue por ahí un lo del raid las estrellitas ese como rompí el componente pues no se quitó en el override que hice de todos entonces ya lo quité Luego, este card, como habíamos comentado, se despreca hasta que definamos cómo va a funcionar.
+
+ Y creo que ya de esta sección.
+
+1:06:24 - Jose Alberto Montoya Santander
+Luego, sí, esta me la compartiré.
+
+1:06:27 - Conference Room (Iván López) - Speaker 1
+Bueno, son imágenes, ya. No vamos a... Tendré que hablarlo con... Y ya.
+
+1:06:32 - Jose Alberto Montoya Santander
+Lo que me queda a mí es planchar de nuevo estos comentarios y poner el header y el currer. Y ahí tengo una pregunta con respecto respecto a qué tiene que quedar hoy es en este Home con los ajustes que estamos platicando y sus responsivos. O le doy prioridad a cierro Home y empiezo a documentar en Notion sin responsivos.
+
+1:06:57 - Conference Room (Iván López) - Speaker 1
+Es que sin responsivos te van a pedir cómo lo quieres o qué tanta diferencia hay con los responsivos, que los responsivos tienen otras reglas que a ver si quieres.
+
+1:07:10 - Jose Alberto Montoya Santander
+viéndolas, que necesito que me apruebes. Entonces déjame te presento cómo, qué es lo que he estado avanzando.
+
+1:07:18 - Unidentified Speaker
+Por ejemplo, esta sección, ¿no?
+
+1:07:21 - Jose Alberto Montoya Santander
+O sea, tenemos nuestros cards de productos, nuestros cards de categorías. Aquí esta es la opción que yo sugiero. Tengamos, evitemos muchos carruseles. Despleguémoslo. Luego tenemos estos, ve por ejemplo, otra vez este banner. Para mí sí es importante Es importante que respetemos la proporción. No me alinee al ancho de este cart. ¿Sabes? O sea, todavía hay decisiones en responsivos que necesito validar contigo.
+
+
+
+1:07:50 - Unidentified Speaker
+Vale. Entonces, mi propuesta sería, sí, cierralo en responsivo antes.
+
+1:07:54 - Conference Room (Iván López) - Speaker 1
+O sea, yo entiendo... O sea, no van a hacer nada el fin de semana, yo creo, de equipo de sistemas. Pero nosotros tenemos que dejar esto listo para que ya Odilia, del lunes a primera hora, poder documentarlo todo.
+
+1:08:11 - Jose Alberto Montoya Santander
+Entonces cierro los comentarios, los paso aquí a tablet y tablet te doy las versiones en lo que yo bajo mi criterio estoy tomando decisiones, te dejo propuestas, por ejemplo, en este que veo que podríamos tenerlo en cargo o desplegado.
+
+1:08:26 - Conference Room (Iván López) - Speaker 1
+Tablet y mobile vas a preparar, ¿verdad? Sí. Yo no me complicaría con decisiones de este tipo, Beto. Yo intentaría de momento irme a todos o sea salvo que identifiques algo que digas no este si está muy complicado pero la realidad es que yo me iría a lo fácil ahora ahora mismo para que todos podamos avanzar yo también pensé a plancharlo rápido pero es que si empecé a hacer las comparaciones con amazon por ejemplo y pues siento que si lo hago fuera de lo que está aquí va a haber tema entonces de por ejemplo aquí después de lo baja en todo esto lo desplegó no lo meten carrusel que es la propiedad y el móvil y el móvil si vamos a ver cómo se ve y te los quito los quito pero si es como uno tampoco se los va metiendo por Este es un chorizote.
+
+
+
+1:09:31 - Jose Alberto Montoya Santander
+Es lo único que dejaron.
+
+1:09:33 - Jessica Tavira
+Los petos si los hace swipe, algunos cards los hace como estos mosaicos padres que juega con el alto, incluso de los cards. O sea, si hay decisiones interesantes.
+
+1:09:44 - Conference Room (Iván López) - Speaker 1
+Pero nosotros no tenemos tiempo para tomarlas. O sea, si tuviéramos un equipo de 20, sí, pero.
+
+1:09:52 - Jessica Tavira
+Ahora es justo si la premura o la premisa es eso, es justo. Vete vieja con jefe, vete todo suave. Bueno, no hace más.
+
+1:10:01 - Conference Room (Iván López) - Speaker 1
+Cuida porque ya le metiste mucha chamo a muchas pero pues si hoy se quiere de los responsivos soy yo digo que por ejemplo creo que de la home la única decisión a nivel de ir responsivo o no es este evento box de 4 vale entonces si quieres en tablet sí pero ya que te vayas en mobile manténlo en swipe porque tenerlo 4 ya nos va a quitar demasiado contenido. Entonces yo te diría que bueno, en tablet te lo aguanta bien, no tan crítico.
+
+ Pero es que ahí estás asumiendo que hay 4.
+
+1:10:50 - Jose Alberto Montoya Santander
+Y no lo sabemos. Sí, eso también. Porque hay otra regla muy chistosa con Amazon. Amazon lo que hizo fue en desktop tiene 5 y cuando pasas a tablet, para evitar que se quede en hueco, sube a seis, ¿sabes?
+
+1:11:07 - Conference Room (Iván López) - Speaker 1
+Sí, es que ahora mismo no podemos tomar, porque no hay reglas de negocio detrás que tengamos claras, con lo cual, por eso, mi decisión sería no te compliques. Ahora mismo no sabemos qué va a pasar, no sabemos si van a meter cinco, diez, veinte, no lo sabemos, no tenemos control sobre eso, con lo cual, mientras no tengamos control, lo que tenemos que hacer es asegurar la mejor experiencia posible. Así que yo diría te diría que vayamos hacia ese tipo de decisiones fáciles.
+
+
+
+1:11:35 - Unidentified Speaker
+Vale.
+
+1:11:35 - Jose Alberto Montoya Santander
+Sí, pues entonces cierro esos comentarios del home desktop y empiezo a trabajar tablet y mobile. Venga, listo.
+
+1:11:43 - Conference Room (Iván López) - Speaker 1
+Yo creo que con eso vas a tener menos decisiones que tomar. Básicamente es simplemente ver cómo el componente se adapta en modo swipe o carrusel. Vale. Pero ahí sí te digo una cosa, En modo mobile, en tablet entiendo que adoptemos... Bueno, no tengo tan claro. En modo... Eso sí es una decisión que tenemos que tomar ahorita, Beto. ¿Qué pasa con las flechitas que salen como su lápiz lateral? ¿Y qué pasa con las flechitas de ver todo ahí?
+
+ Porque ahí, en mobile, no hace falta ni en tablet tampoco. No deberían.
+
+1:12:28 - Jose Alberto Montoya Santander
+Mira, para carruseles que sean como fáciles de entender, como por ejemplo este, quitaría esto. O sea, esto es evidente y aquí dejaría un picking, o sea, dejaría un card que se vea como ahí indexado, que la idea es que es un swipe derecha-izquierda, como controlas ese carrusel. Pero no necesitas, normalmente cuando es un swipe no necesitas la flechita, necesitas un componente abajo que te ayude a entender ese movimiento.
+
+
+
+1:12:52 - Conference Room (Iván López) - Speaker 1
+Entonces, por eso te digo que yo creo que ahí en desktop ya lo tenemos se suelto. Pero en desktop, en tablet y en mobile, este tipo de flechas tienen que desaparecer y se sustituyen por algún elemento que te ayude a entender el slide horizontal.
+
+1:13:09 - Jose Alberto Montoya Santander
+Yo también pensaba igual hasta que vi Amazon.
+
+1:13:12 - Jessica Tavira
+Y Amazon sí deja las flechitas. Entonces... Ah, pero ojo, eh.
+
+1:13:17 - Jessica Tavira
+Las deja aquí porque estás forzando el responsivo.
+
+1:13:20 - Jose Alberto Montoya Santander
+No, olvídalo. Sí, es cierto. Olvídalo. Sí, entonces adaptemos eso, quitemos flechas, al final estás en tablet, puedes hacer swipes.
+
+1:13:27 - Conference Room (Iván López) - Speaker 1
+Y no sé si en todos casos hace falta un elemento que te ayude con lo visual, por ejemplo en el giro bento no te ayuda, no necesitas ninguno. Si se corta el elemento y se entiende claramente que hay una continuidad, entonces no necesitas meterle nada.
+
+1:13:42 - Unidentified Speaker
+No necesitas ningún otro indicador.
+
+1:13:44 - Conference Room (Iván López) - Speaker 1
+Vale, entonces eso sí, definamos lo con homonorma ya porque eso te va a facilitar muchas cosas, no vas a tener que tomar decisiones y cuando quites lo Las flechitas de derecha e izquierda del ver todo, el ver todo se queda. Lo que se da son las flechitas.
+
+1:13:59 - Unidentified Speaker
+Ok.
+
+1:14:00 - Jessica Tavira
+Ver todo es como ver el peso o algo así. Correcto. Y de hecho, no sé si...
+
+1:14:05 - Conference Room (Iván López) - Speaker 1
+Es ver todo y una flechita que cambia el comportamiento. Es decir, se quedan dos flechas cuando es un tema de swipe. Pero en el mobile podríamos decir ver todo y una flechita y haces clic en la flechita y te vas a ver todo. Tomemos esas decisiones porque sí te van a afectar. Ahí yo creo que es lo que tenemos que... Con base en eso, ya solamente sea asegurar que de forma natural los elementos se adaptan a nivel tamaño y forma.
+
+ Y establecer el número. Por ejemplo, son tres, cuatro, por ejemplo, tiendas oficiales y lo demás, lo que venga. De acuerdo.
+
+1:14:50 - Jose Alberto Montoya Santander
+Sí, ahí tuve que ajustar el tamaño para que entraran más. Solamente se veían tres y no se veía el picking de los siguientes elementos.
+
+1:14:59 - Conference Room (Iván López) - Speaker 1
+Pero ahí, igual, complícate lo menos posible. Define cuántos caben. Si caben tres y se ve el otro, igual ya es con suficientes. Define tú cómo está el grid. Porque esto tiene mucho que ver con el grid. No es casual. Es qué grid, cuántos nos aceptan. Probablemente aquí tú pudieras tener o mantienes a grid de tres bueno podrían ser cuatro y se ve el quinto no sé cómo tengan los grids, en las cards los tienes muy bien, pero en las otras no lo reviso y lo bajo como para presentar todo lo Pues super.
+
+ Eh? Y pues nada. Y nos falta definir los tamaños de los vanes para movil, no? Eso no es si lo tienes alma.
+
+1:15:56 - Jose Alberto Montoya Santander
+Ahorita lo único que me ha pedido Selma, que ya le compartí, es le pasé el del placeholder.
+
+1:16:04 - Unidentified Speaker
+Este.
+
+1:16:05 - Jose Alberto Montoya Santander
+Para que empiece a ver tamaños así, pero no me han mencionado nada más. Evidentemente necesita los tamaños para los responsive, pero primero lo cierro contigo y aún después ya bajo tamaños para Selma. OK. Tamaños y zonas de seguridad.
+
+1:16:20 - Conference Room (Iván López) - Speaker 1
+Pero yo creo que eso debería marcar Selma. Yo no lo metería ahí. Tiene que definir. O sea, nosotros vamos a poner un espacio de imagen, pero que sea más alta o más baja, pues eso ya lo tiene que definir Selma. Lo que sí nosotros podemos darle es el ancho, porque obviamente tenemos ver los breakpoints. Pero el alto, yo creo que ahí nos lo tiene que decir Selma, no te metas ahí.
+
+1:16:46 - Jose Alberto Montoya Santander
+¿El alto lo tiene que decidir Selma?
+
+1:16:49 - Conference Room (Iván López) - Speaker 1
+Sí. En el giro, por ejemplo, en los giro banners, pues a nosotros en realidad, que sea más alto o menos alto, no nos afecta en tu sistema el banner. Y yo pienso diferente.
+
+1:17:03 - Jose Alberto Montoya Santander
+Yo creo que sí, si nosotros permitimos que Ella defina el tamaño de esto. Es decir, si me dice, ¿sabes qué, Beto? Para tablet, si quiero un banner más largo. ¿Sabes el fold? Lo que va a ver el usuario cuando entre va a ser...
+
+1:17:20 - Conference Room (Iván López) - Speaker 1
+Menos. Menos. Entiendo lo que dices y nosotros podemos darle un parámetro estándar, pero no lo vamos a terminar definiendo nosotros, define Marketing. Ellos definen sus formatos publicitarios. Nosotros sí podemos decir Oye, mira, nosotros lo pensamos de este tamaño para que se pueda ver. Ya, pero ya. Si en lugar de 2.55 es 3.50, ya no nos vamos a meter ahí.
+
+1:17:43 - Unidentified Speaker
+Ok.
+
+1:17:44 - Unidentified Speaker
+¿Vale?
+
+1:17:44 - Unidentified Speaker
+Va.
+
+1:17:44 - Jose Alberto Montoya Santander
+Entonces, de momento...
+
+1:17:45 - Unidentified Speaker
+Si no empezamos a tener...
+
+1:17:47 - Conference Room (Iván López) - Speaker 1
+Nosotros que tomamos todas las decisiones. Hay un montón de decisiones que son de formatos publicitarios y adaptaciones que tiene que tomar el equipo de marketing. Porque ellos son los que hacen todas las piezas necesarias en el ecosistema digital de marca.
+
+1:18:03 - Unidentified Speaker
+OK.
+
+1:18:04 - Unidentified Speaker
+Vale.
+
+1:18:04 - Unidentified Speaker
+OK.
+
+1:18:05 - Jose Alberto Montoya Santander
+Como dices, ahorita no me va a complicar. Voy a dejar los tamaños como los considero yo, estándar, y ya si necesitan algún ajuste con banners, lo hago. Correcto. Va. Y pues, listo.
+
+1:18:20 - Unidentified Speaker
+Vale.
+
+1:18:21 - Unidentified Speaker
+OK.
+
+1:18:21 - Jose Alberto Montoya Santander
+Pues, estamos en...
+
+1:18:23 - Conference Room (Iván López) - Speaker 1
+Me van contando, ¿vale? Yo sigo por acá conectado y... Yo tengo una pregunta. Dígame. ¿Cuál sería mi alcance el día de hoy? ¿Cuál sería mi objetivo? ¿Cerrar todo o checar? Empezar a levantar, sí revisar todo, checar y levantar los elementos que sean más críticos. Algunos ya los hemos visto al inicio y otros que vayas identificando que quizás no requieran una revisión de diseño, etcétera, pues eso ya los puedes ir Por ejemplo, lo que hablábamos del login, que cuando te lo pide, ¿no?
+
+ O, por ejemplo, copies que a lo mejor no vayamos a cambiar el componente, pero si nos están entendiendo y no tiene sentido, como el tema del mercenciado también antes, ¿no? Yo creo que ese sería. O sea, que pudieras hacer el análisis completo y levantar los elementos más críticos que no dependan de una decisión. Ok, va. En todos modos, me los puedes pasar por Notion y yo los reviso para ver si falta o se pueden promover algunos.
+
+ Sí, ya te arrojé en dos la noche.
+
+1:19:26 - Alan Jeremy Jasso Vargas
+Ok, va, entonces me llevo eso. Súper. Eh?
+
+1:19:29 - Conference Room (Iván López) - Speaker 1
+Ustedes, Beto y Jessica se van a quedar ahí o van a la casa y luego continúan como prefieren.
+
+1:19:36 - Jose Alberto Montoya Santander
+Yo no me siento tan chido, entonces yo si ¿Vale? No Listo, muevo a pues casa. Estamos en contacto.
+
+1:19:43 - Jessica Tavira
+Ya está con los últimos cambios ahorita.
+
+1:19:47 - Conference Room (Iván López) - Speaker 1
+¿Va qué va?
+
+1:19:49 - Unidentified Speaker
+¿Va? Listo.
+
+1:19:50 - Unidentified Speaker
+Gracias. Gracias Tim. Nos vemos. Bye. Bye.

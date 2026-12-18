@@ -1,0 +1,1053 @@
+Revisión de avance y pendientes Portal de Afiliación Sellers y CRM Sellers
+Fri, Nov 6, 2026
+
+5:14 - Sheila Hernández
+¿Qué tal? Buenas tardes. Aquí del lado del sistema ya estamos listos.
+
+5:23 - Conference Room (p3a3) - Speaker 1
+Hola, ¿cómo están?
+
+5:25 - Unidentified Speaker
+¿Nos escuchan?
+
+5:27 - Conference Room (p3a3) - Speaker 1
+Sí, sí, los escucho.
+
+5:30 - Unidentified Speaker
+Perfecto.
+
+5:30 - Conference Room (p3a3) - Speaker 1
+Los esperábamos por acá, pero si vas a remoto, si quieres, vamos avanzando.
+
+5:40 - Unidentified Speaker
+Sí, estamos remoto.
+
+5:41 - Sheila Hernández
+Entonces, si gustan, podemos ir avanzando. Me comentó Mariana que querían revisar los avances que se tenían para el portal de afiliaciones. Sí.
+
+5:54 - Conference Room (p3a3) - Speaker 1
+Nada más para verificar que ese es el motivo de la sesión.
+
+6:01 - Unidentified Speaker
+Justo.
+
+6:01 - Unidentified Speaker
+A ver, si quieren, déjenme presentar algo.
+
+6:05 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Me confirman si pueden ver una presentación de PowerPoint? Bueno, Shay y César, nada más para ponernos un poco en canal, estas son digamos, los puntos pendientes que les enviamos la semana pasada, la manera de estatus de cómo vemos cómo está, en términos de lo que hemos avanzado, un estatus general de lo que hemos avanzado y los puntos pendientes que tenemos para poder concretar tanto la funcionalidad del portal de afiliación como el back-end, el terminal de adquisición del portal de, perdón, en el CRM de sellers.
+
+ Entonces, si hasta ahí estamos en canal, hay un pendiente que tenemos nosotros por entregarles, que es la parte de la integración del landing de afiliación. Recordar nada más que la última vez que platicamos aquí en esta sesión con Mariana y con ustedes, queríamos poner un landing que antecedía la funcionalidad de los formularios del alta de los proveedores para que eso complementara toda la funcionalidad.
+
+ Completa que esperamos tener. Entonces, para eso nos acompaña el día de hoy el equipo de diseño que tenemos acá con nosotros, que tal vez no los conocen, pero ahorita les pido que se presente cada uno de ellos. Ellos vinieron a apoyarnos mucho en el proyecto de rediseño de Lab. Sin embargo, les hemos estado pidiendo otras cosas, tanto para el portal web como ahora para este tema de portal de afiliación de sellers.
+
+ Uno de los pendientes que queremos revisar ahora es justo mostrarles el diseño, cuáles son las cosas que se integran. No hay cambio de funcionalidad en toda esta parte del landing, solamente es integrarlo como pantallas previas a iniciar el proceso de afiliación y del formulario, y cómo deberíamos unificar eso en parte del diseño. Entonces, no sé si tengan hasta aquí algún comentario ¿Quieres escuchar?
+
+ Hola, sí, Ale.
+
+8:34 - Unidentified Speaker
+¿Qué tal?
+
+8:35 - Unidentified Speaker
+Buen día.
+
+8:36 - César
+Creo que por ahí a lo mejor les surgió algo y no está comentando. Pero sí, sí, te escuchamos. Y sí, lo que nos faltaría es la parte del landing, básicamente de su lado. Y también nos faltaría por ahí la parte de los nuevos diseños de los correos que no nos han enviado.
+
+9:02 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, justo también los tenemos ahorita. Entonces la idea sería revisarlos para podérselos entregar y nos pongamos de acuerdo en la integración. Entonces, chicos, si se quieren presentar primero, por favor. Bueno, vamos a dejarme a Joaquin Zoom para que los vean.
+
+9:20 - Unidentified Speaker
+Si los ven ahí arriba, ya saben quién es.
+
+9:24 - Unidentified Speaker
+Ahí están ahí los tres.
+
+9:26 - Conference Room (p3a3) - Speaker 4
+A más, levante la mano para que sepa a quién está hablando.
+
+9:31 - Conference Room (p3a3) - Jess Tavira
+Bueno, soy Jess Tavira. Yo ya he tenido 8 años por ahí con Starshade. A los demás no los conozco.
+
+9:39 - Conference Room (p3a3) - Jess Tavira
+Pero, pues, soy aquí con Michael Alex en el producto, apoyando un poco con diseño del producto, justamente.
+
+9:47 - Conference Room (p3a3) - Jess Tavira
+Y, pues, a ver, ¿qué ha costado a ustedes?
+
+9:51 - Conference Room (p3a3) - Alberto Santander
+Yo soy Beto. Igual estoy con el equipo del producto. Y ahorita yo les voy a presentar el tema de la landing. Y cualquier cosa, también estoy atento.
+
+10:03 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Mucho gusto, Shane y César. Hola, mi nombre es Jeremy. Igual estoy. En el equipo de diseño de producto. He estado analizando un poquito el proceso que ustedes desarrollaron. El objetivo es recopilar toda la información de los sellers. Se nos encargó un poquito mejorar la experiencia de ese equipo de registro. Entonces, hemos estado trabajando en esa mejora en cuanto a la experiencia y la interfaz de SWE.
+
+ Y, pues, mucho gusto, César.
+
+10:35 - Conference Room (p3a3) - Speaker 1
+y Sheila.
+
+10:36 - Unidentified Speaker
+Mucho gusto a los tres.
+
+10:39 - César
+Mucho gusto.
+
+10:41 - Conference Room (p3a3) - Speaker 4
+Oigan, Alex fue al baño, pero no sé si ustedes iban a presentar algo guay. ¿Ustedes ya tienen acceso ahí? Sí, entonces nada más Estoy ya compartiendo.
+
+10:59 - Conference Room (p3a3) - Speaker 1
+Sí, César.
+
+11:00 - Conference Room (p3a3) - Alberto Santander
+Esto que les estoy compartiendo ya está documentado en Notion. La manera de trabajo que tenemos es yo levanto el diseño, se hace una validación interna con el equipo, después está Anabel, lo remisa, valida. Para este punto ya tenemos validada la landing por parte de Annabelle. Ya está documentada también el comportamiento que esperamos, los links a dónde deben de dirigir. Ya nada más por ahí quedan algunos pendientes internos, pero no son bloqueantes para poder avanzar con la estructura y el visual.
+
+ Ya tenemos también registrado el tema de los responsivos. Todo ya está en Figma. Bien documentado junto con el Notion, como les platicaba, después de que yo documento en el Notion.
+
+11:52 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ellos no tienen acceso a Notion. Ellos solo llegan.
+
+11:56 - Conference Room (p3a3) - Alberto Santander
+OK.
+
+11:56 - Conference Room (p3a3) - Speaker 4
+Y nada más hago un parte súper rápido. Quité de las pantallas para los que están conectados las caritas de cada uno de ustedes. Entonces, si levantan la mano, no podemos saberlo. Entonces, nada más interrumpan en caso de que sea necesario, por favor.
+
+12:12 - Unidentified Speaker
+Vale.
+
+12:14 - Conference Room (p3a3) - Alberto Santander
+Entonces, quiero hacerles la presentación. Como les platicaba, lo que hacemos es documentar en Notion, después nos ayuda el equipo de ODI a llevar estos tickets al día para poder consultar esta información. Y, nada, ahorita, como les platicaba, ya está validado la parte visual por parte de Anabel. Y, pues, nada, quiero hacer este recorrido visual. Por favor, díganme y me detengo. Todo esto está homologado con lo que ya se está levantando para el Marketplace.
+
+ Estamos tratando de homologar los estilos, que sea muy coherente la navegación tanto en el Marketplace como en esta landing. Para esto decidimos que fuera una interfaz clara. Estamos definiendo los bloques. Los bloques ya los tengo ordenados y seleccionados de este lado para que sea un poco más sencillo para ustedes también entender qué sección me estoy refiriendo cuando lean la documentación y como les decía ya está documentado cada uno de estos botones hacia dónde debería de llevar todo el contenido ya está validado ya nada más por ahí el tema de legales ahorita va a ser el comentario de tenemos los legales de lo que existe en totalplay.com ya nada más es ver si va a haber algún ajuste para esta parte También para esto, para el tema de legales, se levantó cómo va a ser la parte visual.
+
+ Esto es lo que todavía no se ha validado esta parte a nivel visual. Esto se levantó el día de ayer. Y también por ahí levanté un HTML sencillo para explicarles un poquito cómo es la navegación para esta sección. La idea es que funcione por medio de anclas, un dropdown que podamos qué es lo que necesita o lo que quiere leer. Esto lo levanté para que la documentación sea mucho más sencilla para mí y para ustedes poder entender cuál es el comportamiento esperado de la página.
+
+ Entonces, una vez que validemos esta parte, yo complemento la documentación para que la puedan tener a la mano y puedan levantar este de esta solicitud. Y con respecto a esto, además de levantar la landing, a mí me gustaría saber y entender si tenemos algún tipo de herramienta que podamos agregar para darle seguimiento tipo Google DApp Manager, Analytics, para poder entender si hay algún tipo de mejora que de nuestro lado podamos hacer para perder el mínimo posible de sellers que estén Yo creo que eso nos lo llevamos y revisamos si hay algo que nos pueda ayudar con eso, ¿vale?
+
+
+
+15:10 - César
+Sí, por favor. De primeras, el diseño, pues, entiendo, sería la landing y toda esta parte de términos, condiciones y demás, ¿no? Sobre lo que han trabajado. Así es.
+
+15:22 - Conference Room (p3a3) - Alejandro Serrano Vera
+Y que aquí una aclaración, César, estos términos y condiciones en contenido de lo que estás viendo es lo mismo que ya teníamos, Y esta es la parte del restaurante, si estamos trabajando en complementar el texto del shop también.
+
+15:39 - César
+OK. ¿Entonces lo van a manejar como dos landing separadas?
+
+15:44 - Conference Room (p3a3) - Alejandro Serrano Vera
+No, sería unas, nada más cambiaría el texto final.
+
+15:49 - Unidentified Speaker
+OK.
+
+15:49 - Unidentified Speaker
+OK, vale.
+
+15:50 - Conference Room (p3a3) - Alberto Santander
+Y pues para la landing es lo que tenemos. Igual quería dejar sobre la mesa el tema de, los analytics para poder también saber con qué contamos de este lado y poder estar haciendo iteraciones para ir mejorando y refinando el diseño. No sé si quieran que les presente o tienen alguna duda de esto para que lo podamos revisar. Muy claro cómo lo estamos documentando para entender si hay alguna otra forma en la que yo pueda facilitarles a ustedes la implementación del diseño.
+
+
+
+16:34 - Sheila Hernández
+Mira, si quieres continúa y nos llevamos nuestros comentarios. Nos llevamos esto para revisarlo y después les hacemos comentario.
+
+16:42 - Conference Room (p3a3) - Speaker 1
+De acuerdo.
+
+16:42 - Conference Room (p3a3) - Alberto Santander
+Relativamente era lo que les quería presentar. Para la parte visual ya hubo esta presentación. Yo quería compartirles esto para ver si de su lado hay alguna observación o petición para que yo pueda acoplarme a cómo ustedes reciben el ticket y saber si hay alguna manera para facilitarles esto. Si no hay algún comentario extra, creo que de mi lado nada más era presentar cómo en general, cómo se desarrolló.
+
+ El objetivo era explicar esta landing y sobre eso recibir comentarios y ver de qué manera puedo facilitar esta parte para ustedes.
+
+17:27 - Conference Room (p3a3) - Alejandro Serrano Vera
+Lo de los correos lo traen.
+
+17:30 - Conference Room (p3a3) - Speaker 4
+Sí, eso.
+
+17:31 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Bueno, nada más antes, César, es nada más comentar que lo que teníamos en la landing actual es una página fija, ¿no? En esta landing que se está generando, la idea de con Chris es que haya ciertos, que todo sea configurable, que ella pueda configurar la imagen, los textos, y que básicamente ya lo administre, solo para que lo consideren. Y así lo estamos documentando ahí también. Que de hecho ese sería el entregable final.
+
+
+
+18:04 - Conference Room (p3a3) - Alejandro Serrano Vera
+Lo que teníamos acordado con ustedes, Sheila y César, es que no íbamos a poner las funcionalidades de administración en un inicio. Sin embargo, sí es algo que vamos a necesitar. Entonces, lo que podemos hacer es integrarlo en dos partes, ¿no? Como algo estático y después como algo configurable ya manejándolo como una mejora después de que liberemos al menos la primera versión del portal, si están de acuerdo.
+
+
+
+18:33 - Sheila Hernández
+Justo, perdón ahí Alejandro, si quieres muéstranos lo que tienen, lo revisamos y ya después internamente lo platicamos con ustedes.
+
+18:43 - Conference Room (p3a3) - Alejandro Serrano Vera
+Ok, pues es esto, tal cual. El entregable final sí requeriría administrar justamente todo para que eso lo dejáramos en manos de Cristina para cuando quisiera ajustar algún texto o alguna imagen. De hecho, lo que ya está terminado como diseño ahorita y lo que ven ya es la propuesta final. Sin embargo, se están utilizando imágenes más o menos corporativas en las personas que aparecen ahí y el teléfono que está abajo, pero muy probablemente sean un cambio de las dos imágenes.
+
+ Que vayamos a hacer. Y si quieren avanzamos a la parte de correos.
+
+19:37 - Unidentified Speaker
+¿Actualmente existen correos?
+
+19:42 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Es algo completamente nuevo?
+
+19:44 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, hay correos que se van a correr. Algunos, y si hay algunos nuevos, pero...
+
+19:53 - Conference Room (p3a3) - Jess Tavira
+Bueno, realmente todavía no están todos vestidos, pero ya los tenemos mapeados nos hagan validación a niveles de en negocio. Esto es como que el confinamiento general y ellos van a seguir. En realidad es que pues estamos retomando todos los elementos que hemos visto en el landing, desde GDR, footer, el uso de imágenes, el uso de tipografías y demás para quedar sentido, solo muy adaptado al canal y demás, ¿no?
+
+ El insumo que les estaremos entregando pues es justamente este diseño en Figma donde marcamos correctamente como qué datos son los que se deben estar cambiando, deben de ser dinámicos de acuerdo a este error que se te atona de este bug. Entonces estamos incorporando así en corchetes. Vamos a entregar así como que todos en su versión tanto de escritorio como su versión móvil. Y pues igual se va a hacer la documentación necesaria para poder pasar a Jira, pero básicamente es como el layout general.
+
+ Y, pues, vamos a estar homologado concretamente lo que desprendimos de la herramienta, ¿vale? Ahí, si no me equivoco, son 20 correos que hay que entregarles. Ahí los estaríamos como ubicando en el Figma, les estaríamos poniendo justo esta nomenclatura, ¿no?, de a qué corresponden, en este caso, este código de verificación. Entonces, así los van a ir ubicando también y también Yo creo que va a ser importante retomar eso en la documentación de ahí.
+
+
+
+21:38 - Unidentified Speaker
+¿Vale?
+
+21:38 - Conference Room (p3a3) - Jess Tavira
+Y cuestión.
+
+21:39 - Unidentified Speaker
+Hay una pregunta nada más.
+
+21:42 - Unidentified Speaker
+¿Entonces siguen modificando la parte del diseño de sus correos?
+
+21:46 - César
+¿Aún no están terminados todos los que se pidieron para la integración de felación entonces? No, César. Todavía no están todos.
+
+21:56 - Conference Room (p3a3) - Jess Tavira
+Están todos ya a nivel de a nivel copy, estamos terminando de integrar este look and feel que tenemos para poder entregar y que se vaya todo el entregar. Pero ustedes estarán teniendo visibilidad ya de todo el paquete, yo creo que el lunes, martes, ya que esté como revisado el contenido y que no será ese Google. De momento solo tenemos el Google para look and feel, así que les gusta cómo estamos manejando Sin embargo, todavía nos tienen que hacer ajustes y copiar más, que es algo que vamos a variar para que lo tengan.
+
+
+
+22:34 - Unidentified Speaker
+OK, vale.
+
+22:35 - César
+Entonces, digamos que el lunes, martes ya los tienen terminados. ¿O cuándo nos darían como una fecha final de todos los diseños?
+
+22:42 - Conference Room (p3a3) - Jess Tavira
+¿Cómo tal? El martes estarían ya los diseños.
+
+22:45 - Unidentified Speaker
+OK, vale.
+
+22:46 - Sheila Hernández
+Igual ahí si nos pueden ayudar a confirmarnos por correo cuando ya estén listos para que de nuestro lado podamos empezar con la integración de esa parte de los correos, por favor.
+
+22:59 - Conference Room (p3a3) - Alejandro Serrano Vera
+OK. Lo que vamos a poner como avance es la fecha del martes. Y nosotros se los confirmamos ya con la entrega completa de todo. Lo que preguntabas en un momento, Pedro, nada más es, y lo quiero doblechecar con ustedes, es si aparte de lo que levantemos como historia y este entregable, ¿les sirve algún tipo de o CCS, o simplemente con el Figma ustedes lo pueden sacar.
+
+23:32 - Sheila Hernández
+Ay, no sé también si ya revisaron con José Luis Vega porque con algunos correos él tiene que hacer maquetados. No sé si ya checaron con él, nada más es que validen de su lado.
+
+23:46 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Podemos checarlo con él, pero la vez pasada también fuimos con él y nos dijo que era contigüe y si era contigüe Entonces, ¿cómo sabemos cuáles son de él y cuáles son de ustedes?
+
+23:59 - Sheila Hernández
+Porque estos son nuevos diseños. Los otros ya era algo que se tenía maquetado, solo era cambiar información. Pero estos entiendo que sí es un nuevo maquetado. Nomás si lo quieren checar con él, antes de compartirlo con nosotros.
+
+24:13 - Conference Room (p3a3) - Alejandro Serrano Vera
+Ok.
+
+24:13 - Conference Room (p3a3) - Alejandro Serrano Vera
+Y José Luis Vélez es de Marte.
+
+24:16 - Conference Room (p3a3) - Speaker 4
+Pero eso lo vamos con Arturo.
+
+24:18 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Es como para unificar la imagen?
+
+24:20 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No, para que hagan el maquetado.
+
+24:22 - Conference Room (p3a3) - Speaker 4
+y ellos nada más lo llenan con la información a nivel datos.
+
+24:34 - Conference Room (p3a3) - Alejandro Serrano Vera
+Si quieren, denme chance de presentar para la siguiente parte. Lo que sigue sería revisar en qué estatus de cosas pendientes tenemos. Esta lámina que ya les había puesto, no sé si me pueden comentar si ustedes ya la tenían. Se las enviamos a Mariana. Pero si no, la idea sería justamente sincronizarnos para tener el mismo estatus en ambas partes de lo que se tiene pendiente. A ver, si quieren empezamos primero.
+
+ De afiliación de celes y focalicemos del lado derecho en los puntos que se tienen pendientes. De las funcionalidades originales que habíamos solicitado está lo de la integración al app de ventas de geografías. Ahí ya existe un proceso en el cual se afilian restaurantes, pero no hay un proceso de afiliación para marketplace. ¿Ambos pendientes los tienen en radar? Sí. Sabemos que tienen que integrar lo de Marketplace.
+
+
+
+25:48 - Sheila Hernández
+Ahorita la aplicación todavía no lo tiene. Todavía no han trabajado. Únicamente estamos revisando la parte web. OK.
+
+25:57 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Y de eso tienen alguna expectativa de tiempo que podamos poner en el avance o quieren dejarlo abierto?
+
+26:07 - Sheila Hernández
+Lo dejamos abierto. Respecto al punto de abajo de conexión del flujo actual, eso ya está conectado.
+
+26:13 - Unidentified Speaker
+Ya está conectado.
+
+26:14 - Sheila Hernández
+Correcto, ya todo lo que tenemos ya vive, bueno, viajará a CRM una vez que salga a producción, pues ya se van a empezar a ver los datos.
+
+26:23 - Conference Room (p3a3) - Alejandro Serrano Vera
+Ok, ¿y creen que pudiéramos verlo en un ambiente controlado?
+
+26:27 - Sheila Hernández
+Entiendo que no tienen un ambiente, lo revisó con Raúl y les damos retro, pero entiendo que no. Lo que yo platiqué con él fue que una vez que iniciara con la carga en producción, se iban a empezar a ver los datos en CRM.
+
+26:42 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí lo tiene Sheila, porque la otra vez nos los mostró en la sesión que tuvimos.
+
+26:47 - Sheila Hernández
+Están vacíos, o sea, pueden verlo, pero no tienen datos muy... A menos de las pruebas que tienen en CUA, sí, pero si ya se los mostró Raúl, ¿qué otra cosa necesitan si ya lo vieron?
+
+27:00 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Porque faltaba ver como la homologación de lo que traen César, los activos reales. Chris le pidió allí algunos gráficos adicionales. OK. Valido con Raúl. No estuve en la sesión. Lo checo con él.
+
+27:14 - Unidentified Speaker
+Gracias.
+
+27:15 - Sheila Hernández
+Muy bien.
+
+27:16 - Conference Room (p3a3) - Alejandro Serrano Vera
+El siguiente punto justo es el que acabamos de ver, que es el diseño del landing de afiliación de nuevos celebs. Ahí estábamos atrasados nosotros 26 de octubre. En realidad, lo estamos viendo hasta hoy, fecha de entrega vamos a poner final el martes. Integración de landing, de afinación de nuevos celes. Bueno, una vez que esté entregado para ustedes, justo lo que esperamos es que este diseño sea la cara frontal de todo el formulario completo de los celes, nada más para estar sincronizados.
+
+ Y actualmente existe uno, que es lo que les ponemos aquí, que se tiene que sustituir el que está puesto en página principal de Total Play, está la parte de restaurantes. Entonces, en lugar de que se envíe a este, se va a tener que sustituir la liga para que se mande a algún portal ya con el landing integrado.
+
+28:19 - Sheila Hernández
+No sé si ahí tienen alguna duda. Nos la vamos a llevar para revisarlo.
+
+28:27 - Conference Room (p3a3) - Alejandro Serrano Vera
+Correcciones en proceso de afiliación. Aquí, ayúdame hoy, por favor. Catálogo de rechazo, concretar el estatus en línea del tiempo y aclaración de documentos por gobierno de proveedores, que es lo que está pendiente ahí.
+
+28:41 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, es el último correo que les compartimos de tener ya el catálogo de motivos de rechazo para que puedan leerlo también en CRM y tener ahí pues todo como las estadísticas. En la línea de tiempo que habíamos comentado para que no solo se quede a nivel de lo que hace el seller, sino que a todo el tracking como tal. Y la otra solicitud que hizo Chris es que el gobierno de proveedores pueda también solicitar aclaración de documentos al seller, entonces como un flujo ahí que falta.
+
+ Y creo que allí habían los sitios que corregir también de que ya Cris había mandado para el uso de SFDI, el régimen que es aceptado depende de si es persona física o moral pero no sé si eso ya lo corrigieron.
+
+29:37 - César
+Sí, eso que salió de SFDI ya está corregido, también por ahí creo que tenías un tema con RFC también está corregido, todos esos como detallitos que salieron día ya aplicamos esas correcciones correspondientes. Lo del gobierno de aprobadores, pues ellos pueden igual rechazar la solicitud. La aclaración no es como que lancen alguna aclaración como tal, simplemente pues ellos pueden también rechazar la solicitud, así como lo pidieron en el perfil de lo que se podía hacer o no.
+
+
+
+30:11 - Conference Room (p3a3) - Alejandro Serrano Vera
+Eso ya es algo que podemos ver en el portal ejecutado, ¿verdad, César?
+
+30:15 - César
+Correcto. Sí, nada más. Lo pueden ver incluso en data.
+
+30:19 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, ese del rechazo, sí. Pero más bien es que también puedo agregar un comentario de solicitar la aclaración de por qué. Lo que nos comentaba Chris es que luego a nivel de datos bancarios, tienen un dato registrado y ponen otro. Entonces lo que quieren es que se aclare cuál realmente es el que se va a usar y demás y que lo confirmen. Por eso pidió, así como se hacen los rechazos por mesa de servicio, se haga una solicitud de aclaración por parte del gobierno.
+
+
+
+31:00 - César
+Pero, por ejemplo, en gobierno de proveedores, bueno, en mesa de control, o sea, ellos rechazan y le ponen un comentario, pero por detrás es el flujo de siempre, ¿no? O sea, si es así, nosotros te lo podemos dejar así. Si él rechaza, puede meter un comentario y por detrás va a ejecutar el flujo de siempre. O sea, si eso dices que ya está, así va a funcionar tal cual.
+
+31:20 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Nosotros no vamos a cambiar nada. Yo nada más sería el comentario de que ponga ahí algún comentario de, necesito que me aclaren tal y que, no, pero tampoco. César, porque el rechazo, que actualmente te rechazo y ya no, ya se acabó, ya no te puede, puedes ser seller, porque te rechazo, porque estás en lista negro, no te puedo subir a grupos, a linas, y esta solicitud de aclaración es el flujito de nada más dime con qué cuenta si quieres que te suba, es nada más te lo digo y me lo regresas y listo.
+
+ Entonces sí, sí tiene diferencias.
+
+31:53 - César
+Ah, pero por ejemplo, hoy en día se rechaza y hasta ahí se cierra.
+
+31:59 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Eso es como está hoy. Eso está bien.
+
+32:02 - César
+Eso está bien. Lo que tú dices es, ¿quieres algo adicional? Entonces, ¿qué es eso de que le pidas cuál es el que usa para agregar al celer?
+
+32:15 - Unidentified Speaker
+Porque entiendo que eso no está hoy en día.
+
+32:19 - Unidentified Speaker
+Sí, no, no está.
+
+32:21 - Unidentified Speaker
+Sí.
+
+32:21 - Unidentified Speaker
+Exacto.
+
+32:21 - César
+No, no está. OK. Lo checamos internamente y ya después lo checamos con ustedes.
+
+32:28 - Conference Room (p3a3) - Alejandro Serrano Vera
+Checamos entonces nosotros en detalle lo que nos comenta César para actualizar los puntos que tenemos aquí pendientes y les mandamos la actualización. Yo creo que el lunes esperando que sea antes de mediodía.
+
+32:43 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Pero de los hechos que dice que incorrigir.
+
+32:46 - Conference Room (p3a3) - Alejandro Serrano Vera
+No están. No están englobados en este punto de corrección.
+
+32:51 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Esas correcciones son los que realmente.
+
+32:54 - Conference Room (p3a3) - Speaker 3
+Ok. Entonces este de corrección es el proceso de afiliación.
+
+32:59 - Conference Room (p3a3) - Alejandro Serrano Vera
+No sé si tenemos que clarificar más qué es lo que hace falta para que lo tenga en radar.
+
+33:08 - Conference Room (p3a3) - Odilia Gomez Vasquez
+César, necesitas que aquí aclaremos algo más o ya con porque incluso está el correo que envío. Es que este es punto.
+
+33:19 - César
+No, pues realmente con esto, con esto y con lo del correo, solamente sí checarlo del punto ese del paso extra para el paso extra que quieren de, como ese mini flujito, ¿no? Sí, es como un pasito más. O sea, ese es el que me preocupa porque no, O sea, no está ahorita ni en el flujo total, pero eso lo checo con Sheila y con ustedes y ya nos ponemos de acuerdo. Ahora, lo de catálogo de rechazo es la parte de CRM.
+
+ Eso lo checamos con Raúl. Lo del estatus del tiempo también es con CRM. Lo checamos con Raúl. Y lo que tiene que ver con nosotros es estrictamente el portal que esa vez vimos, Odilia, que son esas correcciones y sus puntos que pidió Chris, como lo de tener su modulito donde puedes coger a qué correos enviar, las notificaciones de las afiliaciones cada vez que se crea y demás, pues parte de eso sí ya lo tenemos.
+
+ O sea, ahí vienen partes nuevas que pidió, bueno, partes que pidió de esa sesión Chris, que era eso, lo de guardar el avance de una afilación, también ya lo tenemos. Eso incluso ya lo pueden ver en el DEP, sin problemas. Y ahí van las correcciones de esos detallitos que salieron, que era lo de CFDI y los catálogos Lo de permitir subir XLS en vez de CSV para la parte de productos cuando shop. Eso, todo eso ya está englobado en dev.
+
+ ¿Vale? Incluso hoy en día, incluso hoy en día ya se subió la parte del contrato para shop. Exactamente. Entonces, ya se genera un contrato para restaurante y se genera un contrato para shop. Y también ya se llega hasta la parte de la firma.
+
+35:08 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Oye, eso entiendo que está en dev y en, en algún momento lo van a pasar a producción. Pero para nosotros hacer todo ese flojito y ver si, jala o no, y todo lo que ya modificaste, tú nos puedes pasar los usuarios de mesa de control, de catálogo, de un comercial y así, o lo hacemos en conjunto, porque realmente no podemos avanzar más que el llenado de información del lado cero.
+
+35:40 - César
+Sí, pues, igual, si quieren, lo hacemos en conjunto. O sea, podemos igual así, como digo, ahorita no sé si nos queda tiempo. Si nos queda tiempo, igual les podemos mostrar esos dos puntos, ¿no? Que ya están. Incluso podemos mostrarles el contrato que ya se genera a nivel de shop. Si quieren y nos dan el tiempo de aquí a la una, pues, si quieren, les mostramos y luego lo hagamos en conjunto para que vean que ya está aplicado.
+
+
+
+36:01 - Conference Room (p3a3) - Alejandro Serrano Vera
+Creo que sí nos da tiempo, porque justo lo que estoy viendo es que en la lámina entonces tenemos revueltas cosas que son de CRM, que es la siguiente. Lámina, pero si quieres podemos verlo de una vez y después retomamos lo de Z-Rayman.
+
+36:14 - César
+Sí, si quieren, pues vamos directo al punto. Ahorita les mostramos este que comparte pantalla, Hugo, les mostramos esos puntos que le digo a Audi que ya están en depth.
+
+36:26 - Conference Room (p3a3) - Alejandro Serrano Vera
+A ver, entonces dejo de compartir yo. ¿Quién compartiría, Hugo?
+
+36:30 - César
+Hugo, que está en la sesión, Hugo, ¿verdad?
+
+36:35 - Conference Room (p3a3) - Speaker 1
+Sí, lo tienen todos. Voy, voy, voy. Ya les comparto. Hoy, ahorita, vemos qué puntos. Porque los que son específicamente de SRM hay que cambiarse. Y que nada más esto de...
+
+37:00 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Estamos en el primer puntito que es.
+
+37:17 - Unidentified Speaker
+¿Sí se ve la pantalla?
+
+37:29 - Hugo Vargas Zarazúa
+Sí.
+
+37:30 - César
+Entonces, por ejemplo, aquí, mira, vámonos a los puntos, por ejemplo, sencillos que validamos esa vez con Odigo, que es como lo del RFC y CFDI, ¿no? Dependiendo si es física o moral, se le muestran sus opciones. Ahí este que es físico o moral. Física.
+
+38:01 - Unidentified Speaker
+Ahí está.
+
+38:03 - César
+Mira, ahí está, Odilia.
+
+38:07 - Unidentified Speaker
+Ajá.
+
+38:08 - César
+Entonces digo, o sea, Ya se limita si es física o moral o las opciones que pueden ser combinadas para los dos, ¿no?
+
+38:19 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Dependiendo al archivo que Cris nos pasó. A ver, déjame busco el correo que te mandé.
+
+38:25 - César
+Lo tenemos ahí.
+
+38:26 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No, no hay chance.
+
+38:27 - Conference Room (p3a3) - Alejandro Serrano Vera
+Creo que era un Excel, ¿no?
+
+38:29 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Incluso el que nos había pasado Cris.
+
+38:32 - César
+El que te mandó Cris, sí.
+
+38:34 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y ya nada más yo te mandé. En personas físicas, esa es persona física o moral. Personas físicas debes tener el 604, 604. ¿Eso se viene en la lista del Excel de Cris? Sí, lo copié del justo del Excel de Cris. Es que si se dan cuenta, en el Excel de Cris les mandó el Excel mandó Chris, dice amarillo y ejemplo, no me acuerdo el color, pero dice amarillo y verde física, amarillo y naranja moral, entonces no sé si consideraron eso.
+
+
+
+39:20 - César
+Se supone que el verde es para uno y otro y el amarillo nos dijo que era como el que usaban los dos.
+
+39:30 - Unidentified Speaker
+Exacto.
+
+39:31 - César
+Entonces ahí el 604 viene o no?
+
+39:34 - Hugo Vargas Zarazúa
+Así viene en Excel, pero en Miracle no está, porque eso es lo que regresa de Miracle, por eso no lo está aplicando. Pero en CG está este mapeado ese código del 604.
+
+39:49 - Unidentified Speaker
+Ok, va.
+
+39:49 - Unidentified Speaker
+17.
+
+39:50 - César
+Podemos contarlo, debería ser 17 aquí.
+
+39:53 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Aquí veo 1, 2, 3, 4, 5, 6. Puedes bajar de 6 o 7, 8, 9, 10, 11, 12. ¿Y cuántos tienes tú?
+
+40:05 - Unidentified Speaker
+17.
+
+40:08 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Tenemos 17 en la lista, nos faltarían 5.
+
+40:12 - César
+Sí, van a faltar los 5 que dice Hugo que no se han cargado en Miraculous.
+
+40:19 - Conference Room (p3a3) - Speaker 2
+Pero ahorita los cargamos para que los vean. No hay problema.
+
+40:25 - Unidentified Speaker
+OK.
+
+40:25 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y en moral debes tener, ¿qué es el moral? 1, 2, 3.
+
+40:31 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+5, 6, 7, 8. Tengo 12. Igual son esos 5. Supongo que es el mismo caso, ¿no? Pero nada más para homologarlo.
+
+40:44 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, no, está bien.
+
+40:46 - César
+Los agregamos y igual ahorita les decimos para que si quieres tú misma puedas entrar y ya verlos, o te Ok.
+
+41:00 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Y el uso CFDI de ENCEF 5? Ajá.
+
+41:04 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿El pasador no lo revisaste tú mismo?
+
+41:09 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿O físico? Sí, es el mismo. Es el G01, G03, D01, D10.
+
+41:16 - Unidentified Speaker
+Sí, C01.
+
+41:17 - Conference Room (p3a3) - Speaker 4
+Ajá.
+
+41:18 - Unidentified Speaker
+Y...
+
+41:18 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ajá, esos son los que faltaban, ¿no? Y que algunos, este, algunos RFCs no nos los tomaba.
+
+41:29 - Unidentified Speaker
+¿Cómo que no los tomaba?
+
+41:32 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Le picaba si no salía?
+
+41:36 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Creo que te dijeron que eran como inválidos, ¿no?
+
+41:42 - César
+Sí.
+
+41:43 - César
+¿Tienes uno con el que quieres que probemos?
+
+41:48 - César
+El tuyo, ¿no? Ah, el mío sí.
+
+41:53 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Tampoco funcionaba el de Si el mío es el que no funcionaba, ¿puedes probar? Es el que tenías, nada más ponle N1 al final, el gobo, ándale. Ese es el que no jalaba, ándale, ese ya. A ver si tengo un mural, mural, mural. No tengo un RFC. Sí. T, M, E. T de Tito.
+
+42:58 - Unidentified Speaker
+M de mamá.
+
+43:00 - Conference Room (p3a3) - Odilia Gomez Vasquez
+E de... No sé qué.
+
+43:04 - Conference Room (p3a3) - Speaker 1
+Ernesto. ¿E de Ernesto?
+
+43:08 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No sé qué. 19, 0, 5. Puse en blanco.
+
+43:16 - Unidentified Speaker
+31.
+
+43:17 - Conference Room (p3a3) - Odilia Gomez Vasquez
+de dedito y de iglesia, seis.
+
+43:21 - Unidentified Speaker
+Ajá, esos datos eran los que faltaban, ¿no?
+
+43:26 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, creo que esos eran los, bueno, sobre todo el anterior que fallaba, ¿no?
+
+43:35 - César
+Ajá. La muestra pasada. Luego, el siguiente punto es que ya también puedes guardar el de tu afiliación. ¡Buenísimo! Entonces, no importa si eres alguien que no está logrado y va a crear una afiliación nueva, o si eres alguien que ya está aquí como en el ejemplo que ya está registrado y va a crear una afiliación. En cualquiera de los dos casos, conforme vayas creando una nueva afiliación y te quedas en algún step, ya lo puedes las cuerdas.
+
+
+
+44:11 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Oye, César, yo tengo una duda.
+
+44:13 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+En ese escenario que nos platicabas, ¿cómo el seller o el estudio seller o el usuario entra a seguir, bueno, a continuar?
+
+44:23 - César
+Bueno, por ejemplo, en ese caso ya estás desbloqueado y simplemente puedes iniciar una nueva afiliación. Y cuando tú le metas el correo, te va a identificar que ya hay O que ya tenías el avance don anteriormente. ¿Tú puedes decir si tomas ese o no?
+
+44:44 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+¿O quieres decir ese? No, no. Pero, ¿cómo es el login? ¿Capturas correo?
+
+44:49 - Conference Room (p3a3) - Jess Tavira
+¿Y qué otro dato captura? O podemos probar ahorita en nuestra demo.
+
+44:53 - César
+Pero esa sesión ya, ese login ya se les ha mostrado, no entiendo.
+
+44:58 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, es que antes era con contraseña, pero aquí ya dice, olvidaste tu contraseña, pero creo que quitaste contraseña, ¿no? ¿O no?
+
+45:06 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+En el proceso, nos parece que el usuario no puede capturar una contraseña.
+
+45:10 - Unidentified Speaker
+¿O sí?
+
+45:11 - Conference Room (p3a3) - Speaker 1
+El usuario, sí.
+
+45:12 - César
+O sea, si es un usuario que es un ayudante del seller, sí se le va a pedir correo y contraseña. Porque acuérdate que son los como, ¿cómo le llaman? Como subempleados del seller, ¿no? Que tú eres el seller principal, puedes decir, ah, pues tengo, puedo agregar un nuevo usuario. Los que son por seller van a entrar por el login de Miracle.
+
+45:37 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Pero podríamos probar ahorita que justo se pueda recuperar desde el primer paso del proceso?
+
+45:43 - César
+Sí, sí, sí. Por ejemplo, aquí quiero afiliar mi negocio. Miren, o sea, por ejemplo, ahorita va a ser el ejemplo.
+
+45:51 - Conference Room (p3a3) - Alejandro Serrano Vera
+Es que justo ahí, César, ya empezaste como desde el segundo paso, ¿no? Porque lo primero sería generar lo del correo, ¿no? No, o sea.
+
+46:00 - César
+Ah, no, este es el paso uno, disculpe.
+
+46:03 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No, pero en el paso uno sí te tiene que llegar el código, ¿no, César? Sí, no.
+
+46:09 - César
+O sea, los dos te va a, el OTP te lo va a pedir, ¿vale? Y en los dos casos la afilación se rige por el correo que estás metiendo para saber si ya tenías una afilación guardada.
+
+46:21 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ajá. O sea, aquí porque te estás como afiliar un nuevo.
+
+46:26 - Conference Room (p3a3) - Jess Tavira
+Aquí es un usuario.
+
+46:29 - César
+Digamos que este es uno nuevo, ¿no? Ajá. No puedes entrar, no puedes loguearte y vas a iniciar una afilación.
+
+46:42 - Unidentified Speaker
+Me confundí.
+
+46:43 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Según yo, ahorita se logueó Hugo y porque ya existe ese usuario por eso ya metió su contraseña y ya no entré con el de este muestro otra vez aquí no tengo contraseña y le di quiero afiliar mi negocio mando directo a donde estaba fuera nuevo el ejemplo 1 Ok, ahora sí, sigue, sigue.
+
+47:19 - Unidentified Speaker
+¿Dónde votan en el referéndum?
+
+47:28 - Conference Room (p3a3) - Speaker 2
+después poner el trago. Con un interno.
+
+48:00 - Conference Room (p3a3) - Alejandro Serrano Vera
+Entiendo que lo que quieres es variar aquí, o sea que ya estabas haciendo... Listo, el primer paso ya será, salgas y volvamos a entrar y ya entras con estas credenciales. En el primer paso funcionaba creo que a partir del segundo o tercero, pero en el primero no. Si abandonabas el proceso en el primer paso, ya no volvías, tenías que volver a empezar otra vez. Es el flujo de siembra, no está cambiando nada.
+
+
+
+48:50 - Hugo Vargas Zarazúa
+Ah, sí, justo. Cuando le doy continuar, me detecta este correo, que es el que se le manda el O2P.
+
+49:01 - César
+¿Qué dices? ¿Por ejemplo, cambiaremos el diseño del correo al que ustedes están determinando?
+
+49:09 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Básicamente, ¿qué es el diseño?
+
+49:12 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Dónde llegó tu correo, Hugo?
+
+49:15 - Conference Room (p3a3) - Speaker 2
+No, era para enseñarles.
+
+49:17 - Hugo Vargas Zarazúa
+¿De dónde se estaba mandando el correo?
+
+49:21 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Le puedes poner la contraseña 1 que te había mandado? Porque en teoría ya no debería jalar. Porque este ya te mandó otro PIN, ¿no? Otro código.
+
+49:45 - Hugo Vargas Zarazúa
+Sí, voy, voy, voy. Le voy a poner la anterior.
+
+49:52 - Unidentified Speaker
+Ok.
+
+49:53 - Unidentified Speaker
+No, eso es importante, Jenny.
+
+49:56 - Conference Room (p3a3) - Speaker 2
+Cuando cobran, no vamos a que no, o sea, el caso.
+
+50:04 - Conference Room (p3a3) - Speaker 3
+El caso.
+
+50:06 - Conference Room (p3a3) - Alejandro Serrano Vera
+No, no el cobro, sino el caso.
+
+50:12 - Conference Room (p3a3) - Jess Tavira
+Y en este caso, aquí ya tengo una afiliación pendiente.
+
+50:16 - Hugo Vargas Zarazúa
+Entonces, ¿le puedo dar en empezar de nuevo? ¿O continuar con mi afiliación? Eso lo validamos con su correo, ¿no?
+
+50:25 - Conference Room (p3a3) - Speaker 2
+Porque ya había sido. Exactamente. Ajá.
+
+50:27 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Pero es que si ahí se sale, en una situación rara, se sale el usuario y no ha capturado una contraseña. Para cerrar el lío, para retomar el flujo, el usuario tendría que capturas el correo ni la contraseña.
+
+50:43 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Es que no ha creado ahí su usuario. Entonces, o sea, según Joy, confirmame, César. No, no ha creado nada.
+
+50:51 - César
+El usuario no existe.
+
+50:52 - César
+Y no ha creado un usuario ni contraseña.
+
+50:55 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Entonces, lo que está haciendo, que fue lo que hizo Hugo, es meter nuevamente, quiero afiliarme. Y cuando le dio Continuar, detectó el correo y le dijo, ya tenías un registro. ¿Quieres continuar con ese registro? Deja en el paso que está. No inicia sesión porque no hay un usuario registrado en Miracle, que es lo que hacemos.
+
+51:17 - Conference Room (p3a3) - Alejandro Serrano Vera
+Pero si aquí justo César se fuera, digamos, el que se está registrando y regresara a tratar de continuar dos horas después, ¿qué es lo que tendría que hacer? ¿Tendría que volver a repetir otra vez, poner el domicilio y el nombre y todo el paso uno?
+
+51:38 - César
+En este caso, sí. O sea, para llegar a poder avanzar, es que te lo estamos validando hasta que le das continuar. Cuando le das continuar, ahí es cuando estamos validando, OK, ya tienes uno registrado ligado a ese correo actual. Entonces, ya te lo tenemos, te lo recuperamos y justo es donde se te muestra esta pantalla, que es, OK, ya tienes uno. ¿Quieres avanzar con ese que ya tenías? No importa si fue ayer, antier, hace un mes, hace un año.
+
+ ¿O quieres crear uno nuevo? O sea, ¿no te voy a recuperar hasta el paso que regresaste? Habías capturado anteriormente, simplemente va a empezar de cero a pedirte todo lo demás que continúa.
+
+52:11 - Conference Room (p3a3) - Odilia Gomez Vasquez
+O sea, no estás guardando campo por campo, sino un paso. A nivel pasito, vas guardando todos los campos. No, se guarda toda la información.
+
+52:19 - César
+O sea, se guarda toda la información. O sea, si tú llegaste, y si tú ahorita, digamos, Hugo captura, ¿no? Hasta el paso 3, hace cuanto llegaste al paso 3. Y hasta ahí le da a guardar, se sale, vuelve a entrar a la filación, vuelve al primer paso 1, le da a continuar, ¿vale? ¿Le recuperamos información? ¿Le da a continuar con la información? ¿O va a regresar hasta el paso 3, que es donde se quedó anteriormente?
+
+
+
+52:43 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Podrías hacer esas válidas, ¿no? Porque si no, vamos a tener un montón de clientes que abandonan en el paso 1 y guardar toda esa información aquí.
+
+52:52 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, es que lo que esperábamos es que se pudiera volver a recuperar el proceso desde el primer paso.
+
+52:59 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Este es el primer paso.
+
+53:01 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, o sea, sin tenerlo que repetir. Pero no lo estaré repitiendo. Lo único es que el candado de guardabas hasta que le pique al siguiente, ¿no?
+
+53:13 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, exacto.
+
+53:14 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Porque si no, vamos a tener un montón de casos.
+
+53:18 - Conference Room (p3a3) - Alejandro Serrano Vera
+Yo no lo veo mal. Si quieren, de verdad, con ganas de salir, lo podemos dejar así, César. Nada más vamos a solicitar seguramente mejoras apenas salgamos. Porque quisiéramos romper en más granularmente el proceso para poderle ir grabando desde el principio. Lo primero que le preguntaríamos es, ¿quién eres? Guarda tus datos de usuario y desde ahí que pudiera continuar al siguiente. Incluso ponerle como una línea de tiempo, tipo breadcrumbs, en donde pudiera saber la persona que se está registrando y qué paso está y cuántos pasos les faltan.
+
+ Evidentemente algo que no habíamos pedido y no queremos retrasar más el desarrollo.
+
+54:04 - César
+Lo pediríamos más adelante. Lo único que aquí es que si tienes que digamos, si metes el correo y metes lo necesario para avanzar el formulario del paso uno y obtener la información. Ahora, si ustedes quisieran que metiendo el correo se le muestre algo, como de en ese momento meter el correo que detectemos si ya tiene algo o guardado, a lo mejor sí lo podemos meter. O sea, tú lo que tienes o lo que quieres evitarte es justamente llenar todo lo del paso uno, ¿no?
+
+ Y que desde ahí ya te diga, si tienes uno existente, pues ya, de una vez, continúa.
+
+54:40 - Conference Room (p3a3) - Alejandro Serrano Vera
+Lo primero que sea es que se dé de alta, ya tengas usuario y después continúe por el nombre o lo que le haga falta.
+
+54:48 - César
+No, o sea, no se confundan. No puede existir el usuario porque si ni siquiera se ha de no terminar su afilación, no vale la pena que ahí sí guardemos su usuario y su información.
+
+55:00 - Conference Room (p3a3) - Speaker 2
+Sí, en este caso no, sí.
+
+55:02 - César
+Ahora, segundo punto.
+
+55:03 - Conference Room (p3a3) - Alejandro Serrano Vera
+Lo entiendo, pero perdón, es que justo apenas va a ser un seller, está pidiendo ser seller y registrarse.
+
+55:10 - César
+Pero hasta que termine el registro, no si vas a guardar información. Si tú vas a guardar información de una afilación que no está realmente como tal finalizada o creada, no vale la pena para nada crear su usuario. Porque ahí sí nos vamos a empezar a saturar de cientos de usuarios que ni siquiera terminan ni la afilación en el paso 2.
+
+55:32 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, el tema es que si es más granular va a pasar lo que tú dices. Pero si quieren después lo conversamos en ver cómo lo podemos mejorar.
+
+55:42 - Conference Room (p3a3) - Alejandro Serrano Vera
+Ahorita dejémoslo así, no pasa nada.
+
+55:44 - César
+OK. Y lo de que el seller tenga una forma de visualizar los pasos, Pues sí está, eso está desde la sesión pasada que se los mostramos. Arriba viene el Breadcrumbs, que es el paso 2 de 5. Ah, ok.
+
+55:57 - Conference Room (p3a3) - Speaker 1
+Es el en todo momento.
+
+55:59 - Conference Room (p3a3) - Alejandro Serrano Vera
+Discúlpame, yo olvidé que estaba entonces.
+
+56:01 - César
+No, no pasa nada. O sea, nada es para calificar que esos puntos sí ya los teníamos pues.
+
+56:07 - Conference Room (p3a3) - Alejandro Serrano Vera
+Va. Sí, sí, sí, sí lo tengo. ¿Qué más falta en la premisa?
+
+56:12 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Siguiente, siguiente.
+
+56:16 - Conference Room (p3a3) - Alejandro Serrano Vera
+Entonces, en este punto, ahorita sí ya está creado el usuario, ¿cierto? Ahí hay un error. Estos datos son para la factura. Ah, no. Podríamos, entonces, pensar si ya está el usuario creado en salirnos ahorita. A lo mejor borrar el historial y volver a tratar de firmarnos para continuar. Con el siguiente paso.
+
+56:45 - César
+O sea, lo que quieres es que lo guardemos hasta aquí, salga, vuelva a entrar, y le de recuperar, y que sí le de, ah, sí quiero recuperar, y que te avance hasta donde estabas, ¿no? Sí, justo. Ok, entonces, pues ahí vamos la prueba.
+
+57:12 - Conference Room (p3a3) - Speaker 4
+Ahí ya ves el corredor.
+
+57:14 - Conference Room (p3a3) - Alejandro Serrano Vera
+Es que mira, justo ahí lo que está pasando es que tienes que volver a recapturar todo lo que ya habías capturado. Ese es mi punto justo.
+
+57:22 - César
+Sí. Aquí lo que podemos hacer, ahí, o sea, lo checamos de este lado, pero sí podríamos meter algo aquí quizás. Donde en base al correo de contacto, una vez que metas aquí el correo, en ese momento validar si ya tienes algo. ¿Y si es así?
+
+57:36 - César
+¿Sigue el corredor hasta más arriba o no?
+
+57:39 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Para que salga el correo?
+
+57:40 - César
+Ajá, lo podríamos subir de nivel. Exacto, lo subimos de nivel que sea como lo primero que va a meter el seller y cuando lo meta ya si quieren le podemos ir a recuperar la información.
+
+57:55 - Conference Room (p3a3) - Alejandro Serrano Vera
+Déjame preguntarte algo César, ¿preferirías verlo tú o que te diéramos una idea de qué es lo que nosotros esperábamos gráficamente en ese proceso?
+
+58:05 - César
+Pues mira, ahorita por tiempos preferiría verlo yo. Para no modificar tanto el flujo que ya se tiene.
+
+58:14 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Ese es el acuerdo que tenemos, no? Sí, correcto. Y ahorita, ¿te recuperaría cuando le termines de poner los datos? ¿Podemos terminar de ver el escenario? Sí, creo que es lo que va a hacer Hugo.
+
+58:32 - César
+O sea, si quieres avanza, no sé. Ándale. Bueno, ya está. Ahorita, ¿hasta qué punto? ¿Qué punto le guardas tú?
+
+58:42 - Conference Room (p3a3) - Alejandro Serrano Vera
+Todos estos, creo que ya los había llenado.
+
+58:46 - Unidentified Speaker
+Se quedó en el paso dos.
+
+58:49 - César
+Mira, hagamos algo, para que se vea más visualmente, avánzalo hasta el paso tres.
+
+58:57 - Unidentified Speaker
+¿Lo guardas?
+
+58:58 - César
+No, pero ya te he entendido.
+
+59:02 - Conference Room (p3a3) - Alejandro Serrano Vera
+O sea, estás llenando el uno. Y aquí te vuelve a llevar otro OTP. Esa es la predicción que yo veo.
+
+59:15 - Unidentified Speaker
+¿Le voy a empezar de nuevo o continuar?
+
+59:18 - Hugo Vargas Zarazúa
+Si le das a empezar, otra vez te va a empezar a llenar algo.
+
+59:25 - Conference Room (p3a3) - Speaker 1
+Ajá.
+
+59:25 - César
+Ajá, no, pero, o sea, yo sugeriría ahí, Ale, para hagamos un ejemplo de que llega el paso 3, lo guarda, se sale, le entra, le da continuar con la filtración y que veas que sí te recuperaste el paso 3, todo lo que ya habías metido.
+
+59:44 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+El paso 1 se está capturando nuevamente. Sí.
+
+59:47 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, pero es más. Eso ya lo tomamos esa ahorita para ver cómo hacer el login primero y que te recupere lo que ya había puesto.
+
+59:56 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y recupera el segundo paso.
+
+59:58 - César
+O sea, no llamemos login, pero sí, o sea, ¿cómo le hacemos para recuperar los deseos?
+
+1:00:04 - Unidentified Speaker
+Exacto.
+
+1:00:08 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Pero como dice Alex, si nada más cambian de posición el correo, que sea lo primero que valide para que puedas cargar.
+
+1:00:19 - César
+Sí, ahí ya me dieron una idea de cómo lo podemos dejar. De hecho, lo podríamos cambiar.
+
+1:00:28 - Conference Room (p3a3) - Alejandro Serrano Vera
+Igual, si quieres, lo volvemos a revisar en cuanto lo tengamos. Sí.
+
+1:00:34 - Hugo Vargas Zarazúa
+¿Entonces lo avanza hasta el paso 3?
+
+1:00:38 - Conference Room (p3a3) - Speaker 2
+Sí, ojá.
+
+1:00:39 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, el objetivo 2 sería revisar que sí se grabe lo que le avanza esa reta. Si quieren lo podemos dejar aquí o quieren que cargue documentos Déjalo así sin documentos ¿Qué tienes que hacer para que lo grabe? ¿La tienes que guardar en algún lado? Ajá, aquí guardándolo Ah ok, cuando la vas a guardar se sale sordo Ajá, como es un...
+
+1:01:24 - Hugo Vargas Zarazúa
+usuario que no tiene correo, pues se sale.
+
+1:01:29 - Unidentified Speaker
+Entonces vuelvo a llenar todo.
+
+1:01:32 - Conference Room (p3a3) - Alejandro Serrano Vera
+Nos puedes decir que lo vas a tener que llenar otra vez todo contra tu voluntad. Y eso es justo la primera recomendación que nos hicieron los chicos acá. Paso ya en el...
+
+1:02:10 - Conference Room (p3a3) - Speaker 5
+Espero que salga imposible.
+
+1:02:13 - Conference Room (p3a3) - Speaker 2
+Sin esperar el diseño.
+
+1:02:16 - Conference Room (p3a3) - Alejandro Serrano Vera
+Pues es que si no, vamos a seguir alargando. Ok. De acuerdo. Pues si quieren entonces nada más nos quedamos con el pendiente de ver cómo lo del paso uno para que no sea tanta fricción, ¿no?
+
+1:02:40 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Es el catálogo de rechazos, ¿no, César? Para que ya el viaje también ya la información homologada. Que también te lo puse en el correo. ¿Los de que llegue a hacer el rechazo? No, no. ¿Cuál? Cuando Mesa de Control rechaza un documento, ya veis que platicábamos con este el DCDRM, ¿cómo se llama? Raúl, y decíamos, hay que tener un catálogo de rechazos para que se pueda medir, y para eso te mandé el catálogo para que cuando Mesa de Control quiera rechazar un documento, seleccione el catálogo de motivos de rechazo.
+
+ Ok, sí, sí, sí.
+
+1:03:26 - César
+Eso falta que se los mostremos.
+
+1:03:29 - Conference Room (p3a3) - Alejandro Serrano Vera
+OK, va.
+
+1:03:30 - Unidentified Speaker
+Sí, está bien.
+
+1:03:31 - César
+De aquí, pues igual nos llevamos, nada más ahí como mejorar que no tenga que pedirle al usuario tantas cosas en el primer paso, si es que ya con el correo.
+
+1:03:43 - Conference Room (p3a3) - Alejandro Serrano Vera
+Que no vuelva a reescribir todos los datos, ¿no? Al menos.
+
+1:03:48 - César
+Exacto. Alguna forma de no pedirle que llene todo, sino que sepa que con el correo puede recuperar la que ya tiene, básicamente.
+
+1:03:57 - Unidentified Speaker
+Vale.
+
+1:03:59 - César
+Ahí, si quieres, Odilia, pues ya lo dejamos para otra vez sin mostrarles los otros 2 puntos que traemos ahí como de mejoras.
+
+1:04:07 - Conference Room (p3a3) - Alejandro Serrano Vera
+Y de correcciones que ya están aplicadas, pues. ¿Cuándo quieren que las veamos?
+
+1:04:12 - Unidentified Speaker
+Nosotros estamos dispuestos.
+
+1:04:14 - César
+No sé. Déjame checar internamente y les mandamos opciones.
+
+1:04:17 - Conference Room (p3a3) - Alejandro Serrano Vera
+¿Nos pueden avisar el lunes las opciones, al menos? Sí.
+
+1:04:21 - César
+Sí, el lunes yo creo que tenemos un par de opciones para esa semana misma.
+
+1:04:28 - Conference Room (p3a3) - Alejandro Serrano Vera
+OK. Pues, muchas gracias. Les mandamos visualizadas las láminas. Sí, adelante. Hola, César.
+
+1:04:34 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Solo tenemos una pregunta. Entonces, nuestra estrategia, en este análisis que hicimos sobre el flujo de registro de CLM, ahí como comenta Alex, teníamos pensado algunas mejoras. Una de nuestras estrategias es que una vez que el usuario capture su nombre, su nombre completo, su correo, y captura una contraseña, el sistema tendría que permitirle crear el portal, bueno, acceder al portal, al portal de senders.
+
+ En ese portal, nuestra idea es que esté terminando su registro. Creemos que es una buena estrategia para retener a los senders, pero alcanzo a entender que técnicamente ustedes ven algo negativo por ahí, ¿no? Porque sería... Tal vez abrir la puerta a varios sellers o a usuarios que no completen el proceso. Y eso, digamos, sería desplegar en cuanto al corto de la plataforma por altos números de registro sin terminar.
+
+
+
+1:05:39 - Conference Room (p3a3) - Alejandro Serrano Vera
+No sabemos si es por números de usuario, pero imagínate que sí.
+
+1:05:44 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Ajá. Entonces, ¿tú qué nos podrías decir? ¿Nos seguimos sobre esa ruta? En donde ustedes nos platican que técnicamente, podrían llenarse de información, tal vez basura, al no terminar su registro. O, a lo mejor, posiblemente, en nuestra cancha, reforzar esa estrategia con los contenders o mesa de control para poder cerrar esos registros. No sé si me encachan la pregunta, pero por ahí va nuestra estrategia.
+
+ Estas mejoras, ¿no? En el fijo del resto de los servidores.
+
+1:06:24 - Conference Room (p3a3) - Alejandro Serrano Vera
+O sea, lo que quiere Jeremy es un poco de visión de ver si lo debemos de replantear de otra manera para que no le propongamos a los usuarios que graben el usuario desde un principio. Y si no, ¿cuál sería la recomendación? Sí, correcto.
+
+1:06:38 - César
+Bueno, a ver, se lo explico de forma rápida porque ya me tengo que ir a otra sesión. La opción de crear un usuario sin que el usuario, bueno, sin que un nuevo seller se esté registrando no termine su registro, de plano no va. Eso no se va a aplicar. Sale por el tema reactivo de los usuarios y las cuentas de usuarios que se van a crear infinitamente por gente que ni siquiera va a terminar del paso 1 al paso 5.
+
+ Eso por un lado. Por el segundo lado, técnicamente no va a ser viable, ya que acuérdense que el seller se va a loguear a nivel de Miracle. Miracle lo vas a llenar de porquerías de usuarios que ni siquiera van a tener un single sign on, pero que pueden entrar sin ni siquiera terminar la afiliación. Entonces, Por todas esas partes técnicas, no se va a hacer eso. No se va a registrar ningún usuario nuevo que no haya terminado su registro de afiliación, así como está hoy en día.
+
+ ¿Vale? La segunda parte que sí debemos de considerar, y que te digo, yo me la llevo de este lado para ver cómo la hacemos, y que ustedes igual podrían proponer en el diseño, a lo mejor sí, visualmente cómo la hacemos, es que sí pueda el seller, a través de únicamente su correo de alguna forma decirle que su primer paso es meter el correo y en base a eso ya le recuperamos su afilación anterior que ya tenía guardada.
+
+ Eso sí es lo que podemos mejorar para no pedirle todo lo que ahorita llenó Google en el paso 1.
+
+1:07:58 - Conference Room (p3a3) - Alan Jeremy Jasso Vargas
+Eso es lo que sí podíamos mejorar. OK. Bien.
+
+1:08:01 - Unidentified Speaker
+Sí, bien.
+
+1:08:02 - Unidentified Speaker
+Tenemos.
+
+1:08:02 - Unidentified Speaker
+Muchas gracias, César.
+
+1:08:03 - Unidentified Speaker
+No de qué.
+
+1:08:04 - Unidentified Speaker
+Muchas gracias.
+
+1:08:05 - César
+Los dejo, Ale, porque me tengo que mover, ¿vale?
+
+1:08:08 - Conference Room (p3a3) - Alejandro Serrano Vera
+Sí, sí, ya. Nosotros también otra sesión.
+
+1:08:10 - César
+Mil gracias, eh. Gracias.
+
+1:08:12 - Conference Room (p3a3) - Alejandro Serrano Vera
+Gracias.
+
+1:08:12 - Conference Room (p3a3) - Speaker 4
+Hasta luego.
+
+1:08:13 - Conference Room (p3a3) - Speaker 3
+Bye.
+
+1:08:13 - Conference Room (p3a3) - Speaker 2
+Subtítulos por la comunidad de Amara.org Subtítulos realizados por la comunidad de Amara.org

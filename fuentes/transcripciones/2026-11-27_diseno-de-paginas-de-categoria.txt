@@ -1,0 +1,1026 @@
+Diseño de páginas de categoría
+Fri, Nov 27, 2026
+
+0:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Y también bloqueamos y vamos a documentar lo que está aprobado y existente.
+
+0:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Y que justo hablando de la documentación, entonces esta parte de la documentación podríamos, nos podrías ayudar a resolver junto con Naye para que nosotros nos dediquemos más a esta parte y ya nada más en documentación tú documentes qué facets irían por cada categoría de lo que estamos. Los default y los que creo ya están, Naye, aunque todavía nos están pintando, pero dejar claro que por lo menos nadie ya tiene esos filtros armados que todavía no se conectan de este lado.
+
+ Si nos gustaría proponer el orden pero para salir creo que podríamos ir empujando que salga como lo configura nadie y posterior si necesitamos hacer algún ajuste después en CLP ya podríamos nosotros definir el orden para no ponernos el primer con más cosas.
+
+0:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí.
+
+0:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Sí, lo veo bien y aparte ya está mapeado esto, o sea, o pues sea cuestión de actualizarlo, pero pues ya con la documentación se pueden ir liberando más facetes conforme confirmemos cuáles están configurados.
+
+1:12 - Unidentified Speaker
+¿No?
+
+1:12 - Unidentified Speaker
+Ya creo.
+
+1:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Revisamos la maqueta.
+
+1:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Sí, o sea, tienen que, tienen que apoyar.
+
+1:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Yo, yo valido por hecho.
+
+1:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Yo tengo acceso. Sí, bueno, estoy proponiendo.
+
+1:27 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Quieres presentar, Jess?
+
+1:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pues nada, ya habíamos hecho una primera entregable del CLP, que es este este ejemplo que les estoy mostrando. Lo que hicimos fue tomar esta base y construir ya los ejemplos. Entonces, navegabilidad.
+
+2:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Me pregunto, Amelie, ¿tú puedes regresar? Ah, bueno, este ya es la...
+
+2:07 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+El diseño.
+
+2:09 - Unidentified Speaker
+Ajá.
+
+2:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Entonces, la propuesta está centrada en, ahorita, desarrollar el camino hacia este... Es que si quieras porque si tienes más claro cómo es el EP.
+
+2:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Creo que lo que te comentábamos era poder tener un diseño como muy modular y que cada nivel de profundidad se fuera como reduciendo hasta ser como más gran área de búsqueda. Paso uno de lo que nos pidieron a ver a presentar o preservar tanto el árbol como la parte de ANAVBAR como adicional, esto para qué, para qué, también son subcategorías, no tendrían que ser, o sea si no en el sentido del comportamiento que estábamos viendo y que te vamos a documentar por ahí en el notion, lo que hagamos es lo que veíamos el comportamiento tanto el mercado como es que éstos pueden variar conforme o a lo que quieren posicionar o a lo más vendido, entonces éstos son completamente configurados.
+
+
+
+3:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, entonces nadie puede poner qué categorías, qué categorías, subcategorías. De moda tendrían que estar ahí. ¿Tiene que ser moda? Ese no lo debe modificar, ¿está de acuerdo? Nada más lo que tiene que ir configurando son las subcategorías que puede ver arriba.
+
+3:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, por default este pinto en nivel 1 que esté consultando de usuario y las siguientes tienen que ser nivel 2 del nivel 1 que estoy consultando pero yo en negocio puedo subir y bajar y esas áreas y esas áreas.
+
+3:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y crear una nueva categoría que no precisamente esté en el arco.
+
+3:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es correcto, si esa necesidad de negocio y lo quiere posicionar y hace sentido tenerlo en moda, que lo hagamos así.
+
+4:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, porque nadie luego pone grandes descuentos. No es una categoría pero lo puede poner arriba.
+
+4:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, pero creo que hemos visto, ¿no?, que por ahí en su artboard tiene, por ejemplo, HotSale o Outlet y MeteModa o cosas así.
+
+4:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No, eso no es la categoría, sino una categoría que ella ha configurado.
+
+4:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Va. El artboard, pues el artboard sigue el comportamiento y los nombres y demás y el ordenamiento que hoy tiene. No hay mayor cambio en esa parte. Desde el primer nivel, lo que ya comentabas de los facets, etcétera, que se tienen que pintar y demás.
+
+4:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ese es, ahí tienes lo del envío mira. Sí. Gratis, standard express y el siguiente que este es un ejemplo.
+
+4:44 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí justo todos son ejemplos y son ejemplos en el sentido o distintos casos de uso en el sentido de y también te vamos a dejar que en precio vimos que nunca te dan más de cinco rangos de precio. Eso sí es como muy fijo ¿No? Cuando rebasan ocho opciones a ver más opciones. Como se ve normalmente es un modo en aporte por ejemplo de envío que no alcanza los ocho que pueden ser uno o dos cómo se vería, ah ok se ajusta y no tengo el ver más, no lo mismo por ejemplo si tuviera género como un filtro igual se ajusta pero ves esa constante o empiezas a ver esa lógica de ah si son más de ocho, si ahorita ajustamos fue para vestir el dato Domi pero no tendría que hacerse el día ver más y ok nombre de fácil.
+
+
+
+5:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok.
+
+5:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Luego en este primer nivel está el banner justamente para presentar a la categoría si es que tiene algún descuento, si es que tiene alguna promoción o algo importante que queramos que conozcan.
+
+5:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Es un giro banner?
+
+5:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea ¿Hasta cuántos puede tener ahí? Aquí uno.
+
+5:57 - Unidentified Speaker
+¿Solo uno siempre?
+
+5:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Aquí uno siempre. Ok, porque Chris me dijo que en los giros, no me acuerdo en dónde, había que máximo 5 y que no podías agregar más. Y Chris me dijo, no, ¿debo poder configurar los que yo quiera? Nada más para que me digan ahí eso. O sea, me dijo, no lo limiten, porque si al rato les dice, mete otro más y mete dos banners, ¿sí?
+
+6:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Si ya tienes esa parte por negocio o esa necesidad, ¿está bien? Nosotros le damos a uno por lo que hemos visto pero si la necesidad de negocios hasta 5 porque ya saben que os pueden ocupar. Nos llevamos hacia documentación. Sí, sí, sí. Luego de eso vienen estos cards para tratar.
+
+6:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Eso es imagen completa, ¿no? No hay títulos, subtítulos, nada. Imagen y link hacia dónde te direcciones. Porque Adri justo quiere que se documente eso. Sí, está bien. Todo lo que tenga.
+
+6:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Justo, ya las siguientes son como cards para poder posicionar promociones específicas de las categorías de nivel 2 que vivan en la categoría seleccionada. En este caso, como es moda, estamos ejemplificando que tengo categorías en mujer, en hombres, en niños, en bebés. Ya tenemos identificado un mínimo de esas tarjetas y un máximo recomendado. Y aquí sí, por recomendación y por cuestión de SEO y demás, sí se recomienda que sea de imagen y arriba sea el texto, el texto tanto para la promo como para la categoría.
+
+
+
+7:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, es imagen más 2x1 es como el título de la imagen y la categoría de abajo.
+
+7:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es correcto.
+
+7:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+La categoría se jala de lo que yo pongo, si yo pongo esto me redirecciona a categoría tal, ese es el nombre que se tiene que poner. Es correcto.
+
+7:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y luego vienen más descuentos de otras categorías que a lo mejor no son tan relevantes como los primeros que queremos. ¿Hasta cuántos puede componer arriba? Hasta arriba, según yo, tenemos ocho y el mínimo tenemos tres.
+
+8:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ocho, mínimo tres. Si hay menos. No se presenta. Se oculta ese y se sube. ¿Hay un ver todo o algo? No hay nada.
+
+8:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Aquí si habíamos puesto como este indicador para que el usuario pueda deslizarse. Pero no vemos necesario un vertical ¿Vale? Porque realmente no rebasamos a que sean muchos.
+
+8:29 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Y si son tres? ¿Se muestra en medio o pegado a la izquierda?
+
+8:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ya está el caso de uso por ahí Odi, se muestran los tres centrados. Casi todo lo estamos centrando para que no se rompa, no se rompa ¿Vale? Y luego están justamente estos como Cards igual para las categorías etc. Aquí sí en imagen ya viene pegadito y descuento para que no nos metamos ahí a cuestiones de código. Lo único que tiene que hacer es que este Card lo integra a esta imagen y el nombre de la categoría.
+
+
+
+9:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿La imagen es de la misma categoría? Sí. Porque cada categoría tiene su propia imagen. Es nada más poner qué categoría quiero y ya. Mínimo cuánto y máximo cuánto.
+
+9:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Mínimo, ya estaba en tempeadas en 3, máximo se fueron a 12.
+
+9:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Máximo 12, ajá, nada más para que nos pinten cómo se ve con lo mínimo y cómo se ve con lo máximo.
+
+9:29 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, está bien. Luego viene la adaptación en horizontal del evento. ¿Ese evento? Ese evento que habías visto en home y que estaban como los 4 así 2 y 2, se hizo alargado para que reciba también Puede recibir hasta 20, 25 por lo que vimos en Amazon. Y la intención es que tengan un espacio como de algo que de verdad son productos que quiero superposicionar o que traigo en imperdible ese buen fin de Black Friday, de Cyber Monday, etc.
+
+ Esa es la intención de ese evento. ¿Quieres que, ese que puede ser como en Podría ser un Einstein pero tiene que ser como con este y con este cart más sintetizada.
+
+10:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces ahí nada más para que por falsa documentación me pongan esto que debe tener por detrás tiene imperdibles del buen que supongo es como título del título del componente y luego adentro todas las puede ser recomendaciones Einstein o este podría ser que pongan los 12 productos como tal que queremos ver ahí?
+
+10:40 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Si, los 12 productos que quisiera justo mover Chris porque sabe que mejor no se han movido o porque sabe que venden mucho.
+
+10:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y es la imagen del producto que lo que se tiene que mostrar nada más es imagen del producto, el nombre del producto, el precio, la promoción, precio tachado. Si tiene más de dos productos promociones, ejemplo, si han dado cuenta que todos, casi todos dicen envío gratis. Sí.
+
+11:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Se pinta?
+
+11:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+No.
+
+11:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+En este no. Para poner nada más que se solo se pinta en que la todas las promociones excepto envío gratis y qué más. ¿Qué pasa si hay una internacional?
+
+11:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+En este tipo de cartas. Tampoco se pinta. En los cartas generales de del producto cart, si abrigan estos que son como sintetizados, de que la etiqueta ringa dos por uno, el descuento y el tachado del precio original. Eso sí, es importante que lo pongan.
+
+11:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Solo es una promoción que no sea envío gratis, no etiquetas internacionales. ¿Qué más etiquetas internacionales? El préstamo. Ajá, no se muestra el préstamo Total Play. ¿Qué pasa con las variantes? Tampoco. ¿Tampoco se muestra? No. Pinto la máster.
+
+12:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, la versión mínima. Esa versión mínima de ACAR.
+
+12:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ahí tenemos una regla, solo para que me digan cómo va a funcionar. Cuando es un producto con variante, la regla es que siempre se muestre el precio más bajo. De la variante. De la variante, del producto. Entonces, y te tiene que llevar a esa variante específicamente. Entonces, nada más para que me digan, me pongan en el es que se tienen que mostrar la imagen y el precio del producto cuando sea variante.
+
+ Porque como no vamos a mostrar abajito que son variantes, entonces nada más para que ellos, para que cuando probemos no tengamos el tema de que si muestran los variantes o que se está mostrando una imagen que no es porque ahorita no se está pasando.
+
+12:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea si tema fuera Por ejemplo, este crossbody. Este crossbody existe en rojo y en blanco. El más barato es el negro. Si la lógica es mostrar el más barato y mostrar sobre los precios. Aquí tengo que especificar que cuando se trata de variantes se muestra la imagen de la variante que corresponde al precio más bajo y que el momento en que yo haga clic en el PDP me tiene que mostrar eso.
+
+13:21 - Unidentified Speaker
+Ok, hecho.
+
+13:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, correcto. Y aquí no va a tener, no vamos a agregar al carrito directamente, sino hasta que le des click y te lleve a la PDP.
+
+13:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Por lo que veo. Pues es lo que esperamos. O sea, este no podemos meterle más elementos. La idea es dejarlo sintético para que evitemos cargarle a ese componente. Si necesitáramos, para eso tenemos este otro carrito.
+
+13:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, nada más para que, yo no sé. O sea, qué tan fácil es. Me hace sentido que si hay productos con variante, pues para eso tendrías que tener el comportamiento de ahora seleccioname la variante y bla, bla, bla. Y si no, pues ya te lleva a la PDP y ahí ya sabes todo. Está bien, o sea, si les preguntan a Belle, podría ser eso una solución de por qué no lo estamos dejando desde aquí agregar. Que, pues no sé, el comportamiento.
+
+ Porque para ti es otro. Para nosotros es un clic más, llevarnos a la PDP y agregar al cartel.
+
+14:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+A ver, lo que yo puedo resolver es poner el ícono de más, agregarlo, que todos esos carts tengan ese ícono, pero estamos nosotros sumando un esfuerzo a ese cart. La idea es que ese cart sea más bien como la presentación de las ofertas. Y ya en PDP, si hay configuraciones extras, se hagan ahí. Sí, hay un poquito más.
+
+14:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Hay más validez. O sea, el tema es no darle más clicks al usuario.
+
+14:55 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que, ¿sabes también por qué no está ahí demás? Porque tengo entendido que ese evento, cuando lo diseñaste, son productos y categorías. Entonces, si era una categoría, ¿era cómo lo agregó?
+
+15:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pero ahorita no se puede combinar. Ahorita hay dos cosas. Es un Einstein, lo único que Einstein puede hacer es recomendarte productos, categorías. Entonces no va a haber una combinación de producto, categorías.
+
+15:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ustedes lo sacaron así, lo sacaron en el ejemplo de Amazon y Amazon tiene este evento con los productos. Solo es el promo realmente principal, su nombre, su imagen, esa es la versión más mínima.
+
+15:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Y en vez de eso es la combinación.
+
+15:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Todo lo demás.
+
+15:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y aunque acá conviene, con un vento.
+
+15:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Aunque aquí convives con un vento.
+
+15:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y aquí hay productos. Y hay algunos. De hecho, mira, si te das cuenta en el CD, en los CDPs. Está así el botoncito de agregar en estos. En efecto. Pero acá no.
+
+15:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, nada más para que veamos si sí nosotros queremos ese comportamiento de un click más, ¿No? Y la combinación de producto categoría se me haría raro porque aparte que nadie configure para cada CLP o sea hay que ver también lo operativo porque o sea catálogo tiene que entrar al page y lo más fácil es por carrusel Einstein de qué categoría tal o de promoción con promociones y Einstein se encarga de jalar todos los productos y claro hay que poner una regla que Einstein no repita los productos.
+
+ Dos vestidos iguales. Entonces, ¿por qué son productos similares o lo están vendiendo diferentes tiendas? Entonces, no me pongan dos productos iguales, ese es uno. Y la otra es combinar categorías, un producto no es posible porque ACE no te da esa recomendación.
+
+16:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Justo, o sea, no es combinarios en el mismo, más bien el evento debe poder recibir categorías, O productos.
+
+17:07 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pero aquí solo son productos.
+
+17:09 - Unidentified Speaker
+Ah, exacto.
+
+17:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Como es un carrusel, o es productos o es categoría. Y si es categoría nadie los tendría que configurar para que dejemos eso especificado, ¿no? Sí. ¿Y hasta cuántos recibe?
+
+17:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+12, ¿no?
+
+17:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, eso está en 20, 25 en Amazon dependiente.
+
+17:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+OK, duda. Como es de Einstein, si trae más, ¿No vamos a poner un ver todo para que nos mande como un tipo página de resultados?
+
+17:40 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Aquí estaría la piechita para que los veas. Este tendría que recibernos el ver todo de este carrusel.
+
+17:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok, nada más para que se especifique. Si le damos click en ese chevron que nos manda un ver todo y cómo se va a ver hasta arriba va a decir y perdibles del mes o simplemente va a mostrar todos los productos con el icono de agregar. Y en ese como de resultados si ya es un producto con variante voy a seguir viéndolo igualito como acá o ya voy a ver la caja completa de cómo va a funcionar cuando me lleve hacia pantalla.
+
+
+
+18:15 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Cuando me lleve del producto a su pdp, ese es pdp, el pdp se sigue comportando normal. Este Chevron que estamos ocupando acá arriba va a ser la función justamente de un ver todo si es que ese Einstein rebasa los 20 que estamos recomendando. ¿Qué tendría que hacer si yo doy click? Tendría que irme a la página correspondiente que abarque los imperdibles del mes. Estos son todos los resultados.
+
+18:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces eso es lo que sí hay que documentar de alguna manera para que sepan a dónde te va a llevar aunque no pongamos el firmo con la pantalla. Ya sabemos cómo es porque al final ese es siempre el tema que en no te está llevando, pues, si tu documentación no decía. Entonces, para evitar eso, siempre tenemos que poner a dónde nos lleva y qué tiene que mostrar. Si ya lo, ya tenemos cómo es. Y ese, ah, sí, hay otro chevron, ¿no?
+
+ Es para navegar entre los productos hasta el 20. Cuando te llegues hasta el 20 o 24, lo que recomienden de lado, otro lado me pone el mismo churrón para regresar.
+
+19:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Hacemos el caso de uso para que lo tengas contemplado y lo llevamos para la documentación.
+
+19:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, aunque sea en la documentación, nada más que se vea como vamos a ver.
+
+19:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Vamos a ver si lo vamos a certificar para que no haya dudas. Igual página debe tener que exhibido para recibir y los Einstein normales que ya es duda. Qué pasó?
+
+19:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ahorita que vi lo de patrocinado, si arriba el tenemos un producto promocionado o exclusivo en imperdibles del mes, en esos casos, ¿qué pasa?
+
+20:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+No tenemos todavía configurado una varia con un producto de una Super Promo. Tendríamos que ver si lo levantamos y cómo va a convivir con el resto de los elementos.
+
+20:15 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Nada más para que se lo lleven, no ahorita, no es para el entregable de ahorita, porque ahorita ni siquiera tenemos eso. Todavía no tenemos lo patrocinado. Pero promo exclusiva, ese ya lo tenemos, ¿no?
+
+20:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pero con la variante del cardiac, no en ese.
+
+20:31 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Cuál va a ser el comportamiento de ese? Y si ustedes deciden, si tiene patrocinador inclusiva. No lo pido. Validemos porque, Chris, esas son las cositas que sí le interesan mucho, ¿no? OK. Bueno. Bueno, hay más carruseles en este.
+
+20:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pueden traerse información de tiendas oficiales.
+
+20:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ese ya le expliqué yo a Adri, el de lo más visto, pero nada más para corroborar con ustedes, es que te permita, y creo que lo mismo, ¿no? Que te permita configurar el Primero, ¿va en el Facebook?
+
+21:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Y el segundo, ¿patrocinado?
+
+21:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y el segundo, ¿y patrocinado o no? ¿Debe tener imagen o video? ¿Y título o es parte de la imagen? No.
+
+21:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Ahí sí va a un título por default del sistema. Del sistema.
+
+21:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Porque, Cristian.
+
+21:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pero también lo documenté para que ese mismo componente se pueda mantener el texto encima o sin texto en caso de que son videos.
+
+21:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, sí, porque justo Chris lo que le dijo a Adri fue que es una imagen pura.
+
+21:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+No, bueno, es que están los dos caminos, pero si se les hace más sencillo que es una imagen pura, quitemos el texto de arriba del conjurete.
+
+21:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y que es imagen pura.
+
+21:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y la imagen tenga todo el dato que quiera tener de título o subtítulos. Que sepan porque eso fue lo que le dijo.
+
+21:55 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que aquí mucho de cuando hemos hecho la pausa decir y las recomendaciones que hace el texto de este código, es para que les ayude realmente, o ayude realmente al posicionamiento de ese SEO. No leen lo mismo el buscador cuando metes imagen con su metadata, que cuando metes imagen, metadata, y aparte hay un título que te ayuda a dar esa prioridad en jerarquía.
+
+22:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces nosotros sí hay que documentarlo como lo queremos, ya si Chris le pone o no un...
+
+22:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, eso ya está documentado. Sí, eso está bueno. O sea, decir, el título es opcional, ¿no?
+
+22:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Así como documentaste. El ver todo igual nos lleva como una pantalla de resultados.
+
+22:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Nada más es lo único que me pone arriba, que ya me enseñaste un ejemplo.
+
+22:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Tendré que irse ahora a este vertado. Ahora no, de algo así que sea todos los productos por ejemplo, justo yo más visto tantos de tantos productos y te muestro.
+
+23:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y se va a repetir, o sea mi duda es ejemplo, tú vas a poner donde dice abrigos lo más visto y abajo dice otra vez lo más visto o simplemente ya me vas a dar la pantalla de resultados sin ese título y sin ese vertodo.
+
+23:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que este vertodo es Este justo es el caso que estamos armando que vengo de moda, mujer, ropa, abrigos. En este caso por ejemplo que todo estamos estamos hablando de resultado limpio, la PYP y las recomendaciones ya no ya metas un carrusel de lo más visto si vienes de un lo más visto para complementar tu loco de más, ese ver todo, ese ver más, es más bien dame la lista de productos y dame un PYP ¿Esa imagen de PLP puro de tres páginas de resultados, ese todavía no está acá?
+
+
+
+23:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No, no lo tienes. Ok, nada más para que lo contemplen, porque sí es necesario que sepamos cómo lo vamos a mostrar. Cuando me lleves a un ver todo, el título y todos los resultados. Ok. Y yo creo que vamos a poner lo mismo, esa yo me la llevo, que este, que la paginación es mismo antiguo. Tiene un nombre que se va cargando, conforme vas scrolleando. Entonces, nada más es de primera instancia, lo que sí necesito de ustedes es la recomendación.
+
+ ¿Cuántos productos me tienen que mostrar por default? Y cada cuánto se va a ir cargando. Te explico. Se supone que es de 20.
+
+24:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+De hecho, si llegara a pasar algo o a trabarse algo, siempre es recomendable que tengas un botón de ver todos los resultados por si hay algo de carga y empiece a cargarse coincidentemente de 20 o de 20 y 20. El botón está solamente si por cualquier cosa tu internet se traba mientras estás scrolleando o scrolleaste muy rápido, tener como llamas los productos.
+
+24:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok, eso también lo van a notificar. Ese comportamiento de paginación también, ¿no?
+
+25:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Luego terminando, pues igual hay más carruseles Einstein que podrías tener.
+
+25:09 - Unidentified Speaker
+Son puros carruseles Einstein que tienen el mismo comportamiento, ¿no? Justo.
+
+25:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Los que nadie quiera correcto y en qué momento mostramos todos los productos todos los productos normalmente es cuando ya llegas a algo más fino como no sé abrigos como que en tu último nivel voy a mostrar los todos los productos de ese categoría en la paz y pasa si se dan cuenta de lo que nos acabas de mencionar al mercado libre es, te cargo 20, si tú quieres ver más, te voy cargando más a este nivel.
+
+
+
+25:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pero son productos destacados, significa que es Einstein. O sea que no te muestro productos de esa categoría aleatorio, sino siempre Einstein, lo que recomiende Einstein de esa categoría. Sí. Ok. Entonces nunca te va a mostrar por default todos los productos hasta el último nivel.
+
+26:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, en el último nivel tendrían que venirse todos. Ok. Y también, o sea, incluso en el último nivel puede pasar que por performance, por el que quieras, nos está haciendo una carga rápida. Inicialmente seguimos ese comportamiento de esos 20. Y te dejo el botón, si tú como sistema ya te tardaste, te dejo el botón para que tu usuario me ayude a destrabar y cargues. Ok. Que va cambiando entre niveles.
+
+ Entre niveles idóneamente tendrían que hacerse más pequeños los facets. Va cambiando también y este copy de cómo vas entrando a la categoría y presentando la categoría?
+
+26:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Nivel 1 ya lo vimos. Nivel 2 también es configurable. Arriba te aparece el nombre de la subcategoría. Ese copy es configurable o ese copy debe, o sea, siempre una categoría o subcategoría va a tener copy?
+
+27:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Debería, hasta que llegues a la mínima expresión, ya nada más es decirte estás viendo tantos resultados de tantos parámetros.
+
+27:11 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+De la segunda del segundo nivel en adelante antes del último nivel siempre debe tener un copy. Sí. Y luego en el último nivel no hay copy sino el número de resultados. Sí. Ok, nada más para que luego nos lo llevemos en back, supongo que a nivel categoría deben configurar eso para que no, o sea, no lo configuren ahí Ok.
+
+27:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y nada más es importante. Si alguno no lo tuviera, se sube. Justo. Para no ponerle traba ahí a comerse. Si no tienes este copy, no existe ese sub-diseño. Lo que sí es importante es que te traigas el nombre de en dónde estás para ubicar al usuario.
+
+27:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Cuántos caracteres puede aceptar y cuántas líneas?
+
+28:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Máximo dos? Estamos viendo que en Attitude, máximo de una línea para no cerrar el carácter. Y en el cuerpo hasta dos líneas completas. Con eso hay verdad de que estas líneas en mobile cambian a cuatro o cinco líneas, ¿no?
+
+28:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+De dos pasan a cinco.
+
+28:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Si rebasa dos líneas. Tendríamos que empezar a ver los puntitos.
+
+28:26 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Para que lo dejen comentar. El punto anterior en la paginación son Entonces quieres que corrijamos eso para que se muestre en 24?
+
+28:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+En estos grids, en estos grids son justo los productos que ya corresponden a mujer. Tendrían que ser los que queramos mostrar. Normalmente como yo me menciona Amazon o MercadoLibre te dicen productos destacados? Quiero suponer que es porque es lo que más venden en esa categoría.
+
+29:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, por eso yo te decía, si productos destacados es una recomendación de ciertos productos, es Einstein. Ok. Entonces ese Einstein es que si hay que te lo vaya cargando de 24 en 24. Está bien. No vamos a poner que nos muestren todos los productos de la categoría, sino más bien es lo mismo. Recomendaciones, para productos destacados y a ver, tienes diferentes recomendaciones, ¿no?
+
+29:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, es que tengo, puedo tener productos destacados para vestir este grid. Exacto. Yo lo puedo tener en carroceras. Algo, el modo que vamos mucho, este complemento Tuyuk. Vemos un volver a comprar. Exacto. No.
+
+29:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, ese volver a comprar. Y no lo hemos publicado, ¿no? ¿O sí? No. ¿Por qué? ¿Quién me interrumpió?
+
+29:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Porque estaba en restaurantes.
+
+29:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Si es que se volverán a comprar está complicado. A ver, primero de arriba. Tenemos que dejar que necesitamos un carrusel, un carrusel que es el de abajo, en línea, entiendo que es como línea horizontal, ¿no? Y máximo cuántos me dijiste?
+
+30:15 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+El Einstein nos había dicho Rafa que normalmente los manda a estos a 15. A 15, ok.
+
+30:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+15 y de él ver todo nos manda a la página. Necesitamos otro carrusel que también es Einstein. Ellos los nombran. Lo que hace Adria es decir lo más visto Einstein, carrusel de, carrusel, este es que carrusel horizontal a 15 para que nadie lo identifique. El otro componente de abajo, el de productos destacados es carrusel Einstein y grid de 24 productos horizontales, vertical. Así lo documentamos porfa y poner arriba es el título y cuántas líneas cuatro, tú lo que dices cuatro y para llenar a 24 productos.
+
+ Tendrían que ser seis.
+
+31:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ahorita tenemos cinco.
+
+31:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Cuatro en seis y dejar el de ver todos los resultados que nos lleve a una página ¿no? De resultados. Así es como va a funcionar.
+
+31:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+En este tendré que cargar, aquí tendré que cargar yo hacia abajo y ojo es que hay dos comportamientos. Si yo doy click en el botón tendría que irme a cargar hacia abajo. Hacia abajo de 24 en 24. Es correcto. Ok. Si yo doy click en este ver todo, en este ver más, perdón, nos vamos a la página.
+
+31:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok. Eso es importante, que se documente ese comportamiento y que esa carga sea progresiva de 24 en 24 para cuando es un carrusel de Einstein en Grid de 24 productos.
+
+31:51 - Unidentified Speaker
+Ajá.
+
+31:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, nosotros le llamamos así a ese componente para que Adri identifique. Cuando nadie entre al page, ¿qué va a hacer? Quiere un carrusel de Einstein, grid 24 y vertical. Y va a poner carrusel Einstein, productos destacados. Esto lo configura, o sea, les comento cómo funciona para que sepan. Rafa entra a Salesforce, configura productos destacados, categoría tal, y ancla una categoría o subcategoría.
+
+ Y entonces, ya, eso hace Rafa. Y luego Naye entra a Salesforce, entra a Page Designer, Entonces, literal, es como una HTML que va configurando y pone, en este grid, nombre, tipo de carrusel, es un grid de 24 vertical, y escala la configuración de Rafa. Entonces, ya cuando carga aquí, ya carga a todos. Y entonces, ese comportamiento, ver más, no es de nadie. Ese es el que nosotros tenemos que documentarle a sistemas a donde te redirecciona.
+
+ Y el de ver resultados tampoco es de nadie. Ese ya es de TI que me ponga el comportamiento de ese botón para que vaya haciendo la carga progresiva hasta lo que tengamos, ¿no? O sea, si tienes 23, pues se va a cortar y no nos va a ver, vas a ver solo tres y vas a tener un espacio vacío. En que eso vale la pena comentarte, ¿no?
+
+33:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Que si son 23 no existe ese botón de ver más abajo.
+
+33:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Exacto. No debe existir ese botón. Incluso si son 25 entonces que le doy clic y nada más va a mostrar 1 y 3 vacíos, 3 espacios vacíos. ¿Están de acuerdo? Sí. O ese 1 se va a poner en medio. Sí, decirte exactamente qué va a pasar, ¿no?
+
+33:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Cómo se muestra ese 1.
+
+33:39 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ese 1, ajá. Porque si en todos lados estamos dejando que cuando es menos lo pones en medio, ese 1 lo voy a poner en medio o lo voy a poner a la izquierda, a la derecha. ¿Qué vamos a ¿Vale? Exacto, ustedes definan, pero para que vean todo ese comportamiento es importante, ¿Vale?
+
+33:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Y valdría la pena considerar, por ejemplo, si van en función de Einstein, que a lo mejor no traiga veinticuatro productos o más, sino que traiga menos, ¿Cómo debería de ser el comportamiento del script? Entonces, siempre vamos a buscar que se muestren, si son, no sé, diez productos que me va a recomendar ahí, nada más mostrar ocho, para que se vea ¿Valdría la pena como oportunizar en ese escenario?
+
+
+
+34:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+De acuerdo a la recomendación de ellos, si para ellos no hay tema, que los diez se muestren ocho y luego dos abajo. ¿Pero esos dos hacia dónde se alinean, hacia el centro? Más bien decirte.
+
+34:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Vea, no tienes esa recomendación. Decirte exactamente qué pasa, ¿No? O sea, si ese un seroproducto, por ejemplo, solo hay uno por de 24, ¿no? Hay que mirarte también cómo se ve si es algo que rompe a ratito ya que no la hace perfecta. ¿Qué pasa? ¿Qué pasa cuando no cumple el mínimo que estamos? Y ¿qué pasa cuando el número rebasa el mínimo pero no alcanza a completar otra carga completa? Y así cubres todo el espectro del caso de eso.
+
+
+
+35:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y que ustedes validen a nivel experiencia de si conviene mostrarlos mucho o no. Sí.
+
+35:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y yo además son creo que bueno antes pues que estaba estos están muy estabilizados o sea las tiendas o sea las marcas no hay mayor.
+
+35:26 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, lo único que sí también documento por ejemplo ya ven que les decía hay productos que tienen más de una promoción entonces ya ven que decíamos envío gratis si se dan cuenta hoy te recomiendo todo de envío gratis. Y me acuerdo que con Iván dijimos, no hay que mostrar el envío gratis.
+
+35:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, está IPDP.
+
+35:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, está IPDP. Entonces, eso sí también hay que ponerlo, ¿vale? Para que lo consideren. Ya está documentado. Según yo, ya. Pero para, ajá, 2 por 1. Y a veces tiene 2 por 1 más porcentaje de descuento. ¿Dónde se ve ese porcentaje de descuento? Configure una CAF completita. ¿Sí? O sea, esas 2 por 1. Uno más porcentaje de descuento. Para tenerlo allí, o sea, nada más como referencia. Este, en el ver más, por ejemplo, en el, no, no, me equivoqué.
+
+ Es en ese, en esa carta tiene eso, donde se ve el precio tachado. Falta el precio tachado. Creo que sí hay uno, pero por ejemplo, arriba, arriba tienes un atachados, pero si te das cuenta le quitaste el de préstamo TotalPlay. Cuando aparece un préstamo TotalPlay es porque todos lo tienen. Todos los productos. Sí, porque dice N meses de setup con préstamo TotalPlay. Significa que aquí también lo va a tener.
+
+
+
+36:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+A menos que todos estos productos destacados, con uno solo de estos productos destacados que tenga préstamo TotalPlay, todos lo van a tener. Sí, porque es porque, no porque producto.
+
+37:05 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+El producto aplica. El producto aplica porque... No es independiente del producto.
+
+37:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, todos los productos, cuando el usuario tiene su préstamo con total préstamo, todos los cartas tienen que tener activo el préstamo.
+
+37:19 - Unidentified Speaker
+Sí.
+
+37:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y tenemos una regla.
+
+37:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Solamente los que sean mayores a 50 pesos. Sí, hay una regla que te activa la opción de plazos.
+
+37:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Si no es el préstamo.
+
+37:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Por ejemplo, aquí está Si ves, hay uno de 500 que sí trae la leyenda y hay otro de 15 que no lo trae.
+
+37:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Porque son 50 pesos. Pongan un producto de 50 pesos, es por eso. No lo tiene porque el préstamo no se activa. Bueno, sí puede comprarlo con préstamo, pero no a plazos.
+
+37:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Entonces, ¿qué pasaría si ponemos un precios bajo el caso, soy cliente de TotalPay, me va a aparecer préstamo TotalPay, pero no NMS a tantos pesos o qué me va a aparecer?
+
+38:12 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sin préstamo TotalPay. Sin la leyenda. Sin la leyenda. Ok. Ok. No, y saben que TI es muy literal. Ok. Entonces es así de aquí me pusiste uno y no lo tiene, entonces emitemos. Y sobre todo no puedo porque es una peleadera de cuacote.
+
+38:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Entonces estoy entendiendo que TI no tiene como actualizadas todas las reglas. Si las tiene. Pero por sus calzones y mi diseño va así, te voy a decir. A veces son literales cuando les conviene.
+
+38:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces cuando hay una falla y para no echarse la culpa que es una falla nos pueden decir es que tu diseño Entonces, nada más pongan en el ejemplo ese, cámbiale nada más el precio. Por recomendación, Lodi, y para entender un poco este caso.
+
+39:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Nos recomiendas armar algo específico que diga cliente total susceptible a préstamo versus cliente explorador o qué hacemos para resolver ese caso? Porque justo para entregar.
+
+39:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Nada más es una nota. Préstamo total. Lo que hace, hace UXM. No necesariamente lo tienen que hacer. Ponen una card y ponen todos los componentes de, todos los elementos de esa card y ponen la no, el préstamo total que hay en ese elemento solo Listo. Cuando Ese solo aplique. Cuando apliques de acuerdo a tus reglas BAC.
+
+39:44 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ok. Ajá. Ok, así nos curamos es el cuarenta y ocho casos.
+
+39:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, sí, no, no.
+
+39:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Igual si tienes, te paso ahí una tablita que habilita los plazos. Se activa en los tres plazos a partir de ciento cincuenta. Ok.
+
+39:59 - Unidentified Speaker
+Cincuenta para ese préstamo total. Ciento cincuenta. Y ciento cincuenta activa el.
+
+40:03 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+A partir de arriba de ciento cincuenta tendríamos que ver la leyenda, ¿No? Y es menor a 150, entonces tendría que mostrarse si sale bien.
+
+40:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ok. A ver, entonces lo armamos de una vez.
+
+40:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Si aquí yo tengo, este cuesta 150.
+
+40:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+A la vez, déjalo como está.
+
+40:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok. Déjalo como está.
+
+40:27 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y más bien, cámbiale a ese y ponle 150.
+
+40:31 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Qué barato. Nomás así 150.00. Y la regla de los centavos, ¿todos tienen centavos? Sí.
+
+40:39 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+nosotros no le vendíamos. ¿Puedes subirle Jess? Tengo otra duda que esto es parte de otro proyecto, pero veo que ya tenía ranking esta, estos productos. O sea, tienen resellitas.
+
+40:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Que esta viene que dejarlo, no lo van a pintar porque todavía no existe el componente. No existe el componente. Pero nosotros ya lo estamos cerrando.
+
+40:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Ya lo tenemos que ir consiguiendo para la PLP.
+
+41:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Para la PLP.
+
+41:03 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Yo tengo una documentación que me dice el UX de acá. Se los voy a pasar. Ellos hicieron bench y todo. Pero sí, quédense, los paso y ustedes validen si es el comportamiento esperado o no y tienen todas las pantallas de, pero es de app.
+
+41:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ustedes validen. ¿Sabes qué pasa? Que justo creo que una de las cosas que traemos ahí en Backlog es, o nos pidió Anabel, es ese PDP considerando todo lo de préstamo, pago a plazo, etcétera. Entonces, si también ya tienes esto de creo que sería bueno ver cómo lo vamos a manejar.
+
+41:40 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Yo ya lo tengo para Amazon. Se los voy a compartir, si les hace sentido, si se explica y si no, no.
+
+41:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Tienen todo. Solamente tiene ese bench o si se trabajó la maqueta.
+
+41:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ya tengo el diseño.
+
+41:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ya tengo el diseño.
+
+41:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ay, es que eso no se apresura.
+
+42:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Uf.
+
+42:03 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces eso y la otra que les iba a decir, ese más, si ven, pues nosotros tenemos un comportamiento en que cuando es variante le ponemos Pero sí. Según yo, lo que ustedes proponían, o no sé qué, con este hybrid, es ese más, cuando es variante, te activa un pop-up para que tú selecciones las variantes, ese comportamiento. Si ya vamos a dejar el más en don, de una vez métalo, por favor. OK.
+
+42:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Porque necesitamos.
+
+42:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Cerrar con lo de PDP. Y también esperaríamos que cuando entreguemos PDP, les entreguemos cuál es el comportamiento. Del carta de los puntitos?
+
+43:01 - Unidentified Speaker
+No sé.
+
+43:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Va a tener puntitos o va a tener más?
+
+43:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, ahorita no hay ni uno de puntitos porque dejamos pendiente cómo iba a ser ese comportamiento. Yo lo que sugería es que si era el pomo, que te mostrará como un PDP dentro del pomo y te mostrará las configuraciones que tienes que hacer para evitar tener que ir a una PDP y hacer la configuración desde la CLP.
+
+43:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+El comportamiento es que no te agregue a reto antes que tú selecciones la variante. Entonces. Porque si ya vamos a entregar esto.
+
+43:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Si ves relevante con este bonche que se va, que hagamos eso.
+
+43:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Yo sí, y si quieren dejarlo como está actualmente, sí sugiero también que lo pongan los puntitos y después una mejora. Pero a mí me preocupa mucho porque es un tema lo de las mejoras.
+
+43:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Lo van a enfilar hasta 2028.
+
+43:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Tú cómo ves? Una vez lo trabajamos y que se vaya el lunes con esa documentación.
+
+43:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+es el que era lo más documentado, o sea, para respaldar todo esto. Porque si lo mandamos así, van a salir todos estos detalles y se va a volver a tocar. Lo que voy a chicar con Alex es cómo diferenciarlo. Porque, por un lado, tenemos lo de los facets, ¿no? Ahorita se va a sustituir con un texto genérico y ya está respaldado con el mapeo que nos mostraron. ¿Cuáles son los facets que ya se pueden habilitar?
+
+ ¿Cuáles están pendientes? Pero estos variantes, pues, ya los podemos ir cubriendo. Con documentación, ¿no? Ahorita estoy viendo los personalizables en la app. Por ejemplo, están estos tenis. Y si tienes los tres puntitos, pero te manda directamente a share el PDP. Ajá. Igual, Laurita, en web así está funcionando.
+
+44:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, que web así funciona. Por eso les digo, si lo vamos a verificar con el comportamiento actual, pues dejémoslo con los puntitos.
+
+44:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Yo me esperaría algo de los puntitos, porque primero me gustaría resolver el PDP para saber cómo va a ser el comportamiento si lo presentamos con un poco es decir, cuando se levante el pop, ya tendríamos que tener mapeado los préstamos.
+
+44:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+El pop ya tiene que estar cubrido.
+
+45:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Ya debería de.
+
+45:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí. Sí, vale, porque sí es importante para nosotros el comportamiento. Por ejemplo, en este día hemos tenido un tema con Rafa, porque hay productos que tienen variantes y cómo los detectamos, porque tienen los puntitos, y los productos es el mismo producto, no tiene variante y tiene más. Entonces, pareciera un error. No es un error. Lo que pasa es que el seller cargó producto con variante y producto normal sin variante, pero le puso todas esas configuraciones, esos atributos y pareciera que, pareciera que es un error y no es un error.
+
+ Entonces, esa es la forma que nosotros lo detectamos. Y ahorita, si les mandamos eso, me van a decir, pues, no es un error.
+
+45:45 - Unidentified Speaker
+Así tú dices.
+
+45:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Entonces, tu recomendación y por lo Entiendo. Entonces, si vamos a mantener el comportamiento, hay que ajustar con los puntitos hasta que definas PDP. Sí. Ahorita no tenemos nada porque justo se va con el comportamiento que quisiste actuar.
+
+45:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, cuando le das a los puntitos, te manda hasta PDP. Y en PDP tienes que hacer la configuración y después agregar a carrito. La propuesta que yo hacía es que cuando le decen más, no te saque de la página, sino te manda un pop-up. Y en el pop-up hagas la configuración, terminas de mandar carrito y sigues en CLP. Eso es lo que hizo Hybrids. Ajá. Evitamos que mandarlo a una PDP, eso ya le perdimos la ruta de dónde estaba.
+
+ Entonces, yo esperaría hasta que PDP esté cerrado y después levantamos la propuesta de los 3 puntitos. Por eso, ahorita, desde Home, sí quité todo lo de los puntitos por petición de Iván. Sí me dijo Iván, ¿sabes qué? Quita lo de los puntitos hasta que definamos cómo va a ser ese comportamiento.
+
+46:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, pero pareciera incompleto.
+
+46:44 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí. Entonces, ahorita, para Eoke, y que no se perciba como incompleto, sí tendría que haber productos con puntitos. Yo pensaría. O sea, hay de dos. O sea, hay de dos sopas. Justo, lo que dices. O sea, hay de dos sopas. Si no vamos a trabajar ahorita esto de PDP porque nos falta esta definiciones para que desarrollo no te lo regrese, se vaya con este mix de puntitos y más. Si vamos a meter de una vez esta mejora con todo, que implica meter el PDP, podemos conservar el más completo y listo.
+
+ ¿Cierto? Son esos caminos que tenemos y nosotros elegimos con cual nos ahorcamos al momento de definir.
+
+47:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, y la otra, la tercera que no me encanta es, lo entregamos así, pero lo que vamos a documentar es un caso de entrega. Si el producto es variante me tiene que llevar a la PDP, si no es variante me tienen que alegar al carrito. Es un comportamiento y que no es a nivel de diseño. Y ya cuando entreguen PDP, entonces documentamos ese pop-up. No me encanta, pero esa es la otra opción. O sea, a nivel escrito te va a decir qué comportamiento, pero a nivel diseño no te voy a dejar ni uno ni otro.
+
+ Cuando lleguen a ese punto de que entreguen PDP, que tendría que ser prolongado esa entrega, pues ya les decimos, ahora sí te pasa el comportamiento completo. Pudiera ser. Es un mix. Funcionamiento atrás en back sigue igual. Por en front, ya déjame el más para que no retrabajes tú el front. Eso es lo que yo pienso. Validen que puede funcionar más.
+
+48:26 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pero sí, más vale que lleguemos con algo hacia desarrollo.
+
+48:31 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Yo así le he hecho.
+
+48:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Con el comentario, con el warning de a ver, actualmente, déjenlo como está funcionando, pero seamos muy puntuales. Actualmente funciona de esta forma, se respeta y se manda a PDP y desde ahí se agrega carrito.
+
+48:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Más bien las variantes funcionan de esta manera, le mandas a PDP y ahí yo selecciono el comportamiento, bueno mi variante y después agregamos carrito. Las variantes con el más se agrega carrito. Ese es el comportamiento, se quitan los puntitos y ahora ya me va a dejar en fronte el más con el comportamiento actual de vaca.
+
+49:12 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, creo que Kevin nos está dando tres sopas, las dos que contemplábamos. La uno es ajustamos a que tengan más y puntitos. La dos es ajustamos más hacemos el ajuste en PDP para ilustrar ese comportamiento completo de inmoral. Y la tres es dejamos con el más especificando no me va a agregar al carrito va pdp y si es un se producto agrega sin el variantes carrito de manera limpia.
+
+49:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Yo así le he hecho y lo que he dicho es así está mi diseño y aquí te puse lo que debe hacer y ya cuando metamos pdp agregamos.
+
+49:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Hay comportamiento justo que con esa tercera opción te das da pie a decir oye ya funciona así te estoy poniendo este paso para que el usuario entienda. Es mejor y no mejor. Es correcto.
+
+50:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pues, Jody, estamos cada que levantamos un diseño documentando más y más y más cosas. ¿No sería bueno que en la documentación nos enfoquemos, por ejemplo, en las LPs, cómo van a funcionar los bases? Sí. Porque ahorita, por ejemplo, esa definición del cartel producto ya había salido desde Google. Entonces, otra vez vamos a documentar lo mismo y ahora con la exclusión de la variante del producto y hacer el comentario de los 3 caminos que hemos hecho.
+
+
+
+50:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pero qué LPs, Jody.
+
+50:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, ¿no? Porque ese LP del Home, pues ya lo entregamos, a lo mejor, pues ya lo han hecho. Y lo que van a hacer es esto, ¿no?
+
+50:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Entonces, entendería que si esto lo van a atender y se va con este comportamiento, en el momento en que te digan, ODI, Tomo y Home, tú ya vas a decir, yo que ya hicimos de comportamientos, de cartas, productos, tras, tras, tras.
+
+51:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No debe cambiar. Porque es genérico al final. Y ya matas o con eso se entendería que lo que definimos con anterioridad no va a ser.
+
+51:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Aunque tú ya tengas ahí ticket presentes no va a ser porque se definió acá. Y yo puedo agregar un comentario.
+
+51:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+En SLP le puedo poner que validen el comportamiento de las cartas de producto.
+
+51:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí porque creo que hay concern es actualizar documentación, ¿verdad? Que no creo, bueno, más o menos es un trabajo muy fuerte.
+
+51:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Y ver qué nos hace falta para documentar en este roche.
+
+51:39 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero de tu lado se toma entonces o tú nos ayudas a que como fuente de verdad se vaya tomando lo que definimos y que se va o que tiene prioridad para seguir a productivo.
+
+51:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, yo pongo este mismo comportamiento que vamos a poner aquí en SLP y los asociados. Para que hagan el mismo tratamiento a todos. Porque es el mismo, ¿Estás de acuerdo?
+
+52:06 - Unidentified Speaker
+Vale.
+
+52:07 - Unidentified Speaker
+¿Y a qué nos regresamos?
+
+52:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Qué revisamos? Ah, este es nivel uno, nivel dos.
+
+52:15 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Nivel uno cambia, ¿Están de acuerdo? Sí. Por lo que veo, nivel dos, nivel tres, todos los niveles intermedios después de nivel 1 y antes del final es el mismo comportamiento. Arriba lo de ropa, zapatos, eso es configurable por nosotros, los que yo quiera mostrar, hasta cuántos pueden tener muchos.
+
+52:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí y ahí tendré que activarse el comportamiento swipe para que vean.
+
+52:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Un chevron para saber que hay más o vas a poner como una categoría.
+
+52:55 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Cuando se cortan, sí, vamos a poner los truncos.
+
+52:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Para que me dejen esos comportamientos, es importante porque si no, literalmente van a ser incapaz, que lo que van a hacer es ponerles una segunda línea. ¿Qué podría pasar?
+
+53:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Entonces hay que definir cómo se va.
+
+53:12 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces pónganme, solo es una línea, ¿no? Si hay más, debe ser con el chevron, no sé qué, no sé qué, y hasta cuántos. Este, no sé si, porque nadie va a poner todo, Así que no, ¿qué queremos? Más bien, ¿vale? Y es sin imagen y es solamente el nombre de la categoría. A ustedes no les importa, pero yo tengo una regla de que aunque el nombre de la categoría es de una manera, si hay una configuración de que en front se vea diferente, lo tienen que regular.
+
+ Por eso lo pongo yo. Espero lo acuerden. Pero sí.
+
+53:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Y qué más Jules?
+
+53:55 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Esos colores es el color de la categoría? ¿Según yo cada categoría tiene un color?
+
+54:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, idóneamente tendría que ser así y funcionar de esa manera tan automatizada, pero es que con el home lo que proponía Beto era dame chance de meter yo el hexadecimal. Ok.
+
+54:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Entonces en cada nivel de categoría que yo pueda meter el hexadecimal para ese. Sí. Y si no, por favor, si no tiene ese hexadecimal, es mucho para nadie configurar. Es mucho para todas las categorías. Pueden poner el default. O sea, si nadie no ha configurado nada, ¿Qué hacemos ahora en caso Les voy a dar un ejemplo y ustedes a ver si me entienden con esto. Ya ven que tenemos PLPs de cada tienda. No todas las tiendas tienen PLPs porque solamente es para tiendas oficiales.
+
+ Y lo que hicieron es, hay un PLP por default. Entonces, cuando nadie no configura un page designer específico para una tienda, todas las tiendas sí tienen PLP default. Es un diseño default.
+
+55:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿A quién trae los neutrales que decías?
+
+55:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Me toca agarramos. Sí, que echamos un color del sistema y que tengamos eso.
+
+55:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Lo que yo voy a hacer es, ¿ustedes generan un default del nivel? ¿No? Por default, ¿qué debe tener? Si no hay nada, ejemplo, ya ven que lo que nadie configura es invertibles, lo más visto, lo más destacado, no sé. ¿Pueden ustedes dejarme un default de cada nivel, o un default y aplicar todos los niveles, excepto el primero y el último?
+
+55:52 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+¿Y ese default esperaríamos incluir los Einstein? Si ustedes quieren, sí.
+
+55:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pero lo que tendría que hacer Maye es poner un Einstein, creo que ahora lo hacen, un carrusel de Einstein. O sea, arriba que siempre te muestre ejemplo, ¿No? Los primeros tres, las primeras tres categorías. Uh-huh. Por ejemplo. Y de ahí, que te muestre siempre lo más visto. Uh-huh. De Einstein, y de allí. El grit. Un grit de que productos destacados, o todos los productos, este, algo así. Para que si a nadie no le ha dado tiempo de configurar todo.
+
+
+
+56:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, Entonces, también, por ejemplo, el tema del cuerpo del texto debajo del título, ¿es algo que debería darle atención a esta área?
+
+56:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Si no tiene eso. Sí.
+
+56:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, son los menos. Yo creo que a nivel Salesforce puede dar, ella le puede poner todo eso. Nada más un favor, yo sé que no es ahorita, no es parte del entregable, pero sí me gustaría que le den algún de todo su catálogo que dicen que ustedes ya tienen el es inorgullosa, es que recomiendan que haya poco. O sea, ejemplo, descubre el rabo calzado, lo menos es que haya alimentación TBT y a ver qué descripción le ponen.
+
+
+
+57:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Nosotros ahorita hemos promteado y más bien ya nos responde cosas coherentes, por llamarlo de alguna manera, porque ya lo entrenamos. Entonces igual sí podemos hacer ese esfuerzo.
+
+57:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Si lo quieres cambiar y poner lo que tú quieras. A Chris le encanta eso porque a Chris ya después le va a cambiar.
+
+57:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero al menos ya tiene una base. Una base. Ok, pero de momento para pasarte per se la documentación no sería urgente. Sin embargo, si es un deseable para que se vista. Para que cuando ya esté.
+
+57:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Se vista, se vaya con algo, no esté pedón y. Ok.
+
+57:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Está bien.
+
+58:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+y la pantalla de informe y todo. Y la documentación nada más es una card. Son los mismos componentes. No hay tanto tema. O sea, nosotros lo que esperamos es nivel 1, nivel 2, es esta vista. Y los componentes, todos los elementos, todos los componentes que tenemos son configurables y básicos. Ya vi. Para mí es un bento, ¿no? Bento horizontal. Es Einstein, carrusel de Einstein horizontal. Que tenga un banner fijo y todos los demás elementos, marcas destacadas, en todos lados debe haber marcas destacadas, o es configurable, ¿no?
+
+ Al final. Configurable, sí. OK. Marcas destacadas y productos destacados. Igual pudieran poner el form que siempre jale las marcas destacadas de esa página. Como parte de este triable. Sí, como para la página de form. Sí. Sí, la form. Eso sí es muy importante. Porque nadie, de verdad, no le va a dar la vida a configurar cada una. Sí, son muchas categorías. Son muchas categorías.
+
+59:07 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero entonces, nada más ahí, perdón, Noi, que te interrumpo. Para crear como con más certeza, ya default, ¿no sería como bueno entender qué si comparten por default todas las categorías?
+
+59:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Qué si comparten por default todas las categorías? Ajá. Y solo tendríamos que ver, yo creo, con Rafa. Yo no te la diría porque no me la sé. Yo te puedo decir que productos destacados y lo más visto con ahí, Rafa puede configurarlo. Es una configuración de Rafa. Te puede tener Einstein, lo pues. Más O visto, sea, productos destacados. Eso es lo default ustedes que consideran, porque si ustedes dicen, o sea, sí, pero por default que me jale, marcas destacadas o tiendas oficiales.
+
+ Y Rafa puede configurarlo para todo. Rafa, ¿de alguna manera puede automatizar un poquito más?
+
+59:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+El tema es que nadie ha hecho uno por uno y está complicado.
+
+1:00:03 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Sería lo mejor en facets que ya está preparado? ¿O sería...? ¿No? Eso es default que el que tenga la categoría. Sí. Ese no hay tema. Lo que a mí, porque ese no lo configura nadie. Lo que me preocupa es lo que nadie tiene que comprobar en el Page Design. Ok. Porque literal es como si tú te metieras a un course. Sí, pero ¿Cómo vas a usar todo esto? Y voy metiendo cada uno y seleccionando y todo.
+
+1:00:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Entonces por categoría. Y cuando es por ahí default, entenderíamos el mínimo para que corra una categoría. Y que cuando le des clic, eso es lo que me va a mostrar.
+
+1:00:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Que sí o sí debe de tener. Ya, cuando nadie entre y configure uno en específico. Se vuelve y haga lo que quiera.
+
+1:00:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Mata el default. Y usa el template como.
+
+1:00:51 - Unidentified Speaker
+Sí.
+
+1:00:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, pues, lo que estoy entendiendo es, por ejemplo, el tema de las imágenes de plano 1. O sea, tendríamos que quitarlas.
+
+1:00:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Las que sean imágenes.
+
+1:01:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Por ejemplo, tiendas oficiales, el banner de Einstein, ¿Quién va a votar esas imágenes para esas secciones?
+
+1:01:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Mira, solo de productos, pues eso es lo que la del catálogo está haciendo. Lo que está complicado es, por ejemplo, si tú tienes últimas piezas o súper precios. Ese banner que tienes al principio, ¿dónde está la muchachita? Ah, bueno, por ejemplo, ese, pues eso es algo que nadie tiene que poner.
+
+1:01:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Entonces, tenemos que pensar en el escenario donde nadie todavía no ha podido atacar eso.
+
+1:01:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Exacto, donde nadie no ha podido atacar eso y que en sistema, tú ya tienes imagen del producto con su precio, con su todo, tienes imagen de categorías, eso sí, tienes nombre de categorías, eso sí.
+
+1:01:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero por ejemplo, no hay por default o no tienen como cargado un hero banner de todas las categorías, eso sí no existe.
+
+1:01:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Eso sí no existe, eso lo va haciendo página. Y aparte eso lo van creando ahora eso lo va creando marketing.
+
+1:02:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Con ese pensamiento el default sería tráeme todo el árbol con los facets, tráeme todo lo que son carroceres Einstein y probablemente.
+
+1:02:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y probablemente tenga ya lo de marcas destacadas. Tiendas no sabemos y todo. Tiendas oficiales y mucho más.
+
+1:02:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Entonces nos quedamos con marcas.
+
+1:02:26 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+pero ahorita las tiendas no tienen una imagen, tienden un logo. En IJOM se subieron imágenes, ¿no?
+
+1:02:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Porque lo ponen ahí. ¿Cierto? Sí.
+
+1:02:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, el logo que dice hoy es el que publica hasta arriba.
+
+1:02:44 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Ese sí lo tenemos.
+
+1:02:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y lo de acá, si lo ponen eso.
+
+1:02:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Eso no lo podríamos tener. Ok. Sin dejar pelón a la página.
+
+1:02:55 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, tiene que ser.
+
+1:02:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Y pueden cargar las imágenes. Los únicos que sí podemos cargar son logos, ¿No?
+
+1:03:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+De marcadas destacadas. Logos y pues.
+
+1:03:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, logos y productos y todo lo que viene por los Einstein.
+
+1:03:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ya tenemos. Eso es de cajón. No. Donde haya una imagen así bonita y todo. No, porque eso lo crean marketing y lo cargan ahí.
+
+1:03:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, si ponemos que se cargue este Einstein, tendríamos que quitar el Rap Media para que no lo pinten.
+
+1:03:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Para que lo atiendan y se diga, voy a configurar el page de la categoría y tal, mazamos el default y se jala lo de la categoría. Ok.
+
+1:03:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Para que lo consideren. Va.
+
+1:03:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pues sí se va a quedar pedoncita, pero está bien. No pasa nada.
+
+1:03:40 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pero de eso, ¿alguien te marque un error?
+
+1:03:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, no, está bien, va a quedar como está.
+
+1:03:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Sí, pero ya está, ya está.
+
+1:03:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Bueno, pero están ya y menos ya funciona. Tienes un punto.
+
+1:03:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Es que si no lo hacemos va a marcar un error cuando quieras navegar porque no hay un CLP configurada en PageFornite. Entonces para evitar eso es bájala si lo quieres así adaptable y está padre. Que tú algunos veas por default algunos, que no son tan importantes, pero los que son muy importantes para Cris que le metanían todos los banners, toda la configuración. Que lo vayan vistiendo. Que lo vayan vistiendo.
+
+ Porque también es que a marketing le den la vida a hacerlo para calzar.
+
+1:04:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Claro.
+
+1:04:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pensando en eso operativamente.
+
+1:04:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Ok? Claro. Y pues listo.
+
+1:04:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Yo en general lo veo bien.
+
+1:04:36 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, más bien hay que ver también con Annabelle todos estos puntos para que cuando lo vea Annabelle el comportamiento de cada uno.
+
+1:04:46 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Entonces esperaríamos que antes de que pasemos a otra cosa el visto bueno de Annabelle.
+
+1:04:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Eso dijo Alex, que antes de pasar con Annabelle veamos ya todo esto y una vez que lo pruebe Annabelle podamos empezar a documentar, porque si lo documentamos ahorita ya hay cambios por Annabelle.
+
+1:05:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Entonces ahorita tú nos comentas en el texto ya tenemos cierta chamba a hacer, y deber hacer sería buscar el bobo de ganar.
+
+1:05:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Yo me he coordinado con Alex, o sea, porque obviamente la retro de IMAX pues tenía el alcance de lo que estamos presentando, pero no habíamos profundizado en buscar sus variables, aplicaciones operativas. Exacto, vamos a vincular, etcétera. O sea, son otras necesidades. Y ya estamos rebasando, pero justo, bueno, ahorita en la actualización. Es que seguro ya están tantos, ¿no?
+
+1:05:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+De tu punto de vista. Sí, o sea, le, sí, comentarle. Porque son cosas que a este nivel operativo, pues, no quitan ni nada. ¿Cuál es una radio atacando a su función? OK.
+
+1:06:05 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+¿Qué funciona? ¿Qué no funciona?
+
+1:06:07 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+por atrás, no dejemos de, no lo dejamos de vista porque.
+
+1:06:15 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Correcto. Sí.
+
+1:06:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, de acuerdo.
+
+1:06:18 - Unidentified Speaker
+Va.
+
+1:06:19 - Unidentified Speaker
+Gracias.
+
+1:06:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 4
+Muchas gracias. Gracias a ustedes. Voy con Alex y ahorita los busco para definir.

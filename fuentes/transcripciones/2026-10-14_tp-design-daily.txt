@@ -1,0 +1,460 @@
+TP Design - Daily
+Wed, Oct 14, 2026
+
+0:00 - Jessica Tavira
+Y ya no cierran el Figma. Nada más hay que pedir acceso.
+
+0:05 - Jessica Tavira
+Ya se los compartí en el canal.
+
+0:08 - Conference Room (Iván López) - Speaker 1
+¿El Figma? El que solicitó ayer está aquí, ¿verdad?
+
+0:12 - Jessica Tavira
+Es correcto. Ya está ahí en el canal.
+
+0:15 - Conference Room (Iván López) - Speaker 1
+Súper. ¿Y ahí tenemos acceso de qué? ¿De edición? No, ¿verdad?
+
+0:20 - Conference Room (Iván López) - Speaker 1
+De nada.
+
+0:21 - Jessica Tavira
+Hay que solicitar acceso. Pero al menos ya tenemos el link, pues. Y este iban a decir, híjole, es un avance.
+
+0:32 - Conference Room (Iván López) - Speaker 1
+Es un arte que no sirve de mucho, pero ya lo tenemos puesto.
+
+0:38 - Unidentified Speaker
+Es correcto.
+
+0:39 - Unidentified Speaker
+Ya solicité acceso.
+
+0:40 - Jessica Tavira
+Ya yo también lo necesité. Si yo dije a Chris que íbamos a pedir acceso a los.
+
+0:48 - Conference Room (Iván López) - Speaker 1
+Los cuatro. Vale, va perfecto.
+
+0:51 - Jessica Tavira
+Aquí en el reto, pero creo que se cerraron las sesiones con el consultor.
+
+0:58 - Conference Room (Iván López) - Speaker 1
+Sí, dame un segundo, que justo me está marcando a la fecia.
+
+1:05 - Jose Alberto Montoya Santander
+Ahorita vuelvo con ustedes.
+
+1:07 - Unidentified Speaker
+Baja.
+
+1:08 - Unidentified Speaker
+A la yes.
+
+1:09 - Jessica Tavira
+Hola, quién es el jefe de firma? Nada más hay que pedir acceso. Está ahí en el planante. Y según. A Es el Figma de el portal web de Ana César. Hola, buenos días.
+
+1:32 - Unidentified Speaker
+Hola, muy buen día.
+
+1:35 - Jessica Tavira
+Lennis con tu perro que pidas acceso y nada más.
+
+1:43 - Jose Alberto Montoya Santander
+Ya lo mandé yo también. Tú ya tienes acceso.
+
+1:51 - Jessica Tavira
+Estamos en las mismas, o sea, más bien me lo compartió ahorita Chris, que fue la instrucción que me dio que esto esté. A mí ya lo puedo ver, ya me dio acceso.
+
+2:12 - Unidentified Speaker
+Hay periodos.
+
+2:13 - Jessica Tavira
+Sí, sí, sí, sí.
+
+2:18 - Jessica Tavira
+Pues no esperen mucho, eh? Si me imaginé. Tenemos seis secciones de más detallados del proceso de hidrógeno y el resto es historia. Y no hay componentes. ¿Ni uno?
+
+3:26 - Jose Alberto Montoya Santander
+ni un componente.
+
+3:28 - Jessica Tavira
+No, todo es ahí creado y agrupado y.
+
+3:34 - Jose Alberto Montoya Santander
+Pero no hay como un componente maestro.
+
+3:40 - Unidentified Speaker
+Bueno.
+
+3:41 - Unidentified Speaker
+Bueno, qué te dices?
+
+3:44 - Jessica Tavira
+Tú ya pudiste entrar ya a mí.
+
+3:52 - Alan Jeremy Jasso Vargas
+No, ya solicité acceso, pero no. No, no, no, Muchísimas gracias.
+
+4:22 - Jessica Tavira
+en la historia. ¿Todo bien, Yereni? Te notas nervioso.
+
+5:36 - Unidentified Speaker
+¿Eh?
+
+5:37 - Jessica Tavira
+Te notas nervioso.
+
+5:39 - Alan Jeremy Jasso Vargas
+Es que estuve navegando. Ajá.
+
+5:43 - Jessica Tavira
+Pero sí está bien saturado, ¿no?
+
+5:47 - Unidentified Speaker
+Ajá.
+
+5:48 - Alan Jeremy Jasso Vargas
+Bueno, ayer no estaba, no estaban así las cartas. No sé si hayan subido cambios.
+
+5:59 - Jessica Tavira
+Puede ser.
+
+6:00 - Jose Alberto Montoya Santander
+Y creo que como están en construcción, por ejemplo, en HOM todavía les falta el giro baner. Nada más está directo los carts y así.
+
+6:10 - Unidentified Speaker
+Entonces yo creo que están actualizando.
+
+6:13 - Jose Alberto Montoya Santander
+Es igual también para que te agreguen ahí.
+
+6:16 - Conference Room (Iván López) - Speaker 2
+Es lo que nos están pidiendo, pero en WhatsApp los están poniendo ahorita aquí. Imagina si no nos los están reportando. Directo en WhatsApp.
+
+6:25 - Conference Room (Iván López) - Speaker 2
+Vale, o sea, entonces...
+
+6:26 - Conference Room (Iván López) - Speaker 1
+Bueno, pero WhatsApp a lo mejor va a ser más difícil de trackear los cambios, ¿no?
+
+6:30 - Conference Room (Iván López) - Speaker 2
+Lo van a hacer en Tickets de Gira, pero ayer por la premura me los están haciendo en WhatsApp para irlos adelantando. Y ya los próximos los van... No sé a partir de cuándo los van a hacer en Tickets de Gira. Lo que voy a hacer de lo que me comentaron ayer, les voy a mandar un correo de los puntos que me mencionaron con su solución. O sea, ya para que los validen.
+
+6:50 - Conference Room (Iván López) - Speaker 1
+OK, y le comentaba justamente a Naceti Porque nosotros ya hemos empezado también a trabajar con NIAC, ¿no? Entonces, a mí otra opción es que vayamos dando instrucciones a la IA y aunque ustedes no nos publiquen todavía, pero que ya vayamos como saltándonos a lo mejor pasos y que cualquier cambio de diseño se lo podemos pedir a la IA y que ya esté en un branch aparte. Eso es imposible, ¿verdad?
+
+7:13 - Unidentified Speaker
+Eso no lo es viable.
+
+7:14 - Conference Room (Iván López) - Speaker 2
+No, es que, o sea, cuando ustedes le dan los comentarios a las IA, de hecho, ella tampoco los hace. Si directo también se nos pide, le doy al I.
+
+7:24 - Conference Room (Iván López) - Speaker 1
+OK, OK.
+
+7:25 - Conference Room (Iván López) - Speaker 2
+O directo ya desarrollo. Ajá, o directo ya desarrollo los aplicativos. Depende del tipo de cambio.
+
+7:31 - Conference Room (Iván López) - Speaker 1
+Vale. Entonces, a ver, porque hay dos tipos de registro, digamos, o de anotación que podemos hacer. Una que nos comentaba Natalia, que podemos hacer en Git, en Figma directamente. Entiendo eso es con base a lo que se diseñó inicialmente. Y a lo mejor ahí, pues, a lo mejor fijos como el encabezado o algunos componentes pues ahí no sirve pero la realidad es que el Figma solamente fue la base, la realidad es que ya la web está viva y está sufriendo cambios de forma constante y entonces el Figma estaría desactualizado.
+
+
+
+8:03 - Conference Room (Iván López) - Speaker 2
+Muchas cosas de digamos que cómo se va a ver el confil es dependiendo de Chris cómo ponga sus banners y cómo acomode el merchandising que vaya a querer, o sea en qué colores y todo eso.
+
+8:14 - Conference Room (Iván López) - Speaker 1
+Claro, entonces no sería mejor que pasemos casi casi que en lugar de comentarios de la gira, que hagamos recorrido de la web y que hagamos screenshots de las cosas que queramos.
+
+8:24 - Unidentified Speaker
+Sí, creo que eso debería más darle un poco.
+
+8:27 - Conference Room (Iván López) - Speaker 2
+¿Tienes una que se está desarrollando? Creo que tiene... Acá no lo hago, no sé si, o sea, como triangular, no sé si en el Figma igual y después luego lo vamos, pero pues igual hay muchas cosas que mejor en el web directo y nos dan screenshots y nos podemos trabajar. Si quieren, eso si los quieren manejar, como ustedes vean, un poco el ticket de Gira justo para que le demos seguimiento.
+
+8:50 - Conference Room (Iván López) - Speaker 1
+Vale, el tema es que Gira nosotros no tenemos acceso, no sé si nos puedes habilitar uno, porque si no vamos a tener que triangular con Cris y pasarse la pista para que dé de alta el ticket, o sea, ¿cómo le podemos hacer?
+
+9:04 - Conference Room (Iván López) - Speaker 2
+Déjame, le pregunto a los de la oficina de proyectos, a los de Gira directamente. Vale. ¿Y les daría a tu usuario o cuál?
+
+9:12 - Conference Room (Iván López) - Speaker 1
+No sé, te digo, Se confirma, a lo mejor, cuál sería de nosotros. Pero, o sea, nosotros lo vamos a documentar aparte.
+
+9:20 - Conference Room (Iván López) - Speaker 2
+Nosotros lo estamos documentando en Notion.
+
+9:22 - Unidentified Speaker
+Véndome los correos que son Iván y ahorita ya les estoy diciendo.
+
+9:27 - Conference Room (Iván López) - Speaker 2
+Vale.
+
+9:27 - Conference Room (Iván López) - Speaker 2
+Ahorita te paso los correos para que puedan levantar tickets.
+
+9:31 - Conference Room (Iván López) - Speaker 1
+Y ya que, o sea, porque nosotros lo que vamos a hacer es hacer revisión, validar con el equipo de negocio y los que nos digan ok, digamos ya esos pues los tendríamos que levantar en gira y así ya pueden hacer ustedes un registro y un seguimiento. Si quieren, de todos modos, dennos acceso al Figma para entender muy bien el diseño completo y aunque no hagamos... Como referencia pero no hacemos comentarios, revisamos la web y vamos anotando los cambios y con pantallazos y posibles mejoras o instrucciones o diseños incluso de referencia para que puedan tomarlo en cuenta y eso ya que pase por el ok de negocio ya levantamos ticket en gira para poder tenerlo en el track y hacer seguimiento de esos cambios.
+
+ Ese sería un poco el proceso.
+
+10:34 - Conference Room (Iván López) - Speaker 2
+Sí, los asignamos al proyecto que es y ya se los pasamos.
+
+10:38 - Conference Room (Iván López) - Speaker 1
+¿En Jira qué sería? ¿Cómo se llama? ¿Conflux? ¿O es en Jira como un issue de Jira, un ticket de Jira?
+
+10:44 - Conference Room (Iván López) - Speaker 2
+No, como el ticket de Jira, como los que maneja... Bueno, no me acuerdo si tú estabas todavía cuando manejábamos los tickets de incidencias. Ajá. Que estaban asignados al de Marketplace, este...
+
+10:54 - Conference Room (Iván López) - Speaker 1
+Ah, sí. Sí, sí, ya me acuerdo.
+
+10:56 - Conference Room (Iván López) - Speaker 2
+Así lo llevamos, pero estamos haciendo ya otro proyecto para que no se vayan a revolver.
+
+11:00 - Conference Room (Iván López) - Speaker 1
+Venga, perfecto. Pues entonces así lo hacemos.
+
+11:02 - Unidentified Speaker
+Sí. Baca.
+
+11:04 - Conference Room (Iván López) - Speaker 1
+Muchísimas gracias.
+
+11:06 - Unidentified Speaker
+Buen día.
+
+11:07 - Conference Room (Iván López) - Speaker 1
+Hasta luego.
+
+11:09 - Unidentified Speaker
+Bueno, nos van a mandar en cuatro entonces.
+
+11:14 - Jessica Tavira
+Nos acomodamos ni modo.
+
+11:17 - Jose Alberto Montoya Santander
+Escucharon el proceso.
+
+11:20 - Conference Room (Iván López) - Speaker 1
+Más o menos.
+
+11:22 - Unidentified Speaker
+Bueno, el resumo.
+
+11:24 - Conference Room (Iván López) - Speaker 1
+Ya nos han dado acceso al Figma. Vale, no. Al principio Nauceti me comentaba de hacer comentarios en el Figma directamente con cambios o posibles mejoras, pero no tiene mucho sentido porque el Figma, como dijimos ayer, solo sirvió de base y luego han ido haciendo modificaciones en vivo sobre la web. Entonces el Figma simplemente lo tenemos como consulta, como referencia, como elemento para que podamos nosotros tomarlo en consideración.
+
+ El proceso va a ser, entramos en la web, como dijimos ayer, vamos revisando elementos, y documentamos el cambio o la mejora que queremos. ¿Vale? Y eso pasará a revisión con Anabel y con el equipo, que es lo que haremos todas las tardes a las cinco, y de los que ellos nos vayan diciendo que OK, esos serán los que tenemos que enviar a Gira y levantar un ticket, pues, con esa definición o ese requerimiento.
+
+ No sé quién va a levantar el ticket. Yo creo que... No sé si incluso... Hablarlo esta tarde con Anabel o que sea el equipo de producto para que nosotros no estemos tanto metidos en eso, porque nuestra labor no es tampoco levantar los tickets, sino que documentamos el diseño. Así que eso ahorita lo reviso con Alejandro y con Rafa y con Anabel y con el equipo. ¿Vale? Entonces, eso... Así es como se va a documentar.
+
+ Y ahora les voy a contar cómo vamos a hacerlo en Notion. No tengo respuesta para tu pregunta del vampiro, del murciélago, Beto, todavía, pero no te preocupes, te la voy a dar. Por favor.
+
+13:04 - Jessica Tavira
+¿Es acaso un chiste local?
+
+13:06 - Conference Room (Iván López) - Speaker 1
+No, bueno, sí, pero es que aquí nuestro explorador estuvo echando un vistazo y descubrió que tengo por ahí a la gente y le he puesto un murciélago y entonces como que, mira, Bueno, ya tenemos por acá toda esta base de datos de donde vamos a ir dando seguimiento a las recomendaciones y levantamiento a las recomendaciones de diseño que vayamos haciendo. Entonces lo que vamos Voy a abrir esta, que está vacía.
+
+ Esta sería una ficha de uno de los requerimientos, digamos que el template. Entonces aquí simplemente pondremos de qué se trata o cuál es la mejora que estamos buscando. Cuál es el status. Aquí hay varios status. Vamos a tener en borrador cuando la estemos construyendo. Para revisión UX es cuando ya la tengan lista y la tenga yo que revisar, ¿vale? O yo o alguien del equipo que nací para priorizaciones que ya está listo, o sea, ya está, digamos, documentado y lista para revisar con el equipo de Anabel.
+
+ O sea, todas las que estén para priorización son las que revisaremos en la tarde. Las demás, pues, todavía no aplica. Lista para desarrollos cuando ya tenemos el ok del lado de Anabel. Y ya el seguimiento de si está el desarrollo en validación o validado por Productivo Despertar, pues, yo creo que será algo que nos tendrán que decir más seguimiento, o si será Chris o alguien del equipo, ¿no? La idea es que podamos contar cuatro cosas principales, ¿no?
+
+ ¿Qué pasa y dónde? Es decir, ¿cuál es el problema actual? ¿Dónde ocurre? ¿Cómo afecta al usuario? ¿En qué dispositivo? ¿Si estoy logueado o no estoy logueado? O sea, ¿cuáles son las condiciones que se dan en este escenario? Y yo creo que aquí es donde podemos contar exactamente, pues, ¿cuál es la captura de pantalla? ¿Cuál es el módulo? ¿Hacemos un screenshot? Lo ponemos por aquí. Al final la idea es dar el contexto necesario para saber qué componente estamos hablando.
+
+ El segundo punto sería qué debe pasar, es decir, qué activa el cambio, qué necesitamos ajustar, por qué no funciona, qué deberíamos estar modificando en ese comportamiento, en ese diseño, etc. Y ahí yo creo que sí podemos, si son temas de texto por el texto, si son temas de diseño o poner un diseño similar o hacer un diseño en Figma que nos ayude a explicar cómo queremos que funcione, ¿vale? Yo creo que aquí es donde hay que explicarlo lo más técnico posible para ayudar a que el equipo de sistemas lo corrija correctamente.
+
+ También sería importante definir qué no debe cambiar, o sea, para que entiendan muy bien dónde queremos y qué no queremos que toquen porque a lo mejor ya está funcionando correctamente, cuáles son las restricciones y comportamientos que deben deben de conservarse. Y, por último, una pequeña lista de criterios de aceptación. Si esto ya lo arreglas, debería pasar a esto, a esto y a esto, básicamente.
+
+ Pero, para que esto no sea muy tedioso, ya he preparado un agente que nos ayude a hacer las historias. Un poco estos requerimientos, ¿no? Entonces, por ejemplo...
+
+16:28 - Jessica Tavira
+Tu mochila, Wismich, Pascal, piénsame igual. ¿Perdón? Con morcielaguito y mi pascal piensan igual, porque así estaba redactando ya sus nombres distintos y así lo quieres ver, pero el core es el mismo. ¿Qué debería pasar? Un poco de atriticidad. Perfecto. Yo creo que ese es el punto que tenemos que conseguir depurar.
+
+16:50 - Conference Room (Iván López) - Speaker 1
+O sea, es una primera prueba. Lo vamos ajustando. Si identifican que hay algo que no estamos haciendo bien o que la gente no está pues lo revisamos. Miren, por ejemplo, les voy a poner un ejemplo de cómo lo hice yo ayer. Este es el emocionadito.
+
+17:13 - Conference Room (Iván López) - Speaker 1
+Se llama Inspector Mejoras.
+
+17:16 - Conference Room (Iván López) - Speaker 1
+Inspector Mejoras. Y lo que le pedí ayer...
+
+17:20 - Jessica Tavira
+Ahí se está viniendo.
+
+17:23 - Unidentified Speaker
+Básicamente es...
+
+17:24 - Conference Room (Iván López) - Speaker 1
+déjenme ver. Miren, o sea, lo que... Fue una pequeña prueba, obviamente es un ejercicio que ustedes van a ir documentando mejor. Y lo que le pasa es, literal, un pantallazo de esto. Yo detecté en la home que el módulo de marcas destacadas y entregas express finalmente debería tener el mismo componente y el mismo comportamiento. Es un poco lo mismo que nos pasa en la home de la versión que hizo Isra.
+
+ Son el mismo módulo, deberían tener las mismas dimensiones, la misma proporción, deberíamos tener cuidado con ciertos márgenes de los logos, deberían estar ocho en desktop y los demás deberían adaptar, es decir, como verán es bastante evidente que hay algo que mejorar. Entonces le pasé tal cual la imagen, le dije, oye, estoy viendo que los dos componentes deberían ser iguales, están en la home y además veo que no hay un recorte óptimo de los logos y que no están estructurados correctamente en el componente.
+
+ Me hizo algunas preguntas, le dije, oye, Deben tener el mismo componente, una tarjeta con un logo que o bien ocupe todo el espacio y rellene el color de fondo o bien esté centrado en fondo blanco. Tiene que aplicar de forma responsiva y de forma coherente. 8K es de su gestión desktop como máximo y debería tener, además, un botón de ver más para poder acceder a una página donde hay un listado completo de todas las marcas o de todos los tipos de negocio.
+
+ Básicamente, esas son las instrucciones que yo le di a la IA con alguna curiosidad un justito de preguntas. Y con eso ya armó tres historias de story, tres requerimientos, que son... El primero es permitir al negocio definir marcas y comercios y su orden por módulo. Eso probablemente sea un tema más funcional que hay que validar luego con novel. Agregar ver más a los módulos de marcas y comercios.
+
+ Y unificar las tarjetas de marcas y comercios. Son esos tres los que creo automáticamente. Las instrucciones que yo le compartí. Entonces, en esta, por ejemplo, de unificar las marcas y comercios, pues lo cuenta así. En la Home y Total Play, marcas destacadas y entregas que reciben en 60 minutos presentan tarjetas de distinta escala de distribución. La captura muestra ocupaciones desiguales de los logos y contenido cortado en el borde derecho del circle K.
+
+ ¿Qué debe pasar? Se requiere unificar la presentación logos de marcas y comercios. La persona reconoce marcas y comercios en tarjetas con la misma estructura visual en ambos módulos. Los logos se presentan sin distorsión ni cortes accidentales y la distribución se adapta al ancho de la pantalla. Requisitos. Un mismo componente de tarjeta con logo en ambos módulos. Aplicar las marcas y comercios Logo que ocupa el área de fondo con fondo de color o logo centrado sobre fondo blanco.
+
+ Máximo ocho tarjetas por módulo en el desktop, una de estas adaptaciones consigo. Y luego, propuesta de IVEX. Eso es lo que yo quiero revisar y es lo que probablemente tengan que revisar ustedes en cada documentación, ¿no? Contenedor, proporción, ancho alto 2.1, radio de 12 píxeles. Bueno, esto hay que validarlo. Tenemos que revisar. Yo creo que IVEX también nos va a ayudar mucho a empezar a homologar dimensiones dimensiones, radios, etcétera, para que no sea cada uno lo que inventa, ¿no?
+
+ Mismas dimensiones, borde y tratamiento de sombra en ambos módulos para el mismo viewport. Conservar el tratamiento existente de borde y sombra es enhebregar uno nuevo. Variante blanca, fondo, FFFFF. Margen interior, mínimo 16 píxeles. Logo central en ambos ejes. Limitarlo a 80% del ancho y 70% del alto. Si explican esto ya, o sea, yo no lo he redactado, esto es ya lo que está diciendo y es lo que nos está ayudando a documentar.
+
+ Y yo creo que hay que ver hasta qué punto, o sea, digo, esto, la idea no es que ustedes lo manden a la IA y la IA ve todo y ya, venga, siguiente, sino que ya se detengan con la tarjeta a revisarla y decir, esto sobra, esto me falta, esto, sabes que esto mejor lo hago, lo redacto de otra forma para que se entienda mejor. Pero, como ven, la verdad es que se arma un requerimiento bastante rápido. Yo lo reduciría, creo que es demasiada información, pero creo que ahí es donde a su criterio y donde ustedes puedan definir, sabes qué, a lo mejor no quiero que sea con sombra.
+
+ No tiene sentido que sea con sombra y les vamos a quitar la sombra, por ejemplo, y lo dejamos más unificado. Entonces, bueno, pruébenlo, empiecen a documentar cambios y mejoras con esto, si les funciona, si no, háganlo a malo, como ustedes prefieran. Y lo importante, ya una vez que tengan esto redactado, es que también empiecen a clasificar. Es decir, esto ya automáticamente viene a mi nombre. Y vamos a tener diferentes clasificaciones.
+
+ La primera es tipo. Y aquí es de qué cambio estamos hablando. Es un tema de usabilidad, es un tema de diseño visual, es un tema de accesibilidad, es un tema de contenido, de escritura, es un error funcional, es un tema de rendimiento. O sea, ¿de qué es la mejora? ¿En qué flujo está? Aquí tengo varios. Descubrimiento, empiecen que podremos llamar la instalación, búsqueda de navegación, evaluación de producto, carrito, chequeo de pago, cuenta y acceso, postcompra, transversal, identifiquen a qué flujo pertenece.
+
+ Aquí está como un poco un resumen. Yo creo que incluso lo podemos quitar para no... Lo voy a quitar. Vale, luego tenemos impacto. Aquí hay que definir qué impacto tiene esto. ¿Es alto? ¿Es medio? ¿Es bajo? Qué nivel de... Qué valor está aportando realmente el usuario. Y luego, criticidad. Es crítico, alto, medio y bajo. Bueno, o sea, el impacto es a nivel qué tantas personas lo van a percibir. Y criticidad es qué tan importante es.
+
+ Y esta criticidad yo creo que nos la va a dar seguramente Nave. Y luego tienen aquí tres URLs. La URL de la página concreta, si es que es una página concreta, si nos pasa en una sección, tipo de página dentro del ecosistema. Si hay un diseño Figma o un Figma que quieran ustedes compartir, o bien si es una referencia del Figma original. Y el ticket, aquí es donde tendremos que enlazar este ticket de Jira, donde van a registrar el requerimiento.
+
+ Y luego el módulo, que yo creo que esto no lo vamos a llevar En módulos que es en la Home, es en el Carousel, en el Giro de Banner. Especifiquen un poquito en qué módulo es el ajuste requerido. ¿Cómo ven?
+
+24:02 - Unidentified Speaker
+¿Les hace sentido?
+
+24:03 - Conference Room (Iván López) - Speaker 1
+¿Quieren cambiar algo? Digo, a mí más o menos me funciona así, pero quiero verlo en un Incluso.
+
+24:11 - Jessica Tavira
+Por dos, digo, digo que si funciona o piensa mucho en mi páscada con este tipo de cosas, entonces para mí está hecho. De hecho, eso es una estructura muy similar a los 3 4 que se ha bajado más a detalle, entonces nada más sería como contrastarios acá y que queden como hay.
+
+24:37 - Conference Room (Iván López) - Speaker 1
+Vale, eh? Que ustedes también están bastante familiarizados con la IA. ¿Les funciona? ¿Quieren ajustar? Bueno, para que sepan cómo funciona esto, en Notion están aquí las inscripciones de la gente, digamos, y yo he tenido que configurar cómo es la gente. Yo creo que la gente no les aparece a ustedes, ¿verdad? Así este. Sí. ¿Sí les aparece? Sí.
+
+25:06 - Alan Jeremy Jasso Vargas
+De hecho, ahorita que hiciste esa prueba, pues hice lo mismo y sí.
+
+25:10 - Jessica Tavira
+Tal vez está abierta a todos.
+
+25:13 - Conference Room (Iván López) - Speaker 1
+Sí, es que no sé muy bien cómo configurar, cómo se configuran los agentes a nivel equipo, pero si ya me has dicho que has podido hacer una prueba, pues ya, con eso queda. Empiecen a... Digo, no es perfecto la gente, hay que educarlo, hay que seguramente entrenarlo un poquito, pero yo creo que pruébenlo. Empiecen a probarlo falta hacer algún ajuste, pues tienen ahí las instrucciones que pueden también ajustar y, ¿sabes?, depurar y definir unas nuevas instrucciones que les ayude a lo mejor a documentar mejor o de forma más válida para como ustedes lo tienen en mente, ¿vale?
+
+ Entonces eso sí lo pueden si quieren ver en equipo o nos sentamos al rato y depuramos o lo comentamos en el chat y vemos que que hace falta.
+
+26:00 - Conference Room (Iván López) - Speaker 1
+No se limiten a la gente.
+
+26:03 - Conference Room (Iván López) - Speaker 1
+Es decir, esto es simplemente una ayuda. Si quieren de repente documentarlo ustedes, documentenlo ustedes. Lo que creo es que es mucho mejor o es mucho más valioso que ustedes hagan la navegación y capturen los elementos y que los vayan lanzando ahí y luego ya hagan una depuración de ese contenido para ver qué quieren hacer. Pruébenlo y como se sientan más cómodos ustedes.
+
+26:31 - Conference Room (Iván López) - Speaker 1
+Adelante, Beto.
+
+26:31 - Unidentified Speaker
+De acuerdo.
+
+26:32 - Jose Alberto Montoya Santander
+Igual está lo revisando. Yo solamente tengo duda con respecto a la evidencia. El screenshot, ¿podríamos agregar algún campo para poder dejar documentado también aquí en el Notion la imagen de donde estamos haciendo el ajuste?
+
+26:46 - Conference Room (Iván López) - Speaker 1
+Yo creo que lo podemos hacer mejor en el cuerpo, como en la narrativa. Porque puedes tener varios y creo que se va entender mucho mejor lo que estamos pidiendo. Y de cara a llevárnoslo a Jira, probablemente también sea más fácil copiar y pegar todo el contenido y llevarlo a Jira. ¿Jerem, de tu lado?
+
+27:14 - Alan Jeremy Jasso Vargas
+Bueno, yo fui el que entré a chismear a tu prompt de la gente y creo que Bueno, dependería de cómo lo estamos probando ¿No? Pero tal vez podríamos agregar instrucciones que tengan que ver con e-commerce ¿No? Para que pues nos ayude a sustentar la mejora ¿No? La decisión. De acuerdo al estándar de un e-commerce o de un marketplace, la etapa del checkout debe ser lo más óptimo porque ya es el último punto del funnel o algo así ¿No?
+
+ Entonces creo que en las instrucciones podríamos agregar algún programa. Me parece bien.
+
+27:55 - Conference Room (Iván López) - Speaker 1
+Echenle un vistazo, si quieren, a las instrucciones y lo vamos ajustando y probando. Lo importante es que de aquí a las 5, si tengamos una buena, un buen grupo, pues ya hay tareas revisadas y documentadas para presentar. Yo creo que es lo que yo detecto, de las que creo ayer, y creo en plan rápido eso, no se piensen que le demasiado tiempo todavía, es que es demasiado expenso. Yo no creo que necesitemos tanta información.
+
+ O sea, creo que es mucho más… porque ni para la revisión con Anabel nos va a servir, ni creo que sistemas la vaya a utilizar completa. Entonces, pues ahí hagamos los ajustes en el prompt para que sea más sintético y explique justo lo que necesitamos. La verdad que no es una cuestión de cantidad, Lo importante es que cuente y resuelva lo que tenemos que resolver. Incluso, por ejemplo, también para complementar...
+
+ En este caso que les muestro aquí, también se vale hacer un... De repente, replicar esto en Figma es muy sencillo y darle... O sea, como queremos que se vean los cards, también es algo que podemos entregar diseñar en Figma o establecer en Figma fácilmente. De hecho, ahí, Beto, si tuviéramos todo en modo light, probablemente en algunos casos sería casi que copiar y pegar y decir, lo quiero así. ¿Vale?
+
+ Porque probablemente muchos componentes, por ejemplo, esto ya lo tenemos. Es que ya tenemos un principio y rector de en hecho nuestra hicimos para la web. El tema es que documentarlo aquí es otra forma de pedirlo. En lugar de diseñarlo y entrar en el Figma es, oye, quiero que me lo pintes de esta forma o quiero que tengan estas características, estas tarjetas. Entonces, no sé si ahí igual sería bueno hacer una versión light, rápida, no sé.
+
+ Yo creo que nos va a complicar más. Pero podemos diseñarnos. Yo lo que haría, yo si fuera ustedes aquí, lo que haría es hacer la prueba en un Figma propio y diseñar.
+
+30:18 - Jessica Tavira
+Para eso, a mí, literal, lo que me está ayudando es que yo, aparte de lo que estoy pidiendo al Pascal, es que literal me dé la instrucción pensando que lo va a ejecutar una IA o que una IA va a ejecutar el cambio. Entonces, ahí ya lo ejecuto otra vez como con la imagen que estoy dando sin pasarme a FITMAN ni ninguna otra cosa, todo en el señor Chet Chippity, y ya me arroja como que el cambio que yo espero, entonces estoy teniendo mi evidencia más lo que yo estoy proponiendo como contraste, ¿no?
+
+
+
+30:54 - Conference Room (Iván López) - Speaker 1
+Y listo.
+
+30:55 - Unidentified Speaker
+Vale.
+
+30:56 - Conference Room (Iván López) - Speaker 1
+Pues nada, empiecen a probar. Yo creo que según vayan avanzando con esto y tengan algunas listas, Pasen, cambienlo de estatus para que yo lo pueda revisar.
+
+31:07 - Jessica Tavira
+Hay una más pregunta. Dijiste tener un número considerable y entiendo que los vamos a revisar a las dos. Cuántas esperas o cuántos para ti? Un número considerable que estamos teniendo por día. Entendiendo que a lo mejor a las 12 empezamos contigo.
+
+31:21 - Conference Room (Iván López) - Speaker 1
+No, no, no, no tengo como tan nada en mente. Y eso es lo que voy. Es no nos detengamos en una y que nos bloquear, seguir revisando y seguir agregando temas, porque la realidad es que probablemente en una navegación, en tu caso, por ejemplo, en la navegación de exploración, probablemente puedas sacar 10, 15, 20 de una tacada, porque la realidad es que hay muchas cosas que ajustar. Entonces, no te detengas en documentar una muy bien y dejar las otras 15 fuera y no las tengamos hoy, porque creo que eso sí nos puede pegar un poquito.
+
+ Entonces, más bien es documenten y luego ya a depurar, pero yo creo que sí es importante empezar a documentar y que no se nos pase nada, porque si no lo vamos a ir dejando y se nos va a olvidar y yo creo que es mejor tener aquí y luego ya ir depurando y ver que sí presentamos a Anabel esta tarde a las 5.
+
+32:20 - Jessica Tavira
+Y adicional de lo que decía Jeremy, tal vez ponerle ahí a la gente, digo yo uso mucho para contrastar ese tipo de cosas de e-commerce de toda la vida. Entonces ya hay bastante. Tú sabes que nos gusta Beimer y los como parte para documentar buenas prácticas de los e-commerce.
+
+32:42 - Unidentified Speaker
+Entonces puede ser menos.
+
+32:44 - Alan Jeremy Jasso Vargas
+Beimer se llama.
+
+32:45 - Unidentified Speaker
+Beimer, Beimer.
+
+32:46 - Jessica Tavira
+A ver ahorita el nombre exacto, porque yo tengo ya en las estrellas En mis marcadores. Esa madre.
+
+32:57 - Unidentified Speaker
+Disculpe de inglés.
+
+33:00 - Conference Room (Iván López) - Speaker 1
+De todos modos, yo les digo, y sé lo que va a pasar esta tarde, no se vuelvan muy... ¿Cómo decirlo? Eruditos. No intentemos... Insisto, creo que ayer el reto nos dio una clave muy importante. Es una auditoría transversal. No estamos ni buscando, de repente, referencias de Nielsen, ¿vale? Ni intentando decirle a Cecil lo has hecho muy mal y es que no te vas a hacer buenas prácticas y es que las buenas prácticas indican eso.
+
+ No va por ahí. El tema es, desde nuestra perspectiva, como expertos en diseño experiencia de usuario, es qué cosas creemos que pueden aportar valor y mejorar el flujo. Entonces, no se está esperando, ni Enabel lo va a esperar hoy, ni Ana Ceci le va a hacer mucho caso. Simplemente documentemos cosas que nos hagan sentido y no necesitamos justificarlas con base a nadie. No estamos ahí, ¿vale? En otras cosas, sí.
+
+ Pero ahora mismo, ese conocimiento que tienen, aplíquenlo. Pero no es necesario justificar las decisiones, salvo que sea un cambio muy relevante o muy importante o que de verdad sí afecte y no se esté entendiendo el objetivo que hay final. Por ejemplo, por eso me parece bien agregarle a la gente algunos parámetros de e-commerce y de marketplace para que tengamos una buena y de oye por qué es mejor, pero no.
+
+ Pero sobre todo para que pueda discernir y documentar, no porque queramos poner la cita de Nielsen y de por qué esto está bien, está mal. Vale, o sea, no, no creo que haga falta.
+
+35:02 - Jessica Tavira
+Vale. No, pero si te sirve para contrastar justamente el Beimer. O sea, más allá de decirle el recorte de Beimer de 2026 y que esto es justo creo que la ventaja que tienes que reúne como ese esa onda de decir oye patrones de diseños establecido por eso bien en sentido de que porque aprende con gente bonito pues no y creo que está bien porque al final el objetivo es establecer patrones porque justamente lo que está fallando es que no se han establecido probablemente patrones o un un sistema detrás completo.
+
+
+
+35:39 - Conference Room (Iván López) - Speaker 1
+Así que sí, tómenlo como referencia, pero no hace falta que estemos justificando cada requerimiento con una cita de Nielsen o de cualquier otro estudio. No sé si lo pueden poner. Pues nada, no les robo más tiempo. Hoy nuestro daily va a ser esto, así que empecemos a documentar y según tengan, por favor, en cuanto tengan algún ya lista, documentada, lista y completa, la marcan como para revisión UX.
+
+ Y yo ahí ya me encargo de, en los comentarios o incluso en el chat, ir diciéndoles, oigan, ¿sabes qué? ¿Les falta esto? ¿Les falta esto? Sobre todo estos primeros días para empezar a alinear cómo lo vamos a hacer y qué nivel de detalle vamos a tener.
+
+36:27 - Alan Jeremy Jasso Vargas
+¿Vale? OK.
+
+36:28 - Unidentified Speaker
+Hecho.
+
+36:28 - Jessica Tavira
+Las sesiones a las dos, ¿verdad?
+
+36:30 - Jose Alberto Montoya Santander
+OK.
+
+36:31 - Conference Room (Iván López) - Speaker 1
+Tenemos el primer corte a las dos. A revisar un poquito cómo tenemos ahí, depurar y seguir avanzando hasta las 5 que tengamos la segunda. OK.
+
+36:43 - Unidentified Speaker
+Vale.
+
+36:44 - Conference Room (Iván López) - Speaker 1
+Bueno, Tim, muchas gracias. Gracias. Ahí nada más nos compartes la sesión de las dos, porque Beto y yo no la tenemos. Tienes toda la razón. Ahorita les reenvío. Sí, gracias. Gracias. Gracias. Bye.
+
+37:01 - Alan Jeremy Jasso Vargas
+Bye.

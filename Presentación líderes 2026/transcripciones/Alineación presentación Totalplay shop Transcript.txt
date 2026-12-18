@@ -1,0 +1,266 @@
+Alineación presentación Totalplay shop
+Wed, Nov 11, 2026
+
+0:00 - Alan Jeremy Jasso Vargas
+Tuve sesión con Beto, me platicó lo de presentación. Bueno, o sea, me dijo que Rafa se había acercado contigo. ¿O con ustedes?
+
+0:14 - Jessica Tavira
+Ajá, justo.
+
+0:16 - Alan Jeremy Jasso Vargas
+Y le solicitó la presentación, pero hasta ahí.
+
+0:21 - Jessica Tavira
+Sí, es que se van a un evento Vallarta me parece, el Chris y normalmente lo que nos decía Rafa es que quien habla pues es Teiko y demás pero que pues esta vez se invitaron a ellos como Marketplace entonces este los dio la presentación como ya última como con la que gustaron bastante o que gustó mucho a esta Anabel entonces este con esa, Eddy y Cristi van a bajar como el copy se supone, la realidad es que ya terminé de ir por ahí un poquito de contexto al señor este Jatipiti para que nos ayude a darles una idea de contenido de cómo estructurar ese site, que no sea muy largo, pero creo que realmente te he comentado Ay, espérame tantito que mis iágenes están en caos.
+
+
+
+1:23 - Unidentified Speaker
+Sí.
+
+1:23 - Jessica Tavira
+Ya lo que te comentaba, pues es ese video que creo que hay una presentación que te compartí, no se ve, pero la realidad es que se chutaron esa vez un video como bien cañón con Nia y Rafa dijo fue trabajo de muchos días y de muchos tokens, dice, pero pues obviamente no esperamos que se haga algo así. O sea, sí que se ha wow pero que se hemos enfocado a mostrar como que ese home para donde para donde vamos no para donde esperamos llegar y irracional de por qué lo estamos haciendo así entonces lo que yo decía no nos quebremos mucho la cabeza juguemos un poco con la carta de las cosas que ya tenemos diseñadas y aprobadas que cdp, store page y demás.
+
+ Y pues veamos que o cómo nos puede ayudar el AI, ¿no? O qué podemos hacer. Por ahí lo que les comentaba, yo ya bajé una especie de storyboard ahí con el señor Chaty Petty, justo con la intención de presentar sobre todo ese home que ya nos aprobaron, que todavía no es per se de la página, pero que pues nos decía Rafa, ¿no? Queremos mostrar justo hacia dónde vamos, en dónde estamos poniendo todo el foco y el esfuerzo.
+
+ No sé si con ese contexto ya más o menos te queda un poco claro de dónde viene o quieres ahondar en algo más.
+
+2:53 - Alan Jeremy Jasso Vargas
+Entonces el PDF es como, son slides de presentaciones pasadas ¿No?
+
+2:58 - Jessica Tavira
+Ajá, de la última presentación que hicieron, que justo pues por ahí tienen un poco de datos que pudiéramos usar para esta nueva porque ya neta no creo que Rafa y Cristi nos den copy pronto. Hasta no fui con buen fin, pero bueno, se hará lo que se pueda. Y también nos compartieron un template, ahorita lo pongo ahí porque creo que no lo puse, del template que dieron básicamente a Anabel. Dista un poco de lo que, mira si quieres lo vamos viendo para que lo conozcas y ahorita lo pongo ahí en el grupo.
+
+ Dista un poco de lo que tienen este cómo se llama en la presentación que te mande que ya no te está más padre pero pues es un formato hay que se tienen que adaptar. El template básicamente es este, ya notas que no está tan mal, no, esta es como la reunión que van a tener de líderes 2026, esto es como que lo que tiene los espacios que tienen no para ver un poco de el proyecto que en este caso van a ver de marketplace este web y así, ya neta no está tan feo el template pues el escenario pero lo que sí pues el reto padre es esa cuestión de cómo se llama del vídeo que te decía no yo neta nunca he hecho un vídeo con ella honestamente toda la vida he sido sido como muy artesanal en hacerlo, yo soy señora de After Effects y cosas así, o estaba pensando en Figma Motion, pero creo que el tiempo no nos da, y voy viendo un poco el tema de lo que me decía el señor Chatty Petty que podemos hacer como vídeo, es número uno pues presentar ¿no?
+
+ Qué es lo que estamos haciendo, ya incluso se puso aquí un timing, especificación y demás que es lo que vemos, presentar como que el título de todo este vídeo, que es el marketplace básicamente, luego de ahí irnos a revelar primero el home y el header, hacer una especie de fade in y zoom ligero a lo que es el hero, poniendo ahí como algún copy relevante a cómo esto ayuda, o la propuesta que se hizo, al posicionamiento y a la búsqueda del usuario.
+
+ Después viajar un poco a tanto a los ventos como a los cards este de producto, ¿no? Enfocando que pues los ventos fueron hechos justo para permitir al usuario a explorar por categorías y que conforme vaya como pues comprando o adentrándose más en el ecosistema va a ser algo que se va a estar personalizando y cuestiones de ese tipo. Después bajarnos un poquito a los comerciales ¿no? Los carruseles donde estamos colocando, no sé, etiquetas de patrocinados, promocionados, espacios para cross-selling, porque todo eso nos decía Rafa que es importante como que mencionar lo bomberío que para ahí vamos ¿no?
+
+ Ahí pues jugar un poquito con el zoom, un poquito con los cross de los carruseles, tratar de animarios y demás, ver completo el home y ver cómo todo esto conecta el ambiente digital con toda la parte de techo que ya tienen algunas animaciones por ahí y cerrar con decir sabes qué, TotalPayShop básicamente esto es un ecosistema de oportunidades más que solamente un marketplace y pues ya te digo estoy volviendo un poquito con esas especificaciones y demás es que pues tenemos todos los elementos, por llamarlo de alguna manera, igual todo esto como especificaciones, relación de escenas, ya tengo ya también en Copia y Pega, esto fue más como ilustrativo para que lo veamos, pero pues de neta yo nunca me he aventado nada así en IA, no tengo ni la más remota idea por dónde irnos, ahí sí fallo completamente, entonces pues mucho de ver yo contigo pues es eso no ver qué podemos este usar o cómo lo podemos explotar este Jeremy si tienes ahí como alguna idea o también otra pues no sé qué tan familiarizados están tanto tu y Beto con Figma Motion pero pues que nos aventemos artesanal pero creo que esa no es como la opción más viable así que con todo esto Dale a tus opiniones, objeciones y demás.
+
+
+
+7:45 - Alan Jeremy Jasso Vargas
+Yo solo he utilizado, ahí Beto mandaba la suite de Google, algo de Gemini. Ajá. Se llama Veo y la nueva que salió de, que se llama Gemini, no sé qué, pero es de Google. No está tampada. La suite de Google que tiene que ver con IA no está tan padre, pero pues es un recurso que podemos explotar ¿No? Ok. Veo solamente te saca videos o animaciones de 15 segundos. Entonces, hasta donde yo pude haber hecho ejercicios con esa cosa.
+
+ Ajá. Tienes una idea de cómo del, esto, esto lo veo como una especie de ¿Cómo se llama? Bueno, de, de un slide que nos, que, que explicas, ¿No? Como la, la narrativa del posible video. ¿Tienes alguna idea de, de la duración?
+
+8:54 - Jessica Tavira
+La duración este, se plantea ahí al señor Chatipití, de 30 segundos. Máximo.
+
+9:01 - Alan Jeremy Jasso Vargas
+O sea, el video podría durar nada más 30 segundos.
+
+9:05 - Jessica Tavira
+Pues yo lo estoy viendo así Jeremy, es que realmente el que nos presentaron, sí es un video largo, yo creo que dura como un minuto 15 o algo así, pero porque literalmente se echaron todos sus tokens y tiene una narrativa como más fuerte ¿No? En el sentido de esa familia mexicana, ¿no? Como que ahí justamente en ese momento de ver la tele y de repente mandan el mensaje al grupo familiar de Oigan, nos reunimos para ver iFood y en ese nos reunimos para ver iFood, llega la familia o el resto de la familia, pero resulta que no hay comida ni botanas en el refri, entonces es ¿qué pedimos?
+
+ Ah, pues se trata de pedir restaurantes y luego en ese inter que están viendo iFood y que le sale un un inserto de estos de Total Play este de alguno de los productos esponsoreados o cosas así, pues también no como que hacen click y terminan en tienda y cierre justo el vídeo diciendo pues que es todo un ecosistema de oportunidades, el marketplace más allá de cómo decirlo, de ser una página, no, sino es un lugar también donde vamos, reúnes a la familia y cosas de ese tipo.
+
+ Es un vídeo largo, es un vídeo que se nota, te digo, lo muy IA, pero justo creo que ahí está muy justificada la duración por toda la historia y por todo esto de telling. Yo de neta, esto por ejemplo de iHome y que nos dijo Rafa, tal cual de, o los widgets importantes es mostrar este, cómo lo que estamos haciendo ¿No? Va a impulsar a las ventas, incluye un ecosistema cross heading, cosas de ese tipo.
+
+ No lo veo durando más de 30 segundos, pero no sé ahí cómo, pues cómo lo veas tú. Porque creo que tampoco tenemos como mucho a serio más largo ¿No? Porque yo creo que si lo hacemos más largo vamos a acabar como en estos. Es que no viste el video que hoy presentó Producto, que fue un video de forzado a 30 segundos, pero que no decía nada más que vamos juntos en fin ¿Sabes? Entonces no sé ahí como, pues como lo veas.
+
+
+
+11:24 - Alan Jeremy Jasso Vargas
+Pues ya con todo lo que me dices, creo que pues puedo quedarme por lo menos hoy, investigar qué herramientas podemos ocupar y que nos de ¿No?
+
+11:36 - Jessica Tavira
+Yo incluso pensaba que a lo mejor ya las herramientas y eso Yeren, o de ahí utilizaría para hacer como una cuartinilla padre o un intro padre ¿No? Así como muy de esto. No sé si viste a pero que trae como esos como glows o esos estellos que guíen el título a lo mejor que guíen el cierre y lo que sí me voy a poner a ver es hasta dónde nos da este Figma Motion y al parecer ya tiene un agente de guía integrado para ver qué podemos hacer.
+
+ Entonces pues eso era lo que me iba a llevar porque la neta pues lo que te digo no yo nada de lo que hecho de Motion Graphics, yo he hecho con ella. Entonces, pues, ajá. Pero si quieres, lo que puedo hacer de momento es, tú también, o sea, compartir es como que, este storyboard que ya te mostré en imagen, compartirse en copy, ¿No? En duración, en movimientos de cámara, etc. Justo para que podamos irnos a explorar con las distintas herramientas, todos, y ver qué sale.
+
+ No sé si te hace sentido.
+
+12:50 - Alan Jeremy Jasso Vargas
+Sí, yo no he probado Figma Motion, no sé hasta dónde va. Pero pues si tú te quedas la tarea de investigar qué onda con eso, a lo mejor nos podría ayudar a los slides o no sé. Tú me pasas el slide este que me compartiste y me lo llevo. Se me ocurre que pues pueda investigar cómo solucionar y ver hasta dónde nos da alguna herramienta de ella. Pero entonces. No sé, yo me podría comprometer en llevarme el video.
+
+ Porque también lo que entiendo es que tendremos que trabajar con enchular la presentación, no?
+
+13:37 - Jessica Tavira
+Sí, justo eso es también como parte de lo que hay que hacer. Ajá. Entonces, pues mira, en lo que si quieres, en lo que tú revisas esta parte. Yo me puedo ir uno con lo que te digo, no? Yo ya bajé un poquito como un copio o algo así, no? Basado en la información que tenemos para estructurar los slides y dárselos de base a Rafa y a Cris. Puedo irme con eso. Para no quedar como mal con la presentación.
+
+ Porque al final de cuentas, lo que sí o sí, hay que usar el template que te mostré, ¿no?
+
+14:24 - Alan Jeremy Jasso Vargas
+No podemos proponer otro. Ah, oye. Y entonces, la línea visual tendría que yo basarme en ese template, ¿no?
+
+14:32 - Jessica Tavira
+Para unir, tal vez. Sí. Idóneamente, yo creo que sí, este, Jeremy, para que haga match, ¿sabes?
+
+14:38 - Alan Jeremy Jasso Vargas
+OK.
+
+14:38 - Alan Jeremy Jasso Vargas
+Pues igual también lo compartes.
+
+14:41 - Jessica Tavira
+Mira, ya se dejó aquí el storyboard. Pongo ahorita. Ahorita te mando el storyboard en texto para que también lo tengas en copia y pega. Oye, ¿Este storyboard también está valiado?
+
+14:56 - Alan Jeremy Jasso Vargas
+¿Este qué? ¿El storyboard ya lo valiaste con Red Hat? ¡No, hombre!
+
+15:02 - Alan Jeremy Jasso Vargas
+Literal, no se ve en todo.
+
+15:05 - Jessica Tavira
+Así hay ruedo y es como háganlo.
+
+15:08 - Alan Jeremy Jasso Vargas
+Ok.
+
+15:09 - Jessica Tavira
+Ni ahorita todos andan con un buen fin, entonces traes como sorprendanos.
+
+15:17 - Alan Jeremy Jasso Vargas
+Esa fue la directriz, sabes?
+
+15:21 - Jessica Tavira
+O sea, una que es una presentación. Mira, tengo ahí cuáles son sus palabras.
+
+15:30 - Alan Jeremy Jasso Vargas
+Permíteme.
+
+15:31 - Jessica Tavira
+Pues si ocupamos una presentación apantalladora, pónganle usted efecto wow. Lamentablemente no puedo hacer eso. Tiene muy arraigado el concepto wow.
+
+15:43 - Alan Jeremy Jasso Vargas
+Es correcto. O sexy.
+
+15:45 - Jessica Tavira
+Ay, sexy de Alex, me choca que diga sexy. Cómo sea cara sexy de esto, John. Yo no soy ninguna cara sexy, señor. Oye, te iba a decir otra.
+
+16:01 - Alan Jeremy Jasso Vargas
+Ah, sí. Entonces tenemos deadline viernes.
+
+16:04 - Jessica Tavira
+Viernes a mediodía más tardar, porque justo lo que quiere hacer Rafa es revisarlo. Y pues ya irnos sin pendientes el lunes que es festivo, porque ellos se presentan el martes.
+
+16:21 - Alan Jeremy Jasso Vargas
+Ok.
+
+16:22 - Jessica Tavira
+Entonces mira, en lo que tú buscas esta parte, me voy chutando la presentación este ¿Cómo se llama? Ay, se me fue. La presentación de PowerPoint con la estructura y los datos que hoy en día tengo. Ajá. Y pues también se las comparto a final de día para que vayan echando un ojo. Y ya mañana este Jeremy, pues vemos cómo vamos y cómo echamos montón a sacar el video. ¿Te hace sentido?
+
+16:58 - Alan Jeremy Jasso Vargas
+A mí sí fue el sentido.
+
+17:00 - Unidentified Speaker
+Vamos avanzando.
+
+17:01 - Jessica Tavira
+Beto, pues no sé, creo que, bueno, no me comentó que tuviera algo, pero supongo que algo se atravesó en la vida.
+
+17:09 - Alan Jeremy Jasso Vargas
+Ah, me dijo que no tenía lugar y que iba y regresó a su casa o algo así.
+
+17:17 - Jessica Tavira
+Pues sí, y se supone que sí se fue a su casa.
+
+17:21 - Alan Jeremy Jasso Vargas
+Ah.
+
+17:22 - Jessica Tavira
+Pero bueno, supongo que no ha llegado otra cosa importante que Revisar. Ya te dejé ahí como que storyboard y este texto.
+
+17:32 - Alan Jeremy Jasso Vargas
+Sí.
+
+17:32 - Alan Jeremy Jasso Vargas
+Y pues entonces hacemos eso.
+
+17:35 - Jessica Tavira
+Me voy lanzando con la presentación, con la info que tengo y se las comparto también para que la chequen y todo. ¿Te parece? Sí. Tú pues no sorprendes con tu genio de IA. Espero, espero llegar con algo.
+
+17:54 - Alan Jeremy Jasso Vargas
+Lo que es que no tengo tanto, tanta experiencia con video, pero sale, con ella sale.
+
+18:01 - Jessica Tavira
+Y a otra que se me ocurre es meter a Capcut, pero Capcut hace cosas bien abstractas. O sea, en el sentido creo que Capcut se ha enfocado mucho en su guía, en hacer cosas, pero como tipo para tiktokers o así, entonces no creo que sea lo que esperan.
+
+18:22 - Unidentified Speaker
+Así se logra algo chido.
+
+18:24 - Alan Jeremy Jasso Vargas
+Voy a revisar.
+
+18:26 - Jessica Tavira
+Yo sé que sí, y también le voy a picar a Figma Motion, justo porque lo que sí revisa es que Figma Motion te da la posibilidad de exportar este, lo que tú animes y que literal, eso sí está padre. Puedes exportar como, como MP4, como GIF, etc. Entonces creo que si hay cosas muy específicas que tuviéramos que hacer, pudiéramos animarlo, pues ahí, ¿No? Lo mejor posible. Tampoco, este ¿Cómo se llama? Tampoco morir en el intento, ni ponernos ahí a sufrir.
+
+ Y pues ya de ahí, este ¿Cómo se? Pues lo exportamos y vamos iterando con ella a ver hasta dónde nos da. Va. ¿Va?
+
+19:16 - Alan Jeremy Jasso Vargas
+Sí.
+
+19:17 - Jessica Tavira
+Pero entonces yo me llevo esa tarea de compartir esa finalidad y día. Yo que bajé ya como presentación para que lo tengan. Y pues ya de ahí este. Y seguimos dando, va?
+
+19:33 - Alan Jeremy Jasso Vargas
+Sí, a mí se me ocurre. Pues mañana en la sesión que tenemos del Daily, ya presentarles algo a ver que salir. Podamos Una especie de reel rápido.
+
+19:45 - Unidentified Speaker
+Sí.
+
+19:45 - Unidentified Speaker
+Una herramienta.
+
+19:46 - Alan Jeremy Jasso Vargas
+Va, va, va, va.
+
+19:48 - Jessica Tavira
+Y pues yo igual, o sea, te digo, voy a tener una presentación y voy a empezar a picar ahí a Figma Motion, a ver qué, qué nos da, porque todo el mundo me ha dicho, y si ya vi, ¿No? Que ya tiene como hasta su línea para animar tipo, After Effects, pero pues quién sabe. Yo no he visto, pero igual también.
+
+20:14 - Alan Jeremy Jasso Vargas
+Ah, sí, ya vi. Bueno.
+
+20:16 - Unidentified Speaker
+Yo sí, pues si nos hubieran dado más tiempo.
+
+20:20 - Jessica Tavira
+No, pero yo creo que sí sale algo.
+
+20:24 - Unidentified Speaker
+Bueno.
+
+20:25 - Alan Jeremy Jasso Vargas
+Yo también creo que sí nos va a salir algo.
+
+20:29 - Jessica Tavira
+No sé a ciencia cierta qué nos va a salir. No, no somos rifado otras cosas.
+
+20:37 - Unidentified Speaker
+Sí.
+
+20:37 - Jessica Tavira
+Entonces creo que sí sale. Pero entonces este sí hacemos.
+
+20:42 - Alan Jeremy Jasso Vargas
+¿Te parece Jeremy? Sí. Vaya. Sí.
+
+20:44 - Jessica Tavira
+Ah, y también que sepas los correos ya se fueron. Ahorita ya se está revisando este desarrollo o se supone que ya están revisando.
+
+20:55 - Alan Jeremy Jasso Vargas
+Ajá.
+
+20:56 - Jessica Tavira
+Entonces, pues que sepas que ya se fueron. Ahí el único update que hice fue agregar también de del mismo Figma. El asunto sugerido, los campos, los campos que deben de ser personalizables y a dónde dirige, a dónde dirige el URL y especificar un poco más el trigger que ya habías puesto.
+
+21:18 - Alan Jeremy Jasso Vargas
+Va. Entonces yo estaba trabajando con el footer, con métodos de pago. Voy a detener un poquito eso y pues adentrarme en esto para cumplir, ¿no?
+
+21:28 - Jessica Tavira
+Sí, porque trae este, con él también fue, pues tómenlo como prueba entonces tocará tomarlo pues como prioridad. Va.
+
+21:36 - Unidentified Speaker
+Va.
+
+21:36 - Unidentified Speaker
+Sí.
+
+21:37 - Jessica Tavira
+Bueno, pues vamos a ver. Entonces cuídate mucho, ten buenita tarde. Seguimos en contacto y pues ahí nos vamos compartiendo como que. Yo que vaya saliendo. Vaya. Va, vayas. Y ya no te debo ningún insumo ahorita, ¿Verdad? No, no, en este momento no. Va, igual si necesitas algo más o falta algo o algo falla, pues ahí me echas un guacón ese aquí.
+
+22:08 - Alan Jeremy Jasso Vargas
+Bueno, super. Cuídate, bueno tarde, bye bye.

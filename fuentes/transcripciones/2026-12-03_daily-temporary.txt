@@ -1,0 +1,384 @@
+Daily temporary
+Thu, Dec 3, 2026
+
+0:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Cómo estás? Bien, ¿Ustedes?
+
+0:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Con mucho cuidado.
+
+0:07 - Unidentified Speaker
+Pero bien.
+
+0:08 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, también por acá. Sí, entonces, la A tres, esta sala es un este súper pues ya sé, arranquemos con las actualizaciones, o sea, principalmente me ahorita nos alineamos porque pues sí, también les interesa a ellos, ¿No? El tema de. Sí, de las cuentas. Ajá. Sí, entonces, este, con lo de SLP, ¿Cómo estamos?
+
+0:42 - Alan Jeremy Jasso Vargas
+Este, ¿En qué, qué está pendiente y hasta dónde nos quedamos ayer? Yo tengo una duda. Al final del día, eh, no sé si compartió que en algún Figma ya estaban como los archivos de Figma y los responsive. Yo lo que hice fue construir el CLP con base a los tamaños estos de imágenes muy grandes. Ahí mi duda es ¿Entonces qué tendríamos que hacer? Basarme en ese nuevo archivo que generó ganas. ¿Del CLP? No sé si me entendí bien.
+
+
+
+1:27 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Armaste los CLPs con las medidas gigantes del Page Designer? Sí. Con lo que nosotros hemos trabajado, ¿no?
+
+1:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí. Ok. A ver, les comparto una pregunta.
+
+1:39 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y tu duda es, o sea, ¿Hacia dónde te alineas? ¿Hacia la propuesta inicial de tamaño más compacto o este gigante que es el del Page Designer? Bueno, de hecho ya yo has trabajado, ¿no? Entonces sí es diferente, entonces sí.
+
+1:55 - Alan Jeremy Jasso Vargas
+No, la verdad es que no lo he consultado.
+
+1:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Miren, esto es lo que, lo que se hizo, ¿no? No, esto es hecho del tuyo, este, Jeremy. Ah, ok.
+
+2:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+En componente, sí.
+
+2:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+En componente sí, pero de las medidas. Ah, sí. Yo creo que para que no retrabajes tanto, o sea, ya trabajaste con medidas gigantes.
+
+2:14 - Alan Jeremy Jasso Vargas
+Ah, hice dos, hice dos propuestas, miren. Esta es, las medidas grandes, las que están en producción, las del Page Designer. Y estas son las de nosotros. Está bien. De hecho, ayer como me platicaban, quité los banners, los cinco banners, los cuatro banners y también quité la sección, las dos secciones de abajo, la sección de abajo, perdón. Pero ayer que compartió eso Ana Ceci, pues ya como que pensé, dije, ahora que ¿Con qué medida?
+
+
+
+2:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Yo creo que con las que tienes ahí. Para, supongo que para vestirio o para tenorio de evidencia, trabaja con las medidas gigantes que no distan tantísimo de lo demás. A lo mejor en cómo integra los componentes, sí. En la tipografía, sí. Pero creo que lo que queremos es Y respaldo de cómo debería de verse la categoría para auditarla correctamente y decir si está correcta o no está correcta de implementación.
+
+
+
+3:24 - Unidentified Speaker
+Ok, vale.
+
+3:25 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Desde el sistema de diseño, ¿cómo es tu punto de vista?
+
+3:29 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+A ver, desde mi punto de vista, ahorita estamos en este cruce raro entre el equipo de arriba y nosotros. Lo que hizo ayer Anasesi y Jeremy fue construir todo el CLP, los niveles de profundidad, desde nivel 1 hasta el nivel 4, con un ejemplo. Y abajo también los responsivos. ¿Con cuál ejemplo fue? Tecnología.
+
+3:53 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Pero basado en cuál maqueta? En la de nosotros. ¿En la de nosotros? ¿La de las mesas grandes?
+
+4:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Es cuestión lógica. Exacto. Y ella armó. Con sus componentes. Ella tiene sus componentes, ella tiene su sistema de diseño. Nosotros tenemos nuestros, nuestro sistema de diseño.
+
+4:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Lógica y componentes los replicó con lo que ella tiene.
+
+4:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+O sea, está distinta en medidas y tipografía, pero en la cuestión lógica y cómo está plasmando niveles de profundidad.
+
+4:31 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ya está alineadísimo. Y ahorita lo que hace falta es armar el ejemplo, pero basado en qué, ¿no? En las medidas de Anastasi o adaptado con lo de nosotros. Es correcto. A mí me hace más sentido que hagamos algo más cercano a lo que está con Anastasi. Y si tengamos documentado cuál es la propuesta a la que buscamos llegar. O sea, la que buscamos llegar es este scroll más compacto, etcétera. Pero pues lo veo como un piloto del mecanismo proponiendo, Beto, o sea, ahí te encargo que busquemos alinearlo y que el paso a paso se vaya acercando a lo que estamos buscando.
+
+ Yo ya lo presentaremos más a detalle en la próxima reunión con Anastasia y Ramsey, pero justo va un poco de la mano, o sea, que se ha retroalimentado todo el proceso entre ellos y nosotros.
+
+5:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y si te das cuenta, por ejemplo, o sea, Annabelle cuando es bella, lo que exacto fue los tamaños, exactamente la cuestión de cómo se hace el espacio, la cuestión de los tamaños, pero por ejemplo el detalle fino que creo que a nosotros sí nos salta que es la tipografía, ni siquiera creo que en este punto para ella es indiferente si ellos están usando un Montserrat y nosotros un Monroe, entonces algo que voy con esto es creo que si queremos simplemente validar, ver cómo se ve vestido y tener una comparativa.
+
+ Y ese es el esfuerzo, Jeremy, tanto de con tamaños de Page Designer, aunque no sea per se el template de Anastasia. Yo creo que nos sirve justamente.
+
+6:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Como la referencia. La referencia.
+
+6:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Punto final. Más bien, creo que para los siguientes cosas o proyectos, creo que ya después de la conversación que tengo, Gaveto, ya vamos a tener más de este padrón de, padrón de encaminarios en todos los sentidos, ¿no? Sí, yo pienso igual que Jess.
+
+6:35 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Yo creo que ahorita, ya alinearnos a lo que nos pasó esta Anastasia, significa otra vez retrabajo. Y ya hicimos un retrabajo ajustando los tamaños que hay en el Page Designer. Ahora, tenemos ya construidas las páginas y los, las categorías de moda, hogar, tecnología, farmacia, belleza. Creo que A nivel visual, tenemos el ejemplo de cómo son los niveles de profundidad. Lo que yo sugiero es que tengamos como fuente de verdad lo que Anastasi nos compartió.
+
+ Esa va a ser nuestra fuente de verdad en cuestión componentes, en cuestión de navegabilidad por categorías, ya lo hicimos. O sea, yo creo que no vale la pena que reconstruyamos los niveles. Ojo, también ahí, Jeremy, yo creo que ya te diste cuenta, pero ya no podemos mandar ajustes desde desde nuestros, desde nuestras IAS. Estamos bloqueados, es decir, que si ahorita nos pidieran homologuen lo que Ana Ceci les compartió a todos los niveles de categorías, lo tendríamos que hacer de forma manual.
+
+ O sea, uno por uno, componente tras componente, revisar que las imágenes estén, o sea, es un proceso más talachoso. Entonces, mi sugerencia es tengamos como fuente de verdad lo que nos compartió Ana Ceci a nivel visual y a nivel lógica ya han resueltos los niveles que ya armó Jess anteriormente. Bueno, pero te copiamos. Entonces, si me preguntan a mí, yo ya no haría más retrabajo, no más alinearía todos nuestros flujos a lo que nos compartieron, porque no podemos ahorita con IA.
+
+ Entonces, si nos pidieran que nos alineáramos, sí tendríamos que solicitar más tiempo, porque el tema de la IA está súper bloqueadísimo de este lado. Para darte un poquito de contexto, Jeremy. Ayer estuve trabajando, quería hacer unos ajustes bien sencillos, bastante pedorros, para ser sinceros, pero no pude.
+
+8:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, es que justo queríamos mandar eso de botones para ustedes.
+
+8:33 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Rápido, quitarlos de abajo y ya no me dejó.
+
+8:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Nos echamos 30, 40 minutos en esta conversación. Era más sencillo. Sí, correcto. Tengo dos dudas, preocupaciones, este los carruseles que dan al final del botón de mostrar más nos han pedido quitarlos solo en eso para hacerlo un poquito en eso con la ella nos hubiésemos dado tres minutos cuatro minutos y ayer cuánto nos andamos 40 en quitarlos o sea y ni siquiera es quitarlos es ocultarlos por cualquier cosa ahí siguen oye pero ya me confirma me dijiste que eliminaste uno de los carruseles ¿O si los dos?
+
+
+
+9:14 - Alan Jeremy Jasso Vargas
+Uno, a ver, para estar bien entendidos.
+
+9:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Si no hay que marcar el usuario, se quedan hacia arriba, Jeremy. Esa botón, ese botón azul de arriba, hay que ocultarlo.
+
+9:25 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Hay que ocultar el carrito porque ahí ya tenemos un Easy Loader. Es decir, mientras haga scroll el usuario, van a ir apareciendo los productos. Entonces llegar a ese carrusel no va a pasar.
+
+9:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahora la la propuesta era.
+
+9:43 - Alan Jeremy Jasso Vargas
+Este también lo oculto, perdón.
+
+9:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí. Sí.
+
+9:46 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+La propuesta era insertar esos carruseles en incrementos de cuarenta productos, pero documentaron bajo qué lógica sucedería.
+
+9:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Aunque yo me desconecté porque no lo tengo claro.
+
+9:58 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Alguno de ustedes registró esa petición? Digo, sí, sí recuerdo la de eliminarlo y quedó.
+
+10:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Creo que eso es como. Idea.
+
+10:07 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Siguiente, siguiente paso que no Entonces sí, ayúdanos a eliminar el botón y los dos carruseles. Ocultar, ocultar, no los elimines.
+
+10:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Para que si lo despertamos, podamos tomar el stemplex. Si no, no eliminemos eso.
+
+10:23 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Tú ya tienes al radar que estos componentes hay que armarlos y documentar. Y lo otro que me preocupa, lo segundo, es que si se ha dado la propuesta con las medidas y componentes de Ana Ceci, vamos a seguir teniendo un scroll gigante, ¿no? O sea, porque son imágenes grandes. Sí. Y a Anabel no le gustó eso. ¿Hay una, alguna forma en la que podamos definir un punto medio? Sí, oye, ese es el objetivo.
+
+ El objetivo, definir un punto medio.
+
+10:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ahorita la petición, y con la que se fue Ana Ceci, es que al menos las imágenes nos diera chance de poder nosotros definir el dato. O sea, si nos vamos a sentar a decir, Hay tres variantes de cara del T-Hero, pero que ahorita al menos se deshabilite a nivel Page Designer, el desktop. Entonces, en este punto creo que eso está relativamente resuelto, porque vamos a bajar a scroll, al menos considerando que el T-Hero se va a hacer.
+
+ De hecho, se tomó a construir el T-Hero más angosto, no lo construyó el desktop. Las cards también así son más pequeñas, justo para probar si en efecto. Esta solicitud que hicimos a NASA así de flexibilidad del alto, está o no está. Pero sí hay que llevarnos la tarea de decir con ella cuántas variantes vamos a tener para que no se haga un descontrol de marketing. No creo que pueda ser 20 tamaños.
+
+11:49 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, y eso hay que documentarlo. O sea, tenía la idea como de tal vez múltiplos de X número de incremento. Este, por ejemplo, de Excel o de 200 en 200. Y que queda sentado, ¿no? Y bajo ese entendido tengamos las variantes. Así que el banner, el Hero banner puede ser de 200, 400, y no está gigantesco eso que te estoy diciendo, pero algo así.
+
+12:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Tenemos el pequeñito, creo que mide 204, entonces no está.
+
+12:16 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No está tan alejado, pero algo así, o sea, que sea sencillo de cachar por todas las partes que intervienen. Pero sí, ya lo tengo más claro, pero ahora lo que me preocuparse eh lo de la IA y cómo interfieren estos ajustes. Este sí hay impacto, ¿No? Sí. En los ajustes que necesitamos.
+
+12:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Si tú nos dijeras ahorita o la instrucción fuera. Pdp mañana. Deja tu pdp. Que nos dijeran, no quiero nada más de categorías. Quiero todas las principales para mañana vestidas.
+
+12:49 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No hay manera. Ahorita solo podemos atacar una categoría, que es la ruta que. Que ya dejó vestida. Es correcto. Entonces es enfocarnos en esa y puedes ver cómo destrabar lo de la IA. Ahorita, ¿qué tienen en curso esto? ¿No? O sea, sería enfocarse en esta adaptación de la de Anastasia. O sea, pero no adaptarse porque ya está hecho.
+
+13:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+O sea, ¿ya no vamos a adaptar las categorías?
+
+13:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Solo lo que dice método?
+
+13:18 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No, la de tecnología.
+
+13:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Tecnología ya está. Y ya está con las medidas de APH. Demás. Más bien es, ahorita se me llame de las imágenes, si quieres ya las vestimos para validar cómo se vea, cómo debería verse.
+
+13:33 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah sí, mejor ella nos apoya.
+
+13:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y yo estoy corrigiendo también lo que me dejaste de documentación. Sí. Y ahí nada más con Beto ya quedamos que pues han sido documentaciones en español. Los componentes eran en nombres en inglés. Nada más yo creo que después de que está bien y se o un poquito el sistema de diseño. Ya nos regresamos a cómo están nombrando ellos a sus ponentes para que no diste. Pero de momento eso, en eso voy a estar.
+
+ Va, Mélate.
+
+14:05 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Entonces, bueno, ahorita tenemos la reunión a las 11 con ellos. ¿Nos vayas a validar dónde nos unimos? Sí, sí. Y de tu lado, pues justo necesitaría que tracemos lo de la IA, ¿Cuál es el camino? Pues el que está alineado con lo que funciona, ¿No? O sea, ¿Alex pagó algo ahorita? No, no. No, porque justo en la mañana me di cuenta que hay cuatro asientos libres.
+
+14:29 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ajá. O sea, no vale la pena pagar algo que está libre. Ya nada más ahorita asigné a Jess a una, yo me voy a asignar en otra y voy a asignar a otra a Jeremy. Ahí yo me estoy polvolando porque a Alex le platiqué, me dice, cualquier cosa te respalda. Que yo te di la autorización. Entonces ahorita voy a darle accesos a ellos con sus MCP. Se pueden conectar, ya sea Rafa, la de Alex, a ustedes. El punto es que su MCP, su conexión de IA, esté ligada al correo que les voy a dar de alta.
+
+ Por ejemplo, en el caso de Yes, su chat GPT está conectado con su cuenta de Gmail personal. Es la que lanza los ajustes a Figma. Esa cuenta es la que configuré en Figma para que pueda mandar ajustes. Entonces ahorita voy a hacer lo mismo con Jeremy y ver que pueda lanzar ajustes. Si podemos lanzar ajustes, estamos del otro lado. Ya no hay que hacer nada. Y si hay un levantamiento de manos de ¿Quién nos autorizó conectar cuentas personales?
+
+ Yo me puedo respaldar con Alex. Es decir, Alex nos dio autorización en lo que se resolvía cómo vamos a trabajar con las cuentas.
+
+15:37 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Va Melati, entonces nos ayudas a enfocar esta parte recién de lo de la IA. Si te atoras y tenemos que buscar a alguien más, a Rafa o quien sea, pues avísame y vemos cómo irlo manejando o dos personas, o sea, tú y yo al mismo tiempo con diferentes personas.
+
+15:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y ya la segunda mitad del día, con lo que tenemos pendiente con Cris del fútbol.
+
+16:01 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+De acuerdo, sí, dale seguimiento. Lo principal es lo de la IA. Yo tengo pendiente de terminar de revisar la documentación que nada más metí algunos comentarios rápidos, pero me falta checar más a detalle. Y oigan, les quería consultar. Apenas ayer me integré a Slack. Me habías mandado el link y se me perdió en el infinito en algún momento, pero ya me integré. Vi que todavía Iván está en el equipo y estaba conectado ayer en la noche.
+
+ Supongo que en otro trabajo o así. Tiene diferentes canales, pero creo que sí puedes ir al contacto conflictivo que eh o sea sé que hay como hay un tema entre él y Total Play y que puede ser conflictivo que esté teniendo acceso a la información. Él es el lunar de ese canal. Sí. Sí. Es que también lo tenemos que mover.
+
+16:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y este. Creo que es una cuestión a revisar con Alexian que digan ¿Qué onda?
+
+17:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+O simplemente que nos avienten otro espacio.
+
+17:02 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, yo creo que es lo que me ayudara con unos resúmenes de llamadas, no sabía que estaban en el Slack, pero pues justo, o sea, Iván está teniendo acceso a todas estas cosas y ya no debería ser así. Entonces, al rato platicamos con él, oye, sí, al rato platicamos con Alex, este, por si se me pasa bien, me va a sacar el tema, pero sí me interesa que tengamos un canal de nosotros, o sea, que ya no esté teniendo acceso a esta información.
+
+ Sobre todo porque, o sea, filtra algo, pues va a ser problemático y va a ser desde nuestro lado.
+
+17:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Entonces creo que no está padre eso.
+
+17:41 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y pues eso, si me acuerdo de otra cosa que tenga pendiente con ustedes, pero no, o sea, creo que ahorita ya lo tengo muy claro. Pues enfoquémonos en cerrar hoy con lo que hablamos. De todas formas está muy avanzado, sí.
+
+17:59 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Qué pasó? Solo recuerden que también nos estaban platicando sobre mover estas secciones, tiendas oficiales y marcas destacadas.
+
+18:14 - Alan Jeremy Jasso Vargas
+Que queden separadas, ¿no?
+
+18:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, sí, que queden insertadas, pero en diferentes apuntos.
+
+18:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, bueno.
+
+18:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí.
+
+18:28 - Alan Jeremy Jasso Vargas
+Todo eso como...
+
+18:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Puedes poner otro cambio? Eso, el número de cargos, selles y demás. Ahorita son necesidades que ya tiene el negocio y que ya las tiene habilitadas. ¿Cuáles son las reglas con las que hay que configurarlos?
+
+18:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Justo.
+
+18:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Los sellos ahorita pueden prender, apagar, mover incluso. Más bien, nuestra tarea no para ahorita y no para para este cambio, creo yo, porque es volver a mover la documentación. Más bien es robustecer la documentación, llevarnos a tarea de repensar cómo va a funcionar eso, cómo va a funcionar la integración de los carruseles en el escruyo de productos. Llevarnos esas dos cosas importantes para entonces ya regresar con documentación.
+
+ ¿Qué hará?
+
+19:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Antes de nomás pinchar el cambio por cómo se nos ocurrió.
+
+19:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+O sea, creo que déjanos así. Sentido de hoy de función, hoy funcionan para decir ocupo que negocio pueda tener en estos EYPs, marcas, tiendas, etcétera. Y nos llevamos a pensar bien cómo los metemos.
+
+19:34 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ahí también otra duda con Anabel y creo que eso sí está muy ambiguo. Ahorita, ¿cuál es la diferencia entre comprar en una tienda y en una marca oficial? ¿No? Este, o sea, entiendo que una marca puede haber diferentes que oficialmente vendan esa marca, pero cómo lo vamos a diferenciar. Justo, creo que no lo podemos abordar hoy por todas las limitaciones que tenemos, pero sí hay que ir trazando eso.
+
+ ¿Cómo vamos a diferenciar el componente de marca y el componente de sellers? ¿Y bajo qué reglas funcionar, cuándo van a aparecer, etcétera. Pero sí, eso estoy de acuerdo que se quede pendiente. Y ya está operando de todas formas.
+
+20:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+No sé cómo hay que buscar esa sesión, yo creo que con Cris, porque Cris de hecho es el que tiene muchas razones, ya sea en qué momento, en qué tienda, bajo qué condiciones, y que nos pueda ayudar. Vamos a buscar ahí. Sí, ya lo vamos a hacer. Vamos a pintar, como vamos a ver, el estorbeche, para que el fúter esté, eh, ¿Qué tal?
+
+20:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+A ver.
+
+20:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Este es bueno para eso y para, ¿No? Yo busco, ¿Verdad?
+
+20:57 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, lo del fúter, o sea, porque sé que está atorado y creo falta.
+
+21:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Si lo ve bien, y ya dejé bien claro qué es lo que necesito que me ayude a resolver. Le puse un una tabla con un sí o no. Para saber por cuál camino ir. Sí.
+
+21:16 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, entonces eso sí hay que desatorarlo hoy, o sea, mañana yo creo que ya en el rush de que todo tiene que ser muy rápido, o sea, ya, si no que hoy se va a posponer más. Este, pero sí estoy de acuerdo entonces con este plan de acción.
+
+21:32 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No sé si te Yo tengo pendiente, ya relacionado a lo que nos compartió Ana, veo muchos huecos en mi documentación. Entonces, por ejemplo, ella está proponiendo que en el filtro, en los filtros, en los filtros nosotros actualmente no tenemos este botón de limpiar filtros, por decir algo, es un ejemplo, nosotros para que el usuario pueda deshabilitar. Le da clic para activarlo o clic para desactivarlo.
+
+ Y ellos están sugiriendo esto de limpiar filtros. Yo necesito ajustar mi documentación y también están proponiendo componentes diferentes. Esto es un radiobutón. Estos se ocupan para otro tipo de intenciones. Nosotros estamos sugiriendo un checkbox. Entonces estamos desalineados en componentes. Ahorita la sesión de al rato. Me gustaría ser transparente. No creo que en esta sesión se desatoren muchas cosas, más bien es un primer contacto.
+
+ Exacto. Es el día uno de muchas batallas que tenemos que ir librando con el equipo, pero sí, o sea, hacer claro que ahorita mi documentación está desalineada. Ahorita Jess me está pidiendo, con justa razón, que yo alinee la nomenclatura de los componentes para que ya pueda ser explícita.
+
+22:54 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+A parte de eso, también tiene que estar alineado con Sí, sí.
+
+22:58 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Mira, ya lo estuve pensando ayer mucho. Yo no pienso imponer nada. Voy a tratar de alinearme a lo que ellos hagan. Si yo encuentro huecos en los que yo pueda apoyar, voy a empujar. Pero si no, también no me voy a meter en un problema con otro equipo para resolver algo que ellos debieron de haber resuelto. Yo nada más voy a decir cómo lo estoy haciendo, cómo son las buenas prácticas que a mí me han dado este tipo de beneficios.
+
+ Entonces, ya si ellos determinan hacerlo de otra cosa, La verdad, no me voy a poner a imponer algo que si ellos ya trabajan de una forma, yo no les voy a cambiar esa forma. Nada más si les voy a dejar claro cuáles son las bondades de la documentación, que creo que es algo que no tienen actualmente. Entonces, pues ya, nada más como disclaimer, la sesión del rato es una primer, es el primer día de muchos en los que tengo que tener mucho contacto con ellos para saber cómo vamos a estar puliendo ese sistema hasta que tengamos algo estable.
+
+ Hoy no sé solución, pero si es un primer contacto para entender cómo podemos irlo trabajando.
+
+24:00 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, estoy de acuerdo. O sea, es el primer contacto. O sea, también nos va a servir para medir la disposición de colaborar. Tenemos que adaptarnos a tanto el camino feliz de que sí quieran cooperar. Si están muy cerrados, de todas formas, tenemos que ver qué metodología nos sirve a nosotros. Nosotros, ¿no? O sea, en la parte de documentación y de que puedas armar un sistema de diseño robusto, que funcione con ahí, etcétera.
+
+ O sea, eso sigue sobre el radar, independientemente de que quieran o no cooperar. Pero, pues, tenemos que ver un canal. O sea, incluso aunque tengamos bibliotecas separadas, pues, que tengan puntos de contacto de base. Pero, bueno, después de esa llamada, le damos ese seguimiento. Hay que estar muy pendientes de cómo es el mood, ¿no? De colaboración o restrictivo, etcétera.
+
+24:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, estar muy perceptivo.
+
+24:56 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Para nosotros ver cuál es el camino que vamos a seguir. Sí, de acuerdo. De acuerdo, ¿algo más puedo agregar?
+
+25:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pues nada, yo tengo que avanzar con ese frente de lo de Chris, la validación. Si hay algún ajuste, volver a ajustar documentación. Tengo que ajustar la nomenclatura de los componentes, ajustar mi documentación alineándome a los componentes que nos está compartiendo Ana, y pues ya habrá cosas que yo tengo que tomar decisiones. Figma, resolver las licencias de Figma, de Cloud, ver cómo, si los MCP corren con nuestras cuentas personales como lo hemos estado haciendo, creo que no hay problema, y pues ya.
+
+
+
+25:42 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí. Ah, una cosa antes de que se me pase. Ya estoy al tanto de las solicitudes de Rafa. Ah, ya. Sí. Bueno, ya validé contigo, Jeremy, ayer lo de los tiempos. O sea, si nos proporcionan las herramientas que se necesitan, puede tomar ocho horas de trabajo. Y si fuera una opción con Close, con sus cuentas personales, el triple, ¿no?
+
+26:07 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Que sea 24 horas.
+
+26:09 - Alan Jeremy Jasso Vargas
+Sí.
+
+26:09 - Alan Jeremy Jasso Vargas
+Sí, de hecho, ya te armé una diapositiva para que la tengas ahí, pues para dialogarlo con los precios.
+
+26:16 - Alan Jeremy Jasso Vargas
+Ah, va.
+
+26:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, esa sí, pásamela.
+
+26:18 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Todavía no me ha buscado Rafa, o sea, sé que ya le dijiste, Alex también ya está al tanto, entonces nada más estoy pendiente de que él me busque. Ok. Va, igual ya validé con Alex estas solicitudes, pues justo no la vemos como por de prioridad, y estábamos estimando que es para la fiesta de fin de año. Entonces, si la fiesta es el quince, pues pensémoslo para ejecutar en esa semana, ¿no? ¿Cuándo que hay quince de diciembre?
+
+ El martes, ¿no?
+
+26:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+De esta semana, de la que sí.
+
+26:50 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+El martes, sí, o sea, para arrancar la siguiente semana, ¿no? O sea, como que entre hoy y el lunes nos resuelva Rafa qué insumos nos puede proveer, este, y ya sobre eso nos adaptamos, y también que esas ocho horas las distribuyas en diferentes días y no un solo día sacrificado en eso.
+
+27:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ok. Pero lo vamos checando.
+
+27:11 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, te aviso cuando me busque Rafa, levante el requerimiento y ya sobre eso nos sentamos. Ya sea que lo haga cualquiera de ustedes tres. Lo distribuyamos, ya checamos. Sí. Vale. Sí.
+
+27:25 - Alan Jeremy Jasso Vargas
+Entonces nada más para el entendido. Yo estoy al pendiente de las imágenes de Selma para implementar eso cambios dentro de nuestro Figma.
+
+27:35 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y lo de quitar el último carrusel, ¿qué más teníamos pendiente de ese lado que necesitas validar? Pues nada, solo eso.
+
+27:45 - Alan Jeremy Jasso Vargas
+Si quieres, pues a partir de hoy también terminando esto, estos ajustes, pues le doy a lo del Login y Registro, ¿no? A la auditoría que te platicé ayer.
+
+28:00 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, haz un mapeo de qué stakeholders nos tenemos que acercar y cuáles dudas quieres empezar a resolver. Creo que principalmente ahorita tenemos lo de dudas de reglas de negocio, cómo es el login, qué componentes o qué datos se necesitan, cuáles son los datos mínimos de registro y cómo funciona el login, no, el registro progresivo, o sea, incrementar la cantidad de información según los servicios. Sí.
+
+ Y con Jess, entonces seguimos teniendo lo de CLP y documentación, ¿no?
+
+28:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Va. Yo ahorita te doy la imagen, Jeremy, ya me das cuando sea. Ah, ok. Bueno, haz cambio si quieres, tú ya dale ahí.
+
+28:48 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Oye, Jeremy, ¿tú con qué cuenta estás mediante tu MCP de Cloth?
+
+28:56 - Alan Jeremy Jasso Vargas
+Con la de Multiplica. De hecho, la cuenta de Cloud es de Multiplica. Bueno, con el correo de Multiplica.
+
+29:07 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, con el que lanzas cambios al Figma, el MCP está conectado mediante tu cuenta de Multiplica. Sí.
+
+29:18 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, sí. Buenísimo. Pues entonces ahorita nos vemos en Ok, vale. Gracias.
+
+29:27 - Unidentified Speaker
+Bye.

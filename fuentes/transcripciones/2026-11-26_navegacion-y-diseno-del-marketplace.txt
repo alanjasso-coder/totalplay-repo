@@ -1,0 +1,1363 @@
+Navegación y diseño del marketplace
+Thu, Nov 26, 2026
+
+0:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+que estábamos viendo los temas de logística aquí con las salas de junta y así. Pues les quiero comentar la agenda de lo que quiero revisar ahorita. Estábamos contemplando qué chance nos extendamos más allá de las cinco, pero en una primera instancia sería revisar la propuesta de diseño de lo que estuvieron trabajando esta semana. En segundo lugar, todo lo que vimos ayer. Hice un resumen de las cosas que me parece que son más importantes para nosotros y alinearnos.
+
+ Y ya, en tercer lugar, lo de servicios. Ya hice un análisis de la información que nos compartió Lluvia. También explore un poco la sección y les quiero compartir mis avances. Lo podemos ver como un pre-kick-off. O sea, como es la primera instancia en la que vamos a abordar esto, pues lo conceptualizo yo como Kikof, pero si justo no tenemos documentación previa, ¿verdad? Entonces, pues bueno, ya sin más rollo, arrancamos.
+
+ ¿Quién quiere compartir primero sus avances, su propuesta?
+
+1:10 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pues creo que todos estamos muy alineados, más bien si quieres yo, pero entonces entro yo para que pueda entrar a compartir por cierto, tengo duda sobre lo que me comentaste Jose producción esto y cómo se empalma con lo que ya está en curso, ¿no?
+
+1:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero bueno, ahorita lo platicamos. Listo.
+
+1:54 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pues nada, solamente quiero hacer como esta revisión general. Creo que está de máscara como al detalle. Este, porque tenemos, Jose y yo estuvimos ayer trabajando esto muy de la mano. Ya nada más hay los últimos ajustes por parte de Jose. Yo me estuve homologando a lo que ya iba Y por ahí ya dejé como todo cerrado. Entonces, con respecto a lo que a mí me gustaría abordar es el uso del color, que es lo que mencionabas hace rato, Jose.
+
+ Yo tengo una propuesta. Me gusta lo que estás proponiendo, que por categoría tengamos colores diferentes. Solamente que nuestros colores son muy limitados y las categorías siento que nos van a hacer falta colores. Yo sugiero que el uso de color venga más de la parte de marketing de Selma que ya tiene más aterrizado como ese color por categoría y nosotros dejemos una interfaz como más neutra entonces pero pues quería presentarles de todas formas traté de encontrar como estos espacios de color que todavía ya no están planchados lo único que no logro comprender es qué pasa cuando avanzas del nivel 2 al nivel 3 ahí tienes como dos colores diferentes?
+
+ Entonces quiero entender más o menos cuál es la lógica detrás de cuando entras de o cuál es la propuesta per se del color, del uso del color. Yo no tenía dos colores, a ver.
+
+3:24 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+A ver si quieres presento, Moda. Es confirmar los dos en las sesiones. Si está el blanco en rojo o en negro, los botoncitos van en rojo o en negro alineados a que estamos destacando cosas con cuestión de Hot Sale, de Black Friday, etc. El siguiente nivel es un color que esté relacionado a la categoría específica y que pueda tomar marketing. Es que en el primer nivel no hay botones. En la primera página hay esta banner, cartas con imágenes, botones con imágenes, evento.
+
+ Segundo nivel, si el evento trae alguna promoción, dígase, buen fin, o demás, nos alineamos a eso.
+
+4:11 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ah, va, o sea, es alinearnos a lo que. Ah, ok.
+
+4:15 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Porque el evento lleno y siguiente no se repite. Ajá. Son un montón de colores con la categoría.
+
+4:22 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, o sea, esa parte. Ok.
+
+4:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Oigan, una duda, porque, o sea, sé que estas son las siete categorías principales, pero hay más, o sea, incluyendo la que de color muy amplia para, o sea, un usuario que no tenga esta formación de distinguir cinco tonos de azul, por decir un ejemplo, ¿no? Y si se está combinando con tonos de color de pento, o sea, creo que hay demasiadas nomenclaturas. Este, a mí me parece más adecuado lo que tú propones de ahorita lanzar una propuesta más neutra, este, y que validemos con marketing.
+
+
+
+5:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+colores.
+
+5:02 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Les regresemos y ponemos pausa. Lo que en su momento se solicitó diseño a desarrollo es, deja de poner los colores que quieras, si recordamos el antecedente de iHome. Y nosotros hicimos recomendación y tú específicamente con Seymour armaste de colores de categorías. Sí, sí. Entonces seguimos en el mismo racional a fines de vestir y de entender qué pasa en qué nivel, es este arreglo. Pero la solicitud de cara a desarrollo es, déjame medibre configurar los colores.
+
+ Tú Beto le das justamente la línea que ya traen marcada junto con Selma de colorimetría que propusiste para categorías. E igual la sugerencia se va también. Si yo estoy usando Evento para promocionar, o en fin, Black Friday, que tienen colores característicos, se recomienda usar esos. Si tú comercializas por la razón que quieras, usa de otro color. Si quieres, son los únicos que tenemos que podemos hacer esa cuestión de color ¿Con los componentes de ofertas de Black Friday?
+
+
+
+6:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Ya se implementaron los colores por categoría?
+
+6:04 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+A ver, el primer release de Home trae colores y trae gradientes que plancheó desarrollo basado en cierta paleta que se divide más, detectando categorías. La siguiente solicitud de desarrollo fue, necesito que libremente me dejes pueda elegir los colores que quiero poner en el evento y en estos cards en específico y en estos componentes en específico que me permiten color. A un lado de eso se hizo una recomendación tanto de parte de Beto como con Selma para decir, oye te recomiendo estos colores por categoría, pero si tú ves otro color decisión de marketing que quieras usar, usa.
+
+ Y seguimos luego esa misma Si en el primer nivel lo que estás posicionando es una promoción grande o estás utilizando para posicionar una promoción grande como yo fue Buen Fin, como yo pude ser Jack Friday, como yo pude ser Hot 6, úsalos de esta manera. En el siguiente nivel ya úsalos del color que va tu categoría. ¿Por qué? Porque en el siguiente nivel ya no hay un vento donde se reaccionen los valores.
+
+
+
+7:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, creo que ahí lo importante va a ser que a nivel de sistema de diseño quede claro en qué nivel de profesional profundidad se van a aplicar ciertos colores y a partir de cuál nivel aplica por categoría. Pero para que no nos aturemos, me gustaría que veamos cómo se comporta el flujo por cada categoría, que eso es lo que estuvieron trabajando estos días. Y entonces íbamos a empezar a ver el tuyo, ¿no, Beto?
+
+ Que era el de, bueno, el que nos estás presentando, ¿cuál es? El de tecnología.
+
+7:42 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pero si quieres, preséntalo tú. Más bien tú ya lo tienes más claro, cómo es el CLP, cómo va avanzando los niveles. Que valdría más la pena que tú iniciaras. Yo quería iniciar porque justo quería ver lo del tema del color. Pero ya te estoy cachando. O sea, no estoy diciendo que no. Estoy completamente de acuerdo. Creo que el uso de color en TotalPlay es justo. Solamente que este tema ahorita, como estamos empezando a cambiar este acoplamiento con el nuevo equipo, compartir esas reglas va a ser un tanto delicado.
+
+ Y hasta definirlas, o sea. Prefiero ir con un camino más neutro para evitar ese tipo de roces ahorita.
+
+8:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Entonces.
+
+8:17 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+O sea, y es más de... Es el que quiera, sino es más bien la recomendación.
+
+8:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El que queramos. O sea, ahorita la prioridad que yo veo es que definamos los flujos correctamente.
+
+8:28 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+El flujo ya está. Sí. A ver, y pausa. El evento ahorita te estoy planteando un caso de uso que es justamente el buen fin que tenemos, o el buen mes. Pero éste, eventualmente que se acabe el buen fin, y si sigue aquí, y si van a de esta categoría, van a tenerse que ir este morado o este color que definas para la categoría. Punto final. Si moda se define que es azul, va a ser azul, sea hombre, mujer, niño, bebé, lo que sea.
+
+ Eso sería idóneo. Pero si decide de marketing, por ya razón que quieras, ¿no? De nuestro lado es levantar con desarrollo y ser brinqueros en darle flexibilidad al usuario. Y de nuestro lado también está decidido comercial. Estos son los colores que te recomiendo. Estos porque pasan accesibilidad.
+
+9:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Nada más.
+
+9:17 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Si quieres, entonces, compártenos cómo es la navegación por los niveles y ya sobre eso yo también te explico.
+
+9:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ya no estás presentando, ¿verdad? No.
+
+9:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahorita lo que está en desarrollo es el nivel 3 y el 2 es el que está haciendo falta, ¿no?
+
+9:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ahí tiene más claro.
+
+9:51 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Desarrollo se supone que tiene el nivel que es, o refleja de árbol, el nivel que es. Lo que no tiene es un diferencial. Si hoy navegas en Marketplace y tú entras a tecnología, vas a ver el mismo CDP de tecnología, el mismo CDP te vas a televisores, el mismo CDP y CD7 de visores te vas a Ultra HD. Están pinchando lo mismo, lo único que está cambiando es el arco.
+
+10:22 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No hay un CDP diferenciado. Ok, es lo que ahorita definió.
+
+10:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+A ver entonces, adelante con el flujo.
+
+10:30 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Para que nos hagas. El tecnología es el más categorías grandes, o es un nivel 1. Si hoy entras a tecnología, y de tecnologías es un cambio a celulares y telefonía, lo único que está cambiando es esta cajita, son los breadcrumbs, pero no hay una diferencia entre cada nivel de profundidad que te dice. Y lo mismo va a pasar si yo le doy clic a smartphones, por ejemplo, sigue la misma lógica. Están pianchados los niveles de profundidad programarios de alguna manera a nivel de breadcrumbs.
+
+ Están pianchados a este nivel de la cajita que nos ayuda a navegar entre una y la otra. Pero no hay ningún otro comportamiento que sea distinto. Lo más distinto que pueden ver y por lo que identificas que son otros niveles, es porque en el nivel uno aparecen las marcas destacadas. Pero no hay otra cosa que te diga.
+
+11:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Y otro diferenciador?
+
+11:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Cómo lo hace Amazon, por ejemplo?
+
+11:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Lo que está en producción en este momento, o sea, que está en desarrollo, lo que tiene que salir esta semana, que es... O sea, no es lo que estamos viendo en el sitio actualmente, ¿no?
+
+12:10 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Hay una maqueta que ahorita está en desarrollo. Eso que les compartieron, ¿no?
+
+12:15 - Unidentified Speaker
+¿Qué es esto?
+
+12:16 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Yo creo que debe haber documentado esta ODI, el primer CLP que bajaste.
+
+12:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, es que... Que me habían dicho que detuvíamos, pero que no se detuvo porque hay que mandar algo.
+
+12:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+El primer CEP que hicimos, la ventaja que tiene, si así lo maquetaron, es que tiene todos sus componentes. De la nueva biblioteca. No solo de la nueva biblioteca, sino de todo lo que integramos. Bueno, hicimos el CEP. Hicimos esta superestructura. Si te das cuenta, aquí no se refleja per se ningún nivel, porque fue que todos, cuáles son todos los componentes que pudiéramos ocupar en un CDP. No, en un CDP dijimos, ah, podemos ocupar, eh, si consideramos todos los niveles de profundidad, unos pueden ocupar un hero runner, otros pueden ocupar este tipo de cards, otros.
+
+ Ok.
+
+13:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ya es que, ¿sabes lo que me interesa? O sea, tenemos una versión A en producción, esta versión, B, llamémosle que está en desarrollo, y una versión C, que ya es la que están presentando. Cuando presentamos con Anabel o con Alex, o sea, se tiene que percibir una transición. Y de que, o sea, esto que está en desarrollo en este momento, no es un diseño diferente al que están proponiendo, sino que es la base bajo la que se va a flexibilizar y vamos a dar mayor jerarquía y estructura O sea, pues este es el cimiento, ¿no?
+
+ Lo que está en desarrollo es el cimiento.
+
+13:51 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+El template o el manchote en los contratos o de esa manera.
+
+13:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, exacto. O sea, porque veo que eso puede causar ahí como malentendido de que, ¿por qué me traes un diseño si ya está desarrollándose otra cosa? Pero ya lo tengo claro. Entonces, ahora sí, con este contexto, vamos al flujo.
+
+14:06 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Espero que sí, que lo desarrollo, porque si no, ya vale.
+
+14:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Nos tenemos que alinear súper bien en eso. O sea, como que entenderlo bien.
+
+14:14 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+este pero si esto lo mandaron literal por experiencias pasadas no se ha dicho y traigo que venezio yo que toma y si se fue sin documentación o sea quién sabe qué puede pasar me explico desde este lado si podemos argumentar oye lo que te dices como que un macho te todo tiene que poder prender y apagar y dependiendo el nivel de profundidad con figura que fue lo que hicimos decir ya los ejemplos, pero pues no sé qué vaya a pasar realmente.
+
+
+
+14:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, eso lo checamos con Alex porque, o sea, sí es importante cómo hacerle entender a TI que lo que desarrollaron, y esto no son cosas diferentes, sino es una progresión.
+
+15:04 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, pudiéramos decirle, yo que te di, primeramente son todos los componentes, ahorita lo que te estoy armando es la logica y para que veas como se ilustra cada nivel de profundidad.
+
+15:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces estamos viendo, el que nos vas a proyectar es ¿Qué categoría?
+
+15:25 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Específicamente vamos a ayudar a abrigos, abrigos forma parte de moda pero en un cuarto nivel.
+
+15:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces vamos primero a moda, a Anabel le interesaba tener los sets visibles, tal como en Amazon, que eso ya está incluido. ¿Cuántos tenemos?
+
+15:43 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Pusimos 6 cajas, o sea, yo que estábamos, yo que siempre hemos comentado que pueden ser las que necesite la categoría, no. En realidad, yo los puse muy como en lo que encontré que hay en el mercado respecto a moda. Pero vamos, pudiera haber más si quisiéramos.
+
+16:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si es que lo anoté, que sean ocho facets o más. O sea entiendo que estos son los principales, pero cuando lleguen momentos si tenemos que mostrar exactamente cuáles van a ser esos seis o esos ocho. Estos ya los investigaste con moda en otros mercados y pues son los que hacen más sentido, ¿no? Es que, ¿sabes qué pasa?
+
+16:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+8 como el máximo, pero la realidad es que hoy, por ejemplo, ni siquiera están liberados en producción todos esos facets del producto, por cómo se catalogan y por cómo se dan data en Miracle.
+
+16:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Estos 6 ya están alineados con lo que sabes que está en producción?
+
+16:48 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Estos 6 están alineados con lo que me puse justamente a descubrir que hay en el marketplace y que están categorizados hoy día.
+
+16:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, ya tenemos más que la vez pasada, que entiendo que la vez pasada era un ejemplo, ¿no? Pero, o sea, justo hay que mostrar algo, lo más vestido posible. Entonces, aquí estamos en la CLP. Estamos en la primera de nivel 1. Ajá. Y de aquí, entonces, ¿a cuál categoría nos iríamos?
+
+17:19 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Aquí lo que mostramos primero, aquí es todas las opciones que están dentro de moda de nivel 2. En AppBar también sirve para mostrar las opciones principales del nivel 2.
+
+17:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Nos falta el Breadcrumb.
+
+17:33 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Este no es un Breadcrumb, es como un AppBar secundary. La idea es que tengamos, como dice, las categorías preferidas.
+
+17:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, ya lo vi mejor.
+
+17:45 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Dejando este Jorge hasta el PDP, justo porque a lo largo tanto de CDP y PDP estamos dejando este árbol. Entonces eso le permite al usuario navegar, ir y venir.
+
+17:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+En el escritorio. O sea, si lo vemos en el móvil.
+
+18:02 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+En el móvil también está. O sea, está la versión sintetizada y va a poder ir regresando.
+
+18:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok, va. Entonces cuando pasamos al segundo nivel, estás seleccionando.
+
+18:12 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ok. Y va a pasar. Se va a ver que se selecciona mujer. Se van a ver ellas que están en el nivel 3, que ya corresponde pero que son de arbolito de opción de mujer y la diferencia es como aquí yo no estoy presentando per se una categoría y que no estoy vendiendo ya súper promociones de la categoría, aquí per se ya no hay, si tengo el espacio promocional de evento, aquí también tengo espacio para posicionar las categorías que desean ir al negocio y pues aquí en esta sigo preservando los carruseles, sigo preservando todavía tiene su marcas destacadas.
+
+ Esto alineado con lo que aparece actualmente, ¿no? Sí, con lo que aparece actualmente, con lo que hemos visto en el mercado y porque el comportamiento tanto de tiendas y de marcas destacadas normalmente se da cuando justo todavía no llegas a un refinamiento de decir solo quiero abrigos o solo quiero jerseys. Habrá tiendas muy específicas. Pero normalmente cuando vemos de tiendas o de marcas es algo más que algo muy específico de la categoría.
+
+ Entonces cuando hace ya el cambio por ejemplo a ropa, en ropa todavía podrían llamar marcas pero ya sería muy repetitivo entonces no lo estamos dejando y tampoco lo tenemos hoy en día y en nivel 3.
+
+19:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Puedes hacer zoom en los facets de ropa de mujer?
+
+19:42 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Básicamente son los mismos que nos trajimos para moda. O sea, no los estoy especificando. Me estoy trayendo facets generales de moda y lo que tendrían que estar haciendo.
+
+19:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+ya filtrados por mujer, Es ¿no? Como Justo. Si fueran
+
+19:53 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, lo que tendría que estar pasando es que si yo tengo ya mujer, todos estos tendrían que corresponder a mujer o a ropa de mujer.
+
+20:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero no tenemos un nivel que sea camisas, vestidos, pantalones, pero que son los siguiente nivel ya es camisas, abrigos.
+
+20:10 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, al 4. Este si tiene nivel 4. Ajá. Y ya no son abrigos. Ajá.
+
+20:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces aquí ya se vuelve muy específico.
+
+20:18 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Si pudieran tener estos abrigos de los mismos facets, no sé, de marcas, tallas, envío, colores, materiales, ¿no? O sea, sí pueden tenerlos, porque al final de cuentas, aunque sean abrigos, pueden caer en esas distintas categorías. Pero pues el árbol también ya es se hace chiquito porque es el último nivel que tengo y ya de aquí pues depuramos toda esta cuestión de tierras, de tiendas y marcas destacadas, o sea, como estaban allá, ¿no?
+
+ Porque ya es algo muy específico. Y así se queda este nivel que encontramos máximo dentro de Amor.
+
+20:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Que este es el 4 y ya entras a abrigos y ya tienes la PDP, ¿no?
+
+20:57 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Básicamente es una especie así de PDP.
+
+20:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cómo queda la ¿Pide un PDP para esta entrega?
+
+21:04 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+PDP ya está. Ya tiene.
+
+21:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahorita no hay propuesta. Eso nada más es la navegación.
+
+21:10 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y el PDP, no se han hecho tampoco los cambios que nos comentaba justamente de plazos y demás. No se han hecho. Se dio prioridad al flujo de categorías. Pero sí hay un avance en cómo se ve el PDP en cuanto a la información de producto.
+
+21:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y este, a diferencia.
+
+21:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Este PDP ya tiene lo otro que pedían Abel, que era lo de visibilidad en los plazos para la cliente. Eso es lo que falta trabajar. Ahorita nos quedamos. Vamos a ver como una iteración para la siguiente semana. O sea, pulir el PDP.
+
+21:47 - Unidentified Speaker
+Sí, vamos a empezar.
+
+21:49 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, si nos dices que esa es prioridad, ya vemos cómo distribuimos esas prioridades a lo largo de mañana y viernes para poder comenzar con la de lluvia tanto como con esta deuda que todavía queda de pdp ok pero si hay deuda de pdp y también sería bueno en todo caso se va a entregar el pdp o si es expectativa que busquemos en todo caso a roberto o confirmar nada más con roberto y buscar yo para saber si lo que está en superapp sigue vigente de que tomáramos uno de los y que más vamos a meter o sea porque si hay como detallitos en lugar de atendernos uno por uno hay que entender varios casos teática para todos, pero no.
+
+ Hay que considerar, número uno, el primer gran branch que tienen es Envío Nacional y Envío Internacional. El siguiente branch que se deriva de cada uno de ellos es Hardline, Softline y todo lo que sea pre-ventas o cuestiones digitales, más servicios y experiencias porque se comportan distintas. Entonces, si tenemos que...
+
+23:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Tenemos un mapeo de estas versiones de teática.
+
+23:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Son así como las que tiene.
+
+23:24 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Por el entendimiento de un e-commerce vamos a decirlo, por que digas, alguien nos es mapeo, nos hace falta.
+
+23:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si nos falta, nos falta como ese reserves ¿no? Bueno, ok.
+
+23:37 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿Cómo se ve el responsive de Moda? Moda se ve así en tablet. En tablet todavía vemos el árbol y demás. Muy visible pues, mientras que en Moda el gran cambio es, el árbol se comprime, sin embargo si yo doy click aquí tendré que salir el A-Side, como lo vemos este definido, yo tendré que abrir como este Sidebar, ¿Cómo le llamas tú Beto? Drawer.
+
+24:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Drawer, ándale. Si no porque no queda lateral sino que abarca todo el ancho de pantalla ¿no?
+
+24:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Otra duda, estos... Ok.
+
+24:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Estos, estos templates ya están alineados con el tamaño de pantalla que pidieron en UX?
+
+24:24 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+No, porque no tenemos acceso real.
+
+24:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok.
+
+24:28 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, no están ni a tamaño, no están ni a como estén manejando las columnas y tampoco están justo a tamaño de sus componentes. O sea, esto lo seguimos haciendo con lo que armamos de ¿Cuál es tu segunda categoría? La segunda es farmacia. ¿Cuántos niveles tienes aquí? En esta tengo tres para llegar a óptica, pero justo quise tener como dos ejemplos, porque como te decía, el árbol lo que tiene o hoy en día es, hay categorías que llegan hasta nivel 5.
+
+ Entonces pues tengo como dos distintas y demás. Si ves acá como se elimina un nivel 3, no, o sea, porque solo son 3, o más bien como se elimina un cuarto nivel y solo son 3. No está este inbetween donde hacemos como nada más botones y se ve el venta, sino simplemente se van estos. Y entramos como tal, hay detalle de óptica.
+
+25:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Vale?
+
+25:38 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y los productos de óptica. Pero la lógica que hemos usado es la misma de todas, solo que se comporte de acuerdo al nivel, ¿no? Y por aquí, los filtros que me estoy trayendo es en general filtros que pudieran aplicar a toda la categoría de farmacias, ¿no? Traté de buscar los que tiene como disponibles hoy en día el marketplace, pero en realidad es que no es tan específico. Que te diga, ah, si esto son aséptica, no.
+
+ Si no son, todo farmacias.
+
+26:12 - Unidentified Speaker
+¿Vale?
+
+26:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Eso lo tomaste ahorita de cómo está actualmente, ¿verdad? Sí. Ah, OK. Es que yo justo no he cerrado esa parte porque yo no entendía cómo habías bajado esos facets. Pero entonces, eh, revisaste cómo estaba la farmacia y te los bajaste para incluirlos en la propuesta.
+
+26:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Los más que bajar, yo literalmente, este, dije a Chachi, ¿Por qué Sanaje no tiene Facets? Y justo en su momento le pedimos los Facets a Sanaje. Pero yo quiero decir que ni siquiera tenían ahí 100% todos sus Facets mapeados. Por eso no se han registrado correctamente en Miracle. Entonces, de hecho, esa fue una de las solicitudes que traíamos con Iván, que nos libraran todos sus Facets. Y desarrollo es, ¿no puede librar todos sus Facets?
+
+
+
+27:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Por qué ni ellos saben cuáles son?
+
+27:04 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Porque no todos están bien mapeados, o sea, no sabemos cómo están.
+
+27:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahí sí hay un tema interesante.
+
+27:12 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, porque ahorita estoy viendo el árbol y sí, farmacia nada más tiene tres.
+
+27:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, hay cuatro, eh.
+
+27:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Tenemos farmacia.
+
+27:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, sí, farmacia es el primero, ¿no? Luego medicamentos, dos. Primero auxilios, etcétera, ¿no?
+
+27:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+El tres.
+
+27:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+por ejemplo ya estomacales o salud visual y el cuatro antibióticos. Entonces estas cuatro pantallas.
+
+27:35 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+De farmacia llego a óptica, más bien el flujo que dice es farmacia. Luego tomé equipo médico y accesorios. Y luego me fui a óptica. Ok.
+
+27:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y el responsive, ¿cómo quedó? Pues es lo mismo, ¿no? Sí.
+
+27:50 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Lo que vas a ver muy distinto de las otras es que, por ejemplo, en moda aquí tenía cuatro aquí me estoy llevando un caso máximo donde tengo hasta 2 esto dependerá de las necesidades que quiera cubrir el negocio, pero también se puso así porque justo en esta parte donde hicimos como que este machote y demás, si ves comparte elementos con el store page y pues aquí ya tenemos mapeadas esas casas y de cómo deben de comportarse estos, ¿no?
+
+ Ya tenemos definidos los mínimos máximos.
+
+28:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Oiga, aquí algo que me preocupa es que si en sistemas no tienen mapeados todos los facets, este árbol todavía es susceptible, bueno y en general, ¿no? Siempre es susceptible a incrementarse. Entonces, bajo la lógica de lo que habita, está en desarrollo con sistemas y estas propuestas, si hay una posibilidad de escalarlo en o sea, hacer algo más modular. Si se necesitan hacer más versiones, más capas de profundidad para farmacia, por poner un ejemplo, sí estamos en la capacidad.
+
+
+
+29:05 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que hay un punto, y ya lo revisamos en los distintos marketplaces, donde ya más nivel de profundidad, sí o sí te dan los facets. Porque justo si yo me voy metiendo al árbol, si tú quisieras vas a llegar al punto en que estarías filtrando mediante ese árbol y para llegar a un solo, a un solo cart.
+
+29:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Que es el caso de las pantallas, por ejemplo, ¿no?
+
+29:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Que era el más representativo.
+
+29:33 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Que también es el caso de llantas, pero que ojo, tiene una lógica de que si lo hagan así, porque genuinamente la gente si los busca así, ¿no? Y aunque aquí de repente si fue como un warning, oye, ¿por qué está pasando así? Cuando volteamos a ver a más o cuando volvemos a ver Mercado Libre. Mercado Libre sí es un poco más limpio y más claro en cuanto a decir no voy a pasar de y tres todo niveles lo de demás profundidad que en se CIPs.
+
+ Vuelve específico se vuelve en facets. Amazon sin embargo es un poquito más flexible y en navegación de CDPs llega a un nivel 5 de profundidad, pero yo todo y además, si quieres uno más, ya todos son facets, facets, facets. Ya.
+
+30:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahí tenemos que ver cómo lo vamos a argumentar, porque veo que hay mucha referencia hacia Amazon, ¿no? O sea, como referencia a expectativa a hacer lo similar. Entonces, más allá de que sí, Mercado Libre está muy limpio, tenemos que ver cómo argumentar alineado hacia Sí, y igual lo que te decía.
+
+30:40 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, esto, por ejemplo, si está preparado para llegar hasta un nivel 5, no hay mayor tema. Pero si nos vamos justo abajo de Amazon, va a ser expresar, oye, Amazon, el máximo que te permite para navegar en categorías es un nivel 5. De ahí en adelante vamos a tener que convertirlos en facets. A menos que sea una super mega mega excepción y que digas, La excepción es nivel 5.
+
+31:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero ya es nivel 5 y es como muy muy excepcional. Bueno, ok. Este, hoy pasamos con Jeremy. ¿Cuáles son tus categorías y las navegamos?
+
+31:20 - Alan Jeremy Jasso Vargas
+Bebés y belleza. Proyectos.
+
+31:25 - Unidentified Speaker
+Sí, voy.
+
+31:30 - Unidentified Speaker
+Ya estoy.
+
+31:35 - Unidentified Speaker
+Ahí puedo ver en pantalla.
+
+31:49 - Alan Jeremy Jasso Vargas
+Bueno, pues al igual que Beto, me basé en lo que platicó Jose de moda. Aquí lo que, lo que hice fue basarme en el Excel y detectar la rueda.
+
+32:26 - Alan Jeremy Jasso Vargas
+Ajá, exacto.
+
+32:28 - Alan Jeremy Jasso Vargas
+Y pues bueno, esto fue lo que, lo que se diseñó. En cuanto a los botones o estos filtros. En un primer momento había entendido que tenía que crear los estilos de acuerdo un poquito a la categoría. Pero ya en esta sesión estoy entendiendo que el estilo de este banner va de acuerdo al buen mes. Ya acordamos que es rojo, pero digamos en este que es nivel 3 y va de acuerdo a belleza, ya no tendría que respetar el rojo, sino tendría que tener la identidad, digamos de la categoría belleza.
+
+ Si estoy bien ahí o no?
+
+33:21 - Unidentified Speaker
+Si, si. Si no? Si.
+
+33:23 - Alan Jeremy Jasso Vargas
+Porque el buen mes es rojo, pero digamos, ahí nos platicaste y es que estos botones están atribuidos a la identidad de la categoría. Entonces yo les agregué este Viene dentro de, de la librería. Aquí está. Y también preparé la versión desktop. También basándome en la estructura de ayer.
+
+34:18 - Unidentified Speaker
+Ok.
+
+34:20 - Alan Jeremy Jasso Vargas
+Aquí me hace falta hacer el cambio. Y lo mismo pasa acá, ¿no? Esto sí está correcto. Y la versión mobile. Quedaría así. Nada más que creo que esto lo movió, se movió. Esto queda bien en el centro. Y también voy a elegir estos filtros. ¿Ese botón lo va a ver?
+
+35:10 - Unidentified Speaker
+Perdón.
+
+35:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Ese botón de carros va a ser visible?
+
+35:16 - Alan Jeremy Jasso Vargas
+Tengo entendido que sí, porque va a estar deslizando los... Productos del buen mes.
+
+35:30 - Unidentified Speaker
+Si, este.
+
+35:34 - Unidentified Speaker
+Si, estoy refiriendo a ese, ¿no?
+
+35:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Hola. A ver, ¿me escuchas? Es que creo que había otro micrófono y me hacía eco. En este carrusel no hay algo que te indique que puedes scrollear lateralmente, entonces a eso obedece poner el botón, ¿no? Sí, exacto. Y este carrusel scrollable lateral está pegado a la biblioteca existente, ¿no? O sea, por lo tanto, o sea, no tenemos una donde se vea una tarjeta cortada o que llegue al borde de pantalla.
+
+
+
+36:18 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que el evento justo se construyó como tan perfecto y tan que no tenía esta flexibilidad.
+
+36:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ya, que es rígido y por eso necesita el botón.
+
+36:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ajá, es que el evento lo había documentado como de cuatro cards, o sea, y no habíamos tenido la necesidad de reinterpretarlo, pero se tuvo que hacer flexible porque justo lo vieron en Amazon y fue de ok.
+
+36:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Quiero ese.
+
+36:44 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Amazon a veces, Amazon lo que tiene es que tiene ese evento en específico, a veces se automatiza, a veces no. Yo siento que estoy como en un AVI testing de ellos, porque si cambio constantemente mi Amazon. Entonces, ajá. Y creo que si ahorita no vamos a Es que si automatizamos Beto. Y quitamos el botón. Es que no debería de haber un botón en un site.
+
+37:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pero como no tenemos una indicación visual para el usuario, no vas a ver que hay un carrusel ahí.
+
+37:20 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+No, ajustamos el evento en mobile y en tablet a que se vea.
+
+37:25 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, yo creo que sí.
+
+37:27 - Alan Jeremy Jasso Vargas
+Ajustemos mejor así y quitemos los botones para que el swipe se entienda.
+
+37:31 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Entonces esto lo quitaríamos. Quitemos el botón todos ahorita ya de tablet y de desk y te confirmamos cómo con el Mediocart.
+
+37:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Que sería algo así, no?
+
+37:44 - Alan Jeremy Jasso Vargas
+Esto es como a Fordans en donde el producto, de entender que es navegable de izquierda a derecha. Ok.
+
+37:57 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Tendría que aplicarse en el evento ahorita, hay que ver.
+
+38:04 - Alan Jeremy Jasso Vargas
+Acá arriba.
+
+38:05 - Unidentified Speaker
+Ajá.
+
+38:07 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ok. No, en Desk sí se queda, en Tablet y en Mobile se va.
+
+38:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, necesitamos dejar ese pic, ese pequeño fragmento de otro componente para que se vea que hay más contenido y se pueda shapear.
+
+38:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Para abordar esta corrección, ¿cómo nos vamos a organizar? O sea, lo ideal sea que tú te enfocaras en la, en el sistema y que Jeremy y Jose los ajusten. Va, hagámoslo así. Ok. Sí, porque este estilo de eventos no lo tienes definido, o sea, lo tienes que adaptar. No, como dice Jose, lo tuvimos que hacer flexible.
+
+38:52 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Estaba configurado para cuatro elementos y fijos.
+
+38:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, pero para el responsive ya se ve problemático.
+
+39:02 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí. Ok. Que haces como Amazon, o sea. Se va todo en mosaico de cuatro. Siempre viven los cuatro en esta distribución como de cubito de cajita. No habíamos tenido ese caso hasta ahorita.
+
+39:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, pero si nos piden meter más cosas, ahí va a ser complicado.
+
+39:20 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que en esta, bueno, según entiendo yo que Beto marcó como en esta línea del home, no van a poder meter más cosas.
+
+39:29 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Obligatoriamente son de cuatro en cuatro.
+
+39:31 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, en el CDP se está volviendo flexible esa variante de evento, hasta 20 productos. Pero porque es esa variante de evento y porque vive o en CDP o en un Store Page. Pero esa variante de evento no deberían de poderse llevar ahí home.
+
+39:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque van a romper esas estructuras. Ok. Vemos la siguiente sección.
+
+40:00 - Alan Jeremy Jasso Vargas
+Y pues bebés también es rojo. Pues va de acuerdo a la misma ¿No? De que es un, este evento va de acuerdo a buen mes. Solo que BBB se comporta de esta manera. Llegas al nivel 3 y en el ejemplo llega a biberones y ya no hay una especie de botones que filtren más categorías. Esto es como el último nivel, de acuerdo a la búsqueda. ¿No?
+
+40:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso es lo más profundo a lo que llega a bebés. Lo que llega a perones.
+
+40:43 - Alan Jeremy Jasso Vargas
+Exacto. Ahora, si quieren. Puedo hacer otro ejemplo en donde llegué hasta el nivel 4, porque tanto, tanto bebés como belleza llegan al nivel 4. Digo a nivel 3, perdón.
+
+40:58 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+No a un nivel 4 como Jose. Yo creo tengas que hacer otro, porque justo ilustramos ya distintos casos, no? Y vamos.
+
+41:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ya tenemos uno de cuatro, ya tenemos uno de tres, o sea, justo, o sea, tener uno representativo según el nivel de profundidad.
+
+41:17 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Más bien creo que aquí yo podrías mostrarles también la flexibilidad de ICDP para las distintas categorías y que aunque algunas sí comparten nivel de profundidad, no comparten a lo mejor otras cosas, pero se va a adaptar.
+
+41:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si tenemos de dos categorías.
+
+41:34 - Unidentified Speaker
+No, verdad?
+
+41:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, necesitaríamos representar uno de tres, de cuatro y de cinco al menos. De cinco. Y yo lo levanto. Bueno, ahorita de tres y de cuatro van a oscilar en tres y cuatro, no los que los que armaron. Sí, es que a ver.
+
+41:53 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, si puedes armarte de dos, pero hay de dos. El paso dice, el paso es como de aquí a acá.
+
+42:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, tendría que ser una categoría que nada más sea de dos.
+
+42:07 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+El paso cinco literalmente es, tendré que duplicar este paso.
+
+42:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, sí, sí es que tenemos uno de cinco, hay que representarlo, o sea, para tener el espectro, aunque no sea, aunque, ajá, o sea, dentro de diferentes categorías, ¿no? Pero justo ahorita no le veo sentido a que llegue mi arme otro de bebés que llegue más a mayor nivel. Si ya tenemos otro caso que es de cuatro, por ejemplo. Ok. Solo si encuentran uno de cinco, hay que representar ese cinco.
+
+42:43 - Alan Jeremy Jasso Vargas
+Si no existe, no lo inventamos.
+
+42:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok. Este y este es, ah bueno y el responsive de bebés. ¿Cuántos facets identificaste funcionales hasta ahorita?
+
+43:00 - Alan Jeremy Jasso Vargas
+1, 2, 3, 4, 5, 6, 7.
+
+43:06 - Unidentified Speaker
+Y en belleza.
+
+43:09 - Alan Jeremy Jasso Vargas
+1, 2, 3, 4, 5, 6, 7 igual.
+
+43:16 - Unidentified Speaker
+Ok.
+
+43:17 - Alan Jeremy Jasso Vargas
+Ahora, bueno, no sé. ¿Creen importante prototipar esto? ¿O solamente mostramos pantallas? Bueno, prototipar implicaría un poco más de tiempo.
+
+43:32 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Nunca se nos ha pedido. Yo no lo veo tan relevante. Más bien depende cómo andamos realmente en tiempo. Y si la promesa es hoy, creo que llegamos. Pero si tú ves que llegamos y es importante. Dale. Hay nada más.
+
+43:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, si les va, si les va, perdón, si les va a consumir más tiempo y no lo han solicitado antes, mejor no lo mapemos. Este, a menos que sea relevante para un proceso más complejo. Este, o que justo no venga la solicitud para representar cómo estamos conceptualizando la navegación. Por ejemplo, el ajuste del vento que estamos platicando, que se pueda deslizar lateralmente sin ponerle botones, etcétera.
+
+ O sea, como que ese tipo de cosas más detalladas, que sean difíciles de representar o de comunicar, pues a lo mejor ahí sí.
+
+44:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿No?
+
+44:32 - Unidentified Speaker
+Ok.
+
+44:32 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ahí nada más llega mi hecho, tengo que abandonar los filtros porque se están ajustando raro los textos. En bebé. En tablet. Aquí, ¿verdad? Ajá. OK.
+
+44:47 - Alan Jeremy Jasso Vargas
+Creo que hay que movernos porque ya está de espera.
+
+44:54 - Unidentified Speaker
+Sí.
+
+44:55 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ya te reúnes, también hay grupo en la sala. Oye, ahorita nos conectamos otra vez, Jeremy.
+
+45:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+OK. Vale.
+
+45:08 - Alan Jeremy Jasso Vargas
+Va, ahorita te vemos.
+
+45:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Subtítulos realizados por la comunidad de Amara.org Listo Jeremy, nos perdimos pero ya estamos en otra sala. Entonces ahora sí pasamos con los mockups de Beto.
+
+50:59 - Unidentified Speaker
+Ok.
+
+51:03 - Unidentified Speaker
+A ver, yo voy a...
+
+51:25 - Jose Alberto Montoya Santander
+¡Chao!
+
+51:25 - Alan Jeremy Jasso Vargas
+Subtítulos por la comunidad de Amara.org Oigan, yo no escucho, perdón.
+
+52:08 - Unidentified Speaker
+Ah, ya estás.
+
+52:10 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Me escuchas? Sí, es mi micrófono.
+
+52:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Es que coincidimos y cerramos los dos micrófonos al mismo tiempo.
+
+52:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Bien, gracias.
+
+52:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ve todo arreglado, los ventos. Ya está, ya nada más.
+
+52:21 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ahorita vi en los míos, no sé si en los demás.
+
+52:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ahorita lo reviso.
+
+52:27 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+está desbordándose. Entonces ahorita soluciono ese detalle, pero ya están los VIX en las versiones tablet y mobile para poder eliminar el componente de la flecha.
+
+52:43 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ok. A ver. No, no, ni uno.
+
+52:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ah, qué chido. Entonces reviso cuál es el desbordado y los ajusto. ¿Qué son los míos?
+
+52:57 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Bueno, a ver ahora, con respecto a la ruta que yo seguí, fue hogar.
+
+53:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Después avancé hacia muebles. Aquí este tema del color, ya lo entendí. Ahorita me acumuló con ustedes. Dejo el siguiente nivel igual al color del vento. El tercer nivel es el que llevaría el color, tratando de que nos ha de a la categoría. Y el último nivel que es sofás para el ejemplo de hogar, ya también quedó planchado. Ya nada más los facets, los facets, yo había buscado facets generales y ahorita pedí también a Claude que me ayudara a revisar Total Play y que me regresara datos reales de cómo se están ocupando los facets en el portal.
+
+ Ya están también, ya también está en su versión decir, la estructura corresponde igual a lo que ese rol es. También la versión tablet y mobile. Tecnología, escogí igual. La primera es tecnología, la segunda es computadoras y tablets. Ya también me convolví con el uso de los espacios para expresarle al usuario cómo se van viendo estos subniveles en los que vas entrando. Necesitarás cuenta tecnología cada más para la izquierda y van bajando estas como en escalera.
+
+ Entonces, accesorios, cómputo y tablets fue el tercer nivel. Dejé los mismos componentes que están ocupando Yes para moda. Y el último es mouse, teclados y webcams. Y dejé igual los facets también como de precio, marcas, envío, colores. Ahí lo que estoy entendiendo es que en cada nivel de profundidad deberíamos de tener pintados ocho facets o solamente los que alcanza a dar hasta ese nivel?
+
+54:55 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+En teoría de desarrollo debería de ir haciéndolos más pequeños dependiendo de lo que abarque el nivel. Porque en tramo más específico te vas a dar más reducidos se tendrían que haber dos facets. Eso indica la teoría. En la práctica estamos poniendo ocho cajas en todo para que y a nivel documentación y a nivel técnico en algún punto expresario, ¿Sabes qué? Necesito. A mayor nivel de profundidad, menos falsas.
+
+
+
+55:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí.
+
+55:34 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Se debe ir adaptando a cómo se compone la la categoría. Y de profundidad son menores los facets.
+
+55:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+En teoría, pero.
+
+55:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, sí, y te pido, pues, si vas trabajando, ¿Cómo quieres salir?
+
+55:54 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, en la práctica, ahorita, literalmente, total, tiene todos los salidos por haber.
+
+55:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ajá.
+
+56:00 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+En todos los niveles. Que, por ejemplo, en moda, puede estar pintando facets de veces. ¿Por qué razón? No preguntes por qué razón.
+
+56:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y también a mayor nivel de por ejemplo.
+
+56:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Entre más vas avanzando dentro de los niveles, los facets se van reduciendo y deberían de hacer más precisos, no generales. Pero por lo que estoy entendiendo, ya no. O sea, ahora sí ya tenemos que dejar.
+
+56:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y depende también de la categoría, ¿no? Pero sí, justo creo que hay que mapear algunos facets que apliquen para todo.
+
+56:35 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Yo, el tema de los facets, como yo no lograba entender de dónde estaban consumiendo los facets, Tampoco me arriesgaría que digamos mapeemos todos o mapeemos lo que vemos en el Marketplace, porque el Marketplace no está estable, no tiene datos finales.
+
+56:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Necesitamos ser explícitos de que los facets que vamos a consumir los tienen que definir alguien más, ¿no?
+
+57:04 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Nosotros de nuestro lado es, yo tengo otras cajitas. Y conforme más específico se vuelva de entrada de árbol, tendré que ir reduciendo y tendré que adaptarse por el tipo de categoría y por el tipo de producto. No, a lo mejor pueden compartir el raigo que pueden compartir todas las categorías, pero va muy acotado.
+
+57:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, es que un paréntesis, o sea, bueno, mi inducción fue porque ahorita estaba buscando ¿Qué productos llegan al quinto nivel? Y si hay unos de farmacia. Sí, justo. Farmacia, equipo y accesorios médicos, accesorios médicos, otros accesorios médicos y luego ya en quinto está soluciones salinas y vasocopro. Entonces no hay como que muchos facets con los que puedas personalizar eso. Ya son los generales, así precio, tipo de envío, etcétera.
+
+ O sea, por eso fue mi inducción, pero de Depende de la categoría también.
+
+58:06 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ahí tendríamos que decirles que no vas a construir un IMEI 4 para dos productos. No tiene sentido. O sea, eso tendría que ser un facet. Para construir un IMEI 5 necesitas al menos 20 productos.
+
+58:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Si no hay 20 productos, no tiene sentido llegar.
+
+58:25 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Pero esas son cuestiones ecológicas que tenemos que sentarnos a ver por negocio.
+
+58:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Oye, esta viable hace una propuesta de cómo se ve un quinto nivel, pero para representar, no sé, con lo que hay ahorita en el mercado, si hay 20 tipos de vasos copro y entonces si tiene sentido hacer este esta ruta completa.
+
+58:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Regreso a lo mismo que dice yo, yo creo que ahí no valdría la pena llegar a ese nivel cinco, si ese nivel cinco.
+
+58:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Cuántos tiene?
+
+58:57 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Cinco, pero me habitan encontrar uno de seis. Que también.
+
+59:02 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Perdón que te interrumpa de paso en Copilot. Ya se convertiría en un PYP. Sí. Completamente. Porque te daría lo mismo es el PYP de que busques pasos Copilot, hay que ver por acá.
+
+59:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces sería un PYP total. Claro. Va, Hay uno de seis.
+
+59:29 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Bueno, esa categoría no la planchamos, pero creo que autos si tiene por el tamaño de llanta, el grosor. El tamaño del rim se queda en el 4.
+
+59:43 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, para que veas, si saben cómo usar los niveles en el sentido de necesidad del negocio, si así lo quieres ver. Porque ya sabéis, categories, también cómo esos hacer sus necesidades.
+
+59:57 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y cómo nos alineamos a esas necesidades, esa sería la pregunta. O sea, si necesitan, si Annabel necesita que metamos más facets, es como, ok, sí, Pero entonces tenemos que alinearnos con este mapeo de marketing, con las necesidades de negocio y tal.
+
+1:00:15 - Unidentified Speaker
+¿No?
+
+1:00:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, ahorita están representando los que son más sutiles, que son entre 6 y 7. Si queremos llegar a 8, tenemos que hacer otra investigación y sentarnos con el área de marketing.
+
+1:00:28 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, pues ahorita pusimos 8 y está bien. O sea, puede haber casos en que tengas 10, 12, fácil.
+
+1:00:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+podrías poner más. O sea, si nos dicen 10, podrías agarrar los que tú quieras o cuáles tienen sentido.
+
+1:00:43 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y yo he visto en Amazon, hay un punto que te está repitiendo como facets, el árbol de categorías.
+
+1:00:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, es como estos son los mínimos que estamos identificando por categoría, que son útiles y si queremos meter más, ya implica otro proceso. O sea, eso es lo que me interesa que nos alineemos para explicarlo. Si nos cuestionan. Ok, y nos quedamos en hogar. Vimos la tecnología y llegué a Aulet.
+
+1:01:12 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+La verdad es que nada más iba a dejar el nivel 1 porque Aulet tiene muy pocos subniveles de categoría. Es la ruta más larga que tiene ahorita Aulet. A ver, Aulet también se comporta muy raro porque vive belleza, electrodoméstica, moda, categorías per se, pero lo están mapeando como una subcategoría, pero dentro de Outlet. Entonces, la ruta que yo tracé fue Outlet, moda, que moda per se es una categoría, pero vive dentro de Outlet, zapatos y llega a mujer, en este ejemplo.
+
+ Y pues me alineé, como vengo diciendo, con lo de Jose.
+
+1:01:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Mujer, zapatos y ya. El producto. ¿Tiene color outlet? Verde, ¿Verdad? Sí.
+
+1:02:04 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Eso nos va a pasar, porque ellas manualmente generan una categoría que se llama Outlet o una categoría que se llama Fade o una categoría que se llama Pointing, para justamente poder tener como esa página con las promociones. Porque si se dan cuenta, No entras a promociones. Literalmente eso no se ve muchas veces. Entonces por eso hacen como que se comportan y automáticamente hacen esas cosas. Entran mujeres y entran bebés.
+
+ Eso es lo que yo te pedí.
+
+1:02:53 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ok. Oigan, yo encontré un nivel 5.
+
+1:03:07 - Unidentified Speaker
+¿Otro?
+
+1:03:09 - Unidentified Speaker
+¿Cuál?
+
+1:03:11 - Alan Jeremy Jasso Vargas
+Servicio, a ver los comparto la URL.
+
+1:03:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, los de servicios, hay uno que también vi que era, creo que hasta el seis. Algo así, ¿no? Esos de servicios los pondría en pausa porque creo que primero nos tenemos que familiarizar con todo lo demás. Ah, que bueno, mientras me platican, ahorita les reenvío, ahora sí, la matriz que me compartió Lluvia. Este, ok, entonces, en cuanto a estos flujos, ¿qué es lo que tenemos pendiente para cerrar hoy.
+
+ Los ventos, falta que revises las cards que se desbordaron. Contigo no hubo casos de desbordamiento, ¿verdad, Jeremy?
+
+1:03:56 - Alan Jeremy Jasso Vargas
+No.
+
+1:03:56 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿No? No, los míos se desbordaron. ¿Contigo, Jose, tampoco?
+
+1:04:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Había que checar las alineaciones de los facets en el menú lateral también. Había unos que se movieron.
+
+1:04:09 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Creo que era con Jeremy, ¿no?
+
+1:04:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, conmigo. ¿Alguna otra corrección que nos quedó pendiente ahorita?
+
+1:04:18 - Alan Jeremy Jasso Vargas
+No. Oigan, solo quiero estar bien en el entendido.
+
+1:04:22 - Alan Jeremy Jasso Vargas
+Les voy a proyectar de nuevo.
+
+1:04:26 - Alan Jeremy Jasso Vargas
+A ver, el flujo que... Ahorita que estaba proyectando Beto. A ver, el flujo que yo hice fue de belleza. Está maquetado que... Bueno, se está simulando que selecciona maquillaje. Y luego entra a rostro. Y bueno, ya vienen todos estos facets.
+
+1:04:54 - Unidentified Speaker
+Y en bebés.
+
+1:04:57 - Alan Jeremy Jasso Vargas
+Entra a bebés. Comida. Y biberones. Y aquí ya no viene la la parte de los filtros, no? Solo si, si estamos bien, no?
+
+1:05:15 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O hay algunas correcciones? No, no hay ninguna corrección, Echero.
+
+1:05:21 - Alan Jeremy Jasso Vargas
+Va, solo eso.
+
+1:05:23 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Si no, aquí tienes finos textos ahí que se quedaron como raros, en algunos filtros, pero nada más.
+
+1:05:33 - Alan Jeremy Jasso Vargas
+Sí. Sí.
+
+1:05:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok, y para recapitular, bueno, les comentaba que me interesa revisar, concentrar toda la información de ayer, pero en particular de la primera reunión que tuvimos con Anabel, hice anotaciones. Entonces, veámoslo como un check para ver si ya cubrimos todo eso o si se me está escapando algo, pero era la implementación del menú lateral nivel 2 con los facets en el Bento, bueno, replicar el Bento en el Home, que se vea más a más y pues tener los flujos de navegación con diferentes niveles de profundidad.
+
+ Eso ya está ok. Habilitación de al menos ocho facets o atributos por categoría. Ya estamos en el acuerdo de que estamos incluyendo solo aquellos que son útiles para el comportamiento de cada categoría. Se puede ampliar, pero tenemos que alinearnos con marketing y negocios para ver cuáles son más convenientes de incluir. En el PDP añadir breadcrumbs. Que faciliten la navegación. Esto ya está cubierto para PDP, ¿no?
+
+
+
+1:06:36 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ya, ya, o sea, los breadscrolls ya están. Solamente el tema de...
+
+1:06:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Este, ok.
+
+1:06:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Va, de acuerdo.
+
+1:06:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Este, lo que está pendiente y lo vamos a pasar como parte de la deuda técnica es el indicador de financiamiento y costo a plazos fijos para Clint Estelco. Eso ya lo tenemos mapeado y tenemos que sentarnos con Julio para ver estos temas. ¿Quién?
+
+1:07:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, se me cruza algún nombre. Ok.
+
+1:07:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Reubicación del indicador de crédito de la barra superior hacia una sección que sea más conveniente. Nos sugirió Anabel un préstamo TotalPlay. Eso está como parte de Backlog, ¿verdad? Pero está lo mapeado. Call to action de vinculación a la app de TotalPlay para activar el crédito, porque el crédito no se puede activar desde el Marketplace, ¿no? Hay que redirigir al app. Eliminación del registro de dirección durante el login, mapa, durante el alta del usuario.
+
+ Esto es, ¿sí?
+
+1:07:43 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Podemos partir en proyectos.
+
+1:07:45 - Unidentified Speaker
+Número uno, que sea el de el PDP.
+
+1:07:48 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Número dos, que sea nuestra parte que comenta, sí. El grupo que se ofrece. Y en cuanto al tema, los cambios que nos dijo de que no se vea algo más amigable y estás matando y yo creo que ahí tenemos que hacer base con algo más ¿No?
+
+1:08:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque, o sea, hay reglas de negocio que no teníamos mapeadas o que no se les había transmitido antes de hacer esta propuesta. Como lo que comentó de Canvaseo y que el alta de usuarios viene desde un proceso más manual. Este, la posibilidad de que nos coordinemos con marketing para un SSO en las contrataciones digitales y que se haga el alta con correos en lugar de con el teléfono. Y que favorezcamos a través de esto el registro progresivo.
+
+ O sea, que según cada servicio que se contrate, es el nivel de información que se comparte, pero.
+
+1:09:00 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Seguro que sí, pero todos esos que son con la master login en general, yo los consideraría ahorita un poco fuera de nuestra prioridad. Porque creo que su prioridad en el login es el login paso a paso para Marketplace y cómo lo vamos a
+
+1:09:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+súper eficiente.
+
+1:09:19 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, primero que alineemos internamente. Sí, totalmente de acuerdo. O sea, está muy ambicioso que nos coordinemos con marketing para darles un login y etcétera.
+
+1:09:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero sí, que lo tengamos en el radar, porque ya es que estos detallitos pueden detonar otras cosas. Luego en incidencias críticas y gobernanza, tenemos corrección prioritaria del error de codificación para guardar o habilitar direcciones desde Android. Creo que eso lo voy a tener que ver con Alex para ver en qué status va, porque no es que no han participado ustedes, ¿no? No. En diseño. Desahogo de IKX en Backlog, creación del comité de producto, eso tampoco tiene que ver con ustedes, el mapeo de stakeholders.
+
+ Este, ah bueno, de las personas que nos mencionó, seguro ustedes ya conocen a la mayoría, entonces nada más para hacer check con Rafa, pues ya estamos más relacionados, principalmente ustedes, yo apenas lo ubico más. A Cristina ya me ha presentado un ayer, ustedes ya la conocen, ¿no?
+
+1:10:34 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, ya te presentamos. Sí, justo.
+
+1:10:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Yo ya la tengo más ubicada. Faustino, todavía no sabemos quién es, que es cabezal comercial, ventas, incorporación de sellers y los siete líderes para cada una de las áreas. Pero eso está pendiente, hay que buscar cómo involucrarnos con él. ¿Hay alguien de operaciones y atención al cliente que no sé quién es? No alcancé a notar. Hay una iniciativa de salida que cambió de hecho.
+
+1:10:59 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Por ahí nos dejó el comentario. Creo que falta que te arregles, pero porque no estaba Ok.
+
+1:11:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero en ese fuego, eso sí que están pendientes. Ok, estamos pendientes. Y Bárbara, que también ya la conocí, ya le mandé el correo para lo de Notion.
+
+1:11:23 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ahorita voy a checar en qué quedó eso. Y entonces los subproyectos que vamos a abordar. Y ahorita de los que tenga, de apoyo creo que nada más tengo a Corral, pero te doy también su contacto para que tengas como ese directo.
+
+1:11:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, buenísimo. Este, ok, tenemos pendiente conocer a Faustino, pero pues eventualmente sucederá. Y respecto a la reunión con Anabel de ayer, pues ahorita está pendiente liberar estos ajustes. Yo hago base con Alex para ver cómo procedemos una vez que quede finalizado el diseño. Y de tarea, bueno, para la siguiente semana, nos llevamos las mejoras de PDP y empezaba a mapear la parte de todo lo relativo a crédito que ya está.
+
+ Bueno, estas notas importantes y lo del login fragmentado. Este yo creo que eso lo empezamos a revisar a mediados de la siguiente semana.
+
+1:12:23 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Bueno, al menos que nos cambien la prioridad. Podemos agregar como adicional que revisemos con novi como está ahorita lo que está en producción. A saber cómo sumamos esfuerzos. O sea, es que en general la visión es así. Entonces, a nivel diseñador, todavía no se le ha llegado a la parte del check out. Check out implica el que es el carrito, métodos de pago.
+
+1:12:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, el tipo de envío, exactamente.
+
+1:12:59 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y thank you page. Y de atrasa del producto. Eso está pendiente. Eso está grande.
+
+1:13:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, pero qué bueno que ya lo tienen sobre el radar. Hay que ponerlo sobre la mesa, pero sí. De ODI también lo que agregaría que veo prioritario es alinear si está entendiendo la propuesta de PDP que ahorita está en programación, como lo revisamos, ¿no? O sea, quiero evitar esta parte del malentendido que sucedió de que porque que ahorita tenemos otro diseño y está en producción esta otra cosa.
+
+
+
+1:13:35 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y es como. No, mejor hoy cerremos lo de diseño.
+
+1:13:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Este. Y ya cuando aline con Alex, cómo vamos a mandar a producción esta propuesta? Aprovechamos y abordamos esto con ODI, pero hay que tenerlo en el radar.
+
+1:13:49 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Este. Ah, sí, recibe que todavía no tenemos acceso de editor.
+
+1:13:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y tenemos lo de Notion también, pero sí. Ah, ok. Hay que ir un poquito más rápido para darles chance de cerrar lo de diseño. Pero en cuanto al team back de ayer, definimos un mapa de stakeholders, que es el que ahorita ya mencioné rápidamente. La propuesta de flujo de trabajo operativo. Ya estuve revisando lo que me mandaste, Jose. Lo veo muy desglosado. O sea, está bien, pero creo que hay que darle más flexibilidad y hay pasos que creo que podemos unificar.
+
+ Pero me parece un buen arranque. Eso lo podemos ver si hay chance mañana o el lunes. Y lo de generar una matriz de priorización de proyectos donde sepamos dónde acomodar cada cosa. Creo que... Aquí está Jeremy. Luego, la tercera reunión que tuvimos fue sobre portal de sellers y responsive design. Creo que eso ahí ahí lo que tenemos pendiente es tener el acceso correcto a Figma, este, con capacidades de edición, ¿no?
+
+ Eso es lo que todavía no tienen. A la biblioteca que nos pasó UX.
+
+1:15:05 - Unidentified Speaker
+No.
+
+1:15:05 - Unidentified Speaker
+Todavía están en stand-by.
+
+1:15:06 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Eso no es, eso también no son los adversarios, es el marketplace, ¿no? Ah, sí, sí, sí.
+
+1:15:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, más bien fue la junta más grande, así como que pasó de todo. Y ahí estaba esta, la directora de TI, ¿cómo se llama? Mariana, sí, nada más para alinear que hoy iba a liberar la fase inicial de Cellers, pero la siguiente semana ya podía sentarse para explorar y realizar el funcionamiento.
+
+1:15:33 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y también no sé si hay cosas que acabo de hacer con Cris, porque ayer nos comentó que ella también le había dado Github con el ending informativo. Bueno, eso es lo que en teoría se liberó hoy, ¿No? Ah ok, son diferentes. Sí. En el Figma, este está... Ahorita si quieres te doy, mira. Este se dan... Ay, ¿por qué no puedo abrir? Bueno, ya puedo abrir, espérame. Es por hablar su chingón. Este sí, ¿no?
+
+
+
+1:16:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, ya recordé. Este diseño todavía no lo he visto, pero recuerdo que en la primera reunión que tuvimos me mostraron. Entonces, esto es lo que hay que revisar con Cris. Sí, porque ayer nos comentaba. No, con Cris.
+
+1:16:49 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que hay que revisar con Cris en el sentido de ver si nos puede darle la liga, porque ayer me comentó que ya la tenían aquí. Sí.
+
+1:16:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, ya me metí a...
+
+1:17:01 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿Sabes que está en el entorno de prueba? Puede ser Cris o Odin.
+
+1:17:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok. Y ahora sí pasamos a la reunión que tuvimos con UX, que fue lo del Figma. ¿Está pendiente todavía que tengamos acceso como...?
+
+1:17:40 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+A todos, no nos han dado acceso a nada.
+
+1:17:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Ni como lectores? No es suficiente, ¿no?
+
+1:17:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, por ejemplo, ahorita si nos quisiéramos alinear las LPs a los elementos que ellos tienen...
+
+1:17:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Claro, sí tenemos bloqueado eso. Ok. Sí, básicamente eso es lo que rescato de esa sesión. Ya después tuvimos como una mini reunión con Alex y Rafa, que fue con Jose. Revisamos rapidito lo de los accesos al Figma, que ya tienen ese acceso, ¿no? Al Figma de Rafa.
+
+1:18:11 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pero no entiendo muy bien cómo va a quedar lo de la migración de su cuenta a otra cuenta. Me dijo que empezaba a preparar mis acciones para mi migración.
+
+1:18:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Yo creo que querían.
+
+1:18:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Tal vez se confundió con Ocean?
+
+1:18:24 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+No. Supongo.
+
+1:18:25 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que hay que confirmar bien, porque Alex decía que pasáramos tú de ownership a él, que era el producto de este trabajo. Entonces, si es así, hay que empezar a que Rafa debe de el ownership a Alex. Ajá, no hay que mirar nada. No, o sea, incluso tus archivos se refieren, porque ves que Jeremy tenía algunas cosas en su espacio.
+
+1:18:52 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Justo relacionado a eso, Ramsey nos buscó por WhatsApp, no le hemos contestado, nos está pidiendo que le demos acceso a nuestro a nuestro repositorio, pero es que no sé cómo va a quedar esa onda, entonces todavía no le he dado respuesta porque no entiendo cómo vamos a, ya ahora sí ya caché, no va a ser una migración, nada más es un cambio de ownership, pero necesito saber quién va a ser el owner para saber a quién le pido que le pase el acceso a Ramsey.
+
+ OK.
+
+1:19:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, respóndele que todavía estamos gestionando el ownership interno y que no podemos hacer una transferencia o un cambio de asignaciones hasta no resolverlo. Esa cuenta aquí está en progreso. Yo creo que vamos a tener que tener una reunión para plantear estas dudas, pero con el enfoque que nos dijo Alex ayer, ¿no? O sea, como de no decirle a mí esta es la biblioteca correcta. O sea, tenemos que planear cómo lo vamos a abordar, pero dejémoslo en Standby hasta que arreglemos lo de Loanship y que nos aseguremos que Alex lo tenga.
+
+
+
+1:19:59 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Es que lo que quiere Nancy es que debemos acceso a nuestro espacio para tener un folder o una carpeta en Figma en conjunto. Donde él nos pueda dar ahorita el material que ellos tienen de marketplace.
+
+1:20:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, es como algo provisional.
+
+1:20:15 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Antes de alocar, cruzar a la biblioteca y todas esas oferas que hay que hacer, es tener claridad. Es un aprocho. ¿Va a seguir teniendo Rafa o se le va a transferir a Alex? Oye, el espacio de trabajo que tenemos, Jorge, yo creo Rafa y propietario. En su momento, Alex lo que decía es, si ya es el producto de la célula, tendría que ser mi ownership. Nada más hay que definir y preguntar a Alex si va a tener ese ownership o se queda con el de Ramos para saber quién le da este acceso a este folder a Ramos, si va a ser Alex o va a ser Ramos.
+
+ Pero esto es todavía un paso antes de todo lo que queremos hacer con Es nada más para poder trabajar sus archivos.
+
+1:21:05 - Unidentified Speaker
+OK.
+
+1:21:05 - Unidentified Speaker
+Sí.
+
+1:21:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y esto es en respuesta a que no han podido tener el acceso que necesitan.
+
+1:21:11 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí. Y no entiendo qué están haciendo, por qué no podemos tener acceso.
+
+1:21:16 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí. No, muy real. No, pero siento que no nos quieren dar realmente el compañero compartido que los actualizan y conectan. Pero yo creo que vamos a tener que compensar todo esto en este tiempo. Así que, miren. Ahí está. Y ya.
+
+1:21:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, de todas formas se tiene que hacer lo que estamos comentando. Es parte de asentar ese canal de comunicación. Luego tuvimos la otra reunión con Alex, donde revisamos que las tarjetas de Notion, donde están documentando los requisitos, tienen que tener una trazabilidad que las vincule con Jira para que sepamos el número de ticket de Jira con qué ticket de Notion está relacionado. Eso lo tengo que ver con ODI, ¿no?
+
+ Luego, la definición de flujo de aprobación de UX es parte igual, ¿no? De lo que tienes propuesto. Hoy no nos va a dar tiempo de checarlo, pero, pues, te gozaría. Ya estoy familiarizado con la propuesta. Creo que me gustaría compactar más pasos, pero validarlo con ustedes y con Alex. Validación del footer con Cristina conforme a la nueva biblioteca de TI.
+
+1:22:36 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Eso ya nos queda a Cris. Todavía no me ha dado respuesta y yo diría que está esperando documentación.
+
+1:22:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Va, ok. Preparación para la revisión del portal DSLR Fase 1 con Mariana próximo martes. Ah, eso es lo que ya les había comentado.
+
+1:22:52 - Unidentified Speaker
+Va, buenísimo.
+
+1:22:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Hasta acá tienen alguna duda o algo que agregar antes de que arranquemos con lo de Yo nada más, con Cris, no quiero estarlo escalando, porque la broca se me hace medio aburrida.
+
+1:23:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pero entonces, si no me ha dicho nada Cris de lo de Futter, ya nada más presionar de tu lado para que yo ya pueda empezar a documentar. Ayer ya Odissey se acercó conmigo a final del día y me preguntó si ya tenía la documentación de todo lo de Futter. Entonces, todavía no.
+
+1:23:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Mi última pregunta va a ser, a ver si estudia y se va a dominar.
+
+1:23:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, tenemos que asegurar. Exactamente, ¿qué necesitas? Porque la otra vez me pregunté. Es que ni siquiera tiene que revisar el contenido, lo que tiene que revisar es la estructura y si le hace sentido.
+
+1:23:42 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Lo demás todo se va a mandar a Page Designer. Si hay que corregir contenido, lo puedo hacer desde ahí. Y ya tendrían que dar OK. Sí, pero lo que hizo, y ya le dije, es que no se trata de contenido, sino de componentes.
+
+1:24:03 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ah, bien, no, yo no lo he visto, claro. Es que creo que sí, pero está posgladado.
+
+1:24:11 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No sé, porque Gabi dijo que sí.
+
+1:24:14 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, la documentación va a ser bien clara por componente.
+
+1:24:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+OK.
+
+1:24:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, tal vez para eso busque una reunión solo contigo y con ella. En caso de que, o sea, porque me han preguntado, bueno, me han dicho como, ah, es que eso ya se lo dije o ya se lo confirmé. Y es como tal vez se queda en un nivel más superficial y falta ser explícito, ¿no? Como sí, pero falta la aprobación después de revisar los componentes. Si surge algo ahí, yo creo que sí valdría la pena que tengamos esa reunión, pero solo contigo.
+
+ ¿Algo más antes de pasar a servicios?
+
+1:24:49 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+A mi lado yo ya tengo un listado de todos los componentes que estuvimos ocupando para las LMPs que no están en librería, pero ahí no sé qué hacer. Si los construyo en mi librería, si me espero a... Sí. Sí. Pero si se necesita dejar consumido en otros momentos, no hay de dónde consumirlo. ¿Hasta cómo?
+
+1:25:20 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+No, no, no, ¿Nos piden más PDFs? ¿Nos piden todo el camino hasta comprar un producto hardline, un softline, una pre-venta? Si siguen sin estar listos, esto todos vamos a estar hechos pelotas. Sí. No hay componentes que ya no están relacionados con este CLP.
+
+1:26:01 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ya va a haber en el PDP componentes nuevos que ya no hacen match. Yo necesito un espacio ya ahora sí para empezar a bajar todos los componentes a mi librería, por lo menos dejar mi librería limpia. Y ya así se va el consumiendo de lo mío, incluso que se agarre el pedo.
+
+1:26:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+lo tenemos que poner interno, pero tenemos que estabilizar lo del Figma, el de nosotros. Y ya después con ellos, pero justo no podemos detener la operación y todo lo que comenta Jose, porque si sale un bomberazo, pues hay que tener ese sistema funcionando y ya buscar una migración progresiva con quien nos tengamos que vincular. Pero primero hay que asegurarnos de que esté operativo para nosotros. Al final, las propuestas han salido desde acá cuando este mate está hecho y no lo vamos a poder cambiar así tan rápido pero tampoco quiero que detengamos las propuestas si Anabel quiere que todos los días salga algo.
+
+ Pero bueno, os da igual mucho panorama todo esto que me comentan.
+
+1:27:02 - Alan Jeremy Jasso Vargas
+Oye Jorge, yo tengo una pregunta sobre lo último que mencionabas de Mariana, algo que iba a presentar el portal de sellers, es como la demo sobre los avances?
+
+1:27:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, tengo entendido que es este ambiente de prueba, no? Porque no, o sea, incluso ustedes no tienen, por ejemplo, el link de, de la landing, de onboarding. Este, entonces el sentido que eso no se ha liberado, no ha ido Google Live.
+
+1:27:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+No, no.
+
+1:27:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero también es parte del proceso que tenemos que definir, no? Es como ok, lo terminaron, pero a dónde, dónde, ajá. Dónde lo podemos checar. De todas formas, qué bueno que me dices, porque también tenemos que estar incluidos en ese canal y cuando liberen las cosas, no sólo se lo comuniquen a CUA, sino que también nosotros podamos revisar y asegurar que está liberado conforme se conceptualiza.
+
+1:27:57 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y bueno, ya sería el momento.
+
+1:27:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Compartimos o lo que sea, pero sí.
+
+1:28:02 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y no sé si cojaste nota de que el grupo de personas Más bien cómo las vamos a documentar, ¿no?
+
+1:28:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque. Porque si yo tomo desarrollo es saber cómo, cómo tomó y qué documento.
+
+1:28:16 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+O sea, te refiero. O no te lo vamos a poner. Vamos a UBI y ahorita saliendo vamos a ODI y vemos qué tiene de CDP y vamos a ver qué cuenta de otras cosas. Sí, porque esa es otra cosa, ¿no?
+
+1:28:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, cómo hacer mejor.
+
+1:28:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Tienes hecho el anillo? ¿Verdad? Ay, no, no. Ah, esta creo que sí tiene.
+
+1:28:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+A ver.
+
+1:28:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, sí, esta sí tiene. Está prendida. Está prendida, ¿no? Sí. ¿Verdad que está prendido?
+
+1:29:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+No hay control, ¿sí?
+
+1:29:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Se tiene el control. Y no te da nada, ¿verdad? Yo ya le puse duplicar. Es que aquí hay algo.
+
+1:29:27 - Unidentified Speaker
+No.
+
+1:29:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Órale. Nos están troleando.
+
+1:29:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Es parte de la novatada.
+
+1:29:34 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+No, no tiene sentido. Es bien, creo que se intentan descargar algo, pero no sé. A ver, la voy a dejar de duplicar.
+
+1:29:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, a ver, piso dos, sala A no está, es B dos, ¿Verdad?
+
+1:29:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Piso dos, B dos.
+
+1:29:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, no sale la A dos. Dos B dos.
+
+1:29:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Tú sigues ¿No? Sí, mejor la para más practicidad.
+
+1:30:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, pues bueno, esto lo tengo como nota, se los puedo preparar en un correo y luego darle orden para el workshop con Lluvia. Pero también les acabo de reenviar la matriz de sellers y de productos con las notas de Lluvia. ¿Me avisan? Sí, ¿pueden ver la pantalla?
+
+1:30:36 - Unidentified Speaker
+Ah, buenísimo.
+
+1:30:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+OK, pues, bueno, de las notas que integré ayer, pues, tenemos una sección que está en una etapa de crecimiento, el posicionamiento gradual. El objetivo, pues, es seguir apalancando este incremento, que tenga propuesta de valor, transparencia en la información y que sea atractivo para posicionar otros productos que no están entrando a la venta y que sí son atractivos. El alcance de la oferta, o sea, incluye principalmente productos y experiencias de ocio, que incluyen cine, conciertos, deportes, parques, todo ese tipo de experiencias.
+
+ Pero también hay otros servicios específicos, como pueden ser análisis clínicos y de salud, servicios para autos, educativos, veterinaria, viajes y tours. Entonces, todo esto es muy diferente y tiene Son muchas verticales con necesidades y flujos distintos, ¿no? Me gustaría que consigamos las métricas con Diego. No sé quién es Diego, no lo conozco, pero... O sea, sí sé quién es, ¿no? De qué hace, pero...
+
+
+
+1:31:44 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+A ver, te llevo Juan Diego. Y yo también empecé a platicar un poquito de que ocupamos... Más bien, empecé a platicar un poquito de que ocupamos ese canal Entonces, creo que no tiene tema de mandarnos en directo la data, pero ahí como lo quieras manejar, está bien, nada más. Pero ahorita te llevo porque nada más venían los cuales. Ah, ok, hay que aprovechar, ok.
+
+1:32:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, bueno, con él me gustaría que consideramos estas métricas de tráfico, de conversión, cuáles son los productos más posicionados. ¿Cuáles son los que menos? Y, pues, datos que les puedan servir para generar esta métrica. La matriz oficial que ya nos compartió Lluvia. Lo detuve un poco en mandárselo porque, pues, justo era importante primero finalizar la propuesta de diseño. Pero ya lo pueden empezar a checar después de cerrar ese tema.
+
+ Revisión de avances UX UI. Esto se coló. Pero, bueno, el martes a las 5 tenemos el workshop con los que tengamos con lluvia. Un diagnóstico que hice de la experiencia al navegar por las categorías principales es que la navegación de esta sección se siente híbrida entre CLP y PLP. No está claro. O sea, está muy revuelto. Entonces, no parece landing, pero tampoco parece categorías. Ya tiene productos.
+
+ O sea, está muy revuelto. Hacen falta breadcrumbs que te ayudan a navegar entre las diferentes subcategorías, pues seguramente también ahí se están perdiendo usuarios porque no se puede explorar correctamente. Luego la CLP se siente desorganizada y tiene demasiado enfoque en los top sellers, pero el catálogo secundario oculta productos que pueden ser atractivos también o que simplemente uno no tendría mapeado que están incluidos.
+
+ La PLP le falta jerarquía visual fácil adecuados, le falta el menú lateral, tiene filtros muy genéricos o que no aplican, y no se personaliza según la subcategoría. Creo que todo esto se puede solucionar replicando lo que ya me mostraron. O sea, ya entendiendo cómo este sistema de diseño se comporta y cómo nos puede ayudar a jerarquizar productos, se puede solucionar prácticamente todo esto. Que en general creo que es parte del nivel de madurez que estamos buscando abordar.
+
+ ¿no? En la tienda. Este, darle jerarquías, este, que sea navegable, que te pueda llamar la atención, destacar algunas ofertas, etcétera. Pero bueno, replicar y traer esto hacia acá. Este, luego, estos productos también les hace falta varios detalles importantes. Este, por la naturaleza del producto, se tiene que desglosar más información. Por ejemplo, el proceso de redención, que no está ha aclarado en todos los productos.
+
+ En algunos sí te pide contactar a través de WhatsApp para hacer válida tu compra. Pero hay unos donde no sé, habría que hacer una prueba o un entorno, o sea, consigue un usuario que nos permita checar cómo hace el checkout. Pero, o sea, en general veo que la información no está transparente. Por lo que nos contó Yuvia, a veces la confirmación es por correo, a veces es por WhatsApp a través de Total Play.
+
+ A veces es por WhatsApp, a través del Celler, y pues es un proceso muy manual. Tiene problemas de geolocalización porque las sucursales que se mencionan, bueno, a veces se mencionan sucursales, a veces no. En el caso del cine, pues puedes ir a cualquier cine de esa cadena y cajearlo. Pero, por ejemplo, en laboratorios, la ubicación dice Naucalpan o Santa Fe, pero pues es muy y también hay laboratorios en Monterrey, entonces hace falta una jerarquización para saber desde qué estado, en qué ciudad, en qué zona, y dar más transparencia a la ubicación de estas sucursales, sobre todo cuando hay que ir directamente o cuando es una experiencia tipo lo de Hasbro o Kitsania, creo que estaría bueno que viniera un mapa para hacer más visible esta parte de la información.
+
+ Requisitos que sí cambian muchas cosas. Y creo que también tiene que ver con que esto es como algo muy único o el valor agregado de la tienda, ¿no? O sea, que otras no lo tienen. Del checkout, lo que les digo, tengo la hipótesis de que es un checkout muy rígido y que justo, bueno, ya me lo aclararon también ahorita, ¿no? O sea, que cuando es por envío o cuando es redención digital o cuando es redención en punto de venta, este tipo de detalles, tendrían que incluir por ahí, o incluso si hay cosas, productos que apliquen con el crédito de Total Play, pues también hacerlo visible.
+
+ Yo creo que esto lo podemos ir ligando con la deuda que tenemos de PLP y empezar a ir contemplando las variantes que podamos requerir acá. Y, o sea, también una vertical que yo veo como un universo separado es la de viajes o tours, porque, o sea, evidentemente no, Pues falta mucha información respecto a los rangos de fechas. ¿Qué personas están incluidas en el paquete o en el tour? Creo que necesitan como más información.
+
+ O sea, en particular esta de viajes y tours, ¿no? Entonces, los objetivos que estoy encontrando a partir de este benchmarking es definir la propuesta de valor y el naming. Ya habíamos explorado algunas ideas ayer, fue muy superficial, ¿no? O sea, como que entendiendo este universo, estaría bueno generar unas tres propuestas de naming y definir la visión de este módulo. En cuanto a arquitectura, información y descubrimiento, pues que tengamos una separación de las LP, las PLPs y una PDP, pues, a medida, ¿no?
+
+ Así como ya hicieron esta exploración de las otras categorías. Creo que este es un universo super diferente y pues podemos retomar mucho lo que ya está definido en el sistema de diseño. Sin embargo creo que esto tiene otras necesidades también. Luego transparencia y proceso de redención, pues sí hace falta desglosar mucha más información que en los productos de venta no se necesitan, ¿no? O sea casi lo que les decía, o sea, en el select de personalización, por ejemplo, aparte de la ubicación geográfica, A veces la fecha no está actualizada.
+
+ Había unos productos que decían 25 de mayo y 24 de mayo y, evidentemente, ya estaba en gris. Entonces, si yo lo veo como consumidor, pues es como ya no hay para ahorita, ¿no? Los horarios también, o sea, son muchas variables que no están contempladas actualmente y que, en lógica, yo veo que pueden llegar a ser retadoras. Y, bueno, la geolocalización y cobertura. O sea, sí hay que darle una jerarquía por estado, ciudad y zona o subvorsal.
+
+ Porque aparte todo está muy concentrado a Ciudad de México. O sea, yo pensé que solo había servicios en Ciudad de México, pero sí hay en Monterrey y Querétaro y un par de lugares más, ¿no? Pero me parece que sí es crítico poderlas segmentar para poder tener claridad de hacia dónde dirigirte en caso de que quieras comprar, no sé, un análisis médico o ir al parque Hasbro o whatever. Entonces, en cuanto a Benchmark, bueno, acá le pedí a la IA que me ayudara a armar una matriz de cómo podemos separar la CLP, la PLP.
+
+ Bueno, eso les repito, ahorita que ya vi las propuestas que traen, o sea, pues, creo que sí se pueden migrar gran parte de esto y empezar a hacer, pues, desmenuzar mejor la información. Identificar los filtros y facets dinámicos que puedan aplicar acá. No sé cuáles existen para esta parte del libro, del árbol, pero, pues, son otros facets, ¿no? Diferentes. La transparencia en la red. El selector de ubicaciones y sucursales.
+
+ No sé si tenemos fichas de sellers o de tiendas específicas. Y también no sé si valga la pena. O sea, me quedé pensando en la página de Fiverr que usa por venue. Si puedes tener como una landing o un banner que te ayude a diferenciar, ¿no?
+
+1:40:32 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, sí. ¿Es una página de tienda? Sí, sí. Entonces, podemos ver cómo se desborda. Creo que es interesante, va a ser. ¿Cómo lo queremos atacar? En el sentido de, si queremos buscar que somos laureles más que se pueda a una experiencia marketplace, o si nos vamos a ir con lo que hace los medios superiores. Otra cosa. Y simplemente, si sigue viviendo experiencias total play dentro de marketplace, es la mejor opción, pero va a cambiar incluso el día que tenga el usuario.
+
+ O simplemente necesitamos otro término que es tener una página introductoria a lo que es toda esta parte de experiencias y servicios que explique que son los servicios desde para tu auto, tus mascotas, hasta para que te vayas de viaje, ¿no? ¿Por qué tenemos tres caminos muy diferentes? Sí, ahorita ya se te ocurrieron esos tres.
+
+1:41:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Voy a armar un Google Docs con esta información. Y el Google Docs ya va a incluir una batería de preguntas. Yo ya tengo ubicadas algunas, pero si ustedes van identificando con un código de color, por ejemplo, tú eres azul, tú verde, y yo mi rojo, y van poniendo sus preguntas para empezarlas a unificar. Porque va a ser importante, ver desde dónde lo vamos a abordar. Yo creo que, por como veo el criterio de que les interesa ahorita aprender a asegurar, apalancar lo que ya existe, el primer criterio va a ser homologar, ¿no?
+
+ Y conforme homologuemos, vamos a identificar otras necesidades, como lo que les decía, así como, a lo mejor un banner de un seller, o de un venue en específico, y luego ya hacer una landing más diferente, pero son como cinco pasos más adelante. Y ahorita veo que tiene un buen de broncas de jerarquización y de navegabilidad, ¿no? O sea, yo creo que hay que ver como exactamente qué es, un rollo, abrir diferentes subsecciones.
+
+
+
+1:42:34 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Creo que como dices ahí, a lo mejor va a ser importante porque creo que, incluso si no puedes, que no cumple la característica o si no me explique, es tener más de 50 productos para tener una tienda. Si ya tiene apertura, entonces creo que el servicio se presta como esa excepción para que cada servicio en su página de tienda. Ajá, exacto. Es muchísimo más, este, flexible a catálogos chiquitos, a exponer más el producto, que a lo mejor eso te puede dar dirección a parecerte un poquito más a Fiverr, a las experiencias que tiene lo México Records, a las experiencias que te va a dar.
+
+
+
+1:43:24 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y justo eso es un punto, o sea, que vi que hay sellers que nada más tienen un par de productos y no se ve atractivo, aunque a lo mejor sí sea atractivo el producto, ¿no? Pero, entonces, ¿cómo lo vestimos más o cómo lo hacemos atractivo? Como mencionas. Pero justo es una excepción, ¿no? O sea, tenemos que irlo descubriendo. Y, pues, estas dudas sí es importante irlas mapeando y consolidarlas de aquí al martes.
+
+ Luego, ejes analíticos de profundización. Bueno, son las preguntas. Hay buenos datos que me interesa conseguir con Diego. ¿Cuáles son los cinco servicios con mayor conversión o con mayor tráfico? ¿Cuáles son los que tienen menor tasa de interacción? Y ese es el área de oportunidad que estaría bueno abordar. Puntos de fuga. ¿Cuándo se salen las personas? ¿Hacen el checkout? ¿Qué nivel de navegación?
+
+ Si hay información de la ubicación geográfica, el dispositivo predominante, etcétera. Y con lluvia, pues me interesa conseguir la parte de la categorización oficial, es la matriz, que ya la pueden checar. Y las restricciones comerciales, legales, compliance, acuerdos, no sé si ya hay como negociación para que ciertos sellers tengan más visibilidad, o si esto ya está contemplado. Lo podemos seguir integrando.
+
+
+
+1:44:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Batería, preguntas.
+
+1:44:51 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Literalmente las chicas colocando el material orgánico, o lo que más se vende, o lo que menos se vende, entonces eso es como la motivación del cerebro, pero no hay un plan. Ahorita no hay monetización, ¿no? Pero si ves que todos los componentes que nos han pedido esta crisis y demás, buscando eso es lo que ya pueden empezar a vender espacios como bien, bien exclusivos. Entonces, si va a ir adelante, a ver si servicios también va, va por allá, ¿no?
+
+ Porque ahorita creo que, yo no sé si me entendí mal yo, ¿no? El gran problema, por ejemplo, de lluvia es que tiene, Y creo que hasta tenía la opción de meses y intereses, que asumo que es con tarjeta de crédito, o sea, no con Total Play, y eso puede ser súper atractivo.
+
+1:45:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero justo cómo lo hacemos atractivo. Entonces, bueno, también tengo una batería de algunas preguntas. Esto lo va a subir un Google Docs. Me gustaría cortar rápido. Esto para no quitarles más tiempo y poder cerrar temas, pero pues de hecho creo que hoy ya no me va a dar tiempo de consolidar todo esto, pero sí quería mostrarles pues el avance. Tengo algunas fechas propuestas, pero definitivamente esto lo tendremos que estar cerrando el lunes.
+
+ Mañana voy a habilitar el documento y pues algunos competidores que tengo mapeos son, o sea, de tickets y experiencias como FIBA, Ticketmaster, Boletia. Y luego, competidores de viajes y servicios pueden ser Booking, Kayak y otras conclusiones. Pero si a ustedes se les ocurren más como los que ya mencionó Jose, pues podemos ir ahí documentando todo esto. Y pues ya más adelante preparamos algo más bonito para Lluvia el viernes, el martes.
+
+
+
+1:47:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y listo.
+
+1:47:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No sé si tengan dudas, comentarios adicionales.
+
+1:47:10 - Alan Jeremy Jasso Vargas
+No, creé un Google Docs y se los compartí por el chat.
+
+1:47:19 - Unidentified Speaker
+En este chat.
+
+1:47:21 - Alan Jeremy Jasso Vargas
+Ah, ya lo vi. Ya tienen acceso a todo.
+
+1:47:28 - Alan Jeremy Jasso Vargas
+Bueno, para las preguntas, ¿no?
+
+1:47:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Correcto. Igual y este, Bueno, pues les digo, yo les comparto mañana temprano esta este consolidado documento, me falta pulir detalles de jerarquía, consolidar la información, pero pues bueno, espero que esto sea útil como punto de partida que les ayude a investigar, que concentremos todos los hallazgos, y que para el lunes ya, no sé, el lunes tipo a la hora de la comida, ya tengamos alimentado este documento.
+
+
+
+1:48:02 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿Cómo le vamos a empezar a correr?
+
+1:48:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Ustedes cómo lo han hecho? O sea, ¿cómo lo han manejado?
+
+1:48:08 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Más bien. Más bien, lo que ha pasado aquí con Ibarra es que todo han usado como asignaciones, por mi memoria de alguna manera. Y esa asignación nos ha dicho, ¿sabes qué? Creo que uno tiene un benchmarking, que te metas arquitectura, que realices esto, a ver si se ve. Así ha sido. En el sentido de hemos tenido como una asignación. Cada quien es su hijo, ¿no?
+
+1:48:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, no generarlas, si este es el documento y todos, o sea, lo que van todos.
+
+1:48:37 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Se han vuelto decepciones justamente cosas como términos y condiciones, este, el poder, esta parte de los EPES, ¿no? Por esta seriedad que necesitan. Entonces, más bien creo que es ahí un poquito que nos ayudes a revisar y priorizar ese backlog, entendiendo que algo que se ve como, o que le parece muy gente una vez que se logue. Otra cosa que parece muy urgente es la parte de IPDP y lo que involucra.
+
+ Yo le prestamos totalmente y creo que otro muy urgente que entre ahorita servicios. Entonces, que nos digas bajo qué prioridades son. Y cómo los atendemos o si los vamos a atender todos en Sasquatch. Está bien, pero entender quién se lleva a quién y cómo lo vamos. Desenvolvamos, no? Las preguntas ahorita están llenas de comentarios, pero sí, no, mejor los segmentamos.
+
+1:49:33 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Espacios para empezar a llevarme componentes, porque seguimos avanzando. El equipo necesita componentes y no los tiene.
+
+1:49:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, entonces para para cerrar ahorita, o sea, sí enfócate en todo el sistema de diseño y lo que tenemos que aclarar, que ya tenemos algunas cosas pendientes con Cristina.
+
+1:49:52 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Yo te propongo, Jeremy ya tiene mucho entiende, a menos que Jeremy se diga, no quiero. Jeremy ya tiene ahorita entendimiento de lo que está pasando.
+
+1:50:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, exacto.
+
+1:50:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ya está más familiarizado.
+
+1:50:08 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Roberto, creo que ahorita no hemos tenido contacto. Y Lluvia ya se acercó, ya tenemos más información. Entonces, empecé a desencarnar en sí un conjunto de las preguntas. Y sí, en conjunto, yo quería ir diciendo, ah, competidores, tras, tras, tras. Y si te hace sentido, tengo una buena documentación de ICD-10, tal como me diga Oby, y puedo ir apoyándome contigo para acceder.
+
+1:50:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, exacto. Y Jamie, ¿nos ayudas hoy a cerrar los ajustes de diseño que platicamos? Que ya son detallitos, ¿no? Sí. Pero justo mejor tú concéntrate en eso. Con Beto seguimos con lo del sistema de diseño y lo que se tenga que mover, o sea, ajustar los desbordamientos. Y contigo me apoyo para la documentación de entrega y el benchmarking. Mañana volvemos a hacer corte para ver cómo cerramos la semana y bajo qué prioridades empezamos la siguiente Sí, me parece.
+
+ Va, de acuerdo. Y me ayudas entonces a contactar a...
+
+1:51:10 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿Quién era de Métricas?
+
+1:51:12 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, ahorita te voy a llevar con él.
+
+1:51:16 - Unidentified Speaker
+Va.
+
+1:51:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Va, pues muchas gracias, Jeremy. Vale. Te busco en un rato para ver cómo cerramos lo del diseño.
+
+1:51:26 - Unidentified Speaker
+Sí, vale. Gracias.
+
+1:51:27 - Unidentified Speaker
+Bye, bye.
+
+1:51:28 - Unidentified Speaker
+y que es la mejor.
+
+1:51:29 - Unidentified Speaker
+Subtítulos realizados por la comunidad de Amara.org Subtítulos realizados por la comunidad de Amara.org

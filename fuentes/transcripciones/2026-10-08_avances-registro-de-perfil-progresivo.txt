@@ -1,0 +1,551 @@
+avances registro de perfil progresivo
+Thu, Oct 8, 2026
+
+0:00 - Alan Jeremy Jasso Vargas
+sobre sobre el entendimiento de unos diagramas, ¿No? Que nos compartieron el equipo de producto. Y pues una especie de propuesta sobre una reestructuración de esos esos diagramas y también pues recibir la retroalimentación de de Jovani, pues el abordaje a estos diagramas y este entendimiento.
+
+0:33 - Iván López
+Voy a poner un poquito en contexto, Jovani, para que en lo que Jeremy empieza a compartir los esquemas y los modelos que tenemos. Ayer te contaba un poco el tema de la complejidad de las cuentas, de la cuenta total preactual, y que estamos abriendo un camino para esta cuenta nueva con identidad de persona, no tanto de contrato. Entonces, Jeremy, dentro del equipo, ha estado en estas semanas. Jeremy lleva dos semanas, ¿no, Jeremy?
+
+ Más o menos. Sí. Estas dos semanas ha estado muy enfocado en revisar, primero, cómo está el flujo diseñado en la nueva app, en esta que te contaba ayer que iba a ser el futuro. Y el cambio de paradigma de Total Play. Y algunos flujos que también el equipo está trabajando para el ecosistema web, la venta en línea web que está por lanzar el equipo de sistemas. Y que, pues obviamente, ni es lo que tenemos en la app actual, ni es lo que viene para la app nueva, es más bien un punto intermedio.
+
+ Pero sí es importante que entendamos todo esto y que veamos un poquito cómo impacta para que podamos diseñar un modelo progresivo de registro, de personalidad, de registro, de, ¿cómo decirlo? Estoy un poco espeso hoy, perdón. Además me di anestesiado que vengo del dentista. Entonces, de registro, de vinculación con la cuenta de Telco, de perfilado del usuario, para obtener dirección, identidad biométrica, datos para financiamiento.
+
+ Tenemos que pensar un poco en este perfilamiento que puede entrar desde cualquier lugar, desde un momento clave de compra hasta de un inicio de registro, hasta de una contratación de telco o una compra de una televisión. Que es importante entender la visión general de Total Play y que este modelado o este perfilado progresivo no es lineal, sino que efectivamente puede venir por capas y hay que identificar muy bien cuáles son los flujos de entrada y las diferentes necesidades de cada negocio.
+
+ Porque, por ejemplo, y voy a poner ejemplos muy rápidos, ¿no? Cuando yo me registro en la aplicación de cero, como nuevo usuario, pues a lo mejor ahí mi informador de nombre, correo, género y tal, pues es lo mínimo, y ya no necesito más. Pero cuando inicio el proceso desde la venta, lo primero que necesito, no necesito tanto conocerte, sino saber dónde estás ubicado para poderte ofrecer un catálogo de productos orientados a tu ubicación o dónde los quieres recibir.
+
+ Con lo cual, en ese momento, el registro de la identidad de dirección es más importante que tu identidad como usuario. En cada momento del journey, tenemos que entender que podemos necesitar cierta información o iniciar el flujo de perfilamiento de diferentes formas. Así que eso es lo que Jeremy ha estado trabajando. Y yo creo que el día de hoy es un poco validar hipótesis, entender si... Bueno, alinear si ha entendido todo, si hay algún camino que no tengamos identificado y que tengamos que explorar.
+
+ Y validarlo contigo, sobre todo, también, para que este flujo... Yo creo que es uno de los primeros que vamos a tener que documentar ya formalmente y definir un poco la expectativa a nivel épica, si quieres verlo como una épica, y diferentes historias de usuario que van a componer la identidad del usuario en sus diferentes formularios de registro. Así que, creo que con eso tienes suficiente para entender por dónde vamos a llevar la plática hoy.
+
+
+
+4:32 - Jovani Alejandro Ruiz Cruz
+Va, súper. De acuerdo. Va, listo.
+
+4:34 - Iván López
+Mil gracias. Nada. Adelante. A ver, voy a registrar, voy a grabar la sesión. Creo que está con Read ahí, pero voy a hacerlo con Notion también para poderles pasar y tener esto documentado, que es un poco lo que hablábamos el otro día, que es importante empezar a documentar. Listo. Dale, Jeremy. Gracias, perdón.
+
+4:58 - Alan Jeremy Jasso Vargas
+No, otra vez. Sí, justo quisiera enfatizar en lo que platicaba Iván. Mi objetivo en este es saber si está bien el entendimiento, ¿no?, de este diagrama de flujo. Porque ahí hay muchas vertientes que tenemos que resolver, atacar, los touch points de que los diferentes perfiles van a estar experimentados dentro de la solución o de la aplicación. Y creo que vale la pena mencionar los diferentes perfiles, ¿no?, que vienen por ahí, por toda la documentación que existe de Hybrids, nos, que nos compartieron y que vamos a estar hablando en esta, en esta presentación.
+
+ El primero es el usuario explorador. El usuario explorador nos referimos a una persona que entra sin ninguna cuenta, sin ninguna sesión, sin ningún acercamiento con TotalPlay previamente. El segundo, bueno, el segundo es el usuario infantil. No vamos a profundizar en esta sesión, en este diagrama. No lo toco tanto, el usuario infantil. Después viene el usuario registrado sin contrato. Es una persona...
+
+ Perdón, Javi.
+
+6:10 - Iván López
+Antes de pasar al de registrado sin contrato, cuidado porque el de Kids no está tan claro en la documentación, pero son dos diferentes. Podemos tener un usuario Kids que es menor de siete años, que ahí sí tenemos ese flujo y no es un usuario como tal, sino más bien un tipo de invitado especial y luego el usuario menor de edad, que es menos de 18, que sí puede tener una cuenta y que tiene acceso a restringida información, por ejemplo, no pornografía o no productos sexuales, o sea...
+
+ Entonces, sí son dos diferentes y creo que tenemos que diferenciarnos porque son experiencias, una con cuenta y otra sin cuenta.
+
+6:56 - Alan Jeremy Jasso Vargas
+¿Vale? Vale. Después viene el usuario registrado sin contrato, como lo platicaba. Hay un punto en la experiencia dentro del aplicativo, del producto, de la aplicación, en donde el sistema le solicita un registro, la captura de datos personales, la captura de una contraseña. Entonces este tipo de perfil se vuelve en un usuario registrado sin todavía una. Adelante Jovani.
+
+7:26 - Jovani Alejandro Ruiz Cruz
+Perdóname, antes de que te vayas y por lo que comentaba, Iván, solo es una pregunta. El tema de kits está contemplado, o sea, para ese tema, ¿no? Y para el tema del registro, ¿nosotros vamos a entrar en todo el proceso de regulación de kits safe que existe en México o no vamos a irnos tan granular en el tema de qué puede y qué no se puede hacer dentro de la aplicación? O sea, para temas de interés.
+
+
+
+7:54 - Iván López
+Hablar un poquito más de esa regulación.
+
+7:56 - Jovani Alejandro Ruiz Cruz
+Hay una regulación aquí en México, es KitSafe, o sea, se conoce como KitSafe, donde habla justamente de qué, o sea, si es un producto digital, qué va a poder hacer el niño, bueno, el infante, y qué no va a poder hacer el infante. Y sobre esa esquematización entran las regulaciones de, ah, este es mi producto, pero estos son los módulos habilitados de acuerdo a la regulación de KitSafe. O sea, y ese es un tema de de aquí, o sea, bueno, en México se puso el tema de KidsSafe por todo lo que empezó a resultar, ¿no?, de YouTube, TikTok y todo ese tipo de situaciones.
+
+
+
+8:33 - Iván López
+Vale. Yo creo que la cuenta del usuario que llamamos Kids sí debería entrar dentro de esa regulación, o sea, yo creo que sí es un valor agregado el que cualquier usuario, porque ni siquiera lo estamos considerando un usuario, es un tipo de acceso, digamos, porque en realidad no puede hacer muchas cosas y no tiene una cuenta. Este es el único tipo de usuario que no requiere un registro de correo, contraseña o celular.
+
+ Simplemente le das acceso y a través de un QR habilitas un dispositivo para que un menor de siete años pueda ver cierto contenido. Por ejemplo, televisión infantil o canales infantiles, etc. Yo creo que sí debería estar alineado este perfil a esa regulación. Lo que no sé es en qué momento va a estar o vamos a habilitar este perfil, digamos, al ecosistema, ¿vale? Pero yo creo que sí debería estar 100% alineado con esa regulación.
+
+ Bueno, OK.
+
+9:29 - Jovani Alejandro Ruiz Cruz
+Igual mañana, si quieres, te busco, Jeremy, si estás en la oficina. Y si quieres, te platico y vemos lo de cómo es. O sea, creo que la empresa que más granular lo tiene es YouTube Kit. Y ya lo podemos checar desde ahí, ¿va?
+
+9:42 - Unidentified Speaker
+OK.
+
+9:43 - Unidentified Speaker
+Vale.
+
+9:46 - Unidentified Speaker
+Gracias.
+
+9:46 - Alan Jeremy Jasso Vargas
+Y luego viene este usuario, como les platicaba, el sistema le solicita, le comienza a solicitar información para su registro. Aquí todavía no entra un usuario que tenga un contrato con Total Play, que le llamamos Telco. El siguiente usuario, es el que el usuario que ya tiene un contrato con, con Total Play. ¿Vale? Y pues en la documentación se muestra como RC. Registro con contrato. ¿Vale? Dentro de la documentación también hay otras tres vertientes o tres tipos de usuario.
+
+ ¿No? Pero en estos diagramas no, no, no los estamos todavía Ahora, lo que les voy a platicar es un poquito lo que hice el análisis de los diagramas que nos compartió Producto, los diagramas enfocados a la experiencia de compra en web. Y pues todo este match que yo estuve haciendo con lo que existe actualmente en la aplicación. Mi objetivo de presentarles esto es para detectar si los diagramas tienen la lógica y llevarme estos diagramas y comenzar a prototipar, pues la aplicación.
+
+ Teniendo ese prototipo, pues se va a presentar a producto y vamos a tener esa retroalimentación. La intención del prototipo es que sea lo más apegado posible a la realidad, a un desarrollo real. Con todas las interacciones. Entonces es por eso que necesito presentarles este diagrama para pues resolver todos los casos de uso dentro de este prototipo. Por ahí Iván me platicaba de diseñar el prototipo o crear el prototipo con ayuda de Inteligencia Artificial.
+
+ Entonces creo que nos va a ayudar mucho a validar casos de uso dentro de la aplicación. Y bueno, Lo primero que vamos a ver es cómo sucede la experiencia del perfil explorador. El perfil explorador iniciaría abriendo la aplicación o iniciaría abriendo el portal web de Total Play, de Total Play Shop. En la aplicación hay un proceso de onboarding donde se le explica brevemente las funcionalidades de la aplicación, y beneficios de TotalPlay.
+
+ Si este usuario salta el onboarding, comenzaría a navegar dentro de la aplicación. Si el usuario entra al módulo o a la sección donde puede comprar productos, haciendo un match en el diagrama de flujo que nos compartió producto, aquí iniciaría un poquito el consumo de información del sistema. Aquí el usuario comenzaría a tener una intención de comprar dentro del módulo de shop, de compras, en la aplicación o en web.
+
+ Y bueno, pues aquí el sistema comenzaría a pedirle la parte de activar la geolocalización. Dentro de la aplicación se sabe que en pues en el onboarding se activa la geolocalización ¿Vale? En web, pues aquí el usuario entraría al portal y el sistema o el explorador le solicitaría activar la geolocalización. Si decide activarla, se abren los productos, o sea, los productos ¿No?
+
+13:53 - Iván López
+Cercanos a él para elegir. El catálogo ¿No?
+
+13:57 - Alan Jeremy Jasso Vargas
+Es el catálogo del producto ¿No? Ajá, exacto. Si no, producto me platicó que el sistema tendría que arrojarle un catálogo de productos llamados multi-store o tiendas multi-store. Que esos son, pues no están restringidos a una ubicación ¿No? Estas tiendas están, pues pues alojadas alrededor de toda la República Mexicana, no están cerca del usuario. Entonces es por eso que se abre este tipo de catálogo por default ¿No?
+
+ Y el usuario que no comparta su ubicación comenzaría a revisar todos estos tipos de productos que no están cercados a él, pero que el sistema puede brindarle la opción de comprar. Una vez que el usuario comienza a agregar productos, bueno, aquí comienza una solicitud del sistema al usuario. Se lo solicita compartir la ubicación. Después, una vez que el usuario comienza a agregar productos y continúa al checkout, aquí hay otra intención, una intención ya de compra ¿Vale?
+
+
+
+15:13 - Jovani Alejandro Ruiz Cruz
+Pregunta es ¿Cuál es el tema de la discriminación es que dice ve, ve tiendas express y de libre en un radio de 4 kilómetros.
+
+15:24 - Alan Jeremy Jasso Vargas
+O sea, ese es un punto de discriminación también. Esa es otra historia de usuario. No, tengo entendido que cuando el usuario comparte, comparte su ubicación, su geolocalización, el sistema le brinda la posibilidad de ver las tiendas alrededor de 4, de un radio de 4 kilómetros, incluida Express y Delivery, ¿son otro tipo de catálogo de productos? De las dos, de hecho.
+
+15:49 - Iván López
+O sea, cuando tenemos una ubicación, es justo un poco una regla con base en los catálogos que te puede ofrecer el Marketplace. Si no tengo ubicación, no te puedo mostrar las tiendas Express o Delivery cercanas a ti, porque la realidad es que no sabemos dónde te ubicas, salvo que nos des un punto de referencia o bien una dirección registrada o bien una geolocalización sobre la que podamos hacer este kit de catálogos.
+
+ Si tengo una geolocalización o una dirección, ahí puedo ver el catálogo de las tiendas multi-store que dices por ahí, que son todas las nacionales, más las tiendas express delivery que tengas cerca. Es decir, se combinan los dos catálogos en una. Si no tengo la ubicación, solamente te muestro la multi-store, porque en realidad no puedo ofrecerte productos, porque no sé si estás en la Roma, en Coyoacán o en la Narva, Esa sería la regla de catálogo, digamos.
+
+ Aquí, una cosa importante que no estás comentando, Jeremy, pero que sí tenemos que tener en cuenta, Jovani, porque ahora mismo este usuario no está registrado. Es decir, todo esto que se está marcando como intención o como del usuario, como este tema de código postal u ubicación, se guardan en la sesión. Es por sesión en el dispositivo o por sesión en el navegador, pero no es contra un registro en una cuenta en una base de datos de TotalPlay.
+
+ Quizás se queda en esa sesión y cuando ya se registre, esa información se debería guardar en la base de datos de TotalPlay, en la información del usuario. Pero hasta este momento, y como no tenemos todavía ningún registro real del usuario se quedan en sesión. Esto es importante que lo consideres porque a nivel usuario sabe que...
+
+17:42 - Jovani Alejandro Ruiz Cruz
+Entonces, todo este flujo aquí que está ahorita es un usuario que no tiene cuenta Total Play. Exacto, es un explorador, es decir, es un visitante, si quieres verlo así.
+
+17:52 - Iván López
+Es un visitante que todavía no se ha registrado o no se ha logueado, porque puede ser que sea un usuario que todavía no se haya logueado en el sistema.
+
+18:03 - Jovani Alejandro Ruiz Cruz
+OK, ahora, y si... Si fuera un usuario que ok, no es TotalPlay, se logó porque quiere tener una cuenta para poder comprar aquí ¿No? Que no sé, a lo mejor, y yo sé que apenas es mi segundo día, pero bueno, quiero poderlo entender. O sea, no sé si es el deber, o sea, para mí el deber ser es que ok, no eres usuario de TotalPlay porque no tienes cuenta TotalPlay, o sea, no tienes los servicios TotalPlay, pero sí deberías de tener una cuenta para yo poderte vender.
+
+ Porque al final del día, es como de cierta manera y perdón por la comparativa ¿No? Es como mercado libre. Ok, te voy a vender mis productos, pero si no estás registrado o no tienes una cuenta previa y eso no tiene nada que ver con mercado pago, pero si no tienes una cuenta no te puedo vender. Porque al final del día entonces para mí es una venta, es una venta no cruzada, es una venta inflada y es una venta no localizada.
+
+ Entonces solo, solo, solo lo, solo lo, lo, lo pongo sobre la mesa porque si lo que queremos hacer es que no forzosamente tenga que ser un usuario Total Play, entonces es como de que, pero al final del día tengo que tener una cuenta tuya para yo poder identificar y conociéndote, para que entonces te mande, no sé, si siempre compras electrodomésticos, ah, pues te voy a mandar todos los promesas que tengo porque ya te conocí.
+
+
+
+19:22 - Iván López
+De hecho, no está habilitada y no va a estar habilitada la compra para usuarios invitados, digamos. Es que está registrado obligatoriamente. Es decir, todo esto que estamos viendo es como esta intención de un usuario visitante, le permitimos avanzar, pero fíjate que ya estamos cachando ciertos datos, ¿no? Pero en el momento que quiere agregar el carrito, por ejemplo, ahí ya tenemos que, probablemente, obligarle un registro.
+
+ Necesito que tengas una cuenta para poder agregar el carrito. O, más bien, es lo que yo creo que tenemos que decidir ahora, ¿no? Es, a lo mejor, te permito agregar el carrito y ya que quieras comprar, ahí, en ese momento, ya necesito que registres lo que es o registres una cuenta. Pero no está permitido en el sistema y eso es regla de negocio. Una compra si no tienes una cuenta.
+
+20:10 - Jovani Alejandro Ruiz Cruz
+En los stages que están estos, es muy, ya es muy tarde o todavía podemos en este stage hacer como un tipo A-B testing. O sea, desde, desde, desde la parte de Product Ownership para poder entender, o sea decir, a ver, antes de que tú agregues, desde el principio te pido, te pido tus datos o probar eso. Te dejo agregar. Haces el, o sea, estás en el carrito de checkout y ya te pido que te registres. O sea, solo lo digo como por un tema de A-B y ahí tener, por ejemplo, ah, mira, la frecuencia de venta es tanto.
+
+ La probabilidad de que se caiga un usuario hasta el final es mayor a que se los pidamos al inicio. O sea, como todo ese tema de conversión, todo ese tema de awareness, todo ese tema de retención.
+
+20:52 - Iván López
+Solo es como comentar. Yo creo que es viable plantear la estrategia y que nos confirme si se puede hacer. Pero creo que realmente definamos cuáles serían los dos flujos que necesitamos o cuáles son los importante es que queremos validar. Porque luego sí pasa que de repente el negocio ya tiene la idea súper clarísima y es muy difícil quitárselo de la cabeza, pero podemos intentar en implementación ver caminos alternativos y demostrarlo con datos.
+
+ Yo lo veo interesante. Solo definamos exactamente cuáles serían los puntos más críticos, ¿vale? Para testear, para validar. Jeremy, yo voy a tener que aprovecharme en cinco minutos, pero igualmente sigan adelante con la sesión, porque Jovani es importante. Al final, quien tiene que documentar esto y validar esto es Jovani. Entonces, síganle y que también Jovani con esto pueda empezar a documentar y bajar las historias visuales y requerimientos, ¿vale?
+
+
+
+21:49 - Alan Jeremy Jasso Vargas
+OK. Igual te puedo compartir por Slack o les puedo compartir, ahorita terminando la sesión, la URL de este FigJam y me dan retro, Iván, cuando tengas la chance.
+
+21:59 - Unidentified Speaker
+Vale.
+
+22:00 - Alan Jeremy Jasso Vargas
+Sí, creo que esto a mí me ayudó mucho a comprender la parte de los jobs to be done. Me ayudó mucho a comprender qué puede hacer cada perfil y a lo mejor esto también te puede ayudar a comprender lo que estamos hablando. El perfil de explorador, pues puede que tenga esta necesidad. Cuando quiero ver qué ofrece TotalPay antes de comprometerme, quiero explorar tiendas, planes y televisión en caso de la aplicación, sin dar todavía datos para decidir si me conviene comprar o contratar.
+
+ ¿Qué tiene que hacer el sistema? ¿Qué tiene que brindarle el sistema a este tipo de perfil? Debe permitirle ver, buscar y agregar carritos sin cuenta y entender cuándo y por qué se le, se le está pidiendo algo. Es decir, la, el sistema tiene que retroalimentarle en estos puntos de, que yo les menciono intenciones ¿No? Que quiere hacer el usuario.
+
+22:52 - Iván López
+Y creo que aquí en este, en este jardín concreto, además se suma Es otra cosa que es nueva en Total Play. Hasta ahora, a nivel marketplace o aplicación, sobre todo para el tema de venta, no podíamos hacer captación de usuarios externos. Es decir, solo era hacia clientes y te lleva a la aplicación, pero la realidad es que ahora mismo ya entra en juego todo el tema de campañas publicitarias en un buen fin o en un hot sale, podemos captar nuevos clientes a través de este flujo.
+
+ ¿Por qué? Porque les lanzamos publicidad, les llevamos al producto y desde ese producto ya podemos empezar a que viva la experiencia y a captarles como usuario. Antes esto no se podía, porque la realidad es que como solo podemos atacar a clientes, las comunicaciones eran internas. Pero ahora mismo cualquier usuario se puede registrar y antes esto no pasaba. Así que este flujo sí tengámoslo muy en cuenta porque el más importante en esta nueva, en esta nueva etapa ¿No?
+
+
+
+23:58 - Jovani Alejandro Ruiz Cruz
+A nivel comercial.
+
+24:00 - Unidentified Speaker
+Vale.
+
+24:00 - Alan Jeremy Jasso Vargas
+Sí, vale. Bueno, una vez que el, esta persona decide ir a la parte del checkout, aquí comienza a solicitarle información del sistema. La primera información es que el usuario tiene que capturar su número telefónico, ¿Vale? Aquí el sistema tiene que ser inteligente ¿No? Y poder hacer match entre toda la base de datos de los clientes Total Play y localizar si este, si este usuario ya es cliente Telco ¿No?
+
+ Este, este usuario que te platicaba acá, que la documentación se llama usuario registrado con contrato. Entonces el sistema tiene que hacer ese match. Vamos a ver qué es lo que sucede cuando el sistema analiza su celular por medio de un token también y descubre que ese usuario pues no es usuario, no es cliente TotalPlay, no tiene un contrato. Ese usuario comienza a transformarse de ser explorador a ser un usuario registrado sin contrato.
+
+ ¿Vale? Aquí, como platicaba Iván, la idea de este, de este diagrama de experiencia es el registro de información de manera progresiva. ¿Vale? Porque creemos que es una buena solución para, pues que los usuarios no salgan del funnel de conversión. Entonces, Una vez que el usuario, el sistema detecta que su usuario no es cliente TotalPlay. El sistema detecta que el token es válido. Se comienza a crear una cuenta progresiva de este, de este usuario.
+
+ Al usuario se le informa el aviso de privacidad y términos y condiciones. Por acá agrego en este tipo de cuadros, los cambios que están sucediendo del flujo que nos compartió producto. Una vez que el usuario, el sistema detecta esa coincidencia, todavía no termina el checkout. En este punto, el usuario comienza, el sistema le solicita los siguientes datos personales. El sistema tendrá que solicitarle la captura del nombre, su nombre completo, el apellido, la dirección, su dirección, un correo y contraseña.
+
+ Hay un flujo que tiene que ver con compras internacionales. Ese flujo actualmente dentro de la aplicación solicita este tipo de información, el RFC code. En este pequeño flujo no estamos validando, no les estoy mostrando ese, ese, ese caso. ¿Vale?
+
+27:19 - Iván López
+Aquí, Jeremy, hay que tener en cuenta dos tipos de usuario posibles. Porque puede ser que no sea titular, pero sí sea un invitado a la cuenta. Es decir, tengan en cuenta que en este modelo tú puedes Yo, Iván, que soy titular de mi cuenta, vinculo la cuenta y, por tanto, mi usuario y el titular, el acceso al titular es lo mismo y la dirección se comparte y no hay problema. Si mi pareja tiene otra cuenta, yo le puedo invitar a mi servicio de Total Play y es un usuario invitado.
+
+ Con lo cual, en ese caso, no es titular, La cuenta está vinculada desde un espacio de invitación, pero sí tiene registradas direcciones, porque son mis direcciones y también pasan las suyas, porque están asociadas a la cuenta de Telco. Entonces, tengamos en cuenta ese escenario, que por aquí seguro tiene que aparecer este flujo del invitado. Son dos casos diferentes, titular de cuenta o invitado a cuenta.
+
+
+
+28:27 - Jovani Alejandro Ruiz Cruz
+Entonces, perdón, estos son tres. Son tres. Es el usuario titular, el usuario invitado a cuenta y el usuario que no es ni invitado ni es titular y que fue el primerito que vimos, ¿no?
+
+28:39 - Iván López
+El primer flujo. Sí, pero más bien, el primero es explorador y ahí no hay ninguna vinculación. Pero en el usuario que está registrado y que también está vinculado a un servicio de telco, hay dos opciones. O soy titular y estoy vinculado o no soy titular y estoy vinculado. Son esos dos tipos de vínculo.
+
+28:55 - Jovani Alejandro Ruiz Cruz
+Ah, OK.
+
+28:56 - Jovani Alejandro Ruiz Cruz
+Eso es cuando pasa telco. Exactamente.
+
+28:58 - Iván López
+Cuando hay una relación entre la cuenta personal y la cuenta El telco puede ser de tres opciones. Titular, invitado o kids. Ok. Esas tres están relacionadas con una cuenta, una identidad personal, digamos, y un contrato con diferentes dimensiones de ese vínculo. De acuerdo, ok, ya me entendí.
+
+29:23 - Jovani Alejandro Ruiz Cruz
+Vale, les dejo aquí.
+
+29:25 - Iván López
+De todos modos, luego reviso la grabación paso a comentar por Slack.
+
+29:31 - Alan Jeremy Jasso Vargas
+Solo una cosa, una pregunta súper rápida, Iván. El objetivo del prototipo es mostrarle más la intención o la experiencia de un usuario a producto enfocado al marketplace, ¿cierto? A Total Play Shop.
+
+29:44 - Iván López
+Yo creo que el objetivo principal es, primero, mapear muy bien los tipos de usuario y cuáles son los triggers, o sea, cuáles van a ser los bloqueos que van a tener en la experiencia y en qué momento se convierte en un trigger de conversión, ¿vale? Que ya lo tienes medianamente mapeado, en eso primero que nos mostrabas, y después poder simular y poder prototipar la experiencia de todos esos tipos de usuarios, para entender exactamente si está jalando correctamente o si hay algo que se nos esté olvidando.
+
+ Eso sería un poco... Obviamente, todas estas experiencias parten de un mismo flujo. Al final, la idea es que el perfil sea progresivo. Lo que pasa es que tenemos que entender los diferentes casos de uso que tenemos en función de los tipos de usuarios. Ese sería el objetivo principal. Cerrar ese requerimiento o sea, primero cerrar la definición de los tipos de usuario, el modelo de perfilamiento y sus posibles entradas, salidas de perfilamiento y poder, primero prototiparlo y después documentarlo.
+
+ Para que con todo ese paquete de elementos ya lo podamos validar con negocio y tengamos el ok para cerrar el diseño final y pasar el requerimiento.
+
+31:00 - Alan Jeremy Jasso Vargas
+Solo otra pregunta.
+
+31:02 - Unidentified Speaker
+Dale.
+
+31:02 - Alan Jeremy Jasso Vargas
+Pero, pero entonces este prototipo va enfocado a una experiencia general. Recordemos que en la aplicación, pues hay diferentes universos, no? Aquí el perfil, el registro progresivo. A dónde, a dónde finalizaría o a qué, a qué estaríamos mapeando? Aquí lo que estoy haciendo es proyectando una compra, no? Entonces el perfil, el registro progresivo va enfocado a esa decisión, a esa intención del usuario.
+
+ La persona quiere comprar. ¿Eso podríamos llevarlo al prototipo o tendríamos que mapear una experiencia general, genérica? Digámoslo así. ¿Cómo está construida en los sprints del Figma?
+
+31:51 - Iván López
+Mira, yo creo que el objetivo Un segundo.
+
+31:57 - Unidentified Speaker
+Vale.
+
+31:58 - Unidentified Speaker
+El objetivo...
+
+32:00 - Iván López
+Nuestro objetivo es entender cómo un usuario que no está vinculado de ninguna forma, no tiene cuenta con Total Play, te convierte... En un usuario con el perfilado al 100%, digamos. Y eso puede hacerlo de diferentes vías. Puede ser que entre de cero. Puede ser que sea un usuario de contrato, un titular, y ya tenga cuenta y entonces empiece... Tengamos en cuenta que en la experiencia que estamos diseñando no hay absolutamente ningún usuario con una cuenta nueva, una de las cuentas de identidad digital, digamos.
+
+ Sí tiene cuenta de Total Play, pero no está en el registro de cuenta personal, digamos. Entonces, todos van a pasar por ese flujo a través de una u otra forma. O sea, desde el registro, desde la compra, desde un marketing, desde una invitación en la app, desde una transición del app antiguo a la nueva. Entonces, pueden ser diferentes escenarios. Tenemos que entender todos los escenarios y entender el funnel, que tú ya bien lo has comentado.
+
+ En este caso, el funnel de cada uno de ellos es diferente. Pero el objetivo es ¿Cómo conseguimos perfilar al usuario al 100% en cualquiera de los escenarios y en cualquiera de los tipos de usuario? Ese sería un poco lo que tenemos que conseguir resolver y documentar y prototipar. Ese sería como el entreable final. Y para eso no significa que tengamos que diseñar 10 experiencias diferentes, es decir, 10 flujos diferentes en Figma.
+
+ Si no más bien es a lo mejor resolverlos aquí a nivel esquema, pero sí en Figma entender cuáles son las pantallas que necesitamos en cada uno de los subflujos de perfilamiento progresivo. El onboarding no hace falta que lo repliquemos diez veces. El registro, la dirección, no hace falta que lo repliquemos diez veces. Entendemos que esa es una parte del flujo, pero hay que entender cómo conectan los diferentes subflujos de perfilamiento en la experiencia.
+
+ Ese sería un poquito el objetivo buscado. ¿Les hace sentido a los dos? No, sí. Me hace completamente sentido.
+
+34:16 - Jovani Alejandro Ruiz Cruz
+Creo que ya nada más, o sea, a lo mejor para igual respetar el horario de todos, es... Mañana, si quieres, te busco, Iván, igual a ti, Jeremy, pero igual a ti, Iván, para platicar el tema de las historias de los usuarios. Quiero verlas, quiero ya echar un clavado en las historias de los usuarios y entender todo esto. Ahora, que tengas sentido en mi cabeza, pues.
+
+34:37 - Iván López
+Vale. Sí, sin problema. De hecho, estoy documentando, le pasé a Jeremy primer borrador de esta definición de tipos de usuario, que está en proceso, porque todavía faltan algunas cosas que identificamos. Y yo creo que la idea es que tú me ayudas a terminarlo. Al final, es una definición muy alto nivel y eso tiene que ser la base de lo que tenemos que documentar, finalmente, los requerimientos que tenemos que hacer.
+
+
+
+35:02 - Jovani Alejandro Ruiz Cruz
+Vale, de acuerdo.
+
+35:03 - Iván López
+Vale, mañana te busco y, de todos modos, Jeremy, síguele y al rato me echo un clavado en la sesión, en la grabación, y reviso y les paso comentarios.
+
+35:15 - Alan Jeremy Jasso Vargas
+Yo tengo temas por seguir platicando contigo, Jovani, y terminar esto.
+
+35:20 - Jovani Alejandro Ruiz Cruz
+Sí, sí, sí.
+
+35:22 - Iván López
+O sea, yo me quedo, pues, aquí. Ok. Listo, les dejo.
+
+35:27 - Unidentified Speaker
+Gracias, Tim.
+
+35:27 - Alan Jeremy Jasso Vargas
+Gracias, Iván. Creo que ya entraste a este feed, ¿verdad?
+
+35:32 - Jovani Alejandro Ruiz Cruz
+Ya, ya estoy adentro.
+
+35:34 - Alan Jeremy Jasso Vargas
+Por aquí viene Pues un poquito de lo que he investigado. Como el abordaje que le estoy dando de hace dos semanas ¿Vale? Y alguna de las tareas que me han puesto y pues las he solucionado de esta manera. Pero a lo mejor puede servirte o puede que te confunda más. Pero a mí me ha ayudado a bajar toda esta información sobre lo que, lo que existe. Creo también ya te platicaron sobre el Design System y lo que la agencia nos, nos compartió.
+
+ Entonces, pues todo eso también viene aquí depositado. A lo mejor te puede servir. Ok.
+
+36:18 - Unidentified Speaker
+Sí.
+
+36:19 - Unidentified Speaker
+Ok.
+
+36:19 - Unidentified Speaker
+De acuerdo.
+
+36:20 - Unidentified Speaker
+Entonces, sí, sí, sí.
+
+36:22 - Jovani Alejandro Ruiz Cruz
+O sea, es que me quedé viendo ahí, pero va. O sea, yo lo, ¿Qué fue lo que me compartiste? Y estas pestañas igual están dentro del mismo Figma, ¿No?
+
+36:39 - Alan Jeremy Jasso Vargas
+Que me compartiste.
+
+36:40 - Jovani Alejandro Ruiz Cruz
+Las pestañas de arreglita. Estas, sí.
+
+36:44 - Unidentified Speaker
+No, no, no. Lo que dice... Ah, ¿Esto? No.
+
+36:48 - Jovani Alejandro Ruiz Cruz
+Estos ya son, pues tal cual, interfaz de usuario. Que es el Product Flow, ¿No?
+
+36:56 - Alan Jeremy Jasso Vargas
+Como tal. No sé si te sirva. No sé si Beto o Jess te lo hayan compartido.
+
+37:02 - Jovani Alejandro Ruiz Cruz
+No, pues mira, o sea, creo que ahorita voy a empezar. Necesito entender como lo que tú construiste. Mañana yo platico con Iván, evidentemente, para yo poder entender como todo, todo, todo este ecosistema completo. Y con base en eso, ahora sí yo poder tener, o sea, como muchísima más visión de todo lo que está pasando, ¿No? O sea, entender qué se construyó, con base en qué se construyó y qué es lo que se intenta solucionar.
+
+ O sea, dentro de lo que ya vi de la aplicación y la renovación y demás, y la parte del show. O sea, entender nada más. Creo que las primeras preguntas, esas preguntas de entender para qué, cómo, con base en qué. O sea, si son esas historias. Que compartió Hybrid. Bueno, pues entenderlas, analizarlas y saber qué, qué historia dentro, a lo mejor pongámoslo así, dentro de un Customer Journey, qué historia de usuario va a solucionar tal embudo ¿No?
+
+ Del Customer Journey. Y eso, por eso, por eso a lo mejor entendía mucho la parte o bueno, más bien preguntaba mucho el tema de lo que construiste en este flujo. O sea, poder entender un poquito, o sea, entender que es el tema. A ver, más bien me voy a regresar un paso atrás. Dentro de la presentación ¿No? La presentación que está, que me compartieron, que es la de el prototipo. O sea, como tal. Y ves que vienen las etapas del journey ¿No?
+
+ Que engagement, awareness y demás.
+
+38:42 - Alan Jeremy Jasso Vargas
+Ese prototipo no sé cuál sea.
+
+38:44 - Jovani Alejandro Ruiz Cruz
+A ver, creo que te lo voy a compartir por aquí va. Entonces sobre ese, o sea, sobre ese proyecto de Appletotalplay es poder entender un poquito ese flujo en qué parte va o va en todas las partes. No puedo entrar.
+
+39:14 - Alan Jeremy Jasso Vargas
+Es este Pero si le das con Google y entonces con tu cuenta de Multiplica si te da. Es que creo que si sigo hablando de esto, tal vez te pueda confundir. Tengo que configurar...
+
+40:01 - Unidentified Speaker
+es, es como un Figma? Nunca lo he utilizado.
+
+40:12 - Alan Jeremy Jasso Vargas
+Looming es como un...
+
+40:18 - Jovani Alejandro Ruiz Cruz
+¿Qué se podría decir? ¿Como un workspace? ¿De producto? No, no tengo.
+
+40:26 - Alan Jeremy Jasso Vargas
+A ver, te doy el permiso. Te voy a solicitar acceso. ¿Te llega a ti?
+
+40:36 - Jovani Alejandro Ruiz Cruz
+Supongo que sí. No, ya está. Ah no, esa, ¿sabes quién me dio permiso aquí? Creo que fue Iván. Pero si no, o sea, igual te lo comparto. O sea, veo cómo te lo comparto. Pero creo que la presentación es esta. O sea, la idea es... Ah, ya. A ver. Si me llevo a mí.
+
+41:05 - Unidentified Speaker
+Como una DOF, por así decirlo, pero más pro.
+
+41:12 - Jovani Alejandro Ruiz Cruz
+Pero bueno, el tema es, o sea, con base en esa, en ese prototipo y demás, es entender, por ejemplo, quiero, O sea, quiero ver si eso que tú diseñaste tiene correlación con algo de lo que está ahí. Sobre todo para irlo conectando y que al final del día esa conexión caiga en una historia de usuario que tenga sentido. Para que si desde esa historia de usuario se tiene que construir un PRD o un PRD, pues bueno, se tenga que construir, ¿no?
+
+ Para un requerimiento específico de producto y tecnología. Pero antes de avanzar, es eso. O sea, creo que valdría mucho la pena que mañana, o sea, mañana y ya nos sentamos y platicamos incluso también con... Estaban hablando todos los nombres de todos, pero...
+
+42:06 - Unidentified Speaker
+¿Iván?
+
+42:07 - Alan Jeremy Jasso Vargas
+No, Iván está en la oficina.
+
+42:10 - Jovani Alejandro Ruiz Cruz
+¿Alejandro? Creo que sí. ¿Beto? Entonces nos sentamos y entender, por ejemplo, todo eso y cómo nos vamos a comunicar y sobre qué toda esa parte y entender qué se ha construido y si tiene correlación, si tiene comunicación, si no tiene comunicación, pues tampoco. O sea, y tener, o sea, no es como que mi intención, obviamente no quiero ser un broker, pero solo quiero que todo vaya teniendo sentido, no nada más en mi cabeza, sino en que cuando todo esté documentado, todo esté correlacionado, no.
+
+ Y que al final, ah mira, sí se construyó con base en esta necesidad, con base en esto y no fue como al azar pues.
+
+42:51 - Unidentified Speaker
+Ok.
+
+42:51 - Jovani Alejandro Ruiz Cruz
+Mañana tienes que presentar ¿Qué?
+
+42:53 - Unidentified Speaker
+¿A negocio?
+
+42:53 - Alan Jeremy Jasso Vargas
+¿Mañana?
+
+42:54 - Jovani Alejandro Ruiz Cruz
+¿Cuándo es el día que tienes que presentar esto?
+
+42:58 - Alan Jeremy Jasso Vargas
+Dentro de... La siguiente semana es mi deadline. Tal vez el viernes o antes. Jueves. Yo tendría que crear el prototipo. Va. Mañana. La siguiente... Si todo va bien. La siguiente semana solo me dedicaría a crear el prototipo.
+
+43:16 - Unidentified Speaker
+Ok.
+
+43:16 - Alan Jeremy Jasso Vargas
+El flujo esto que te presenté ya tendría que estar aterrizado. Este... Pues entre hoy o mañana. Ok.
+
+43:24 - Jovani Alejandro Ruiz Cruz
+¿Con prototipos te refieres a un dummy? ¿O sea de que le das clic y te avanza la siguiente pantalla? Ajá. Ok.
+
+43:33 - Alan Jeremy Jasso Vargas
+Sí, pero potencializado con inteligencia artificial. O sea, tendría que ver la manera de que la interacción sea real. Por ejemplo, aquí si el sistema le está pidiendo el número, que sí capture el número por la aplicación. O sea, de hecho, tendría que ver la manera de que desde el teléfono pudieran entrar a la, al prototipo, llámoslo así.
+
+43:58 - Jovani Alejandro Ruiz Cruz
+Ok. Ah, pues tienes Apolo.
+
+44:00 - Alan Jeremy Jasso Vargas
+Con Apolo lo puedes crear. Ok. Nunca he utilizado Apolo. Ah, no.
+
+44:06 - Jovani Alejandro Ruiz Cruz
+Esa aplicación que tienes abajo es la de Apolo, la naranja.
+
+44:11 - Unidentified Speaker
+¿No?
+
+44:12 - Unidentified Speaker
+No, es Cloud.
+
+44:13 - Alan Jeremy Jasso Vargas
+Esto es Cloud. Entonces a ver, yo me confundí.
+
+44:18 - Jovani Alejandro Ruiz Cruz
+Bueno, si te sirve Apolo, Apolo te puede, o sea Cloud te puede ayudar también, pero Apolo también. Es Apollo.io. Es que se parece el logotipo, o sea que si lo buscas se parece un poquito el logotipo.
+
+44:39 - Unidentified Speaker
+Ok, le voy a dar un...
+
+44:42 - Unidentified Speaker
+¿Tú lo has utilizado?
+
+44:43 - Unidentified Speaker
+Yo lo he utilizado muy a gran escala, pero es bueno.
+
+44:48 - Alan Jeremy Jasso Vargas
+O sea, igual lo podemos checar.
+
+44:51 - Jovani Alejandro Ruiz Cruz
+O sea, si ya tienes Cloud y desde ahí lo podemos sacar, pues adelante. Si no, nos vemos con Apolo. Pero si te entiendes hacia dónde quiere llegar. O sea, que sea algo de aquí. O sea, que lo que sea un dummy, pero que sí sea algo, o sea, un dummy que tú puedas llevar como si estuvieras con el celular.
+
+45:16 - Alan Jeremy Jasso Vargas
+Sí, el objetivo de Iván es llegar y pues, pues hacer el efecto wow ¿No? Sobre, sobre todo porque no han, stakeholders o dirección, no ha visto esto implementado. O sea, el sistema de diseño, el rediseño no lo ha visto implementado. Entonces, pues justo es eso. Ok. Tal vez cuando tú te estés, porque yo sí comencé a leer esta documentación y la verdad es que está demasiado, a mi parecer ¿No? Si hay demasiada carnita.
+
+ O sea, no están, nunca leí las historias de usuario, pero esta documentación si está, si está sustentada. O sea, por ejemplo, este slide habla sobre la tecnología con la cual tendría que estar construida la aplicación ¿No? Entonces el diseño que de interfaz de usuario se basaron en esta tecnología, en Flutter. Entonces, los componentes, a pesar de que no están bien diseñados, sí están construidos bajo esa perspectiva.
+
+ Entonces, pues nada, yo lo poco que leí, sí está sustentado, digamos, el rediseño. Sí tiene bases. Y si tú consultas este Figma, que me dijiste que sí está, básicamente yo no estoy inventando nuestro objetivo no es cambiar absolutamente nada del rediseño, no. Es tomar lo que Hybrids hizo y adecuarlo a esta diagramación. O sea, hay pantallas ya resueltas. Mira, por ejemplo, lo que hablaba en el diagrama, no.
+
+ El sistema tendría que darle, brindarle la oportunidad al usuario de capturar su teléfono, no. Esta pantalla ya está, no. Después el sistema tendría que es detonar un token. Esta pantalla ya está. Entonces, y así sucesivamente ya existen estas pantallas. No hay nada desde cero. No me estoy inventando pantallas. Todo ya está aquí. Solo es como darle lógica a todo lo que está construido, porque son demasiadas, demasiadas pantallas.
+
+ Y mira, por ejemplo, esto tiene que ver con la inteligencia artificial, ¿No? Que se está proponiendo. La aplicación contenga. Entonces, pero también entiendo que la visión de Iván es ir poco a poco, ¿no? Y poco a poco, coherentemente. Ajá. Entonces, por ejemplo, la visión de Iván es solucionar la parte del primer contacto con el usuario, el login y el registro. ¿Cómo lo hacemos? Pues haciendo esta parte de captura de información o registro progresivo.
+
+ Entonces, de esa manera estamos por ahí atacando todo este, este relleno y que se implemente de manera correcta. Entonces, pues eso te podría platicar. En estos FIGMA está acomodados de esta manera. Por ejemplo, lo que yo estoy utilizando mucho, lo que les platicé es el onboarding. El onboarding está aquí ya. Ok. El flujo de registro que estaba hablando, pues está aquí. Solo es encajarlo a la necesidad actual de Total Play.
+
+ A todas estos, a esto que estamos notando, de acuerdo a la necesidad del negocio y también cómo vamos a estar capturando usuarios. Porque esta, el diseño de la aplicación no ataca a este perfil que mencionó Iván. La apertura a los usuarios sin un contrato, ¿No?
+
+48:43 - Alan Jeremy Jasso Vargas
+A los usuarios exploradores.
+
+48:45 - Alan Jeremy Jasso Vargas
+Tal cual no los está priorizando. Si existe un flujo, ¿No? Por ejemplo, el explorador. Pero este registro progresivo que está hablando Iván y yo, no lo tiene el diseño, digamos de la experiencia. Entonces por eso estamos como resolviendo esto. Haz una que nosotros estamos armando todas las piezas ¿No? O yo podría decir estoy armando todas las piezas y dándole lógica a la petición, a las peticiones que nos está dando tanto Iván como el equipo de producto.
+
+ Ok. Entonces pues el Figma está esquematizado así y podrías ir entre documentación y tocar Figma. Está de esa manera. Entonces, la idea no es que nosotros construyamos nada. Pues sí, las menos pantallas posibles, porque todo ya está aquí. Ok. Entonces creo que al final lo voy a echar un clavado a todo esto.
+
+49:38 - Jovani Alejandro Ruiz Cruz
+Mañana te busco, o sea, echarme un clavado absolutamente a todo lo que ya está, también de lo que entregó Javier, ¿No? Las historias de Suárez y demás. Y eso cómo transportarlo a una necesidad. O sea, si es que se necesita modificar y también creo que pues platicar mucho, o sea, contigo, con Beto y demás para saber qué es lo que ya se tiene. Y con base en eso también crear algo, y ¿No? Ver si hay algo que se tenga que extender o no.
+
+ Que no lo creo, pero bueno, lo podemos, o sea, podemos irlo analizando.
+
+50:12 - Alan Jeremy Jasso Vargas
+Sí, también algo que me está ayudando mucho el documento es este, es este Google Sheet, donde viene una especie de, yo lo veo como una matriz de roles y permisos. Entonces aquí entra todos los usuarios que yo te platiqué. El explorador, el usuario explorador, pero que hay un momento en donde se registra. El usuario con contrato. Y pues esto que también platicaba este Iván, usuarios, los menores de edad.
+
+ Iván, pues esta, esto me parece que tú también lo debes tener en un, en un drive tal vez.
+
+50:54 - Jovani Alejandro Ruiz Cruz
+Ok. Ok. ¿Ese crees que me lo puedas compartir?
+
+51:01 - Alan Jeremy Jasso Vargas
+Solo quiero ver que te comparto todo.
+
+51:08 - Unidentified Speaker
+Si.
+
+51:09 - Unidentified Speaker
+Mira.
+
+51:10 - Alan Jeremy Jasso Vargas
+Nunca vi las historias de los usuarios. Bueno. Si, solo estuve leyendo todas estas documentos. Te la comparto. ¿Cómo se comparte? Aquí.
+
+51:36 - Unidentified Speaker
+¿Cómo pareces?
+
+51:39 - Jovani Alejandro Ruiz Cruz
+¿Cómo Jovani Ruiz es J o B chica?
+
+51:50 - Unidentified Speaker
+Jovani, Luis, si verdad?
+
+51:55 - Unidentified Speaker
+Si, correcto.
+
+51:56 - Unidentified Speaker
+Listo.
+
+51:57 - Alan Jeremy Jasso Vargas
+Creo que esto es el PDF que me mostraste ahorita y también estuve revisando.
+
+52:06 - Unidentified Speaker
+Ajá, ok.
+
+52:08 - Alan Jeremy Jasso Vargas
+Y está dividido por estas carpetas.
+
+52:12 - Jovani Alejandro Ruiz Cruz
+Ok, de acuerdo.
+
+52:14 - Alan Jeremy Jasso Vargas
+Y lo del Excel que te mostré viene en esta, en Search, no es cierto. Visión estratégica. Esta es la especie de matriz. Y viene, digamos que el sistema que activa y que desactiva. De acuerdo al tipo de perfil.
+
+52:41 - Unidentified Speaker
+Ok.
+
+52:42 - Alan Jeremy Jasso Vargas
+Y eso también es lo que estuve para poder diagramar todo esto.
+
+52:49 - Jovani Alejandro Ruiz Cruz
+Vale, entonces lo voy a, lo voy a, voy a tener que dar un clavado con todo eso. Creo que hay demasiada información de todos lados y tengo que estarlo cachando. Igual si me pudieras compartir. Ah, ya me compartiste, se va.
+
+53:04 - Jovani Alejandro Ruiz Cruz
+Si, te voy a enviar por correo.
+
+53:07 - Alan Jeremy Jasso Vargas
+Igual te voy a mandar, digo, si lo quieres checar.
+
+53:10 - Jovani Alejandro Ruiz Cruz
+Si ya tienes como la herramienta está bien, pero igual te voy a enviar por aquí una herramienta que sí conozco, que es para prototipar. Solo es para prototipar. Ah, lo va a ver. Sí.
+
+53:27 - Alan Jeremy Jasso Vargas
+Ok. Ah, sí, lo conoces. Ah, bueno. Sí. Ok. Vale. Pues cualquier duda que tengas. La verdad es que pues, pues yo también pasé por eso. Y cualquier duda que tengas y yo tenga la información, pues te la puedo compartir ¿Vale? Pues a lo mejor mañana entras al daily ¿No?
+
+53:53 - Alan Jeremy Jasso Vargas
+Sí, sí, mañana sí.
+
+53:54 - Alan Jeremy Jasso Vargas
+Ahí voy a, pues vamos a compartir nuestros pendientes y a lo mejor ahí en ese daily, pues llevamos la siguiente sesión ¿No? Como los siguientes, los siguientes pasos. A lo mejor yo me llevo la tarea de armar otras sesión contigo, con Iván, con el equipo para presentarles el diagrama.
+
+54:15 - Jovani Alejandro Ruiz Cruz
+Va, va, sí, claro que sí.
+
+54:18 - Unidentified Speaker
+Va súper.
+
+54:19 - Jovani Alejandro Ruiz Cruz
+Entonces nos vemos mañanita ya. Cualquier cosa, cualquier cosa está aquí pendiente, va. Vale. Un abrazo. Mucho gusto.
+
+54:26 - Unidentified Speaker
+Bye.

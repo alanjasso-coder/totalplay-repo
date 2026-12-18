@@ -1,0 +1,180 @@
+Flujos de Comercio y Validación de Cuentas
+Fri, Oct 2, 2026
+
+0:00 - Alan Jeremy Jasso Vargas
+Creo que es el nombre de eso. Hace rato me la metí en ese. A ver, únete.
+
+0:28 - Alan Jeremy Jasso Vargas
+¿Dónde? ¿Hay uno? Sí. No, no, por eso no. No voy a hacer esto, cosa. Ahora es que usted va a pedir.
+
+1:22 - Unidentified Speaker
+Muchas gracias. Mucho.
+
+32:48 - PISO 3 SALA A3
+Ahorita ya le activé el micrófono porque estaba apagado en la pantalla Entonces entramos a la web, como muy rápido otra vez. Y luego, oye, ¿tienes permiso o no tienes permisos? Ah, OK. Pues los permisos ya dijimos que es para mostrar los productos que tenemos disponibles para él en su aplicación, porque tenemos diferentes verticales. Como ya le comentamos, la vertical que se entrega a toda la república, bueno, casi toda la república, que es la MultiStore y las otras que es la Uniman, si no los quiere compartir, no pasa nada, le pongo el código postal por atrás y listo.
+
+ Entonces, en caso de que sí quieran los permisos, nosotros le ponemos aquí y llena el campo de formulario. ¿Esto sí lo vamos a hacer ahorita? ¿La dirección? Entonces, esto es importante porque tú ya vas a tener la dirección del tren. Entonces, cuando el cliente dice, ah, ya la tengo, le voy a aplicar que sí, yo voy a las direcciones y empiezo a llenar todos estos datos en forma de formato, de formulario.
+
+ ¿Por qué formulario? Porque a nivel técnico para que viaje a los diferentes sistemas de paqueterías y de lo que se tenga que mandar, lo necesitamos tener separado de esta manera. Entonces, el cliente cuando llena esto, él ya tiene su dirección y no se ya estamos seguros, ahora sí, que lo que le vamos a mostrar ahí es completamente oficial, que le puede llegar. Porque si aquí él tiene un código postal X y ahora resulta que cuando llegue al checkout y quiera comprar y le pides todo esto y cambien la dirección, pues lo que va a pasar es que quizá un producto no te puede llegar.
+
+ Por la razón que quieras, porque es la excepción de productos postales, porque eso no es una peligrosa, porque los cuatro Se saltaron y es 4.1 en lugar de 4.
+
+35:08 - Unidentified Speaker
+Entonces, pues eso es importante.
+
+35:10 - PISO 3 SALA A3
+Ahora, el cliente en cualquier momento puede entrar a su perfil, por alguna manera, y ajustar su dirección sin pasar por todo esto. Obviamente, aquí sí va a pasar porque estamos hablando de un inicio y así es como va a funcionar desde un inicio. Pero si tú has lo guiado, desde acá te lo guiaste, entonces ya tienes tú una cantidad de direcciones y empiezas a moverlas. Y sobre tu dirección que escogiste, se visualiza tu catálogo.
+
+ Entonces, una vez que ya guardaste tu dirección. Empiezas ahora sí, visualizar con dirección guardada y empiezas a ver y navegar en lo que tú quieras. Entonces aquí, ahora sí, el cliente lo que va a hacer es, quiero n cantidad de productos y los meto a un carrito. Hasta ahí no está pasando nada. Tú le estás diciendo al cliente que lo puede hacer, inclusive si viene por acá. Si el cliente no puso su dirección y dijo, sabes qué?
+
+ Yo te dejo cargar todos los productos que tú quieras. Y cuando los cargues, ya veremos qué pasa en el carreto. Entonces, vámonos para allá. ¿Dónde viene el nuevo bus? Ahí viene, ¿no? Ahí, a la derecha. OK. El cliente quiere continuar el check-out. OK. Aquí, si es necesario, para que tú puedas comprar, sí o sí estamos diciendo, Regístrate o inicia sesión. Entonces, un cliente que era telco, pudo haber pasado por todo esto.
+
+ ¿Por qué? Porque nunca inicia sesión. No quiere decir que no puede iniciar sesión. Él puede iniciar sesión en cualquier momento. Pero si me dio hueva o no estaba guardado su contraseña, lo que tú quieras, él va a iniciar sesión hasta que terminó el check-out. O bueno, hasta que quiere ingresar al check-out. Y ahí, cuando ya inicia sesión, él ya tiene elecciones guardadas. Vas a tener que dar la oportunidad que el seleccione una dirección que ya tiene guardadas, y lo que puede pasar es que en esa dirección no se guarden todos sus drugs, lo cual es completamente normal.
+
+ Entonces tenemos que estar conscientes que en el carrito va a haber demasiadas validaciones que tenemos que checar con el checkout. Entonces, ¿inicia de acción o se registra? Si inicia de acción, pues ahorita vemos qué pasa. Si es un registro, te visualiza el mensaje de bienvenida y campo para ingresar. Ingresa el teléfono, ingresa el número telefónico. Y aquí le estamos diciendo, ingrésalo. Y si no lo quieres ingresar, está bien, pero no tengo que comprar.
+
+ Entonces, otra vez vete a la web. O sea, no puedes navegar en el home. Ajá. ¿Correcto? Ya lo registró. OK. Metió sus 10 dígitos. ¿Es válido o no es válido? OK. ¿No es válido? Pues le dice, oye, compara el próximo. Oye, sí es válido. Registrado, ¿qué puede pasar? Que este güey esté poniendo tu teléfono y tú ya estás registrado, o alguien, su hermano, usó tu teléfono y se registró y nunca supe, a pesar de que el OTP sí.
+
+ Puede suceder que hasta el que ni sepa que ya está registrado. Entonces, una vez que ya se registró, recibe la OTP para asegurarnos que ese teléfono es obviamente un teléfono válido y de la persona que está ahí, lo cual no es 100% seguro que pueda ser así, pero la idea es solamente asegurarnos que ese teléfono que está registrando es correcto y válido. Entonces, si el token que te mandamos a la OTP es correcto y se registra datos para crear cuenta y seleccionar botón siguiente, crea la contraseña, la contraseña asegura con todo lo que tenemos aquí, que es básicamente lo que ya existe en la app, crea la contraseña válida y mostrar el mensaje de creación de cuenta Y aquí es cuando libera el correo, ¿no?
+
+ Parte un correo aquí. Cuando ya creas la cuenta. ¿Y cuándo es más adelante, no? ¿El correo al final?
+
+38:59 - Unidentified Speaker
+Ya no creas, seguro yo, una contraseña.
+
+39:02 - PISO 3 SALA A3
+No, aquí ya creaste tu, te registraste, creaste contraseña y cuando ya creaste la contraseña. Te llega un, bueno, con lo que vimos con con Andy te llega un OTP a tu correo y luego ya con eso confirmas tu correo y después te manda un correo como de confirmación con tus credenciales. Pero aquí no te diste correo, aquí estamos dando datos puro a teléfono. A ti, en el de Mariana, o sea en lo que están haciendo de Mariana.
+
+ Es que se impide el correo. Les he rotado el número de teléfono. ¿Lo estoy viendo? ¿Eso es el prototipo que mostraron? Es como lo que mostraron ya en Tailandia. Se supone que es como una versión inicial, pero la idea es que ya después se migre a la versión que ustedes están... Al diseño que ustedes están trabajando. Pero mi pregunta es... Si creas la contraseña y ya tienes la cuenta creada, te debe llegar un correo, ¿no?
+
+ Ah, pero ¿a dónde? Sí, ¿por qué no? Ah, pero si tienes el correo, mira, ya lo ingresas en el paso 23, ahí en el formulario, ahí es lo que te pide. El nombre, acudido paterno, materno, correo electrónico, fecha de nacimiento, género. Está empatado con los diseños de la nueva banda. De momento sí lo vimos con Chris. Sí, son los que están empatados con la nueva banda. Entonces, tiene que llegarte un correo de bienvenida contemplando esto.
+
+
+
+40:44 - Unidentified Speaker
+¿Ese correo va a contener el token? ¿No lo estamos pintando así?
+
+40:51 - PISO 3 SALA A3
+No sé si ustedes consiguen. Dijimos que no. ¿Por qué hemos dicho que no? Porque yo lo hacía por el teléfono. O sea, no te lo... ¿No te vuelve a pedir el correo nuevamente? Porque entiendo que la llave era el número telefónico y por eso no se pedía el correo, ¿no? En el Mariana, sí. Se está pidiendo el correo y el número para registrarte. Es lo único que se está pidiendo. ¿Y también te pidió TP el correo?
+
+ Me manda un correo. Dice que me mandó un mensajero. ¿Es el texto? ¿Para qué es? Para un código a mi teléfono. Ajá. ¿Pero el correo en qué momento aparece? ¿Después de ahí?
+
+41:50 - Unidentified Speaker
+No, ya me lo pidió. Me pidió correo más el teléfono.
+
+41:56 - PISO 3 SALA A3
+¿Y te llegó TP el correo? Y me llegó TP solo al celular. Así le están haciendo. Y me dice, crea una nueva clave de acceso para extractar la imagen en este dispositivo. Eso es lo que mostraron ayer. Sí, pero esto no nos los habían mostrado ahorita en este formato.
+
+42:22 - Unidentified Speaker
+Y es característico.
+
+42:25 - PISO 3 SALA A3
+Pero no te pide como todo lo de que al menos un número, al menos un carácter especial. Nada más una vez no me pide con la contraseña. Sí, pero ahora sí te pido toda la validación completa. Y ya me pide el nombre, apellido, paterno, ¿Para entrar a esa liga solo puedo entrar aquí?
+
+43:22 - PISO 3 SALA A3
+O sea que no sé si este es el flujo que van a dejar. O sea, no, pero lo más probable es que tenga comunidad. O sea, no creas que este es el... No, porque está aquí, quiere decir que así tiene que ser. Pero nada más como para que sea... Aquí, por ejemplo, metí mi correo de Telco. Me dejó registrarme como nuevo, pero sí me agarra mis productos que tengo agregados. ¿Le dice que te registres?
+
+43:53 - Unidentified Speaker
+Ajá.
+
+43:54 - PISO 3 SALA A3
+O sea, no hace la validación de, ah, ya este correo está registrado, nada más en esa sesión. ¿En la sesión de ayer mostraron esto? No, es que ellos no lo están haciendo con un diseño o uno de nosotros lo están haciendo. Es como lo que te decía, que a lo mejor van a sacar, como ahorita, o lanzar una versión como inicial, que no está enfocada a esto, y ya después hay que actualizar el diseño con lo que ustedes están trabajando.
+
+ Si no quieren verlo, pueden verlo, nada más que no sea base que... No es eso, o sea... No es eso lo que queremos. Es que aquí, el regreso que estoy viviendo, o el foco rojo, es que ya estás haciendo un flujo donde estás capturando todos tus datos siguientes. Ya hay un back-end, ya el sistema está respondiendo. Entonces ya hay un avance. Entonces solo es yo validarlo con mi líder y decidir qué sucede ahí.
+
+ O sea, si ya existe ese avance, ¿cómo nosotros vamos a entrar ahí? O sea, ¿van a respetar lo que nosotros estamos haciendo? Solo es como entablar una métrica con Lo que a ti te preocupa es que aquí está hecho de una manera y que tú lo que estés pintando acá, cambie todo el bucket que tienen ellos. ¿Platícalo? Yo creo que no hay ningún problema porque esto lo hicieron por sacarlo ya. Y seguramente lo que esté ahí, lo que se tiene que confirmar, no lo sé.
+
+ Pero platícalo. ¿Puedes compartirme esa URL? No te sigo la verdadera, sí. Por ejemplo, no a ser Cuéntame con cuanto al tráfico existente. Porque hay un problema que hay que resolver. No, deja tú ahorita, por ejemplo. Yo metí mi correo y a mí me llegó todo el registro, pero aquí sí me jaló el tag. Esta es una pata de daño, imagínate. Pero ¿por qué? ¿Por qué te lo vinculó así? ¿Por el teléfono? Por el correo.
+
+ ¿O por email? ¿Cuáles son las credenciales de Dani? ¿A nivel correo y a nivel email? O sea, sí está raro. Mira, métete al Discord y revisa la cuenta de Odi. Ahí viene quien es el responsable de... O sea, ¿por qué me creó los de Dani si está el número? Me registré completamente. Pero de Dani, ¿tú estás segurísima que el de Dani es el teléfono? A la total. Yo, él me tiene que pasar los DP y todo. ¿Tú metiste tu número?
+
+ ¿O cuál metiste? Yo metí correo de Total Play. Bueno, pero, Germán, es como temas de seguridad.
+
+47:10 - Unidentified Speaker
+Está el programa, es justo ese que es el programa.
+
+47:15 - PISO 3 SALA A3
+Aquí dice, cuando tú creas una cuenta, te creas una cuenta, si ya tienes un contrato, para vincularte con ese contrato telco.
+
+47:25 - Unidentified Speaker
+¿Qué pasa?
+
+47:26 - PISO 3 SALA A3
+Si tú estás en la app es porque ya tienes un contrato telco, sí o sí. Pero tú ahí entras con tus propias credenciales. No tiene nada que ver las credenciales de aquí o las credenciales de allá. Entonces tú como cliente puedes tener más de una cuenta telco. En la cuenta uno tienes el y en la cuenta 2 no tienes el préstamo. Lo que pasó ahorita con Odi es que, como no le preguntaron, si tú tienes telco, por alguna razón lo vinculó.
+
+ Porque el número de ese teléfono Total Play termina en 5462. Y el correo, no sé si van a saber todo, pero parece es comesuv.gmail.com ¿O no vaya a ser que lo cambió?
+
+48:20 - Unidentified Speaker
+Miren. Miren.
+
+48:21 - PISO 3 SALA A3
+Lo cambió. Aquí no viene el nuevo.
+
+48:24 - Unidentified Speaker
+¿Te acuerdas?
+
+48:25 - PISO 3 SALA A3
+¿Este es el correo que pusiste ahorita? Ese es el correo que puse. ¿Te acuerdas el día que hice la validación? ¿Te están llamando? Sí. El día que hicimos la validación del correo que no se está, cuando haces una actualización del correo, no se está actualizando acá. Pero acá sí se actualizó. Más bien ahí en la app no te lo pinte de nuevo, sino solo aquí. Pero este que está aquí, ¿cuál es? ¿Tú ya lo habías, el que acabas de poner ahorita?
+
+ Sí. ¿Y no habías activado nunca el digital? O sea, ¿nunca habías cambiado tu correo digital? Lo hice, pero aquí me dijo, actualización correcta, y nunca lo actualizó, el mío. Pero el detalle sigue estando acá. O sea, debería de aparecer el de Odi ahí. Aquí sí aparece. ¿Aquí dice penback? ¿Sí lo hizo? En front, no se ve que lo haya hecho. Entonces por eso es que te vinculó. Por eso me está vinculando, por el correo.
+
+ Pero está bien raro porque qué hubiera pasado si tú tienes el teléfono que tú vinculó, cuál es el teléfono de aquí? Daniel. Es el que dice aquí, 5523... No, parece el teléfono de casa, el que te asigna. Bueno, Kiri, segurar a TotalPlay 0921. O sea, entonces, ¿se te vinculó por el correo nada más? Me vinculó, así no, hasta el correo. Eh, el OTP ni siquiera me llegó al correo. No, y el, bueno, sí. Y el tema es que te está diciendo que te registres, ¿no?
+
+ Que dices, sí, porque ya tienes una cuenta.
+
+50:02 - Unidentified Speaker
+Entonces, está bien objeto eso.
+
+50:04 - PISO 3 SALA A3
+Bueno, es una opción beta. Todavía no está. No, lo van a sacar el martes.
+
+50:10 - Unidentified Speaker
+Sí.
+
+50:10 - PISO 3 SALA A3
+Déjamelo igual. ¿Crees que me puedes aceptar para pasarte por ahí la liga? Creo que te debes de llegar como hace ratito para la sala. Si quieres, te paso por aquí esta liga.
+
+50:36 - Unidentified Speaker
+Entonces tú, el flujo, el escenario que estamos hablando, tú eres telco.
+
+50:44 - PISO 3 SALA A3
+Lo que pasó, lo que ahorita pasó fue, mi esposo es usuario telco. Yo no soy usuario telco. Yo me registré con mi córrea. Y con mi número. Cuando entro aquí en la cuenta, ya me aparece el nombre de mi esposo. Y no, no soy yo. Y el tema es que aquí en la app viene que el correo y el número de la cuenta es de mi esposo. Pero en Dashboard, que es otro sistema donde vivimos, el correo es mío. El número es de él.
+
+ ¿Eso es Salesforce? No, es Dashboard. Es como para la atención a clientes y demás. Entonces, aquí lo estamos consultando como a nivel cuenta y vemos cómo los datos generales de la cuenta. Entonces, el tema es que hay otro flujo de venta digital dentro de la compra que te permite actualizar tu correo una vez al mes. Yo lo hice. Actualicé el correo hace una semana y me dijo el app. Que se atravesó correctamente.
+
+ Cuando volví a entrar, nunca se había actualizado el correo. El correo seguía siendo riesgoso. Pero parece que en BAC sí lo hizo porque ya aparece mi correo. El tema es que ahorita hay un ticket cambio de correo exitoso desde Aprendientes. Aquí no se está viendo. Y el tema es que aquí, porque hice ese cambio de correo, me Y aún más raro es el que si ya está registrado, ¿por qué te dejó correr el flujo de registro si te debería demandar al inicio de sesión?
+
+ Ya mandé por el chat de la sesión la liga. Así vas a decir que se la volaron porque literal tomaron casi parte diseño de Amazon. Entendemos que sí, creo que lo querían sacar todavía, creo que hoy, pero creo que lo recorrieron para el martes. Es como una versión inicial, porque justo por la dirección ¿Cuál la fecha de salida? Y trabajando.
+
+54:29 - PISO 3 SALA A3
+aquí entonces es lo que entiendo por salir debido a haber localizado esas coincidencias y mostrado los contratos y que el propio usuario decidiera que registro. Pero más bien que el sistema te vaya igual yendo por la validación, ya sea por correo o por el teléfono, pues decir, ah, pues este yo ya lo tengo en la base de Total Play, pues ya existe, oye, una cuenta, entonces te llevo por el flujo de iniciar sesión.
+
+ O, en este caso, el correo ni el número lo tengo yo registrado, entonces eres un usuario nuevo, entonces te llevo el registro para que te puedas loggear y seguir navegando, pero no precisamente porque tengas una cuenta telco.
+
+56:04 - PISO 3 SALA A3
+¿Quieren que continuemos o esperamos a ver? No, ¿qué más quieres que veamos? ¿Quieres que sigamos revisando? Sí, ¿todavía tienen tiempo? Sí. Pues nos quedamos aquí, ¿no? Y si tienen espacio, pues continuamos. Aquí mencionamos que el sistema detecta ¿El usuario es telco?
+
+56:34 - Unidentified Speaker
+Sí.
+
+56:35 - PISO 3 SALA A3
+Ahí justo la idea es, cuando tú ya registras, digamos, los primeros datos, ahí es donde valida si a lo mejor ya tiene registrado los datos de la cuenta, si ya existe. Entonces, la idea es poder habilitarle la opción de, oye, ¿sabes qué? Con estos datos que tú me proporcionas, yo identifico este n cantidad de contratos, tal vez, en caso de existir. Para que tú los puedas vincular. Eso es como un flujo que se consideró en la nueva app para que el cliente o el usuario pueda habilitar los contratos que tiene a su nombre.
+
+ Es decir, a lo mejor yo tengo uno en casa de mi mamá y uno en mi casa, entonces al final yo tendría dos contratos diferentes por las diferentes ubicaciones y demás. Entonces la idea es de que yo sí quiero vincular solamente el mío, entonces ingreso solamente el número de contratos y ahí se hacen las validaciones para poderlo vincular, que es justo la validación 31, que si los datos ingresados coinciden con el contrato, si sí, pues ya me dice, ok, cuenta vinculada, me solicita el first recognition para que justo validar o registrar que yo soy el titular y pues ya pueda cargar toda mi información de mi telco.
+
+ Pues al final puede que no sea necesario que lo ingrese en este momento, entonces yo puedo continuar con el flujo del checkout, porque pues como vengo de todo el proceso anterior, pues yo quiero hacer mi compra, ¿no? ¿Qué quiero entender? ¿Qué es prácticamente ahí? Creo que vas a ver las pantallitas donde viene la vinculación y lo del Face Recognition.
+
+58:24 - PISO 3 SALA A3
+Esta parte del Face Recognition es muy importante, sobre todo para el préstamo, porque hay justo también malidades que es el escritura.
+
+58:40 - Unidentified Speaker
+Ajá, ahí quiero entender.
+
+58:42 - PISO 3 SALA A3
+Hay dos interacciones, dos. Aquí está Face Recognition.
+
+58:47 - Unidentified Speaker
+Pero acá...
+
+58:53 - PISO 3 SALA A3
+Para el primer punto que vemos arriba de los contratos es justo nada más ahí, a ese momento, saber que vas a ser tú el titular o ya lo eres. Por si ya lo tienes registrado, solamente es validar que sí eres tú. Eso nada más es para el flujo como de vinculación de contratos telco. Para lo que tú dices de 3D, y signify eso es un signify es como un sistema antifraudes para todo el tema de las transacciones que se envían evitar pues justo eso no que es cubrir como toda esa parte

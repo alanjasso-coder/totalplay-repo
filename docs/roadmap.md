@@ -209,7 +209,7 @@ es la PLP.
   - **Sesión con Cris y Roberto (16 dic, «Financiamiento y experiencia de compra»).** Lo dicho,
     sin interpretar, está en
     [`fuentes/transcripciones/2026-12-16_financiamiento-y-experiencia-de-compra.txt`](../fuentes/transcripciones/2026-12-16_financiamiento-y-experiencia-de-compra.txt)
-    (solo en la máquina de Alan: las transcripciones no se versionan). Lo que cambia para el diseño:
+    (ya está en el repo desde el 17 dic). Lo que cambia para el diseño:
     - **Prioridad de los medios de pago:** al cliente con préstamo se le muestra primero el Préstamo
       Totalplay. El botón de Banco Azteca va en segunda posición y solo sale en el checkout, nunca
       en la PLP, la CLP ni la PDP (según la grabación, que confunde el nombre del banco). Los pagos

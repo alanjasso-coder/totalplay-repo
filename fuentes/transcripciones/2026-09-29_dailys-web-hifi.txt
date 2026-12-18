@@ -1,0 +1,108 @@
+Dailys Web Hifi
+Tue, Sep 29, 2026
+
+0:02 - Unidentified Speaker
+No.
+
+1:01 - Jose Alberto Montoya Santander
+Subtítulos por la comunidad de Amara.org Hola Beto, buenos días. Hola Jeremy, buenos días.
+
+1:14 - Jose Alberto Montoya Santander
+¿Cómo estás?
+
+1:17 - Alan Jeremy Jasso Vargas
+Permíteme que creo que no se conectaron mis audífonos. Sí. Pues creo que no se va a conectar Israel, ¿verdad? No, Israel hoy está off. Pues igual y no sé si esperamos a Jose o te platico qué es lo que anda haciendo.
+
+1:49 - Alan Jeremy Jasso Vargas
+Si quieres damos de dos minutos y ya, ¿para qué?
+
+1:54 - Jose Alberto Montoya Santander
+Si no, pues ya empezar también para no alargarnos.
+
+1:59 - Unidentified Speaker
+Va.
+
+2:05 - Alan Jeremy Jasso Vargas
+Tú dices que te conectas con Codex, ¿verdad? Sí, bro.
+
+2:09 - Jose Alberto Montoya Santander
+Pude ya conectarme con Figma en CPI a Codex.
+
+2:12 - Alan Jeremy Jasso Vargas
+¿Y no tienes problemas con los tokens? ¿No se te terminan? Bueno, pero del lado de Figma.
+
+2:18 - Jose Alberto Montoya Santander
+Del lado de Figma, me lo ha botado. Esta vez que estaba en el plan Go, es el plan más sencillo que tiene ChatGPT. Tuve que pasarme al Plus. Antier, entonces estoy con tokens nuevos. Y lo que hice fue... Antes de mandar promtear cualquier cosa en, en Codex con ChatGPT le pedí que fuéramos muy puntuales con las tareas que se va a mandar a Codex para que las ventanas de uso sean súper precisas, para evitar que tenga que retrabajar con Codex.
+
+
+
+2:54 - Alan Jeremy Jasso Vargas
+Es que yo me estoy topando con que, como que los tokens, que ofrece Figma con la integración del SCP se me terminan rápido. O sea, es decir, yo utilizo Cloud, Cloud se integra a Figma, pero los tokens de Figma los consume bien rápido Cloud y ahí ya se acaba todo. Creo que esto sucede por, porque estoy ocupando mi cuenta personal de más no la cuenta de Figma de Multiplica. Porque ahorita lo que me dio Mariana fue una cuenta full de Multiplica en Figma.
+
+ Ok, entonces ahí como que tengo acceso a Make de Figma y a una gente que ahí aparece de Figma, pero no puedo aprovechar. Y por eso te preguntaba si habías tenido problemas con los tokens de Figma. Sí, sí, pero la tarea con la que me votó y ni siquiera la acabó fue que le pedí que auditara.
+
+4:09 - Jose Alberto Montoya Santander
+O sea, fue la primera vez que pedí que trabajé con Codex. Le pedí que auditaran mis tres sprints y todos los archivos de del Design System lo votó. Si me dijo a mitad del trabajo se te acaban Se retiraron los tokens y se renovan hasta el siguiente mes. Pues no mames, aguanta. Pero sí, sí, sí me los votó, pero ahorita pues voy a seguir trabajando a ver si no me vota, pero si ya con este paréntesis de que ya voy a tratar de que lo que lo que ocupe en códex, si pedirle a chat GPT que sea muy preciso con el prompt y que la ventana y espacios de tiempo que tenga ocupando códex sean solamente para lo que necesito, porque también estoy con mi chat GPT personal, o sea todavía no estoy conectado a otra cosa.
+
+ Yo creo que no se sube, entonces si quieres, y si tengo que revisar cosas con ella que me estaba diciendo ayer, pero la busco por aparte amigo, entonces si quieres, empezamos el daily, ¿quieres avanzar primero? Sí.
+
+5:19 - Alan Jeremy Jasso Vargas
+A ver. Puedo compartir pantalla para darme a entender bien. Hace rato estuve haciendo pruebas con la plataforma esta que nos compartió Israel, para agregarle comentarios. Pero como que está muy, muy limitada. Por ejemplo aquí, pues no muestra las imágenes del carrusel, pero usa algo bien raro. Ya en tablet si lo muestra. Aquí si lo muestra. Bueno, aquí es como que agregas el comentario. Como que se los registra.
+
+ Ajá, aquí se registran y ya se los comparte. Se lo compartimos Israel. No, eso lo hice hace rato para revisarlo rápido. Perdón.
+
+6:32 - Jose Alberto Montoya Santander
+Ese panel de comentarios, ese yo no lo había revisado. ¿Cómo, cómo llegaste a él? ¿O eso es un complemento aparte?
+
+6:42 - Alan Jeremy Jasso Vargas
+No. ¿Te acuerdas que Israel nos compartió esta plataforma? Que se llama PinFeed. Bueno, está PinFeed. Ok, entonces hace rato me loggeé porque la semana pasada no me estaba mandando el token de actualización. Entonces, pues hasta hoy pude entrar. Pero es esta PinFeed y lo que hace es entrar y registrar la, la, la URL. Mira, de... Mira, aquí agregas la URL del sitio. Como que lo registre aquí y ya le vamos dejando los comentarios, pero existen estas fallas.
+
+ Mira, por ejemplo, aquí ya no se ve la imagen de... Del carrusel, de este banner.
+
+7:42 - Jose Alberto Montoya Santander
+Pero cuando conectas a PinFeed, el Vercel o en, aunque estés fuera de PinFeed. Ah, no, todos los comentarios se registran solo en PinFeed, no en Vercel. Ok, pero el comportamiento de, de, de esto a tablet, de que se pierden imágenes, pasa igual en Vercel independiente de aquí? No, solo aquí. Ah, en PinFeed, ok. Que no consume todo el código, ¿no?
+
+8:10 - Alan Jeremy Jasso Vargas
+Ajá, algo está pasando. Miren, aquí sí lo respetan. Ok, sí, sí. ¿Quién sabe qué pase? Ahí se rompe. Bueno, eso es lo que estuve haciendo y a lo mejor pues nos puede ayudar para acelerar los comentarios.
+
+8:24 - Alan Jeremy Jasso Vargas
+Yo creo que me voy a ir por ese camino.
+
+8:27 - Jose Alberto Montoya Santander
+Ahorita justo me escribió este Iván, amigo. Entonces, me voy a sumar de una vez a la sesión con él y de lado necesitas que te ayude o quieres que veamos algo?
+
+8:40 - Alan Jeremy Jasso Vargas
+No, solo te quería platicar lo que acordé con Iván. Me voy a dedicar a profundizar a lo de la aplicación. Entonces él me puso esta prioridad, como que no voy a estar dándole seguimiento al 100% a lo de web. Entonces por acá me dijo que creara este flujo base donde se están uniendo todos los flujos base de la aplicación. Y pues aquí estoy agregando algunos comentarios que yo veo que hacen falta algunas pantallas o algo ilógico.
+
+ Entonces lo estoy revisando con él. Esto ya se terminó. ¿Qué es lo que voy a hacer con esto? Voy a hacer como un match con un nuevo flujo que me corresponde compartió este Johan, que es este, que es como el juego deseado que se necesita en el, en web ¿No? En web. Estos dos, estos dos, estos dos diagramas, digamos, tanto app como web se van a ir a, voy a ir a hablarlos con Rafa ¿No? Para aterrizar cosas técnicas.
+
+ O sea, en realidad podemos, por ejemplo, aquí en web podemos priorizar que el usuario active su geolocalización o cuáles son las cosas que no se pueden lograr. Entonces eso es lo que estoy haciendo y lo que me dijo que priorizar a Iván. Entonces pues nada, eso quería platicarte por si este, si lado de Israel aún no le queda claro que no vamos a estar mandándole el flujo de login y registro por el momento o eso.
+
+
+
+10:27 - Jose Alberto Montoya Santander
+Igual ahorita le he hecho un clavado para ver que estás avanzando con esa onda, que también no entiendo todavía muy bien. Yo creo que ya lo tienes más aterrizado en el Figma, ¿no?
+
+10:40 - Alan Jeremy Jasso Vargas
+Sí. De hecho, es como un insumo para ustedes también. O sea, a lo mejor en algún momento, Iván o entre todos, vamos a acordar una sesión en donde yo les esté compartiendo, pues, estos flujos. Ok. Va.
+
+10:53 - Jose Alberto Montoya Santander
+Pero mientras tanto, igual me echo un clavado para también empezar a empaparme de que se está trabajando. Sí.
+
+11:00 - Alan Jeremy Jasso Vargas
+Está en el mismo Figma que va a estar a crear solo en una página de trabajo que se base flow.
+
+11:08 - Jose Alberto Montoya Santander
+Venga, ahorita le echo un ojo amigo.
+
+11:11 - Alan Jeremy Jasso Vargas
+Muchas gracias. Pues gracias a ti.
+
+11:14 - Jose Alberto Montoya Santander
+Cualquier cosa, pues ahí estoy.
+
+11:16 - Jose Alberto Montoya Santander
+Muchas gracias.
+
+11:16 - Unidentified Speaker
+Nos estamos escuchando Jeremy. Vale.

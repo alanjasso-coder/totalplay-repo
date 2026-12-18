@@ -60,12 +60,13 @@ Presentación líderes 2026/**
 !Presentación líderes 2026/**/*.md
 !Presentación líderes 2026/**/*.py
 !Presentación líderes 2026/**/*.sh
+!Presentación líderes 2026/transcripciones/*.txt
 Presentación líderes 2026/**/node_modules/
 Presentación líderes 2026/**/dist/
 
-# Transcripciones: contienen conversaciones internas, así que se quedan locales
-# (ver docs/perfilamiento-progresivo.md). El índice y los README sí se versionan.
-fuentes/transcripciones/*.txt
+# Transcripciones: desde 2026-12-17 SÍ se versionan (son las fuentes de lo decidido y el equipo las consulta).
+# Son conversaciones internas: el repo es privado y no se copian a otros servicios.
+# Solo quedan fuera las 19 copias idénticas de _duplicados: el original está en la carpeta de arriba.
 fuentes/transcripciones/_duplicados/**
 !fuentes/transcripciones/_duplicados/
 !fuentes/transcripciones/_duplicados/README.md

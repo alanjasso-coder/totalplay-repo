@@ -1,0 +1,714 @@
+Diseño de servicios de salud
+Tue, Dec 8, 2026
+
+0:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+a través de Jessica en una metodología que se llama Services Design para que a través de eso podamos no solamente dar ideas que se queden en el aire o documentamos un brainstorming solamente, sino tratemos evidentemente de alcanzar y tener un mismo entendido todos y pues tener un MVP. La idea de esta primera sesión es ver qué tanto podemos avanzar para llegar a un MVP que podamos presentar como es posible alcanzar desde el producto.
+
+ Entonces, ese es el contexto. Y si quieres ver con tus manos, señorita, le dirás dónde está. Yo nomás tengo un comentario y no sé si va aquí o más adelante tú lo vas a explicar. O sea, el punto a punto del club. ¿Cuál es el objetivo de como de LinkedIn? ¿No lo tenemos? El proyecto puede ser hiperanflo.
+
+1:07 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Hiperanflo. Hiperanflo es desde casi casi desde la plataforma tengas hasta incluso videollamadas con doctores. Pero también puede ser muy chiquito a como agente citas. Entonces justo esos tenemos que saber cuál tendría que ser para hacer un verdadero proyecto de salud, vamos a decirlo así. Ok. Y lo podemos ir partiendo, pues, pero realmente no sabemos cuál, cómo debería de ser.
+
+1:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+A ver, el antecedente que hay es que ya Ricardo por otras empresas del democrático. Absoluto. Que lo que él dice es que porque que el sistema médico pues está bastante deficiente y al final todo el mundo busca este sus mejores opciones hasta sus alcances con temas de salud ¿No? Había originalmente hecho proyectos ya para financiar medicinas contando incluso las propias medicinas. Imagino que contrataron incluso en algún momento equipos médicos de la India, super alta tecnología, pensando en que hubiera de forma remota un equipo médico de especialidades que pudiera atender, o sea, a lo mejor el local, a lo mejor un tipo médico genérico pasante y luego pero remotamente y con la ayuda de EIA que pudieran este tener hasta el alcance a médicos este de especialidades de forma más económica no no ha prosperado ninguna de esas ideas entonces como que este será el tercer o cuarto intento pero eso es justo como es que están esperando ya como que y importante resaltar que no ven a Entonces, como que yo, a ver qué, aviértenselo.
+
+ Y importante también resaltar esto, es de que como ya ha habido un antecedente, de que ya lo han intentado y no quieren que se metan, la instrucción es, háganlo ustedes y ya cuando esté hecho, porque seguramente esto a lo mejor luego va a convivir con otras empresas del grupo, pero que no se extienda toda la gente. Ahorita es háganlo, que lo haga Total Play y ya. Ya luego veamos cómo lo comunicamos o lo tendremos.
+
+
+
+3:44 - Unidentified Speaker
+Vale.
+
+3:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Con este contexto que ya nos explicó Chris y Rafa, creo que el día de hoy deben de ver este taller como la oportunidad realmente para descubrir qué oportunidades tenemos allá afuera, entender un poquito qué capacidades requerimos y sobre todo tratar de definir qué queremos como MVP. Ahorita no vamos a cerrar Soluciones sin Evidencia, bien lo que queremos es construir un mapa compartido en el que todos digamos, ah ok, esto sí lo vemos alcanzable, esto no, desde mi trenchera veo que falta ABCD, entonces para eso es este taller inicial, ¿vale?
+
+ Aquí, reglas importantes, creo que es bien fácil que empecemos a dialogar mucho de, oye, es que yo he visto ABCDFG, entonces para poder llevar un Justamente Alex Chavez hizo llegar un link de Figma, de Figma, a ese link todos ustedes pueden ingresar sin tema. Ayúdenme por favor a ingresar a ese board, no necesitan tener cuenta ni nada, todos pueden entrar libremente. ¿Por qué? Porque justo lo que vamos a hacer es tratar de poner todas esas ideas que tenemos, palabras, posteriormente ir desagrupando y con todas esas agrupaciones que vayamos encontrando de insights, ya podemos pasar a plantearnos tanto un MVP, una priorización y también entender a qué nos estamos enfrentando con todo esto.
+
+
+
+5:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Vale? Sí. Aquí pues tenemos una pequeña agenda.
+
+5:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+De las primeras cosas que vamos a hacer es, número número uno, alinearnos todos, entender ese norte, pues así el que vamos, el que perseguimos. Número dos, vamos a entrar un poco a qué necesidades queremos resolverle a ese usuario allá afuera, no solamente la directriz que se nos está dando, sino si nosotros fuéramos ese usuario que estamos esperando recibir. Número tres, poniéndonos en ese papel de usuarios que ya hemos usado distintas de consumir estos servicios de salud, qué oportunidades realmente vemos de cara a negocio.
+
+ Y bueno, si los tiempos nos van dando, ya entraríamos a viabilidad, MVP, priorización y acuerdos, ¿vale? Y si no, vamos a dejar esta primera sesión justamente para alinearnos, para entender la necesidad de oportunidad y tratar de bajar una especie de blueprint que nos va a ayudar a entender justamente qué hay de cara a qué Cada una de estas ideas que implica a nivel comercial, que necesitamos consumir desde BAC, que necesitamos a nivel operativo, cuáles son los warnings que ya comenzamos a ver para justo tener bien identificado esto antes de aventurarnos a decir, nuestro MVP va a acaparar todas estas facultades.
+
+ ¿Va? ¿Hasta ahí vamos, Check? ¿Todos ya pudieron abrir Figma?
+
+6:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, no, no, ¿Tienes tu perfil? Pero sí te puedo pasar la línea. Justo se me iba a pasar.
+
+7:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Manejé por aquí, veo, ya veo varios participantes, ya veo Julio, veo Cris, Saody, María Fernanda, Lluvia, ¿Vale? Entonces, ¿algunos de ustedes han usado FigJam o…? Bueno, cosas básicas que vamos a ocupar. Con la tecla S, ustedes van a ver cómo se habilita como esta notita o este post-it. ¿Por qué es importante que lo tengan en mente? Porque con cada pasito van a tener que estar habilitando sus notas, ¿vale?
+
+ Ustedes suprimen la tecla S, después hacen clic y van a ver cómo empieza aquí su notita, ¿vale? Ustedes pueden escribir de manera normal con su teclado, mayúsculas, minúsculas, e igual si seleccionan también su notita, simplemente la pueden borrar, ¿va? Vale, ¿hasta aquí todos vamos a chequear?
+
+8:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, y los que están repetidos le ponemos algo, por ejemplo, si Beto pone en un post-it medicinas.
+
+8:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ah, está bien, o sea, a ver, aquí.
+
+8:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Si él quiere poner medicinas, ¿sí o no también se repitan? Sí, no, no hay problema, o sea, no hay problema con la repetición, justo con esta, cuando vayamos detectando la repetición y ahí vamos a sacar ciertos patrones y con estos mismos patrones vamos a comenzar a entender un poquito qué estamos viendo como nosotros como prioridad y realmente si esto va a impactar a nuestro usuario. Y aquí, ojo, ni Beto, ni Jose, ni Jeremy, ni yo participamos.
+
+ ¿Por qué? Porque nosotros, nuestra intención es, número uno, facilitar ideas en el taller. Número dos, encontrar esos insights. Y número tres, no llenar estos sesgos que a lo mejor nosotros ya traemos de cómo incluso podemos variar herramientas. ¿Vale? Entonces, estamos todos en este primer nuestra estrella del norte que o se llama nuestro north star aquí lo que vamos a evaluar justo es o lo que vamos a hacer es alinearnos la primera pregunta es que queremos habilitar realmente con estos servicios en marketplace aquí ya tienen distintas notitas hacia abajo en teoría debe de haber uno por cada uno entonces aquí cada pregunta, vamos a ir escribiendo nuestras ideas.
+
+ Una vez que terminemos, agrupamos y con esta agrupación comenzamos a encontrar patroncitos y ver que nos vamos alineando para llevarnos de una parte a otra de Word, ¿vale? Entonces, para esta primera parte tienen realmente 10 minutitos. Las preguntas son, número uno, ¿qué queremos habilitar con los servicios en Marketplace? ¿queremos mover o estamos persiguiendo? Número tres, ¿qué no estamos definiendo el día de hoy?
+
+ Número cuatro, ¿cómo vamos a saber que está funcionando realmente esta funcionalidad o funcionalidades que queremos habilitar dentro de? Número cuatro, ¿el éxito para el cliente? ¿Cómo va a cambiar? ¿Cómo se ve su antes y su después con esto que estemos habilitando para el negocio? Estamos aportando de valor con todo esto. Y la otra bien importante, supuestos que estamos dando hoy por hecho, ¿no? Oye, a lo mejor es muy fácil decir, vamos a habilitar una herramienta tipo doctoral y estamos dando por hecho que tenemos todo a nivel legal, a nivel de seguridad de datos, etcétera.
+
+ Todos esos supuestos hay que listarlos, ¿va? Entonces, tienen 10 aquí el cronómetro y acuérdense que básicamente necesitamos la participación de todos aunque se repita y que también esto nos va a ayudar como consulta para cuando ya estemos modelando la solución.
+
+11:52 - Unidentified Speaker
+Va, entonces adelante.
+
+11:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Oye, Cody no lo ve.
+
+12:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+te lo compartí por WhatsApp. Sí.
+
+12:11 - Unidentified Speaker
+Nadie me dio.
+
+12:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que creo que estaba tardando en el navegador. Bueno.
+
+13:04 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Oye, ya esperamos diez minutos para todas, ¿verdad?
+
+13:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, llénanos por cada una, para las siete que tienen ahí, tienen diez minutitos.
+
+13:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ya se echaron uno veinte.
+
+13:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, te pasaron doscientos.
+
+13:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Cada minuto extra te cuesta doscientos. ¿No te gustan el relleno? ¿No? Nada más ese. No, no, no. Y ya sé que americana. Es lo mismo. ¿Verdad? Cuando nada funciona, permítanoslo.
+
+15:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, sí.
+
+15:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+¿Y si uno pone su nombre?
+
+15:16 - Unidentified Speaker
+Pide uno nuevo.
+
+15:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Bueno, yo digo.
+
+15:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No, ya lo tienes.
+
+15:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, no, no, no. Y así hemos podido copiar. En este momento. Ay, yo tengo a cuenta de ¿Cuáles colores? Ponle un color para que así sepas cuál es tu luz. O sea, cuando veas a ustedes, ponle un color.
+
+16:39 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Así, si seleccionan su Post-it, pueden ver que aquí, allá de izquierda, tiene un color. Y yo también, hay que, ustedes quieren. Y de todas formas, como guía, en su Post-it, cuando empiezan a registrar, les pone su su nombrecito. Les quedan menos de cinco minutos, ¿Vale? Oye, pero tengo una pregunta, necesito para el siguiente ¿Qué cambia?
+
+17:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, ¿Cómo? ¿Qué cambia? O sea, ¿Qué cambia con respecto a lo que tenemos ahorita?
+
+17:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+propuesta que ya tenemos.
+
+17:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Respecto a lo que tenemos ahorita, o respecto al mismo, si él está, si él está buscando esta necesidad por fuera.
+
+17:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Justo, o sea, si él está buscando ya otra parte y demás que tendría que cambiar.
+
+17:42 - Unidentified Speaker
+¿Vale?
+
+17:43 - Unidentified Speaker
+¿Qué va a tener?
+
+17:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+O sea, ¿qué no tiene ahorita? ¿Y qué va a tener Ya, ya me liberé de la.
+
+18:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Así como los No, no, no, no. Sí.
+
+18:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Compartió Alex justamente un link a este tablero que estás viendo una vez, vía Teams. Puedes entrar sin tener cuenta ni nada por este. Lo que estamos ahorita tratando de resolver un poco es alinearnos en cuanto a qué es lo que estamos persiguiendo, las oportunidades que vemos, las necesidades también de nuestro usuario. Ahorita donde estamos es alineándonos internamente. Preguntas que estamos haciendo, es comenzar a ver justo cuáles se repiten, cuáles se repiten más, para encontrar patrones y de ahí poder establecer cierta ruta a seguir.
+
+ En cuanto a Figma, ¿cómo funciona? Puedes hacer zoom in y zoom out con el traje de tu mouse. Y para sacar tus notitas, basta con presionar la tecla F, Se habilita como que el recuadrito en tu mouse. Lo colocas y puedes comenzar a escribir de manera normal. Puedes elegir algún color. Y ahorita, para encontrar un poquito nuestro norte, las preguntas de exploración que estamos haciendo son estas siete.
+
+ Número uno, ¿qué queremos habilitar con servicios en Marketplace o con este proyecto que traemos? Pues, ¿qué objetivo de negocio? Queremos mover con este mismo que no estamos definiendo el día de hoy cómo vamos a saber qué funciona en cuanto al éxito de cara al cliente que vamos a cambiar con esta herramienta con lo que queremos facilitar en cuanto al éxito para el negocio que estamos aportando de valor y algunos supuestos que en este momento estamos dando por hecho no en cuanto a supuestos pueden entrar que a lo mejor ya tenemos todos los recursos tecnológicos necesarios, que a lo mejor en compliance ya estamos chequeados, entonces listarlos aquí en las notas.
+
+
+
+21:18 - Unidentified Speaker
+¿Vale?
+
+21:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ya platicamos entre casi todos el contexto que nos diste. OK. ¿Qué carga es esta? ¿70?
+
+21:28 - Unidentified Speaker
+¿Sabes qué?
+
+21:29 - Unidentified Speaker
+¿70?
+
+21:30 - Unidentified Speaker
+¿70?
+
+21:31 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No, pues en teoría acabó nuestro tiempo pero vamos a dar dos No han completado todas sus notas. Entonces, avísenme cuando puedan entrar para darles esos tres minutos.
+
+22:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es correcto, para el que puedas aplicar tu examen.
+
+22:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+¿Ya pudiste abrir hoy? No, que no.
+
+22:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Bueno, van sus tres minutitos extra, ¿OK?
+
+23:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Para los que falta que compiten sus siete postings, para los que no leímos bien la pregunta. ETC, ETC, ETC.
+
+23:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Capacidad de asistentes, ¿verdad?
+
+23:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+de hecho si ves sabemos aquí tres Rafa Rocha y aquí andamos así es correcto ¿Viste el cambio de lugar?
+
+23:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿No?
+
+23:58 - Unidentified Speaker
+Sí.
+
+23:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Mira yo ya me hubiera. No puedo no puedo ir con nadie. Pero los últimos tres minutos ya no escuché la música.
+
+24:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+No, ya acabó. Ya acabó.
+
+24:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+si deberíamos poner muchas gracias debería de ya perdí si es un empresario Gracias. Gracias.
+
+25:27 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Algo tranquilo para los últimos días. Treinta, seis minutos. Bueno, pues ahora sí, vamos a pasar a leer rápidamente las notas y tratar justamente de agruparles para que esto nos vaya sirviendo un poquito de alineación sobre el objetivo que perseguimos. ¿En qué queremos habilitar con servicios en Marketplace? Tenemos la primera opción que dice, consultas médicas presenciales o remotas, estudios médicos o poder este programarlos servicios especializados no únicamente generales aquí ¿A qué te refieres Adrián?
+
+ Si podemos ser un poco más específicos.
+
+26:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, no sé, voy a suponer que hay una persona que ya tiene quizá un padecimiento, este, y necesita un, no sé, quizá un cardiólogo, y su cardiólogo no le contesta por la razón que sea o porque es que no lo ha hecho una persona general, sino un especialista. Son médicos especialistas.
+
+27:15 - Unidentified Speaker
+Red de especialistas.
+
+27:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Después tenemos aquí también agendar consultas.
+
+27:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Agendar consultas.
+
+27:27 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+medicas, tenemos también, ya, ah, esto está interesante, tiene bastantes cosas. No que no estén interesantes todas, más bien, lista muchas cosas, pues. Tenemos también la venta de medicamentos.
+
+27:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Laboratorios.
+
+27:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Laboratorios. Ah. Laboratorio.
+
+27:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, no, no, o sea, pero realmente el producto que tenemos que construir, o sea, es eso, pero a financiamiento, o sea, no se trata solo de vender consultas o de ofrecer servicios médicos, de nada, o sea, el objetivo real es el financiamiento. O sea, vender los resultados en tiempo mínimo, que no nos interesa. ¿Vale?
+
+28:19 - Unidentified Speaker
+Y eso ya lo pusimos en algún post.
+
+28:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que viene en el objetivo de negocio que damos. Ahí lo pusieron.
+
+28:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+En este creo que que queremos evitar con servicios que es mucho el servicio que queremos brindar o que estamos viendo como el servicio que Todos estamos muy alineados en consultas médicas remotas o presenciales. Sale por ahí esta cuestión de los paquetes o los análisis en general. Sale esta cuestión de que sea a domicilio, que sea remota o que incluso puedas agendarlo. Esto está interesante, María Fernanda.
+
+ Distintas empresas nos dan acceso a servicios médicos. A ver, ¿Cómo está eso? Como chocó, por ejemplo.
+
+29:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, que no son los doctores, son los laboratorios.
+
+29:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, ok, ok. Yo ese creo.
+
+29:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O por ejemplo, me puse a pensar y a lo mejor sí, sí, todo, medicina y así. Psicólogos, psiquiatras, grupos, también es parte de la sociedad. Ok. Y se puso muy de moda el psicólogo online, ¿no?, en la pandemia. Ajá.
+
+29:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+el neumólogo.
+
+29:44 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Quiero agregar la vacuna.
+
+29:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Agrega yo, o sea, es importante. Vale, creo que aquí tenemos el constante ajuste de consultas, estudios, laboratorios, venta de medicinas, ¿OK? Y a la red de médicos, especialistas, eso está, eso está padre. Adrián, una hoja de salud.
+
+30:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, Apol tiene una hoja de salud que tú pones tu título de salud y todo, muchas cosas. Este, la idea, la idea es que el, el cliente no tenga que estar repitiendo cada ratito al doctor. El historial médico. Que los doctores ya tengan acceso a esa historia y que el doctor vaya metiendo la información ahí en caso de que sea necesario para los niños.
+
+30:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Vale y creo que por aquí un poquito de lo que condensa eh la serie de comentarios que han eh acotado pero que lo que queremos o que buscamos es una solución integral de medicamentos de especialistas ahorita surge por ejemplo esto de mi hoja de salud de habilidad a que podría ser parte de y esto es todavía como más interesante porque creo que Rafa desde aquí tocó la parte económica no porque a fin y de cuentas sabemos que ya salió no es yo creo que hay servicio más barato entonces si es parte de nuestros objetivos y si todos vemos tan también esta cuestión de que sea económicamente accesibles, también deberíamos de tomar.
+
+ Todos nos vemos con esa lupa o con ese espectro.
+
+31:40 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí.
+
+31:40 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Creo que hay un poco lo que decían.
+
+31:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Tenían que ser con financiamiento. No necesariamente. Lo único diferente creo que de lo que han mencionado arriba es que yo hago este citas, medicamentos, pero también sobre todo estudios médicos, el sistema público no va a poder satisfacer. Porque la práctica es que muchos de los clientes que yo creo que van a buscarnos son ese cliente que va al INSS y le dan cita para cuatro o cinco meses o que le están diciendo vente cada semana por los medicamentos y nunca van a llegar y saben que no van a llegar no?
+
+ Igual a la vez también el concepto de las clínicas de bajo costo, ¿No? Que también es otra realidad. O sea, que tú a lo mejor llegues con el médico del seguro social y le digas, oye, ya hice la tomografía que fui a comprar porque aquí no había tomógrafo o no, o me dieron cita en cinco meses, pero, OK, pues la lista de espera, te brincaste la Entonces pues para también hay que buscar la de la clínica de bajo costo.
+
+
+
+33:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Atención veinticuatro siete.
+
+33:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Lo vemos como algo prioritario a todos.
+
+33:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Estaría bueno, o sea, si sería como un costo para el cliente, pero yo como como en la salud.
+
+33:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Entonces, porque si tienes, o sea, si tienes ya una red, puedes integrarte a una red.
+
+33:26 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ellos ya tienen ese servicio.
+
+33:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Muchos plataformas que hacen eso, tienen médicos que tienen tutorarios que están dispuestos a la mañana a la tarde y los en la noche y pues de manera remota tenés acceso a una consulta Entonces, escuchándoles un lo que estamos viendo para habilitar lo que queremos es una solución integral, es una solución integral que justo pueda habilitar a personas sin un flujo económico grande. Queremos entrar a satisfacer una necesidad que de primera mano no satisface como tal el sistema médico público, aunque también cualquier otra persona puede pudiera entrar y en esta solución integral vemos ya importancia de consultas médicas presenciales o remotas y aparte de medicamentos y aparte de vacunación también y aparte de estudios y todo esto para poder habilitar a esta red médica que idealmente estamos viendo crear si o si va apalancado de una tensión 24-7 y también facilitar este proceso con esta hoja de saludo de historia en México.
+
+ ¿Sí? ¿Les hace sentido que sea nuestro honor que a todos? Vale. ¿Qué objetivo del negocio queremos mover? Captación de nuevos ingresos, nuevo mercado, queremos expandirnos, queremos incrementar las ventas, queremos también financiamiento y FI de servicio para centros de diagnóstico y venta de medicamentos. Este, ¿Cómo, cómo?
+
+35:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pues es que eso es realmente es lo que buscamos nosotros.
+
+35:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok.
+
+35:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, al final, nosotros no tenemos que ir con la gorra de que somos intermediarios. Financiar esto, ¿No? O sea, vos buscar efectivamente, armar una red con precios competitivos y financiar a esta gente. Que no lo puede pagar porque es un gasto imprevisto o porque se sale de de su flujo.
+
+35:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, que no pagan con. Claro.
+
+35:57 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Con intereses, pero pero que puedo tener. Y a retención de suscriptor. Ok. Eso está interesante.
+
+36:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Disponibilidad de servicio mediante financiamiento.
+
+36:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ok. Ya vemos aquí esta constante que justo creo que era lo que nos preguntabas, Anaure, que a lo mejor se nos estaba yendo de objetivo, pero ya está integrado en esta página. Servicio diferenciado en el mercado digital.
+
+36:29 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Aquí, ¿cómo lo visualizas, Faustino?
+
+36:31 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, porque hoy el país está como más segmentado, ¿no?
+
+36:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Encuentras ciertos servicios en sitios. Aquí creo que lo puede ser mucho más integral, no solo en la parte médica, sino que podemos integrar ópticas, o sea, otra clase de servicios que estén en el mismo universo, vamos a llamarle, no necesariamente algo de salud, la educación, o sea, las ópticas que ya las tenemos.
+
+37:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+En el futuro, esta etapa, la educación, la parte de psicología, todos estos temas más amplio.
+
+37:12 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Amplia y marcada de ofrecer nuevos servicios.
+
+37:16 - Unidentified Speaker
+Gina.
+
+37:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, justo, o sea, ofrecer servicios Vaya.
+
+37:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Servicio personalizado.
+
+37:24 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+OK, creo que esto va muy de a mano con lo que hacemos, pero ahora enfocado a salud y robusteciendo con esta hoja que comenta Adrián, que deberemos de tener habilitado la colocación de créditos. OK. Lluvia por ahí. Creo que se quedó tu nota vacía. Sí, mira, aquí está. Ah, OK. Como negocio objetivo es realizar venta y brindar una nueva experiencia. Creo que esto es interesante porque a como hoy lo que estamos haciendo básicamente es pues si unicommerce que alberga otros servicios, pero aquí creo que está bien padre que esto a la mesa porque justo si nuestra ambición no es crear este tipo de experiencia como hoy estamos viendo apalancarnos de algo que ya tenemos que es el crédito no proveedores algunos servicios y demás es bien importante que tengamos esta apertura a que probablemente lo que queramos plantear no encaje en eso que hoy tenemos no si no tengamos que plantear una solución que a lo mejor va a poder y apagarnos de croce y demás, pero no necesariamente se va a comportar como lo que hoy tenemos.
+
+ Entonces este sí está padre que lo tengamos en mente y bien socializado también. Y luego tenemos generar ingresos por otra vertical de negocio cubriendo las necesidades básicas de salud de Y ya, son todos los que tenemos. Entonces, creo que aquello que más se repite y que estamos todos bien en canal es tanto que se mueva esta parte de financiamiento, de crédito que hoy tenemos, pero también con esto, por ende, queremos entrar a nuevos mercados, posicionarnos desde otro lugar y también ese posicionamiento que queremos implica que también tengamos esta apertura a crear otra experiencia.
+
+ ¿Estamos de acuerdo con eso y como objetivo de negocio de lo que queremos mover? Vale. ¿Qué no estamos definiendo hoy? ¿Ok, fecha de salida e integraciones necesarias? Claro, flujo completo del proceso, también que vamos a incluir la fecha de compromiso, indicadores clave para asegurar el camino y modificar cuando sea necesario, el proceso de cómo el cliente puede consultar una red de salud y adquirir diferentes productos o servicios, mínimo nivel de detalle sobre funcionamiento y operación de todo el proyecto, el alcance que tendríamos, fecha de lanzamiento oferta comercial y nombre, ok.
+
+ Tampoco estamos definiendo el modelo detallado, el salto nivel, ok. Entonces estamos creo que hoy no vamos a salir con respuestas ni de fechas, no vamos a salir tampoco con la respuesta de cómo se va a integrar toda esta herramienta o solución, pero sí vamos a salir con qué es lo que queremos brindar y también un poco con el objetivo del negocio que se va apalancando mucho hacia esta cuestión de crédito.
+
+ ¿Sí?
+
+41:10 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Hasta ahí vamos bien en la misma línea.
+
+41:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí. ¿Cómo sabemos que funciona? Porque los socios con los que nos ayudemos nos darán la viabilidad de iniciativa.
+
+41:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+A ver, ya volvemos un poquito más, César, Rafa. La verdad es que si nosotros es decir, con farmacias de ahorro o salud, ¿no? Como, este, como, como posibles aliados, ellos son los que nos van a decir, ¿sabes qué? Esto no va a bajar por XY o Z, ¿no? No me subo porque esto no tiene, ya lo intentamos, este, previamente con esta otra empresa, o porque el gobierno no nos va a ¿O porque el gobierno odia a Ricardo Salinas?
+
+
+
+42:02 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No lo sé. Que eso no puede ser este.
+
+42:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+No, yo lo tengo también aquí.
+
+42:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, está, está muy bien. ¿Cómo sabremos que funciona? Objetivo de clientes por mes, visitas y conversión. Ay, ¿cómo se te ocurre un poquito esto, Faustino, considerando que básicamente es algo que no tenemos y que a lo mejor sí podemos analizar un poquito cómo se mueven los competidores, pero cómo lo haríamos nosotros si es algo completamente nuevo.
+
+42:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, o sea, con las visitas, pues, si es atractivo, ¿no? Que tanta gente está dando, entrando aquí. Después la conversión, pues, es el seguimiento de teléfono, en cuanto a donde nos estamos perdiendo y entender cada vez más por qué no están comprando estos paquetes.
+
+42:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No entiendo si funciona.
+
+42:56 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Implementar indicadores antes de ejecución para saber qué queremos y darle a monitoreo. Ok, esto va muy de a mano con lo que nos comenta Faustino y a demanda de los clientes también. Funcionaría bien que nuestro sistema de sedotes funcione. Ok, a ver, de salud. Aquí elaboramos un poquito María Fernanda, tu idea de funcionaría ya que nuestro sistema de salud.
+
+43:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ah, porque pues el listado que tenemos como tal es necesitario. Entonces, la gente buscaría mejores opciones como ya lo has dicho con Simi, o sea, cuando vas a una consulta, prefieres ir al Simi, pagar, no sé, como sesenta pesos, creo que Y perdí toda la mesa, además. De lo mejor hay que quitártela. Sí. Que se acaben las dichas. Para los cincuenta pesos, que a lo mejor es lo que te cuesta trasladar, trasladarte a
+
+44:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Vale, aumenta la conversión, mayor cantidad de demandas, va de a mano. Ya vende y el uso de este nuevo modelo de negocio.
+
+44:23 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, trae el mismo, el mismo.
+
+44:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Lo que venda, mientras vendas.
+
+44:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Hay dinero o no hay dinero?
+
+44:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Se vende o no se vende?
+
+44:42 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ay, creo que esto está interesante, Alex, porque...
+
+44:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Vale. Creo que, digo, entendemos que todo negocio se refleja tanto en números, ¿no? Como en ya sea conversión, ya sea dinero y demás. Pero aquí es interesante este, Alex, con criterios de aceptación y pruebas de aceptación de usuarios y con el cumplimiento de objetivos. Ahí, por ejemplo, ¿qué tipo de objetivos se te ocurren que deberíamos estar cumpliendo?
+
+45:14 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pues, tal vez, esos objetivos del proyecto desde un inicio.
+
+45:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Se cumple o no se cumple?
+
+45:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Deja o no deja? Eso es lo que veo.
+
+45:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Cómo lo ves pasando?
+
+45:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, ¿Cómo sabemos que está funcionando si nuestros clientes a través de algún calificaciones, no están volviendo a comprar, este, puestas de satisfacción, referidos, todo ese tema.
+
+46:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, regresa.
+
+46:27 - Unidentified Speaker
+Vale, creo que aquí está.
+
+46:31 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Pues, más que quiero que, si hay quien lo utiliza y generalmente nos recomienda, mucho de las ideas que traen en general, sin ver solamente desde una variación. No, desde una cachucha. Sí, está bien. Usando el servicio y generando métricas. Marino, ¿podemos elaborar un poquito más ese de usando el servicio y generando métricas? Al final, nosotros somos los que tenemos que empezar a utilizar.
+
+47:03 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Así como cuando hacemos compras en marketplace, tendríamos que empezar a utilizar. Por ejemplo, aquí hay mucho potencial. O sea, los que tenemos que, los que tenemos niños que se viajan, los que no, los generales, que, o sea, todo ahí. Todos nosotros tenemos algún tema médico que tenemos que dejar de pasar. Tenemos que ser los primeros clientes en utilizar el servicio. Entonces, también, al mismo tiempo, lanzarnos en equipo, o sea, sí, internamente, o sea, sí, sí, Ok, vale.
+
+
+
+47:39 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y creo que aquí en cómo sabremos que funciona. Tenemos muy clara la cuestión de si tenemos ventas, si tenemos conversión. También es importante que nos veamos mucho con ese mindset, ¿no? De cuando estemos modelando un poco la solución, ponernos en ese lugar de usuario que hemos sido o de servicios. Y también en el momento en que lo tengamos, ustedes los primeros en probar y detectar esas áreas de oportunidad entonces creo que está muy interesante también estamos muy bien muy alineados éxito para el cliente que cambian número uno poder atender padecimientos inesperados de una forma económicamente posible que esto va muy apalancado con toda la cuestión del crédito y que hemos hablado acceso a servicios médicos de alto costo con financiamiento ok y estamos nuevamente de que esto sea económico, bueno a nivel económico posible, facilitar el acceso de servicios en un solo sitio, ok, que no nos vayamos de uno a otro, sino ya veábamos toda la oferta integral y eso es bien importante que lo traigamos, ya disponibilidad que ya habíamos hablado, experiencia personalizada, de cualquier tipo.
+
+ ¿Podemos hablar un poquito más ese, Junio?
+
+49:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, o sea, en general es poder brindar como esa experiencia que comentábamos, cubriendo todo el tema de medicamentos, estudios, gestión de citas y demás, para que la atención en todo momento es cubrir los veinticuatro en cualquier momento que lo requieran los la disponibilidad de todos los servicios que podemos ofrecer.
+
+49:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Vaya, perfecto.
+
+49:34 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Que va muy de la mano con lo que comenta María Fernanda, que es accesible, rápido y que funcione de manera correcta y flujo. Atención médica y cáncer en cualquier momento. Ok, nos ha hablado del tema que ya traemos de disponibilidad 24-7. Y traemos otro uso total del nuevo proyecto desde agendar citas de laboratorio, compra de medicamentos, consultas, Ok, ya estamos viendo la oferta íntegra y que estamos abriendo en un principio.
+
+ La confianza y seguridad de tener un servicio confiable, hermano. Hay nostalgia, si se entiende, pero habrá que abordar un poquito más eso. Cambio de su experiencia y percepción de los servicios de salud. A ver, Yui, un poquito más sobre eso.
+
+50:28 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Bueno, en mi caso he tenido como malas experiencias obviamente en el seguro y en sí, entonces a mí me encontrar un lugar donde tuviera como un acompañamiento y obviamente que mi percepción sobre los servicios de salud pues cambió, porque actualmente como comentabas un rato Rafa, no vas a un lugar a buscar una consulta pero te piden un estudio, entonces tienes que hacerlo por afuera y entonces ya ahí creo que es una inversión que no tenés como considerada.
+
+
+
+50:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+en donde encuentres todo. El acceso al servicio básico de salud con calidad de humanidad y diferenciación de presión. Ok, ok. ¿Podemos elaborar un poquito más esta parte de ¿Cuál es la oportunidad de recibir el servicio?
+
+51:30 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Batallas contra tiempo, desaprobación de equipos, materiales, todo. Entonces, por eso es que generalmente accedes a uno después de paga, ¿no? Porque hay gente que te atiende y todo, pero el costo, pues, generalmente es muy elevado. Y como decía Sarasito, no sé si fue, quién fue, hoy el 80%, no sé cuántos, de la salud se atiende o la farmacia de la obra, el doctor Simi, o el asistente genérico, ¿por qué?
+
+ Porque el costo de la consulta es más barato. Y los médicos también. Entonces, tenemos que encontrar un punto medio en el que tengamos un tema de calidad. ¿Cómo podemos acceder a eso? Algo que a lo mejor para muchos es la parte del y con temas accesibles a médicos de sanidad, médicos de sintomatía, que tienen un tema de humanidad, ¿no? Muchos de nosotros sí pagaríamos, ¿no? El gasto de médicos de treinta mil pesos a más, a lo mejor algo mucho más barato, pero sí de buena calidad.
+
+
+
+52:45 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea, el tema del barato la calidad.
+
+52:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Vale, entonces para resumir un poco lo que vemos pasando de cara a nuestro cliente es que una vez que pruebe o que entre a nuestros servicios se encuentre con un servicio que sea un lugar donde reciba acompañamiento, donde tenga un trato humano, donde pueda tener la disponibilidad de consulta, sino también lo que ya hablábamos de oferta integral de medicina, este, estudios, e incluso está interesante esta parte que toca Marielu de poder hacer un de de seguros, ¿No?
+
+ Que fíjense que está bien interesante aunque traemos un mindset bien cañón de perseguir la venta como debe ser porque a fin de cuentas se vive del negocio. Está padre que sigan muy sensibles por esos principios de experiencia de nuestro usuario. Entonces creo que lo que más rescatamos de esta parte de cara de éxito al cliente es justamente poderse atender en cuanto a cuestiones de salud de una manera económicamente accesible, pero que ese económicamente accesible no sacrifique ni el lado humano, ni la parte de calidad, ni el poder tener todas esas opciones adecuadas.
+
+ En eso estamos de acuerdo, que es lo que queremos cambiar.
+
+54:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+En lo que nosotros buscaríamos es hacer una evaluación de los doctores, o sea, para que quien sea que ofrezca sus servicios en esta plataforma sea de calidad justo, que no se vaya a meter ahí cualquier. Sí, o sea, si tendríamos que asegurar el proceso, por ejemplo, los los la cédula. La cédula. Ajá, debe de haber un registro donde puedas consultar que las cédulas sean reales, o sea, para que tú lo puedas escribir como médico, debería de haber algún registro donde valide que la cédula que estás poniendo, si es si es real.
+
+ Creo que más que certificados actualizados, no sé, a mí me ha pasado ahorita que estoy comunicando a los pediatras, yo lo he están en el ABC así, insorbedeades que no están actualizados, que siguen haciendo cosas que ya no están como acorde a lo que llaman actualizados. Lo que pasa con bacteriatras es que tuve que buscar como unos pero actualizados. Entonces, creo que también puede ir por ahí porque si algo sale mal, en mi caso, mi bebé se intoxicó con medicamentos que le recetaron por teléfono y acabó en una convulsión, etcétera, etcétera, etcétera.
+
+ Y ese a lo podría ser un peligro que yo vería ahorita, que pudiera pasar. O sea, que yo cuando es un médico que sea del INEA y entonces la culpa, pues sí es el médico, pero va a ser como que lo contraté por, por Total Play, ¿no?
+
+55:54 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, creo que sí tendríamos que tener mucho cuidado. No, igual también puedes ir a uno de estos consultorios de farmacias del ahorro o de San Pablo y estén contratando médicos venezolanos y cubanos. Así es. No saben. Sí, sí, aquí pueden meterse de las tirantas, imagínense si vienen de otro país.
+
+56:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, yo creo que sí que tiene que haber como algo que que es que sí, que que le dé un tanta calidad, que sea muy cómoda. Sí, que pueda la inmovilización de México. Hay que ir a otros países. No puede ser. No puede ser. Por eso te digo que está, no sé cómo en México, o sea, algo así. Está como. Ajá, medicina, si tú lo que haces en el país donde ejerces. Bueno, o sea, costillas, títulos. Ajá. Sí, sino como una especie de chimeneas.
+
+ Pero, digo, hay cosas, para no desviarnos de lo que están haciendo ellos, hay cosas que podemos hacer de forma como legal, por decirlo así, o sea, algo de la salud es algo legal. Hay otras que eran lo que decían algunos de los las valoraciones porque el médico es médico. Que traiga tratamientos actualizados no es diferente, pero sigue siendo médico y sigue siendo positivo y que es un médico real. Tú no tienes una forma tangible para decir este médico está actualizado o no.
+
+ ¿Cómo vas a poder hacerlo con las valoraciones de los mismos clientes? Doctor normalmente lo que presenta son medicamentos que, por ejemplo, ya están dados de baja. De hecho, hay una consulta, ¿conoce el doctor Ryan? Ahí están como los médicos valorados. Ah, justo. O sea, es lo que te digo, ahí entra un tema de valoración porque no vas a poder de una forma legal decir si el médico es actualizado o no.
+
+ A lo mejor es el filtro que ya está en otros lugares. Como evaluar.
+
+58:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Justo, aunque pareciera que nos sumamos a otro tema, son este tipo de ideas que también estamos tomando notas en lo que llamamos nuestro parking lot, porque en efecto nos van a ir sumando para completar distintas experiencia que queremos. Entonces, este tipo de están padrísimos.
+
+58:35 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Tienes que considerar el o la silencio de los públicos, o sea, está claro.
+
+58:46 - Unidentified Speaker
+Bueno.
+
+58:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Lo que vamos a hablar, lo que vamos a hablar, o sea, con los que ya tienen una idea.
+
+59:00 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Doctoras. Exacto.
+
+59:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Eso sería ideal para el arranque, para ya tener como una base confiable de doctores, pero también tenemos que dar la opción de que pues cualquiera se pueda meter, pero pues pasando en evaluación.
+
+59:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Porque igual va a pasar con los mismos estudios de pero no necesariamente quiere decir que sean de calidad. Ahora, también siempre, al final, cada quien cuenta con lo que fue en la feria, ¿no? Yo en lo personal, yo he tenido el 80% de los dentistas con los que yo he ido, desde que llegué a Ciudad de México, me ha ido mal, ¿no? Pues, hay gente que me los ha recomendado ¿No? O igual pues Cris va con el que le llevaban de niña ¿O no?
+
+
+
+59:58 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+O sea pero pues le funciona ¿No?
+
+1:00:01 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Claro. No está actualizado pero bueno.
+
+1:00:03 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No antes yo no creo que estén actualizados porque los continuados.
+
+1:00:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Están trayendo algo bien interesante a la mesa. Una cosa es, pues al fin y de cuentas, cómo llevar al usuario en general, pero la otra es todo lo que podemos hacer de nuestro lado para darle, número uno, confiabilidad, número dos, credibilidad, número tres, de nuestro lado, también todo lo que asegurar que la experiencia sea la mejor posible, pero siempre pues con esta apertura que dicen, ¿no? Que puede haber alguien que simplemente no lo vea bien o que incluso no te guste como te habló o te explicó el doctor y por eso ya te avientes ya la super queja, ¿no?
+
+ Pero en efecto, si es bien importante que demos esta visibilidad que ustedes comentan al usuario en cuanto a los rankings, en cuanto a los comentarios y los filtros que comentan que ella es un buen este que estamos como tratando de moderar la situación en el sentido de oye revisar que esté en otras plataformas y cómo estar en otras plataformas no para también saber si abro nuevas puertas entonces pues está bien bien interesante y y vayámonos con esa apertura no de aunque tratemos de cerrar todas esas brechitas de todos esos gaps a final de cuentas puede haber una excepción de usuario que diga no me fue muy bien no y va a pasar, ¿Vale?
+
+
+
+1:01:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Y qué va a pasar, por ejemplo, si un cliente viene con esta queja, ¿No? O sea, de fue el peor médico del mundo, no sé qué, la devolución del dinero, por ejemplo, ahí es, sería raro, porque cómo evalúas, por ejemplo, un psicólogo, ¿No? No me gustó la terapia, por ejemplo, le devuelvan el dinero, no sé. Pensando en que existen estos clientes. No funciona así. Creo, sí, por ejemplo, va que estuvo mal, no sé qué, devuelvenme el dinero.
+
+ O sea, si tendríamos que tener como también filtro hacia el cliente.
+
+1:02:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, términos y condiciones.
+
+1:02:11 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, creo que hay un tema de responsabilidad por negligencia.
+
+1:02:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿No? Porque ahí es otra cosa.
+
+1:02:19 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Yo me acuerdo que, por ejemplo, pues, no me gustó la consulta, o no me gustó, como me habló, No, o sea, ¿Sabes por qué no puedes grabar las computas?
+
+1:02:32 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+No, pero eso es demostrarlo porque es una receta. Sí, pero es un truco, ¿No?
+
+1:02:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+O sea, en el caso, por ejemplo, en el caso de una emergencia, entran las responsabilidades que que exactamente que que lleva cualquier médico, ¿No?
+
+1:02:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, por eso es que eso sí, o sea, por ejemplo, hay de las No, ilegal. O sea, sí o sí, en todo ese proceso, el suelto por ese proyecto tiene que ir 100% de la mano legal.
+
+1:03:05 - Unidentified Speaker
+¿Por qué?
+
+1:03:05 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Porque si justifican la inteligencia médica, no van a caer con nosotros, van a caer con el médico. Y lo que va a decir legal, ya lo dije un poco para los servicios, es para ti poder dar cualquier tipo de servicio, aunque tú no lo, o sea, yo no lo vendo. No solo como una plataforma, el que da ese servicio tiene que tener todos los permisos, al pie de la letra, tiene que tener toda la documentación, porque cualquier tema de violencia de sequeja, que haya negligencia, que se hayan equivocado en lo que haya sido, el respaldo lo tiene que dar el que está proyeguiendo esa decisión.
+
+ ¿Y si te acuerdas si yo intenté meter un círculo? Sí, no nos dejaron, pero justo este proyecto, por eso es de ser tenemos que ver cómo sí, pero legal nos tiene que decir qué se necesita. Así es el punto como que el punto principal que mencionó Jesús fue esto. Es que el tema con eso es que alguien se va a quejar, no lo va a gustar, y entonces va a caer sobre nosotros. Siento que va a pasar igual acá.
+
+ O sea, alguien. Justo por eso tenemos que definir en el modelo. Porque realmente tú lo que estás dando es un modelo de intermediación. La plataforma para que alguien de la plataforma para que alguien de la consulta, si existe la queja, es contraese consulta, si existe la queja, es contraese consulta, si existe la queja, es contraese alguien nosotros, por eso es muy alguien nosotros, por eso es muy alguien nosotros, por eso es muy importante en todo esto, para ver como importante en todo esto, para ver como importante en todo esto, para ver como nosotros justo solo cumplimos de nosotros solo cumplimos de nosotros solo cumplimos de interpretación, no nos hacemos interpretación, no nos hacemos interpretación, no nos hacemos responsables de porque si no va a ser un responsables de porque si no va a ser un responsables de porque si no va a ser un problema legal, porque se complica.
+
+
+
+1:04:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+No, y de hecho, y y eso yo creo que no sé si entra en o que o sea que vamos a aceptar y que no vamos a aceptar ¿No? Yo creo por ejemplo que habrá gente que cree que la homeopatía funciona y habrá gente que no y habrá gente también que cree en el ¿Cómo se llaman los que no tocan? Reiki. Reiki y otros que no.
+
+1:05:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Y yo no sé si queremos que se suba aquí un que sea tradicional. Ajá. Porque es meternos con temas como más. Holísticos. Holísticos, pues, acabar en muchas cosas. Y también lo digo porque intenté subir un lugar de tarot. Y leonismo. Y tampoco es nada que sea considerado milagro. No necesariamente milagro lo consideran la crema reductora, sino algo que científicamente no está probado.
+
+1:05:59 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Y creo que por eso sí nos regresamos un poquito a lo primerito que dijimos, ¿no? ¿Realmente qué queremos habilitar? Tenemos muy claro que si bien es integral, ¿no? Tiene que ser una solución integral justo con ese respaldo científico, con todo este marco de alegariedad y demás, y que también es bien padre detenernos en los supuestos que estamos dando, dando por hecho, ¿no? Porque a lo mejor estamos abriendo muchas cosas desde experiencia, desde lo que ya nos dijeron de otras cosas o de otros intentos que hicimos para subir o no.
+
+ Pero justo creo que todos estos supuestos que estamos dando tecnología de viabilidad de llegar en algún punto cuando tengamos un poco más de la propuesta. En efecto, se van a tener que subir todas esas áreas a decirnos, ¿sabes qué? Suena bien padre, pero esto si no entra, ¿no? O en esta parte se conflictúa con B, con C. Pero reitero, qué bueno que esto entró en la mesa porque ya son preguntas que nos llevamos para siguientes fases de todo este modelo de Azure.
+
+ ¿Vale? Entonces creo que cosas que en general estamos dando, dando por hecho o que estamos pues haciendo como, como dando por cierto o en supuestos, es toda esta parte legal, la parte tecnológica, la parte de infraestructura y aparte del personal capacitado, ¿No? Entonces son cosillas que ahorita no nos vamos a preocupar en el sentido de vamos a enfocarnos en queremos cubrir lo demás. Ahora, básicamente ya se nos está acabando la sesión, pero antes de acabar ya quisiera que nos fuéramos a la siguiente parte del board.
+
+ Ya pensamos un poquito y ya generamos cierto norte y estamos muy adineados en qué queremos, en cómo lo vemos, etc. Hablemos un poquito de las necesidades de nuestro usuario. Para esto lo que vamos a llenar es qué necesita realmente resolver el usuario que ya lo tienen un poco digerido con otros post-its, en qué momento aparece esta necesidad que algunos ya han planteado, no simplemente o con urgencia o con el seguimiento médico y etcétera.
+
+ Poner ahí ya cosas muy puntuales que han citado de qué hacer para resolverlo, oye James no me resuelve, voy a decir mi recurro a doctora, puntuarlo ahí. De toda su experiencia que han hablado y demás, con qué fricciones se han encontrado a lo largo de estas alternativas para cubrir la necesidad. Para ustedes, al momento de elegir un servicio, ¿qué les generó esa confianza para utilizarlo? Independientemente de si salió bien o mal, ¿qué les generó esa confianza?
+
+ Y aquí hay dos bien, bien, bien interesantes que sí me gustaría que contesten desde ese conocimiento que ya tenemos de usuario. Evaluando toda esta necesidad y demás, ¿qué usuarios o segmentos ven prioritarios a atender? ¿No? Me queda un poquito claro por lo que habían de si es accesible, pues a lo mejor estamos hablando de un media-baja, no lo sé. Ahí sería importante puntualizarlo. ¿Y qué evidencia tenemos justamente para decir esto es lo que queremos atacar o esto es a los usuarios que vamos dirigidos?
+
+ ¿Vale? La misma dinámica, ya saben, eligen sus postings, y tenemos básicamente diez minutitos, ¿Va?
+
+1:09:41 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero yo aquí les voy, les voy ofrendando.
+
+1:09:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, nos va dando postings y vamos sacando de cosas. Y aquí lo ponen.
+
+1:10:08 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+doscientos pesos por esperarte. Intensos. No, no, no, está lo más fácil de aquí. Está el cuadro, pero está en James. Ya, ya lo mirás, porque luego, como tú dices, habilidad. Sí, sí, sí, Gracias. Gracias. Es así, ya me lo pegué. Yo sigo comentando, entonces, eh, eso es. Sí, sí, sí, sí. Focos Music. ¿En qué momento aparecen las necesidades? Entonces, ¿qué pasa? Que te orilla a decir, necesito buscar este servicio, ¿no?
+
+
+
+1:13:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Por ejemplo, yo le comentaba, yo no he tenido la mejor experiencia Entonces, ¿en qué momento aparece esa necesidad? Puede ser una urgencia, puede ser simplemente, oye, me acordé que me faltan mis estudios de seguimiento, de wherever, ¿dónde me los hacen en tanto tiempo? O algún proceso.
+
+1:13:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Necesitar ese tipo de situaciones en las que pueda aparecer esa necesidad.
+
+1:13:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+y protecto a los más vivos.
+
+1:14:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+para el suelo y un supuesto de cosa y no Y nos abrieron los ojos. Y nos abrieron los ojos.
+
+1:15:20 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, ahí, por ejemplo, en los segmentos de usuario, incluye experience, empezar en su edad, en su género, un poquillo de error, entonces, mamá, papá, cuestiones de ese tipo, estaría bien, pero no quiero detallarlos, ¿vale?
+
+1:15:55 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Sí, o sea, si ya tenemos el ¿Cómo estás? Muy bien. ¿Cómo se llama? Sí, pero muy privada. O sea, que teníamos que ir a la compra de vino. ¿Qué? ¿Qué? Complementación respuesta.
+
+1:18:48 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Estás listo? Bueno, pues ya se nos acabó el para poder determinar los... Esa parte de las necesidades de nuestro usuario que estamos contemplando. Si no han terminado, dense chance de determinarlo para que podamos tener la mayor cantidad de insights posibles y detectar patrones lo mejor posible. ¿Qué sigue después? Claramente no hemos terminado esta parte de Discovery. Todavía nos falta irnos a hacer como un mapa de oportunidad bien consciente que se va a traducir en un Service Blueprint.
+
+ El Service Blueprint tiene la intención de no solamente decir, oye, queremos habilitar consultas médicas presenciales en línea y demás, ¿no? Sino justo comenzar a tratar de responder preguntas de, oye, cómo lo vamos a monetizar, ¿no? A nivel backstage, ¿qué debería de estar ocurriendo? A nivel tecnología, ¿qué vemos de primera mano que se involucra? ¿Ya tenemos o no tenemos proveedores de este tipo?
+
+ ¿Qué? Y comenzar a identificar todos los actores alrededor de cada una de esas oportunidades, ¿vale? Entonces, ese encargo que terminen justamente las necesidades del usuario para que no lo haya hecho. La siguiente sesión. Les vamos a traer justo un resumen y ya muy, muy puesto en una celebración. ¿Qué onda con nuestro North Star? ¿Qué onda con las necesidades de usuario que queremos cubrir para irnos directamente a el Service Design Blueprint?
+
+ ¿Vale? Por ahí Alex nos va a ayudar a agendar esa sesión. Me gustaría que como hoy que vinieron así, con toda la disponibilidad, con toda la pieza, de participar con todas sus ideas. Así lleguemos a la siguiente. Repasen sus notas. El board sigue disponible. Y pues sobre este mismo board vamos a seguir trabajando.
+
+1:21:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Vale?
+
+1:21:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Y para aprovechar la disponibilidad de todos, podemos de una vez acordar una nueva ventana para la situación. La idea es que tratemos de darles no más del jueves, siendo hoy martes. Nos volvamos a ver.
+
+1:22:09 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Mañana a la misma hora pues. Los comentarios de Rafa Fornos.
+
+1:22:15 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Esos están con el niño.
+
+1:22:17 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ay, es que usamos su cuenta, Ana. Pero sí tenemos.
+
+1:22:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Lo que es su cuenta. Por dos.
+
+1:22:25 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Por dos.
+
+1:22:26 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Ah, o sea, los comentarios de Ana son los comentarios de ¿Puedes irte de hecho a ponerle de sellitos?
+
+1:22:37 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ya ya vemos quién salir como el más afeliciado.
+
+1:22:43 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+¿Va? Entonces. ¿Quisieran continuar mañana? Sí.
+
+1:22:47 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Organizamos la cura, ¿No?
+
+1:22:49 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Para cada año.
+
+1:22:51 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Va. O sea, ¿Qué falta? ¿Qué falta después de terminar de darle forma a los Alineándose en cuál debe ser el primer entregable. Y otra cosa.
+
+1:23:06 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Sí, después de esto, Ana, justo vamos a hacer, vamos a mapear el servicio como paso a paso, entender un poco de todas estas oportunidades que ya detectamos que necesitamos realmente para poder cubrirlo. De ahí vamos a irnos a definir, como dice Alex, el MVP. Y también entender cómo se comportan las distintas prioridades, las oportunidades, cómo las priorizamos para que entren en el VIP, ¿Vale? Eso es lo que nos falta.
+
+ Entonces mañana ya no es tan, tan aspiraciones, sino va a ser más detallecha y que ahora sí cada uno desde sus frentes traiga todo ese insight. No sé si hay chance o si tenemos aquí a las a los actores indicados que nos puedan dar dando un poco de guía a nivel el marco legal y a nivel tecnología si estamos o no.
+
+1:24:13 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Creo que a nivel ni a nivel tecnología ni a nivel legal vamos a ponernos por ahora una barrera.
+
+1:24:22 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Ah ok. Más bien ahorita es algo. Va. Que es una parte importante por el tipo de servicios de los que estamos hablando. Y la parte tecnológica, la idea es tratar de reutilizar lo más de que lo que ya tenemos la idea tecnológicamente montado del marco. Entonces, sí vamos a tener que hacer algunas adecuaciones, pero basados en todo lo que ya tenemos hecho.
+
+1:24:50 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Tal vez está negando que viene un que nos empezáramos a traer en algunas cuestiones ya de muy detalladas a las que todavía no llegamos. Tal vez. Pero es que si no nos damos sus cosas, como primero empezamos a pelotear, después podemos definir algo que al final no podemos hacer porque no los. Sí, o el riesgo también es matar algo que podría ser muy bueno, aunque no lo estemos, este, con legal como, pero vamos a buscar algo.
+
+
+
+1:25:21 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Yo, yo, por ejemplo, que le ganó si lo encontríamos. Vamos a buscar a Julián ¿No? Creo que le ganó podrían entrar a la madre. Sabemos que como estamos ahorita eso no?
+
+1:25:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Porque ya lo hemos sentados y nos han dicho que no es más hecho.
+
+1:25:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+¿Qué tendríamos? Para que sí. O sea, si hay. Es que yo creo que van a tener que hacer esta nueva razón social. Yo también creo. No vamos a poder salir con como si no tanto y ¿Cómo no? Porque dime y plantárselo eso ¿No? Como parte de lo que tenemos actualmente, sino como no, ¿Cómo le ayudamos? Para que sí, con eso contemplar sí. Justo. En el cuestionar hay que arreglar ciertas cosas, o. O tener permisos, por ejemplo, como empresa, la contratación.
+
+
+
+1:26:16 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+¿Me ayudas a subirlo entonces?
+
+1:26:18 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Sí, sí, Yo puse a las seis, la sesión que tengo preparada de conocimiento.
+
+1:26:29 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Pero si vienes la muevo entonces.
+
+1:26:33 - Conference Room (Jose Alberto Montoya Santander) - Speaker 3
+Pues si la podemos adelantar mejor.
+
+1:26:38 - Conference Room (Jose Alberto Montoya Santander) - Speaker 2
+Es que yo estoy preocupada. Si no la muevo yo puedo. Gracias a todos.
+
+1:26:53 - Conference Room (Jose Alberto Montoya Santander) - Speaker 1
+Nos vemos mañana.

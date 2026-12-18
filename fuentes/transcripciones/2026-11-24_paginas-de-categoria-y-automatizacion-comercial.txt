@@ -1,0 +1,366 @@
+Páginas de categoría y automatización comercial
+Tue, Nov 24, 2026
+
+0:00 - Jessica Tavira
+como mujer. Hombre. Niños. Bebés. Y procurar que esté como con algún descuento o algo. Vaya. Y algo acá. Acá la intención es que posiciones otras que con promociones. No, o sea, si tengo relojes en descuento, relojes puede vivir aquí. No, o puede vivir también acá, pero estas sí o sí tienen que ser accesos con descuento o con alguna promo buena de tarjetas. Va. Este tiene que ser o el más de lo que buscas o lo más top de moda que queramos posicionar, pero dentro de toda esta categoría y tienen que ser productos.
+
+ ¿Vale? Y aquí pues ya se pueden jugar con los Instance. Aquí no todos tienen que estar justos, se los estoy poniendo. Porque para tener como que el gran machote de este, de CYP ¿No? O sea, mejor si ya tengo este que busco y más visto no me conviene acá, porque no me conviene. Me conviene seguir con tiendas o con marcas oficiales que sepa que tenga. No tiene que ser necesariamente todo. Y luego ya entramos a un grid de productos de no más de 20 productos.
+
+ Que sean o de los más destacados, o de lo que más vendemos, o de lo que queremos promocionar. Y seguiría la regla que ya habíamos establecido Beto, que solo puede estar en primer lugar en la promo exclusive. Y se puede tener un patrocinado en ese mismo row, pero tiene que estar en un tercer lugar para que no estén chocando. Vale. Ok. Y luego ya podemos cerrar otra vez con Einstein, que en el caso de moda lo que usan mucho es complementa tu estilo, no?
+
+ O clientes que vieron esto también están viendo esto. Y por último, y que siempre dejan, es esta recomendación de volver a comprar en cualquiera de esas categorías. Vale. Ahora, qué tendré que estar pasando si yo entro? Esto es como la de moda en general. Si yo era general de moda. Ajá. Sí. Voy a poner moda nivel 1 para que se haga sentido con el Excel, vale? Moda nivel 1. Vámonos a moda. Nivel 2.
+
+ Y vamos a tomar como ejemplo. Moda nivel 2, lo que hay para mujer. Para que lleguemos a zapatos, yo tengo un pinche trauma con los zapatos. En este lo que tendré que Si ustedes ven. Mujer chan chan ch Nivel 1 es este de moda. Nivel 2 es este que estamos diciendo vamos a hacer el de mujer. ¿Qué hay aquí en mujer? Mujer tiene conjuntos, disfraces, jerseys, ropa deportiva, ropa en general, ropa interior.
+
+ Tiene medias, corpiños, tops. Ah no, eso ya media, eso ya no. Tiene uniformes, nos quedamos hasta uniformes. Entonces, ¿Qué tendría que estar pasando? Este tiene que cambiar a mujer. Y tendremos que posicionar aquí, o las principales o las que queremos mover, no necesariamente llenar de azote. Normalmente en mujer son muy buscados los zapatos literalmente. Y vamos a poner fajas nada más porque corresponden a Aquí pues hay que hacer el cambio de acuerdo al árbol y aquí, por ejemplo, si yo estoy en mujer en específico, ya no me sirve.
+
+ Tendré que elegir entre estos dos para recomendar el siguiente nivel de lo que veíamos, no, que son todas estas de este ¿Cómo se llama? De ropa deportiva, ropa interior, tras, tras, tras. Ya como yo he visto en el comportamiento, normalmente en el primer nivel se quedan con las imágenes. En el segundo nivel se quedan con los botones. ¿Por qué? Porque se vuelve más específico. Y aquí podemos seguir conservando este, pero ya muy acotado a mujer.
+
+ Y luego todo el grid. Vale. Y ya sin mujer. Aquí voy a poner que ropa deportiva. Esto ya es muy específico, esto incluso ya se convierte como en un facet o en un filtro. Si yo diera click a esto o vamos a irnos a nivel de zapatos de mujer. Aquí es más, pudiéramos tener este banner o no. Yo digo que lo dejemos, Por si hay alguna promo interesante para mujer, pero de nivel 2.
+
+6:24 - Jose Alberto Montoya Santander
+Pudieras mejor quitemos y dejemos algo que sea más rápido de entender que ya avanzaste el nivel 2.
+
+6:33 - Jessica Tavira
+Podríamos seguir jugando con los carruseles, con las marcas, con los Y entonces el siguiente nivel que tengo. Son zapatos. Aquí ya lo que pasa es que este en automático. De zapatos se está convirtiendo en un PDP. Entonces. Este cómo tiene que cambiar? Tiene que cambiar de esta manera. De darnos esas opciones. Se tiene que ir a decir el número de resultados o que estás viendo justamente zapatos de mujer, porque esto no es una búsqueda directa, podríamos poner resultados.
+
+ Para zapatos de mujer. Aquí tendré que supercambiar el árbol de acuerdo a lo que hemos visto. Aquí, por ejemplo, pues ya dijimos que esto no se volamos. Aquí ya pudiéramos volarnos este también porque ya entraste algo muy, muy específico. Sí podemos dejar marcas o tiendas oficiales porque sí siguen existiendo. Que yo más que tiendas ya me quedaría con marcas para como filtro porque la intención es que se haga más específica tu búsqueda.
+
+ Este, por ejemplo, ya se tendría que ir. Pudiéramos dejarlo más visto marcas destacadas. Y ya voy a los productos que justo correspondan a zapatos de mujer que estamos posicionando. Y así tendrían que haberse Y ya dependería, por ejemplo, si yo le doy a estos, tendré que irse a un store page o a algo de más o a la PDP con zapatos que cumplan el criterio de esta marca.
+
+9:31 - Jose Alberto Montoya Santander
+Levantamos PLP y PDP o nos quedamos solamente con los niveles del CLP.
+
+9:38 - Jessica Tavira
+No, yo en este veramente los niveles Beto.
+
+9:41 - Jose Alberto Montoya Santander
+Vale.
+
+9:42 - Jessica Tavira
+entonces Y así entonces se tendrían que comportar o así es como.
+
+9:46 - Jose Alberto Montoya Santander
+Si nuestra recomendación para cómo se deberían de estar distribuyendo los niveles con los componentes que ya tenemos hechos del CLP general. A ver, ahora yo tengo duda con el tema de los filtros laterales. Es cómo funciona en el nivel 1, el nivel 2 y en el nivel 3.
+
+10:06 - Jessica Tavira
+Es que te va. En el nivel uno realmente no existen. Estos no existen.
+
+10:13 - Jose Alberto Montoya Santander
+Ok, entonces podríamos quitarlos, no todos.
+
+10:17 - Jose Alberto Montoya Santander
+Sólo existe este árbol.
+
+10:19 - Jessica Tavira
+Existen ya a partir del nivel 2. Y en este nivel 2, justamente. O sea, ya después poner no hay mayor mayor tema. Vale que aquí, como todavía tengo muchos productos si es todo de mujer y los filtros recomendados son el poder regresar a la categoría, el poder tener los precios. Podemos hablar más que de marcas, de tiempos de entrega. Y listo, o sea, marca se queda básicamente a este nivel y ya cuando llego al detalle por de zapatos.
+
+ Ahí si ya puedo meter marca, material, talla y cosas de ese tipo. Así es como se ven. O sea, dependiendo del nivel es la generalidad de filtros que tienes. Aquí como todavía tienes todo un universo de zapatos, fajas, ropa deportiva y demás. Los filtros que pongas como bien dices que sean más generales, de precios, entrega, que sí puedan compartir los productos. Literalmente son los que comparten los productos, va.
+
+
+
+11:50 - Jose Alberto Montoya Santander
+Oye y en el árbol podemos ver esos facets que comparten los productos o eso?
+
+11:57 - Jessica Tavira
+Yo vamos a tener que tomar literal yo lo que he hecho para poder vestir con el señor Chet GPT es ver un poco o lo pongo a comparar o que vea que tiene este que tiene el marketplace y lo único que sí podemos documentar como reggae es que dependiendo el nivel es que se vuelven más específicos los filtros literarios se hacen los realidad de este veto. ¿Por qué no tenemos un catálogo de filtros?
+
+12:29 - Jose Alberto Montoya Santander
+La maravillosa sugerencia de cómo deberían de estarse ocupando, no?
+
+12:33 - Jessica Tavira
+Literalmente esto lo único que tiene son los niveles del 1 al 5 y modo, como les dije, llega el 3, pero hay otro como autos. Si no me equivoco, que llega el 4 en algunos a 5. Mira, ve, llega el 4. Por eso los casos que estoy ahí como. Como eligiendo y que les propongo que hagamos.
+
+12:57 - Jose Alberto Montoya Santander
+Y ahí, por ejemplo, a ese nivel 4, la sugerencia de nuestro lado es que llegue el usuario a ese nivel de profundidad o nosotros dejamos claro que llega hasta el tercero y lo demás es PNP.
+
+13:11 - Jessica Tavira
+Y así se comportan hasta el nivel 3. En efecto, porque el resto ya es o PNP o refinamiento puro. Y el único caso que sí pudiéramos proveer es en el CDP que tenga este comportamiento de nivel 4 es en autos. Y si no me equivoco es en tecnología. O en estos, por ejemplo, que sí se vuelve un filtro como muy específico y si hay más de un producto para poder construir ACDP.
+
+13:48 - Jose Alberto Montoya Santander
+Ok, y ahí también con los nuestros mismos componentes hacer la sugerencia de cómo deben de cómo debe de vivir ese nivel 4.
+
+13:58 - Jessica Tavira
+Si normalmente el nivel 4 Beto. Se utilizan estos. Si me imagino. Para el primer nivel, lo que les digo está muy usado este este, incluso se puede utilizar en un nivel 2. 2 cuando existen hasta 4. Y este puede ser de 3 a 4. Vale.
+
+14:36 - Jose Alberto Montoya Santander
+Ok.
+
+14:40 - Jessica Tavira
+Entonces, lo que yo les proponía es, déjenme, les dejo bien planchada el caso con las categorías y demás de moda. Y ya si quieren, me van a ayudar. O sea, ya con ese ejemplo en específico que les sirva para las demás. Les doy ahorita. Quieren todo el acceso, quieren ya digerido por chat, GPT, text talk. Cualquiera de las dos está bien. Ustedes me dicen para dejárselos aquí en cada una de las secciones.
+
+ Y la realidad es que las más pesadas son tecnología, bebés y moda.
+
+15:23 - Jose Alberto Montoya Santander
+Dividamos esas entre nosotros.
+
+15:25 - Jessica Tavira
+Bueno, pues si quieren yo me quedo con moda. Cualquiera es tuyo Jeremy, ¿Qué quieres Beto? ¿Hogar, farmacia o bebé? Belleza.
+
+15:58 - Jose Alberto Montoya Santander
+Hogar.
+
+15:59 - Unidentified Speaker
+Farmacia o belleza, Jeremy.
+
+16:05 - Alan Jeremy Jasso Vargas
+Belleza.
+
+16:06 - Jessica Tavira
+Y ya conforme vayamos acabando, nos discutimos el aulete, ¿les parece? Sí. Entonces, Jeremy, Jeremy. Jessica. Beto. Beto. Es mando. Número uno aquí en iPod, el Excel, denme dos. ¿Cuál clase señora? Sí, sí sabemos. Por favor. A veces es que es interna, que confunden PLP con CDP y a todo en CYP hasta el home. Pero bueno, ya tienen el documento. Lo que decía Beto que a mí me ayudó mucho en chat y pitió hace rato para vestir.
+
+ Y que creo que igual ya está todo, sabes Jeremy, no lo sé. Es este, ay carijo. Agarro como los componentes muy específicos, ¿no? Las agrupaciones, el link a section y le digo Ah ok, tengo este archivo de Excel, aquí necesito que plantees todo esto de nivel tal, con los nombres y ya va planchando ¿No? Yo mismo acá le voy diciendo toma esta categoría, dame imágenes, así asado ¿No? Aquí ojo, las imágenes que pongan en esta primera, que sean como muy, muy promocionales, muy aspiracionales, muy cómo se vería en tu casa o por qué debes tenerlo ¿No?
+
+ Que es lo que intentamos hacer aquí con Beto y Jeremy. Aquí, por ejemplo, moda cambia mucho por estación. Aquí está muy bien colores otoñales ¿No? Pero tecnología, por ejemplo, es más cómo se ven en tu casa. Ok. ¿No? Como que hacer ese, ese juego y creo que va a ser lo mismo con, con hogar ¿No? Cómo se va a ver en tu casa ya contextualizado. Nada más acuérdense pues de eso. Y pues ya, o sea, aquí, por ejemplo, con el vento literalmente yo bajé esta tecnología como que más específico porque estamos en el buen mes, no, pero lo pueden bajar a temporalidad o simplemente un color que sea muy de la categoría.
+
+ ¿Vale? ¿Vale? Llegamos con el tema del buen mes para quedar todos alineados Pues si quieres todo eso bajamos a buen mes, cerrado.
+
+19:13 - Jose Alberto Montoya Santander
+Y para que no presentemos chile mole y pozole y eso las distraiga de lo que necesitamos revisar.
+
+19:19 - Jessica Tavira
+Ay, ya con eso desmarcamos. Esto cambia por temporalidad. Bien hecho. Cerramos todo a buen mes. Pero si acuérdense de estas, que estas son como más este, estas grandes tienen que ser como más contextuales, sea chingada, bla, bla, bla. Y estas igual, digo, aquí no me obedeció, pero pues su intención era que tuvieran un otoñal, fondito muy como acotado. Muy ¿Para qué? Para que se vean muy distintas de estas que son pues de cartas de productos.
+
+ Ok. Y cuando le den la instrucción al chat GPT, porque ya me pasó. Primero diganle que atienda los Product Cards y luego ya atienda el de Fashion. Si no se confunde y hace una cosa muy padre. Muy rara. Y pues ya.
+
+20:07 - Unidentified Speaker
+Ok.
+
+20:07 - Jessica Tavira
+Pues entonces ya les dejé archivo. Si tienen dudas en ese archivo, escríbanme y nos subimos a resolver. De todas formas, me apuro para dejar ellas, yo más quiero posible, el ejemplo de moda. Ajá. Y que lo tengan de referencia, sobre todo para, pues como, cómo queda vestido esto, no que ya ahorita dimos las reglas, pero para que lo entendamos internamente. Y pues no nos agarren de bajada después. Si.
+
+ Va pues ahí me dicen. Y la versión, y la versión mobile o responsive. Ah, aquí están mira, de todas estas aquí está el responsive. ¿Qué pasa? Que todo esto, por ejemplo. Aquí deja de haber o deja de haber esta barra de navegación. Porque básicamente esta información se repite con esto. Entonces lo que haces es que básicamente con esto sacas un sidebar donde muestra este árbol. Estas definitivamente se van, no se, no las vuelves a ver a menos que estresen Desco en tablet.
+
+ Vale. La otra, toda la parte de los filtros. Después como que del primer scroll o del primer cambio, o más bien cuando entras a la parte de productos, es cuando este tiene que aparecer estos filtros y convertirse en este sticky. Se va a este y queda este sticky cuando estás navegando en todo este grid. Y ya.
+
+21:51 - Jose Alberto Montoya Santander
+Ese es el gran ciencia Y con respecto a estas páginas, ¿será prudente que levantemos cómo se va a ver el contenido?
+
+22:02 - Jessica Tavira
+Yo creería que sí, Beto, pero primero enfoquémonos en resolverse en Desk. O no sé si quieran empezar por Mobile. Yo creo, o sea, yo voy en Desk porque creo que de ahí tomas mucho de esto y adaptas.
+
+22:17 - Jose Alberto Montoya Santander
+Sí, sí. No, y además. Si empezamos por Mobile o Desk.
+
+22:21 - Jessica Tavira
+Y además ya tenemos como muy resuelto o. ¿Cómo se comportan? ¿Me explico? Sí. Entonces, si eso hace sentido, pues démosle así. Es parece. Ok.
+
+22:36 - Unidentified Speaker
+Ok, pero ¿qué?
+
+22:38 - Jessica Tavira
+¿Armamos ambos entonces?
+
+22:40 - Unidentified Speaker
+Tanto Desk.
+
+22:41 - Jose Alberto Montoya Santander
+Empecemos por el Desk este Beto.
+
+22:45 - Jessica Tavira
+Empecemos por el Desk para poder hacer Touchpoint y revisar cómo los este resuelto. Y ya una vez que tengamos candadeados los desks, damos a, a mobile. Yo lo que les propongo es que si nos vayamos avisando para podernos, ay ya no sé ni dónde está la sesión. Que nos vayamos avisando sobre todo para que echemos ojo crítico a lo que está haciendo el otro y que estemos cerrados Y una vez que ya internamente, o sea, yo le digo, ¿saben qué?
+
+ Ya está moda. Échenle ojo. Si me dicen, ah, ya vamos a chequear los tres niveles. Ese es mi, mi goal para decir, ¿saben qué?
+
+23:35 - Jose Alberto Montoya Santander
+Este continúo con el responsive.
+
+23:37 - Unidentified Speaker
+De acuerdo.
+
+23:38 - Jessica Tavira
+¿Y eso hace sentido? Sí. Porque yo creo que lo que tiene los responsives que hiciste Beto, o que marcamos ahí, es Resolvimos mucho con Swipes este Jeremy, más que redistribuir. Y los grandes cambios de el mobile realmente son este. Ay carijo. Los grandes cambios en el mobile y de tablet son cómo se comporta el grid de las cars, porque ese sí cambia. Y cómo se comporta tanto esta cuestión de las categorías, y los filtros.
+
+ Por eso creo que si empezamos con Desk ya todo lo demás es ajustar incluso el mismo auto layout y hacerlo.
+
+24:26 - Unidentified Speaker
+Ok.
+
+24:27 - Unidentified Speaker
+Bueno.
+
+24:27 - Alan Jeremy Jasso Vargas
+Pero de todas maneras nos tenemos que esperar ¿No? A que tú soluciones eso de moda. Les dejo ahorita moda en lo antes posible.
+
+24:38 - Jessica Tavira
+Si se quieren ir arrancando arranca Como ustedes vean. Lo pueden hacer, no hay mayor tema, no les voy a decir a huevo esperense, pero si quieren o sea lo que yo les propongo es seas dejo resueltas, al menos a nivel copy, a nivel que entendamos cómo queda esta parte, cómo queda justamente esta parte, cómo se llaman, aunque no les deje imágenes finales. Va para que ustedes de ahí puedan resolver nada más.
+
+
+
+25:09 - Jose Alberto Montoya Santander
+¿Les parece?
+
+25:10 - Jessica Tavira
+Entonces, pues ahorita me arranco a eso. Ok. Ah, qué bueno.
+
+25:16 - Alan Jeremy Jasso Vargas
+Esto que vamos a hacer mañana lo presentamos, ¿verdad?
+
+25:21 - Jessica Tavira
+Sí, Jorge nos dijo que nos iba a confirmar ahora, pero pensamos en que se presenta mañana.
+
+25:30 - Alan Jeremy Jasso Vargas
+Así es de a mañana.
+
+25:33 - Jessica Tavira
+Ok. ¿Les parece?
+
+25:34 - Unidentified Speaker
+Sí.
+
+25:36 - Jessica Tavira
+Sí, me late también. ¿Y saben también qué me ha dado la impresión? Ah, creo que sí va a ser a las 10 de la mañana. Ya puso Jorge.
+
+25:52 - Alan Jeremy Jasso Vargas
+No, pero hay que revisar el login, ¿no?
+
+25:57 - Jessica Tavira
+No, pero puedo aportar en listas. Ah, login. Mira, consideremos porque ya sabes que a la vez se le ocurre preguntar. Que pudiera decirnos oigan ¿Y esto? Va. Entonces pensemos en qué es para mañana. Va ahorita ya meto presión a vestir esto con los nombres correctos de las categorías para que ustedes lo puedan tener y se puedan ir con todo lo demás. Va que va. Ok.
+
+26:25 - Jose Alberto Montoya Santander
+Sí, de acuerdo.
+
+26:27 - Jose Alberto Montoya Santander
+Pues ya.
+
+26:29 - Jessica Tavira
+les digo amigos, este seguimos en contacto. Y por ahí, no sé Jeremy, si estás listo para esta cuestión de login.
+
+26:38 - Alan Jeremy Jasso Vargas
+Sí, ahorita, de hecho antes de entrar a la sesión estuve revisando de nuevo el archivo. Eso le hace falta algunos ajustes, pero lo voy a trabajar en paralelo. Justo, justo.
+
+26:51 - Jessica Tavira
+Si quieres también lo que yo le digo ya está en moda, dale también a eso. Y si por algo también te atoras o es que no, pues. Tú sabes, ya no sé.
+
+27:06 - Jose Alberto Montoya Santander
+Ahí vemos cómo amortiguamos el chingadazo con Beto. Yo me llevo outlet entonces también para que liberemos a Jeremy y revise el login con calma.
+
+27:17 - Jessica Tavira
+Bueno, yo pongo ahí Beto y sus locuras. Te encanta autoatorarte Beto.
+
+27:23 - Jose Alberto Montoya Santander
+Sí, pues te distribuí.
+
+27:25 - Jessica Tavira
+Te encanta volver a tener una estrella con Ana.
+
+27:29 - Jose Alberto Montoya Santander
+¿Por qué si te da pánico? No, ya con esa señora ya.
+
+27:34 - Jessica Tavira
+Prefiero ya de lejecitos, la neta.
+
+27:36 - Jose Alberto Montoya Santander
+Guay es tu directora.
+
+27:38 - Jessica Tavira
+Sí, pues sí, ya sé. Pero bueno, seguimos en contacto. Nada más voy a comer este galleguito rápido para dejar el resueto moda. Y pues nos escribimos. ¿Les parece? Voy mandando el aviso ahí por Slack. Ya saben que primero uso WhatsApp, pero igual voy a tratar de dejárselos en Slack ¿Vale?
+
+28:02 - Unidentified Speaker
+Ok.
+
+28:02 - Jose Alberto Montoya Santander
+Gracias.
+
+28:03 - Jessica Tavira
+Y pues cualquier cosa, pues estamos en este barco amigos. Sí. Eso sí. Benditos tus componentes otra vez Beto ¿Y qué componentizaste?
+
+28:15 - Jose Alberto Montoya Santander
+Lo sigo viendo sueltos, pero bueno, ya habrá tiempo.
+
+28:19 - Jessica Tavira
+Porque señor Chachipita, sabe reconocerlas. O sea, yo fui a ver algunas cosas, pero si dice, ah, esto es esto, ok, ah, esto es esto, ok. Y ya. Pero bueno, vamos a darle amigos.
+
+28:35 - Jose Alberto Montoya Santander
+Dale muchachos, provecho.
+
+28:36 - Jessica Tavira
+Me avisan si pueden o este fin o el que sigue para que veamos a nuestro primer prospecto.
+
+28:44 - Jose Alberto Montoya Santander
+Yo preferiría que fuera el siguiente, pero ustedes díganme no tengo tema.
+
+28:49 - Jessica Tavira
+Sí, o sea, me dio esas opciones. Entonces, si quieren lo que han dado para el siguiente, nada más vayan avisando para poder decirle si sí o si no. Y nada, porque ya vi que somos mucho talento amigos.
+
+29:04 - Alan Jeremy Jasso Vargas
+Pues la verdad es que yo soy flexible. Entonces, en cualquier momento, pues avísenme.
+
+29:10 - Jessica Tavira
+Si gustan, entonces yo voy a plantear que sea para el 5 de diciembre. Igual este, bueno creo que así también me da chance de que, de que de este contexto, de que nos armamos una presentación cabrona de hasta donde podamos llegar y de que podamos hacer y pues que vendamos chido ¿Va?
+
+29:34 - Jessica Tavira
+Imagínate, sí.
+
+29:35 - Jessica Tavira
+Pues igual y mañana nos platicas más. Bueno, Spoiler nuestro primer de este psicología prospecto enfocada es en un el centro tratamiento del duelo para todas las edades. La nota es que si tienen un producto muy padre, si tienen relevancia en el estado, pero creo que podemos hacer mucho en ayudar a automatizar procesos de cara a citas, de cara a los reminders, de cara a métodos de pago, de cara a facturas, ¿No?
+
+ Porque el tema es que son varios doctores, manejan agenda varia y creo que también pudiéramos ayudarles un poquito con lo que hacía Jeremy, por ejemplo, de chatbot y demás. A desde él comenzar a perfilar un poquito para que no se llene de basura todo a quien haya su asistente, porque tienen una sola, una sola asistente. Y también tienen un tema en creación de contactos, que van muy lento con eso, justamente porque no han podido pues pagar más de eso.
+
+ Entonces creo que podemos entrar ayudándoles tanto a automatizar, como decirles a ver con inteligencia artificial y te puedo ofrecer un paquete de hasta tanto para que tú subas o te ayude a publicar y demás. Pero va más o menos por ahí. Va. Sí, va. Y yo ya los vendí como expertos y socios. Ya con eso.
+
+31:06 - Alan Jeremy Jasso Vargas
+Sí, pues sí. Hay una cosa que se llama NHN que nos puede ayudar a automatizar eso.
+
+31:14 - Unidentified Speaker
+Y pues.
+
+31:15 - Alan Jeremy Jasso Vargas
+Pues para agilizar puedo explicarles cómo se hacen las cosas y podemos. Este, pues avanzar. Entregar rápido.
+
+31:24 - Jessica Tavira
+Pues hagamos algo, ahorita saquemos esto. El viernes ven que normalmente es mediodía, si quieren nos juntamos para armar, para abrir fiarios yo un poquito más de qué onda con, con ellos. Con el cliente en general.
+
+31:39 - Unidentified Speaker
+Ajá.
+
+31:40 - Jessica Tavira
+Que nos pongamos de acuerdo en qué podemos ofrecerle para de ahí armarnos justamente esa presentación y poder llegar ahí 5 pues a venderles, explicarles ya bondades y demás. Y pues nada, a ver qué nos dicen. Yo lo que he visto que funciona mucho es de trabajar con este tipo de clientes, es trabajar por planes mensuales, trimestrales, semestrales o anuales. Justo para dejarles como algo muy hecho y muy corriendo ¿No?
+
+ Ok. Pero si quieren lo platicamos el viernes de mediodía y el sábado para que demos forma a esto, Vale. Pues bueno, vamos a darle amigos. Siempre un placer estar con ustedes.
+
+32:28 - Jose Alberto Montoya Santander
+Es n8n.io. Sí, lo voy a explorar.
+
+32:32 - Alan Jeremy Jasso Vargas
+Sí, nada más que está muy rara. O sea, para instalarlo.
+
+32:39 - Alan Jeremy Jasso Vargas
+O pagas.
+
+32:40 - Alan Jeremy Jasso Vargas
+Hay una cosa que se llama Self Hostess. O sea, hosteable. Es gratis eso, pero tienes que hostearla o tienes que ¿Cómo explicarlo? O sea, como que la herramienta la puedes alojar, ya sea en la nube, en una VPN tuya y te sale gratis ¿No? Ok. O la pagas, pero es muy cara. Yo la tengo alojada en un servidor y yo no la pago. Y ahí está la automatización del bot y otras cosas ahí que están. Pero pues les platico mañana cómo, cómo.
+
+
+
+33:23 - Alan Jeremy Jasso Vargas
+Bueno, en el camino.
+
+33:25 - Jessica Tavira
+Va, pues, Dania, que saquemos esta cosa y vamos viendo y vemos bien esas reuniones y también para contarles de nuestro otro prospecto. También está en el sector médico, pero este es más medicina interna, renta de ambulancias, transporte aéreo, justo para medicina crítica y cosas así. Y creo que tenemos una oportunidad interesante porque ahí también este es un sanatorio pequeño aquí en Toyuca Yurimi, pero si sería bueno que empiecen a tener este orden que hoy no tienen.
+
+ Hoy todo está como volando el proceso de facturación. Bueno, no se diga no la traza correcta de dónde quedan los insumos. Además, ese también es un tema. Pero sí pongámonos estas reuniones para que despiete y quemas y pues ya este, vayan buscando a Adán, va. Ok, me la toco. Sí, pero Andréa, decirle gracias, todavía pide IFA, pero ahora cobramos como consultoría.
+
+34:27 - Jose Alberto Montoya Santander
+Adiós. Y los tres estaría cagado.
+
+34:30 - Jessica Tavira
+Me decía, mira, esta es nuestra consultora. Este, ¿nos pasó algo como Iván? ¿Nos pasó el efecto Iván?
+
+34:37 - Unidentified Speaker
+Y pues no.
+
+34:40 - Jessica Tavira
+Pinche Iván, si no se lo dijo, pero ajá.
+
+34:44 - Jose Alberto Montoya Santander
+Nos están orillando, pues ni modo.
+
+34:47 - Jessica Tavira
+Pero bueno, vamos a Daríe. Ahí seguimos en contacto y pues nada, se avisan un ratito. Gracias por el apoyo y soporte emocional. Y porque con ustedes me siento como los músicos del Titanic.
+
+35:01 - Jose Alberto Montoya Santander
+Hasta el final, claro que sí.
+
+35:04 - Jessica Tavira
+Correcto, pues vamos a Daríe para comer algo, relajarnos y listo. Provechito. Provechito, amigos. Muy bien.

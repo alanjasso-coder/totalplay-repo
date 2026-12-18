@@ -1,0 +1,492 @@
+Workshop - Servicios
+Wed, Dec 2, 2026
+
+0:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Y ustedes qué tal la pasaron? ¿Ya se superacoplaron y todo?
+
+0:06 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Yo en el proceso. Esta es mi tercera semana. Por acá está Jeremy también en videollamada, por cierto. Hola, buenos días. Buenas tardes. ¿Será durante que nos conectemos?
+
+0:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, ¿No?
+
+0:24 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Este, tú nos puedes ayudar a proyectar lo del ¿Ya se me pasó ya?
+
+0:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, porque está corta.
+
+0:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No quisiera moverte, pero... Bueno, pues muchas gracias, Lulia, por este espacio.
+
+0:42 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Nos llevamos la tarea de hacer la investigación y benchmarking. Estuvo muy interesante. Encontramos varias cosas que van a estar súper útiles. Analizamos la matriz de de Sellers que nos compartiste. También Diego nos compartió un teaser de data de navegación, sólo del 1 y 2 de septiembre, pero nos da también un panorama de dónde está el flujo de navegación, hacia dónde se están haciendo más compras y demás.
+
+ Y Jeremy y Jessica nos ayudaron con el benchmarking. Entonces, Beto también se va a estar enterando de los resultados de esta investigación. Y ya nos estará retroalimentando respecto al sistema de diseño que tiene propuesto. Tengo un documento que te voy a compartir al final de la sesión. Aquí voy a anotar preguntas y algunas notas, pero bueno, a grandes rasgos que te queda compartir. Lo que entendemos por el módulo, o bueno, el apartado de servicios, es que estamos buscando optimizar la visibilidad de categorías secundarias, la información de producto, posicionar aquellos que tienen menor desempeño y pues dar a entender al usuario toda la gama de servicios que puede comprender desde servicios utilitarios, socios, salud, mascotas, etcétera.
+
+ Ya tenemos muy mapeado esto. Y pues acá nada más que hacer muy transparente, estuvimos platicando con Annabel que estuvimos ajustando esta sesión y asentar las prioridades. Sí nos pidió mantenerlo como en una prioridad secundaria, pero sí lo quiero avanzar, ¿no? O sea, quiero que los resultados de esta sesión, pues, los tengamos en marcha. Tal vez semanalmente tengamos puntos de contacto para ver qué hitos alcanzar y así.
+
+ OK.
+
+2:37 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Pero, pues, bueno, lo tenemos muy mapeado, ¿verdad?
+
+2:40 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, ahorita con productos de otras categorías estamos arreglando la navegación, pero yo estoy visibilizando que Estas mejoras también van a aplicar contigo. O sea, primero las tenemos que asentar en las otras categorías. OK. Y tomarlas como base para.
+
+2:57 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Bueno, y entonces también salen cosas que yo en el camino pueda ir ajustando y demás.
+
+3:03 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Exacto. Lo aplicando, ¿no? Exactamente, sí. Después de un diagnóstico de la experiencia de uso, encontramos que la CLP todavía no se siente como una landing donde te inspires y encuentres toda la información. Ya está como muy enlistado y no tiene estas jerarquías.
+
+3:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Como el banner, dentro del banner.
+
+3:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Exacto, sí.
+
+3:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Es que les digo que aquí, yo a lo mejor te voy a hablar de más, pero como las cosas van naciendo, como que se van integrando, no es una estrategia propia para. Entonces, pues, el vicio se empezó muy chiquito, fue creciendo y como que nos fuimos como integrando. Sí. Donde fuimos pudiendo, digo, conformar básicamente con tantos espacios en la misma en una familia de comunicación. Entonces, conforme hemos crecido, hemos ido como, sino una estrategia de.
+
+
+
+3:52 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Exacto. Y aparte hay necesidades muy específicas para este tipo de servicios, ¿no? Entonces, las mejoras que justo estamos trabajando en CLP, pues yo veo que va a atender este tema de jerarquía, de que ayude a la navegación de por celero, por categoría. También tenemos en marcha, por otro lado, con marketing, que hagan una categorización limpia, que eso va a impactar en todas las categorías.
+
+4:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Desde la misma categorización en la aplicación de cómo están también, cómo van a entrar ustedes.
+
+4:26 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No estamos entrando, pero sí estamos como empapados en el proceso, porque lo necesitamos también para las propuestas que estamos generando. Entonces, ya que eso está en marcha. Bueno, las PLPs tienen todavía están muy genéricos, o sea, no están tan personalizados de acuerdo a las necesidades de los servicios que se ofrecen. La PEP puede ser ambigua, por ejemplo, hay selectores de sucursales, pero no están jerarquizados por estado, ciudad y sucursal.
+
+ En algunos casos dice sucursal, por cierto algo Santa Fe y Pedregal y en otros en Puebla, Monterrey y otra cosa. Entonces hace falta esta categorización más jerarquizada. Lo que nos comentas de los procesos de redención que son muy diferentes, o sea, en algunos casos es por un código de correos, otros es se redime físicamente en la tienda, otros es a través de correo, pero muchas veces requiere soporte a través de WhatsApp, ¿no?
+
+ Sí. Este, luego, ah, bueno, la indicación de cobertura, hay más concentración en Ciudad de México, pero eso puede invisibilizar lo que en otros estados y pues nos interesa que los clientes puedan navegar y que encuentren qué servicios hay en su localidad más allá de la Ciudad de México y para eso lo de la jerarquía. Para eso identificamos cuatro ejes analíticos de benchmarking que ahorita Jessica y Jeremy nos van a platicar más de eso.
+
+ Uno es cómo mejorar el descubrimiento y los tickets. Nuestro referente en este caso es realidad como muy interesante, ¿no? Con Moods, si quieres ir con tus hijos o si quieres ir en pareja o planes solos, eso está súper interesante. Por otro lado, otro eje es la confianza del user y seller. Nuestros referentes Airbnb, de cómo se estandarizan los procesos para hacer la redención de tus compras, las políticas de cancelación, o sea, y tener mucha transparencia en lo que incluye cada producto.
+
+ Otro eje que nos interesa es la venta complementaria. Bueno, eso está sugerido. Ahí tenemos el ejemplo de despegar, donde puedes personalizar bundles de tu vuelo, más el transporte, más algún tour o algo así. Y se van armando sobre medida, ¿no? OK. Y el cuarto eje es la comparación y disponibilidad. Encontramos una plataforma que se llama Cluck y que tiene, pues, como mucha transparencia en cuanto a las variantes de fecha, paquetes, fechas disponibles por calendario, etcétera.
+
+ Y entonces ahí ya le dejo la palabra a Jessica y a Jeremy para que nos muestren los hallazgos desglosados de este benchmarking. Bueno, y antes nada más para consolidar unas cosas de las métricas que me compartió Diego, pues está interesante que son aproximadamente 1700 clics en los días, el 1 y 2 de septiembre. Casi todo se concentra hacia cine, o sea, es como el 70 por ciento del gráfico. Pero hay otras categorías que están interesantes, como el Acuario Michín o el Bioparque, que tienen interacciones relevantes, ¿no?
+
+ Este. Pero si te das cuenta, está todo enfocado en entretenimiento. Ajá, exacto. Exacto. Y hay otras que tienen como necesidades más específicas, ¿no? La mayoría de los usuarios, bueno, estos datos son de la app, pero los estamos tomando como referencia del tráfico, de cómo se comporta la gente. Este, de la app, pues la mayoría son usuarios de Android con celulares de gama media y un pequeño porcentaje es de Apple, iOS, pero celulares de gama alta.
+
+ Tenemos una muy alta concentración de tráfico en Ciudad de México y Estado de México. O sea, tienen como el 60% del tráfico, pero en Jalisco y Puebla, y Nuevo León, también hay rangos que van entre el cinco y siete punto cinco por ciento.
+
+8:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Es que en quince años tenemos en Monterrey, en Guadalajara, y recientemente en Puebla. Ya.
+
+8:38 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Por los que se concentran. Entonces se agrupa también en este tema de de experiencias. Sí, justo. Este, y justo los productos más, este, cliqueados, fueron el combo, ahí sí, este, pues sí, justo combos de dulces, etcétera. Pero pues hay otras cosas que estaría interesante posicionar. Y ahora sí, ya después de este contexto, le dejo a Farah Brayes y Jeremy.
+
+9:05 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Creo que con este punto de partida que nos dio Jorge y con los competidores, que no son directamente nuestros competidores, a cómo enfocamos todo esto es, no nos fuimos buscando quién tiene el mejor landing, sino más bien sumarnos a la experiencia. Esto quiere decir que para sumarnos a la experiencia, nos enfocamos en ver qué hacen todos ellos de manera distinta en cuanto a parte del descubrimiento del producto, en cuanto a cómo generan confianza con el usuario.
+
+ Y finalmente, cómo hacen que, aunque algunos de ellos son plataformas que alojan a terceros, aún así decidas ir ahí a comprar porque ya sabes que tienes cierta garantía. Y creo que eso me ha traído que al final de cuentas queremos traernos a nuestro marketplace. Con este contexto entendemos que todo el Play Shop tiene un gran reto por delante, ya que no está enfocado en una sola categoría de experiencias y servicios, sino reúne que tienen tantos distintos modelos de compra y redacción, también por eso la elección de los competidores que analizamos.
+
+ Y bueno, hay algo bien interesante que pues hoy en día la experiencia que tenemos no hace tan evidente esta compra o cómo se utiliza o cómo o qué va a suceder después del pago porque justo está muy pensado para la naturaleza del marketplace, pero olvida mucho el en esta vertical que tiene un comportamiento pues muy distinto, ¿no? Entonces, con todo esto, pues, nos damos cuenta que el gran aprendizaje es que tenemos que diseñar una vertical comercial, más que solamente reorganizar una categoría, ¿no?
+
+ Por todo esto que habla. ¿OK? Con esto de hipótesis que traemos muy, muy marcada.
+
+10:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Dos segundos. Sí. Quiero presentar a Josafat. Hola. Hola. Un gusto, Jorge. Es importante para todos los cambios que están revisando. Asegúrense que yo se está en la junta que tienen mañana. Ok, ok. Incluidos en los cambios completos en el programa. Ahorita no sé si la necesidad de comentar todos los cambios por ella, porque tal vez queremos ver si podemos ¿Pueden? Vale, de acuerdo. Gracias.
+
+11:38 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Bueno, y pues de aquí el gran hipótesis que traemos es que justamente esta aplicación que necesita es una la experiencia inventiva debe de combinar. Y aparte, inspiración hay para poder descubrir, darle también al usuario la información suficiente para decidir, ser muy, muy, muy transparentes en cuanto a la disponibilidad y cómo se hace la redacción, ¿vale? Es decir, necesitamos que todo lo que mostramos en esta, en esta vertical, en esta parte del marketplace, pues sea un journey que esté muy conectado más allá de cómo funciona el e-commerce, funcionar esta práctica como resultado lo que esperamos tener como resultado es que pues todos estos hallazgos este los proyectamos en decisiones y ex priorizadas junto contigo de acuerdo a lo que queremos ver este lo que queremos para el negocio y la realidad es que como comentaba Jorge nada Jorge fue muy puente en todos los pain points que él debería que nosotros como equipo vemos entonces desde ahí fue que también ahorita en cómo manejan ellos, su CDP, su PDP, su PDP, qué onda cuando hay que darle confianza al usuario respecto al seller o a la persona con la que está adquiriendo y un poquito de cómo se maneja también ese checkout, ¿no?
+
+ Para esa flexibilidad que al final de cuentas tiene, aunque sabemos que Airbnb, su core, es que reserva esas habitaciones. Ahí sí, hay que darle confianza al usuario. Cierta flexibilidad al momento de hacer experiencias, ¿no? Y comparte cositas, no sé, como convivir o como confiarte, cosas que sí el usuario necesita, ¿verdad? Para decidir, quiero vivir esta experiencia. ¿Vale?
+
+13:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Es que como son diferentes rubros, creo que ahí va a estar como interesante el reto, ¿no? De que todos, es que son, bueno, no son súper distintos, pero en cuestión de detención es que necesitan, del otro lado, en cuestión de las marcas que tengo algunas, por ejemplo, tienen temas todavía muy manuales también. Cinepolis y Cinemes son las que menos porque nos mandan sus códigos y eso, pero las demás que tengan también como un proceso para redimir como muy automatizado, tampoco lo tienen.
+
+ Entonces.
+
+14:08 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, del lado del Celer también está ese problema. Justo.
+
+14:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y lo que hemos tratado de hacer en estos días, pues, es como irnos adecuando. Creo que el reto principal es que nosotros podamos ofrecer, a lo mejor, una misma experiencia cliente, ya sea que vaya a Cinépolis o que vaya a Sania o así, ¿no? Claro. Pero de nuestro lado, no tanto de cara al Célebre, sino más bien como de nuestro lado, ¿no?
+
+14:34 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Justo, justo, justo. Así voy bien, entonces. Vale. Bueno, pues, está entendido. Y con los, este, competidores que analizamos, creemos que TOTALPAY SHOPPE puede aprender de ellos distintas cosas, ¿no? Por el lado de Fiverr, creo que lo que más podemos en cuanto a sus atributos es que es una página súper súper inspiracional y que sí o sí te invita a querer estar ahí en la verdad. Sí, es muy bonita. En cuanto a Airbnb, Airbnb es como muy top en la confianza que genera y también en esta transparencia y en este decirte oye quién te está dando el servicio como tal.
+
+ Nosotros ya lo identificamos, es alguien súper top, súper experto, tiene todos estos años este de experiencia de presente y no sólo con los anfitriones sino también con la gente que ofrece justamente experiencias. En cuanto a despegar, despegar creo que por ello mismo de todo lo que de todo lo que abarca de todas estas combinaciones que puedes hacer y cómo puedes complementar toda una experiencia de viaje si con algo es muy claro es con esta transparencia comercial entonces de ello podemos aprender bastante y creo es que es una página justamente de experiencias y demás, pero muy internacional, ¿no?
+
+ Tiene como, su core es como mostrarte como por destinos a todo lo que puedes aspirar, casi, casi. Tu siguiente destino es Hong Kong, ¿OK? Todo esto tengo para Hong Kong, ¿no? Es una cuestión muy culinaria, muy de viaje, muy de recorrido. Y entonces lo bonito que tiene es que a pesar de que son muchas cosas conviviendo, que es mucha información, que en efecto no hay gran disponibilidad de variantes, es tan visualmente bonita, es tan cuidada la lógica de atrás, que tú no te cansas, no te cansas de explorar.
+
+ Nosotros, por ejemplo, estábamos viendo experiencias para Hong Kong y mucho estaba en estas zonas de es una escritura convencional, ¿No? Mira, no tenemos ni idea de muchos de estos esquemas. Es muy llamativa, es muy llamativa, es muy de sigue, sigue, pero o sea, respecto a eso, como que en ciertos lugares, ¿No? En los lugares críticos, tipo un cuando te tengo que decir a qué hora dame tus datos y demás, en ese pues se va como algo muy universal que es el inglés y Entonces, creo que con esto va a ser una...
+
+ La pregunta que hay aquí es, más bien, ¿qué tenemos que hacer nosotros como Total Play Show para que una persona prefiera comprar una experiencia aquí en lugar de ir, no sé, a un cinepolis, a un pizzería o demás, ¿no? ¿Qué tenemos que hacer nosotros para que diga, aquí lo adquiero? ¿Cuáles son nuestros beneficios? ¿Cómo podemos complementar esa experiencia? ¿Cómo lo acompañamos? ¿Cuáles son incluso nuestros precios competitivos que podemos dar de otro lado?
+
+ Eso va a ser bien importante que lo entendamos, porque creo que aquí viene mucho de la línea que podemos seguir al momento de crear este storytelling para crear nuestro usuario paso a pasito, a pesar de que tengamos distintas cosas, ¿no? O sea, en general, con todo este universo que tenemos, nosotros como Total Play Shop, ¿qué vamos a hacer o qué estamos dispuestos a hacer para hacer el referente y el primer lugar donde usted diga aquí va a comprar, va, va.
+
+ Y que si no se debemos de llevar bien bien cambiando de negocio para poder apalancar a todo esto que encontramos. Un poquito de la metodología que usamos. Los referentes justo principales con los que trabajamos este primer barrido, justo fue Fiverr, Airbnb Experiences, Despedar y Peek por las cosillas que ya te comentábamos, ¿no? La realidad es que esos cuatro, nos fuimos a un análisis lo más profundo que pudimos y con el limitante de, bueno, hay unas cosas que no podemos comprar, pero si aprendimos de toda la experiencia, de toda la arquitectura, de la narrativa, y lo que hicimos es una matriz justamente de comparativa, aquí está un poquito de la escala de evaluación de cómo lo puntuamos, de 0 a 3, 0 siendo aimer resolver, 3 considerándolo un referente, ¿por qué?
+
+ Porque vemos que el patrón de diseño que utiliza es algo que es muy destacado, es muy fácil de entender, cubre como varias necesidades del usuario, ¿no? Así es como llegamos a 3. Tenemos unos cuando simplemente vemos que resuelve la necesidad, unos y simplemente existe, ¿vale? Entonces, con eso se generó toda esta matriz, justo centrándonos en analizar esto que te comentaba, porque veíamos que teníamos ya de principio una área de oportunidad como la de Jakeshop.
+
+
+
+19:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Qué Jakes y Sector Net se puede subir en la aplicación?
+
+19:35 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿Qué valoran lo que Jakes y Sector Net? Sí. Es correcto. Nos vemos justo a la CDP, que justo la CDP es una entrada bien interesante para este descubrimiento del usuario.
+
+19:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Qué CDP están refiriendose al banner que viene en la aplicación o? Desde el portal web.
+
+19:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ah, desde el portal.
+
+19:54 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+OK. OK, OK. Que nos referimos a todo este estado y a toda esta oferta PDP combinada para y evaluar justamente la transparencia en cuanto a la data que llevamos al usuario para tomar esa decisión. Y aparte, por ejemplo, de ubicación, que comentaba Jorge, que ahí tenemos un área de oportunidad en cómo estamos catalogando o cómo estamos ofertando. Si quisimos, Jorge, a nosotros, en los otros referentes, pues, para ver qué estaban haciendo y por qué era importante traernos algunas cosas.
+
+ Cómo estaba este tratamiento hacia el sellero o hacia el proveedor en cuanto a si tenían una página, cómo se comportaba esta página, o si simplemente en el PDP había información suficiente para para generar este vínculo de confianza, ¿vale? Y finalmente, ¿qué onda con el checkout? ¿Vale? La matriz básicamente quedó de esta manera. Ahorita vamos a resaltar cuáles quedaron como que en el top, ¿no? Justamente con esta matriz y con este entendimiento, nos dimos cuenta que, ya que decíamos, Fiverr básicamente libera todo lo que es AD Discovery, Airbnb, se coloca como un top para ser referente en cuanto a confianza y en cuanto a transparencia por escena, despegar lo que decíamos, toda la cuestión comercial, cómo lo hace, no hay quien lo haga mejor en realidad, porque por eso todos los días los estudian un poquito y les faltan ciertas cosillas.
+
+ Y creo que justamente lo que te decía, que en todo momento puedes estar comparando experiencias, disponibilidad y demás sin hacer algo muy tedioso. Entonces, con ese resumen, podemos ver aquí un poquito más el detalle de qué onda con la profundidad de cada uno. De aquí es que sacamos esa matriz y cómo la nutrimos. En general, el aprendizaje que tenemos en cuanto al CDP, el CDP debe ser algo súper, súper inspiracional, algo que nosotros hoy en día no tenemos.
+
+ No tenemos ese punto de partida que hemos ¿no? A decir, mira, aquí voy a comprar porque su servicio es súper top, tiene todas estas categorías y demás. Yo creo que eso nos falta mucho, mucho. Acero y visibles, porque la verdad es que oferta tenemos y bastante variedad tenemos, bastante. Entonces, ahora es, ¿cómo hago para motivar a tu usuario a que lo compres, no? Y a que me conozca, simplemente. En cuanto al PDF, necesito necesitamos un PDP que sí o sí, le ayuda al usuario muchísimo a decir antes de pagar, este PDP lo que damos es que nosotros debemos ser bien transparentes o tenemos que adoptar cosillas, ¿no?
+
+ Que tienen los otros competidores en cuanto a horario, cuántas personas, por qué, cómo agrego otra, por qué ellos lo tienen, ¿no? Nosotros hoy en día no damos ese contexto y no lo organizamos correctamente, ¿sabes? Que eso es bien, importante al momento de decir ok si lo quiero la otra cuestión súper súper interesante es que en cuanto a mi amigo que decíamos la identidad del proveedor y también es analizar qué onda con los requisitos con las políticas y demás no sabemos que a lo mejor puedes tener distintas verticales distintas normas etcétera pero si es importante que estamos como lo mostramos no como y cómo llevamos esa lectura correcta a nuestro usuario para que no salte de lo que vea a lo mejor el spa a lo que ven las condiciones de cine pues no sino que lo veamos educando en oye así nos comportamos en general en cuanto al diseño así vas a empezar a encontrar información etcétera pero es bien importante darle peso a esta cuestión de nuestro proveedor que sepa el usuario no que no estamos trabajando nada más con nuestro porque si no si no estamos trabajando porque nosotros ya como marca como total ley que somos justo le damos ese respaldo por estas características que eso va a ser bien importante con todos no a lo mejor con marcas grandes no me cuesta trabajo porque bueno y de cuentas están muy posicionadas pero esto sí que ha servido mucho con estas marcas a lo mejor más pequeñitas son más educadas para ayudar y es también a mover su ¿Va?
+
+ Llenarnos como un posición justamente las que queremos como empujar más, ¿no?
+
+24:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Esa es una de las categorías que a lo mejor de marcas tienes hasta condenadas puras, ¿no?
+
+24:32 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, y ahí nos interesaría que en la matriz justo nos comentes cuáles son las más, las que deseas posicionar más, cuáles consolidar, etcétera, con base, pues, en estos hallazgos.
+
+24:44 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y el que deseamos, por ejemplo, de despegar y crear la realidad comercial, ¿No? Vemos que mucho de tema, no sé, lo que comentabas con con el gimnasio, ¿No? Que no que a lo mejor no es no porque no sea bueno, sino porque simplemente no tienes un espacio donde comunicar realmente el beneficio, ¿No? Donde comunicar realmente, oye, te conviene comprarlo aquí por esto, ¿No? Entonces, sí vemos que es bien importante esa de que no sea mejor para esperar, para poder decir, en estas situaciones, en este punto en mente, tenemos que dar al usuario eso que necesita para decir, tomo esta promoción que no encuentro en otro lugar.
+
+ ¿Vale? Y por último, ¿no? Lo que decíamos de, creo que en cuanto a la disponibilidad y las variantes, justo necesitamos un PDT como muy flexible para mostrarte las distintas opciones que van mejor puedas tener de un combo, un spa o demás, pero que también permita nutririo de este crocet, ¿no? Ahí sí tenemos que echarnos un llevado de cómo podríamos comenzar a complementar y a mover como uno con el otro.
+
+ ¿Para qué? Para que el usuario se pueda crear mejor centro de spa. Tú hiciste el spa, ¿no? Pero, oye, ya te enchufaste tú. ¿Por qué no pruebas también enchufar tu auto en un carrusel? Y así es como empiezas a mover y agujar este crocet y al generar el usuario, necesidades que a lo mejor no tiene pero que si se va a quedar en la cabeza de ah si también hay mi entonces y creo que eso es lo que te digo yo padre de que no que puedes estar en Hong Kong viendo un tour por ejemplo gastronómico pero también te está viendo de a otros usuarios y eso es interesante porque podemos estar jugando y aprendiendo de los demás En general, el diagnóstico que hoy traemos de lo que los competidores que estuvimos viendo versus Total Play Short, es la diferencia corta, ¿no?
+
+ En cuanto a CNP y TNP. La realidad es que nuestras pantallas de inspiración no siempre existen, porque son las que entran en el listado comercial, que poco te ayuda a ti para lo que necesitamos es comenzar a separar inspiración, de exploración, de comparación. Eso va a ser bien importante cuando juguemos con nuestras EDPs y nuestras PMPs de esta realidad. La otra bien, bien importante en cuanto a la navegación.
+
+ Justo, hoy en día esto es un poco, un poco visible, las notas de regreso que tenemos están en las varas, entonces sí tenemos que empezar a definir cuán más querida la profundidad, el contexto que vamos a dar al usuario y proveer esa navegación persistente para que pueda estar viendo y viniendo como él quiera hasta que tome la decisión. La otra bien bien importante, transparencia en la redención. Hoy sabemos que tenemos múltiples maneras del proceso y de la redención y que no siempre son claras, entonces sí o sí tenemos que desde su pdp, cómo va a ser este proceso, cómo va a ser su compra, para que a lo mejor no se sorprenda cuando llegue o que no me dijiste, no sé qué, como varado de ahora, que ahí estaría bien interesante entender a profundidad contigo, incluso si se da en torno a algún tipo de correos, qué tipo de toques o comunicación hay con el usuario, para ver cómo nos apalancamos en todo eso.
+
+
+
+28:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, tengo la oportunidad de revisar como la descripción y las ciendas en la aplicación. Porque lo que hicimos justamente fue, partiendo de la matriz operativa que te contó el tipo de operaciones, te la compartí y de ahí, operativos, operaciones que de este lado aplicamos. Por ejemplo, en una tienda ahorita encuentras un giro banner donde te indica cómo los pasos de compra. En la descripción también indicas cómo puedes realizar tus pasos de compra, selecciones y así.
+
+ Te digo, esto creció como hum y lo que se hizo fue como ir abriendo y abriendo y abriendo y ahorita como que un vaso en esa matriz fue que identificamos muchos como detalles finos, se puede decir, que hacían falta y que ahorita ya complementamos. Entonces, ahorita tú puedes encontrar, si entras a la aplicación, ya todas las tiendas tienen su giro con la información o static banners que también tienen como los pasos de compra.
+
+ Y en la misma descripción, yo junto con Berito, que es la línea de catálogo que me ayuda. Lo que hicimos fue en todas las tiendas que vengan las descripciones, que vengan los horarios de operación, que vengan los números telefónicos con los cuales tienen que comunicarse. O sea, que estén todos súper bien actualizados. En eso ya avanzamos, se puede decir.
+
+29:43 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, el website está diferente, ahorita estoy checando en la app.
+
+29:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Lo que pasa es que la web tiene poco que se abrió, entonces lo que pasó así literal es como que lo que estaba en la aplicación lo montaron en la web, pero el web, si en la aplicación no tiene como cierta categorización o cierta estrategia, yo siento y pegamos y así. Entonces, por eso es que se ve como tan rica.
+
+30:12 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, yo creo que el tema, pues, ya no, que mucho esfuerzo que hicimos fue con cuestiones de web, más que en aplicación. Yo, regresando a tu pregunta, la verdad está, está muy padre ese esfuerzo, por algún lugar, creo que todo ese tipo de técnicas, yo, podamos convertir justo en toda esa experiencia que te dejamos, ¿no? O sea, realmente vemos que tenemos de dónde en cuanto a cómo copiar el Marketplace y de ahí cómo, pues, estandarizamos también en Apple que cambios de marketplace y llevamos aplicación para empezar a mover a Google, ¿no?
+
+ Porque, al final de cuentas, creo que mucho esfuerzo también de hacerlo para el Marketplace web es que hoy en día, pues, es algo abierto, ¿no? Y, al final de cuentas, vemos que puedes tener por ahí mayor flujo también incluso de gente para que te encuentre, ¿no? Que si hacemos esfuerzos ahí, por ejemplo, del lado de SEO y demás, podemos hacer que se posicione bien bonito el producto como tal. Entonces, si traemos por ahí una pista de Amatrix.
+
+ Pero también es cierto que nos enfocamos mucho en el resto de esta situación.
+
+31:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, yo nada más voy a comentar porque de por sí, creo que estábamos dos un poquito peor. Digo, a mí se me atrevió como a darle cierta homogeneidad a las tiendas. Y en cuestión de la información que el cliente encuentra en cada una de ellas, como un pequeño mini avance que hicimos ahorita nada más como para que, como que siento que el usuario encuentra la información básica que se requiere para conocer una tienda y decidirse a comprarla.
+
+
+
+31:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Pero nosotros nos faltaba un montón.
+
+31:51 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Vale, y en cuanto a ubicación geográfica, creo que aquí lo que queremos hacer es un poquito, y aparte de cateos que decía Jorge, ¿no? Y así comenzar a ver el lenguaje en general de todos tus headers, en los que apliquen, en los que no, pues hacer estas excepciones necesarias para entender cómo se comporta el cartelgo, para ver a qué nivel de profundidad va a llegar cada uno de tus headers y cómo hacemos que se vea pues congruente con toda la experiencia.
+
+ En cuanto a la ficha de Serial, la realidad es que es un cartelgo que es un cartelgo que es un cartelgo es que hoy es difícil conocer al proveedor y explorar su oferta, porque mejor puedes tener o llegar, no, no hay cartas de kitsani, pero no es toda la oferta que tenemos de kitsani. Entonces, también es importante que se tenga un poquito más de este seller, de esta página, perdón, de seller con su identidad, con el catálogo, todas sus bondades, todo lo que te puede ofrecer, porque trabaja incluso con nosotros porque está dentro de los recércitos estamos recomendando entonces aunque tienes ya datos no como horarios disponibilidad si es que es un entras en ese producto y no hay como previo.
+
+ Y tú puedes ver en otras páginas por ejemplo un Airbnb o un club en el que tú vas a entrar a la experiencia pero siempre hay un apartado bien importante de este es nuestro anfitrión o esta es la persona que te está dando el servicio o esta es la empresa que te está dando el servicio y cuando tú haces No solamente es como que el nombre, horarios y demás, ¿no? Es el nombre, es horarios, pero también el nombre de acceso a ¿Qué onda a cómo lo estás rankeando?
+
+ Porque otros de tus usuarios ya lo usaron. ¿Qué onda con los comentarios de tus otros clientes? ¿Por qué? ¿Me tienes?
+
+33:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, pues, simplemente es ciber. También lo vas a, ¿no? Entras en la experiencia y viene como todo el contexto de proveedor, la trayectoria y mucha información.
+
+33:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y que hoy nos faltan los otros, ¿no?
+
+33:51 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y que tenemos una área de oportunidad. En cuanto a pintar yo, pero también Rita en otro que tenemos una variedad bien bonita, bien rica que no encuentras en todos los sales y que si le sacamos mucho provecho a esa información, si se encuentra muy bien indexada a nivel sale, el posicionamiento, como muy, muy fácil, ¿sabes? De verdad, pero hay que ajustar cositas ahí interesantes. En cuanto a los viajes o tours si creemos que aquí es importante poner foco en el pdp en cuanto a hacerle un poquito más especializada no para que conozcas no sé un poquito más en todo caso si tienes calendarios así disponibilidad que sea un poquito más visible no porque primero encuentras en la parte de viajes disponibilidad En la parte de viajes, ahorita lo que tenemos nada más es TotalPlay Travel, Safari con los tours a África y los cruceros.
+
+
+
+35:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Te refieres a la disponibilidad de ellos? Sí, y ya salió más visible desde el PDF para tu usuario, ¿no?
+
+35:08 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Que no sea el PDF clásico de Marketplace, que no creo veo. Foto del producto, nombre del producto, precio, final, 300, es como Ok, sí, pero eso no ayuda a que vendas un viaje. Lo que te ayuda a que vendas un viaje justamente es esa onda de que puedas jugar con el calendario, ¿no? De que las próximas fechas, algo de ese tipo. Para motivarte a, o sea, a lo mejor. ¡Ánimate! Sí, sí, sí, sí. O sea, y que veas que tengo variedad, ¿no?
+
+ Que no nomás te estoy diciendo, ah, este mes subí por... ¿Por qué, sí? Ah, el safari, porque tengo un día más. No, si yo tengo todas estas fechas y todas estas fechas Y con todo esto, pues ya, justamente, hicimos un mapita de oportunidades. Número uno, pues lo que queremos empezar a resolver es el marketplace, era lo que decía Jorge, que venía bien encaminado con todo lo que traemos. Esa separación clara del CDP y del PDP.
+
+ Esta cuestión de los facetes dinámicos de acuerdo a tu vertical y de acuerdo a la categoría. Categoría para que sea mucho más fácil para el usuario, llamámoslo así, ¿no? Que no tengas combinado ahí de chimene y pozole, sino conforme yo voy aplicando, esto va cambiando. La cuestión un poco más, hacer más evidente la transparencia de la redención, de las restricciones, ese tipo de empresa es muy claro con cada uno, que lo adoptemos lo mejor posible.
+
+ Yo que comentábamos ahorita, ¿no? Disponibilidad, vigencia e incluso tener para los que apliquen y qué onda no por toda la post venta que onda con el servicio y de qué onda con las cancelaciones también de ser y ser bien transparentes no entender bien y hacer entender o muy visible al usuario que si queda en nuestra cancha que es directamente con el proveedor pero también aunque sea por el proveedor como yo total te voy a ayudar porque al final de cuentas está comprando conmigo entonces ser bien transparente en eso y la otra que nos gustaría ver esto es esto por modelo de servicio, ¿no?
+
+ A lo mejor no vamos a decir, nos vamos a adaptar completamente a todos los servicios, pero sí detectar, como decía Jorge, cuáles son los claves para, para ti como negocio, cuáles queremos mover, cuáles nos dice, adapta que son súper relevantes o puedes estar dejando de hacer, y de ahí tomar ese tipo de decisiones, ¿vale?
+
+37:32 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Yo creo que tenemos un paréntesis de la primera vertical, lo que ya está sucediendo lo que estamos trabajando eh justo es la mejora de las y para todo el marketplace. OK. Eso ahorita lo estamos trabajando.
+
+37:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Es parte de lo que mencionaba ahorita.
+
+37:50 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Exacto. Y lo de los facet dinámicos también está en curso, o sea, está como de otro lado la cancha, pero ya lo tenemos mapeado. Entonces, todo eso pues también lo podemos traer eh a a la vertical de servicios. Exactamente. Y cuando empatemos eso ya podemos también ir ampliando conforme a las necesidades. Ahora sí.
+
+38:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y se puede decir que se está como trabajando ya en algo, aunque a lo mejor con cada quien van a puntualizar, ¿no?
+
+38:22 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Sí, o sea, ya tenemos, por ejemplo, ahorita un avance bien grande en cuanto a lo que son productos. A lo mejor no hemos entrado a restaurantes, pero que tenemos de productos, como dice Jorge, ya lo que analizamos en cuanto a filtros, carroces, que veamos heroes, cuestiones de ese tipo, son cosas que cuando nos dijiste de servicios y ahorita que hicimos el Venture State, ya veo cómo podemos ir adaptando ciertas cosas.
+
+ ¿Por qué? Porque pues es importante, punto final, no podemos descuidar, incluso creo que internamente va a ser un ejercicio bien padre ver como eso que hemos enseñado, cómo se adapta a una verticalidad y con un comportamiento tan distinto, ¿sabes?
+
+39:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Yo creo que está padrísimo que ustedes hayan llegado a que él tenga la visibilidad de servicios como algo totalmente aparte de él, porque anteriormente lo veían como lo mismo, y yo le decía a Cristina, no, es que no es lo mismo, Cris, o sea, yo no tengo mucho conocimiento de él, pero no es lo mismo, es simplemente el nombre, o sea, desde el nombre de No, no, no, Si no nos da tiempo en la llamada, te lo mandamos por correo.
+
+ Y a otra parte, pues, fortalecería, que ya veamos, ¿No?
+
+40:08 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Promociones, bombos, recomendaciones, todo eso que no tenemos. Que a lo mejor tenemos el recurso gráfico, pero que no hacemos, sí tenemos que fortalecer bastante. Y, pues, hay que posicionar un poquito las integraciones de el inventario, aparte de recomendaciones predictivas ya para aquellos que ya han sido tus clientes y demás, cómo les empiezas a ofertar y cómo recreas o cómo creas este momento de la recompra, ¿no?
+
+
+
+40:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+como la oferta salvo relacionante. Te recomendamos esto. Es correcto.
+
+40:40 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+En algún futuro nuestro que nos comentas, pues comenzamos a automatizar ciertas cosas en prudencia. Digo, vemos que no son muchos, pero vemos que podemos.
+
+40:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Este crucel que mencionas, lo hemos intentado, por ejemplo, Alejandra Cancura y yo, porque ella trae, por ejemplo, toda la parte de llantas. Yo traigo Speedy. Entonces, cuando ella hace, pero a nivel de comunicación, cuando ella hace comunicación sobre las llantas, me dan esa y entonces yo lo que hago es a mí como y también has tu este, ¿cómo se llama? Tu cambio de aceite sintético blablabla y salimos como a la par para.
+
+
+
+41:15 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y que dice Jorge, ahorita de todos los componentes que hemos usado en Marketplace hay componentes bien interesantes que a ti te pueden ayudar a hacer esa creación y que también a Daniel ahorita que nos comentas esto ya sé qué componente voy a utilizar y podemos comenzar a hacer.
+
+41:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y yo a Marian por ejemplo ella que trae toda la parte botas, yo le traigo a ella este tráfico y venta con Mountain Life, que es de experiencias de senderismo y así. Mis zappings, banners y eso, o sea, sí le dan click, pero no me compran a mí, le compran a ella. Y la verdad es que no hemos hecho como el cross de comunicación, pero como orgánicamente se da eso, está súper raro. Sí, espero que la gente vean las push y vean que cierta push le trajo tanto y si no tiene nada que ver, ah, yo creo que también sería interesante que se metieran en un club, pato.
+
+
+
+42:08 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Vale, y también hay otra importante, pues, queremos evolucionar un poquito de cómo veamos visibilidad a la reputación y desempeño de cada uno de nuestros seres, no solo a las marcas top que tienes, sino a todo lo demás, ¿vale?
+
+42:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Aquí son, yo creo, salvo lo que ustedes comentan por su experiencia, creo que sería pequeñas, no que por las grandes, porque por las grandes, por default, ya te digo, ya se conoce, ya están vendiendo, la gente ya las conoce, es por lo que más nos buscan.
+
+42:39 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y tendríamos que regresarnos al caso de las marcas chiquitas, cómo lo vamos a hacer.
+
+42:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ahorita la verdad es que lo que sí les pediría mucho, a lo mejor si pudiéramos empezar es la parte de Sportium. Pende una venta, la verdad. Pero una venta muy importante por justamente cómo está planteada la tienda y cómo está planteada la comunidad. Y yo creo que Sportium no es una marca pequeña. Sportium es una marca bastante grande. Pero es muy difícil vender su producto aquí en la asociación. Es muy, muy complicada.
+
+ Tienen que pagar su inscripción más su pago anual. O pagan la inscripción, pagan lo anual. Y entonces, ya cuando tú le dices, cuando lo contactas y dices que le falta, por ejemplo, su inscripción, se molestan. Porque dicen que no es claro. Y te juro que he tratado, he cambiado los hero banners y el static, así como la redacción la hemos para que se entienda, y no.
+
+43:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, lo he logrado.
+
+43:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Eso, y Mountain Light, que tiene experiencias en varios lugares, Chinampas, Popo, El Isla, y así. Está raro, ¿eh?
+
+43:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Porque eso es de...
+
+43:41 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Pero ahorita todo el mundo quiere andar en el cerro. Justamente, ahorita estamos en la era de los trepacerros.
+
+43:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y ya me mejoró los precios, porque de hecho, Diego, pasa a Ross y me dijo, oye, es que traes la oferta muy antal. Mira, me mando como tres otros proveedores. Hice una comparación y sí, hablé con el seller. Ajustamos los precios, lo comuniqué, como conocen los dos precios, le mando un like, Vámonos a la isla. Le generó ventas a María con sus montas.
+
+44:11 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Y creo que es el que me pete un poquito, ¿no? El primer, qué onda con el CDP, con el PDP, cómo se está posicionando a nivel orgánico, ¿no? ¿Qué tanto contenido tenemos para posicionarios, para uso? Aparecer, ¿no? Cuando alguien está buscando reaparecerlo literal o reaparezcamos. Aquí hay unas preguntas que, de hecho, creo que, obviamente, tiene Jorge de todo. Vamos a mandar un cuestionario.
+
+44:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Tarea. ¿Aparecido? Sí.
+
+44:38 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Te vamos a dar este link un poquito. Este es el resumen de lo que hemos visto. Y también vas a poder tener acceso a todo esto que ya recolectamos de imágenes bien, bien específicas en cuanto a la inspiración, en cuanto a cómo vemos los flujos. ¿Para qué? Porque también estaría muy bueno que tú, que conoces más tu vertical, nos digas, me gusta esto, siento que no funciona para ABCD. Nosotros sí podemos ver que puede funcionar para ciertas estrellas, pero creo que tú también nos puedes sumar bastante diciendo, esto me suma, esto me falta, esto ya me lo han pedido.
+
+ Entonces, este es el link que te vamos a compartir.
+
+45:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Tú tienes cuenta de Figma para que puedas comentar?
+
+45:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, sí, sí.
+
+45:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Marketing nos manda todo lo que, todos los diseños, todo en Figma. Nada más se comparten el link. Yo entro y ahí escribo comentarios y todo.
+
+45:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Va? Ah, súper.
+
+45:38 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+¿Va? ¿Qué onda con el nombre? Creo que realmente... ¿Elles?
+
+45:43 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ahí me ayudas a entrar en la llamada para que Yemi pueda ver la proyección y contarnos los hallazgos de Naming. Yemi, me va a salir yo de esta llamada y ahorita que entres ya pasamos la proyección y nos explicas el Naming.
+
+46:08 - Unidentified Speaker
+Ok, vale.
+
+46:10 - Unidentified Speaker
+¿Nos oyes?
+
+46:12 - Unidentified Speaker
+Sí.
+
+46:13 - Unidentified Speaker
+Ahí están compartiendo.
+
+46:16 - Unidentified Speaker
+Ay, creo que no se escucha mi compu.
+
+46:26 - Alan Jeremy Jasso Vargas
+Están compartiendo pantalla.
+
+46:29 - Jessica Tavira
+El micro y.
+
+46:33 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Ya compartimos, ¿no? A ver, vamos a usar mi compu como micrófono, Jeremy. Pero ya está.
+
+46:48 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Hola, hola. Sí, listo. Nos ayudas a compartir pantalla, ¿yes? Jeremy. Sí, más allá. ¿Ustedes son Outlook, no?
+
+47:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Total Play.
+
+47:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Yo conozco todas las plataformas.
+
+47:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+A mí me gusta más Meet.
+
+47:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Siempre me gustó más, pero aquí no. ¿Ahí ven en pantalla? Sí. Sí.
+
+47:26 - Alan Jeremy Jasso Vargas
+Ah, vale.
+
+47:27 - Unidentified Speaker
+Hola, Julia.
+
+47:29 - Alan Jeremy Jasso Vargas
+¿Cómo estás? Muy bien, ¿y tú?
+
+47:33 - Unidentified Speaker
+Gracias.
+
+47:33 - Alan Jeremy Jasso Vargas
+Oye, pues, pues rápido. Nos ahorran 9 minutos. Como bien platicó Jessica, también la investigación tuvo que ver para interactuar con las plataformas. La verdad es que nos gustó mucho cómo ofrece la experiencia Fiverr, ¿no? Cómo aborda al usuario y cuenta, pues, digamos que una historia, ¿no? Me gustaría rescatar ese punto de Fiverr y la parte de Klook. Creemos que también un poquito lo que mencionaba Jessica, el aspecto visual está muy padre.
+
+ Cómo es que manejan las cards dentro de la interfaz de usuario. Entonces, todo esto también nos ayuda para poder proponer componentes de la interfaz de usuario y mejorar la experiencia. De eso me gustaría platicar sobre esa de las plataformas, pero ahora vamos a caer con la parte del naming ¿Vale? Pues mencionarlo rápido. Nosotros proponemos estos namings, pero el más recomendado por parte de nosotros es llamarlo meramente experiencias.
+
+ La segunda propuesta más, digamos, adecuada sería experiencias Total Play, pero creemos que el naming tal cual es muy largo, ¿Vale? Definitivamente la parte de experiencias digitales, llamar esa sección o ese servicio de Total Play Experiencias Digitales, creemos que no funcionaría porque va hacia, tal vez el usuario pueda entender que tenga que ver con servicios en línea.
+
+49:19 - Unidentified Speaker
+¿Vale?
+
+49:19 - Alan Jeremy Jasso Vargas
+Entonces, pues nosotros apostamos por tal cual el nombramiento de experiencias, tal vez vive plus o vive más. Es más arriesgado, ¿no? Puede que el propio usuario no entienda de lo que va la compra. Como te digo, Experiencias Total Play es un nombre muy largo. Entonces, por eso es que mencionamos que experiencias creemos que pueda funcionar. No sé, ¿qué opinas?
+
+49:50 - Unidentified Speaker
+Sí.
+
+49:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+O sea, si me preguntas, a mí me gusta Experiencias Total Play, porque obviamente es lo mismo. Pero sí, también considero que está muy largo.
+
+50:00 - Alan Jeremy Jasso Vargas
+Sí, y que de acuerdo a la lógica, pues, el usuario, la experiencia iniciaría desde Total Play Shop, ¿no? Y tal cual marca ya está ahí. Tal vez provenga de redes sociales en un post. El post ya tendría que tener la identidad de la marca de TotalPlay. Entonces, digamos que es racional, tal cual el TotalPlay ya vendría encarrilado el usuario. Entonces, ya caería en el servicio de experiencias. Sí, totalmente concuerdo contigo.
+
+
+
+50:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Además, ya estás dentro de la aplicación de TotalPlay. Ya estás dentro del Marketplace de TotalPlay. Más redundante. A mí me gustó experiencias y también me llamó la atención la de Vive Plus, pero así como que se me hace un poco despegar.com, no sé por qué.
+
+50:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+O como de streaming también.
+
+50:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Justo, sino experiencias, porque aparte a veces no tiene que ser tan así enorme el nombre, sino también puede ser como muy básico, pero te puede decir mucho. Y pues sí, justamente invitando a una la luz y así. No. Sino que vivas una experiencia y de esas experiencias pueden ser variadas.
+
+51:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Sí? Sí. Sí.
+
+51:13 - Conference Room (Jorge Hashley Castillo Perez) - Jessica Tavira
+Yo de hecho por ahí si te vas más a la izquierda pues que dejamos este nada más una de esa era ¿Ya lo vio Cristina?
+
+51:23 - Alan Jeremy Jasso Vargas
+Ya tocaron vacío gris.
+
+51:24 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, no, no. No, no. Juntos serían siguientes pasos. Ajá. Ah, pero que está tocando la la preguncia porque parece una y Y tienen un previsto verla pronto para que lo vea?
+
+51:38 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Este si la vamos a buscar por otros temas, pero según lo que acordemos, también podemos poner sobre la mesa el tema.
+
+51:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y si les pediría que también lo lo traiga, o sea, lo pueda ver ya, pero como el contexto, porque. Seguramente le van a Para. Porque se sientan sus experiencias y vamos a En el barco, no moriremos por el momento en que vayamos entrando al detalle o que el usuario pueda ir navegando, no vamos a albarcarnos de posicionar esto de experiencias para disfrutar más experiencias total de que esto experiencias total de que sabes, o sea, jugar, complementar un poco a la marca.
+
+ Entonces ahí viene un poquito irracional. Y pues nada más era el punto que quería sumar.
+
+52:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y estoy lleno. Y aparte también ahorita como que va a llevar mucho la atención.
+
+52:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Creo que el tema de experiencias, ¿qué es eso?
+
+52:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Sí, sí.
+
+52:43 - Unidentified Speaker
+¿Dónde revisas más detalle?
+
+52:44 - Alan Jeremy Jasso Vargas
+Ajá. Es correcto.
+
+52:45 - Unidentified Speaker
+Sí.
+
+52:46 - Alan Jeremy Jasso Vargas
+Pues de mi parte eso es lo que quería mencionar para no extendernos mucho más. Y me parece que de nuevo regresándonos a estas capturas que tomamos, esto a nosotros nos ayuda para poder tomarlo diferencia y comenzar a construir esta propuesta. Muchas gracias.
+
+53:03 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Este y pues nada, entonces consolidamos la parte de investigación y este benchmarking te lo compartimos. Ya tenemos un concentrado de preguntas. Me gustaría que igual si Beto tiene algunas dudas sobre implicaciones en sistema de diseño, los podamos ir asentando. Este y bueno, nosotros podemos ver temas la mesa con Cris. ¿Qué más está pendiente? Ah, bueno, que nos ayudes con la resolución de estas dudas que te comportamos.
+
+ Sí, sí, sí. Cuéntenme. Cualquier novedad que sea relevante en cuanto al naming, métricas que tengas a la mano que también nos pueden servir más adelante, pues eso nos va a ser útil, ¿va?
+
+53:49 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No, ok. Perfecto. Sí.
+
+53:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Cómo, qué tipo de métricas? Pues estas de en lugar de experiencias pequeñas como los combos. Este y empezaba a priorizar también eso. Ok. Va. Vale. Buenísimo. Pues.
+
+54:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y salvar a una matriz de precios.
+
+54:13 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, si tienes algo así, también puede ser útil.
+
+54:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No lo para que también lo tengan funcionando.
+
+54:27 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+De acuerdo. Pues muchas gracias. Muchas gracias.
+
+54:32 - Unidentified Speaker
+Seguimos en contacto entonces.
+
+54:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Super muchas gracias.

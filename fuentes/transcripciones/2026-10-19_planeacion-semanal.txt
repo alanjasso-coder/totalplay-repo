@@ -1,0 +1,341 @@
+Planeación semanal
+Mon, Oct 19, 2026
+
+0:00 - Unidentified Speaker
+menos.
+
+0:00 - Iván López
+Se abrazan llegando, ¿cómo está eso? Básicamente. Jeremy, pues nada, un abrazo virtual para Tecalocitos.
+
+0:13 - Alan Jeremy Jasso Vargas
+Sí, está nublado y creo que va a empezar a llover.
+
+0:21 - Iván López
+Vamos a empezar que tenemos intensa seguramente. Haremos un algún recap un poco de dónde nos quedamos en el Bernstein y qué es lo que tocaría esta semana. El primer punto es ya se logró cerrar con Beto y con Selma. Con Beti y con Selma una propuesta de interpaz para la joven en la que ya se están contemplando ciertos parámetros de color, de componentes, estilos, etcétera. Yo creo que el primer punto ahí.
+
+ Beto, te agradezco mucho el viernes, porque ahora sí le echaste ganas hasta tarde, pero yo creo que el resultado fue bueno. No sé si ya lo has visto con el equipo, pásaselo luego por el Slack, para que lo puedan ver. Yo creo que los siguientes pasos serían Ya lo tenemos listo. No sé si sería cuestión de verlo con... No sé si lo quiero enviar a Anabel por WhatsApp. No me parece que sea la mejor forma.
+
+ Les pregunto a Rafa. Rafa, al final, es el responsable de marketing. Tiene que hablar de la personalización y un poco de dar, digamos, como seguimiento a este tema. Yo te pediría que tú y Selma que sienten con Rafa y con Cristina, que al final son los dos responsables, para una primera validación y que nos digan los siguientes pasos. A ver si puede ser el día de hoy. Yo le voy a insistir a Rafa. Se lo mandé el viernes, pero no me contestó.
+
+ Entonces yo creo que sí le voy a promover. Pues al final una revisión rápida. No hace falta que sea muy intensa. Simplemente quizá en 15 o 20 minutos contarles un poco cuál es el planteamiento. Yo creo que hay varias cosas todavía que me gustaría modificar, quiero bloquear el avance de este tema. Prefiero ya que vayamos variando con ellos y que os digan los siguientes pasos. Y yo busco a Rafa para ver algunos temas de Lucanfil que me gustaría revisar.
+
+ Así que eso te lo encargo para que podamos cerrar. Y una vez que esté listo, yo creo que puedes ir documentando ya con base en lo que ya dice ¿Qué tenemos que solicitar al equipo de sistemas para que eso sea posible?
+
+2:50 - Jose Alberto Montoya Santander
+¿Con Rafa?
+
+2:51 - Jose Alberto Montoya Santander
+Lo puedes ir documentando tú.
+
+2:54 - Iván López
+Yo creo que más bien igual te tienes que sentar con... ¿Quién está revisando esos temas de los módulos de promociones? ¿Es también Nayeli o alguien diferente del equipo?
+
+3:11 - Jessica Tavira
+Sí, de hecho, por ahí esa cuestión de promociones me comentaba nadie que tienen un documento donde habían condensado los modos que esperan, donde los esperan y así. Entonces yo creo que ya es el punto para para ver.
+
+3:26 - Iván López
+Vale, pero lo que haría falta ahora mismo es. Nosotros ya tenemos, por ejemplo, un vento box, que es como estamos llegando al al módulo debajo del banner, el giro y donde tienes diferentes cajas. Ya existen, pero yo no sé qué posibilidades ofrece. Ahora mismo hay que hacer un requerimiento para rellenar el gap de esas faltas. Es decir, ya está, pero no sé qué pueden hacer. ¿Puedo pintar el color? ¿Puedo poner un título?
+
+ No, no sé si se puede.
+
+3:53 - Jessica Tavira
+Entonces, más bien, hay que ir solicitando. Ah, y definitivamente, ¿qué haces con Naye? Naye es el que tiene, justo porque con el que vamos a mandar, bueno, con el que revisamos, de KPP, de Asset Storage y cosas así. Literal, pues estábamos viendo así. Uno, no lo que le permitía editar los campos, pues seleccionar y no. Entonces yo creo que si es con ella para ver hasta dónde llega y de ahí tomar nota de lo que veo que falta, no es básicamente lo que ahorita ya tengo redactado mis apps.
+
+ Seguro con eso puede apoyar este. Nadie a Beto. Y bueno, ahorita le paso su correo y su número. Vale, super. Gracias.
+
+4:29 - Iván López
+Esos, esos módulos de la Junto no los has avisado todavía, verdad? No hay un análisis. ¿Qué crees?
+
+4:34 - Jose Alberto Montoya Santander
+Que el viernes se sentó conmigo Naye a ver cómo iba el avance y me iba platicando cómo configura un poco esta parte. Entonces sí, me asiento con ella para revisarlo ya a detalle.
+
+4:46 - Iván López
+Perfecto. Pues al final del día y yo creo que para la sesión un poco tu misión de hoy, Beto, de cara a la sesión, en el Atlas 5 me refiero, es ya presentar. Primero, para llegar allá bien, es revisar esta pantalla correctamente con Cristina con Rafa, si es posible, para que te vayan dando pautas. Yo esperaría que, a la vez, se conectara tu mente a la sesión y ya le pudiéramos presentar cómo queda con la variedad de requisitos de Rafa y todos los requerimientos relativos a cómo hacemos que eso suceda.
+
+ ¿Cuáles son los componentes que se están pidiendo, qué configuraciones, etcétera? Yo creo que ese es un gran elemento que tenemos que cerrar hoy. Ya tienes, digamos, la base, pero ahora hay que documentarlo para hacer el requerimiento a sistemas. Eso por un lado ahorita es compartir, yo creo que han hecho un buen trabajo, pero hay que seguir. Seguramente tengamos que seguir depurando, Beto. Yo creo que hemos logrado el primerito, pero creo que tenemos todavía que darle ahí un poquito más de interacción para darle un poquito más de lógica.
+
+ Lo que nos falta es darle un poco más claridad en cuanto a la lógica de cómo se van a usar y por qué se van a usar así, etc. Pero vamos a presentarlo así, a ver qué nos dicen y qué recibimos feedback. De tu lado, ya estuve revisando el flujo, ya lo enteraste también el viernes y hoy a primera hora ya te pasé varios comentarios para cerrarlo. Ahí, Beto, también voy a invitar que nos apoyes en dos sentidos.
+
+ Por un lado, hay algunos elementos muy concretos, ya te he puesto en comentarios, que hay que revisar si son las mejores prácticas a nivel sistema, porque me suena que ya lo estábamos resolviendo de otra forma o faltan variantes que Jeremy no está consiguiendo utilizar sobre ciertos elementos de color. Entonces, eso probablemente sea lo más rápido que puede resolver. Si quieres, ponte lo primero del día en eso para ya cerrarlo y poder dedicar el resto de la jornada a los entregables que tú tienes, porque esto probablemente sea muy rápido.
+
+ Pero sí ayudaría mucho a Jeremy para ya terminar de desbloquear el flujo completo de login y registro. Ahí hay algunos comentarios, Jeremy, de copies. Y también te he comentado un punto sobre direcciones, que me gustaría que revisaras bien, porque ya no nos calaba el otro día Odilia en la sesión. No sé si hace falta hacer un subflujo por ahí. Identifiquémoslo y lo presentamos también esta tarde. Yo creo que ahí tienes varias cositas para revisar.
+
+ No son críticas, pero sí cierran el círculo que teníamos ahí del lobby. Y Beto, hay también una duda, porque claro, lo que identificamos es que Jeremy ha estado trabajando una versión propia de la versión light. No digo que esté mal, pero digamos que lo que ha hecho ha sido desvincular los componentes y empezar a trabajar en esa línea. Lo que le pedí al Vienes es como, mejor frena eso, trabaja todo el flujo en black, o sea, en modo dark, no hay problema.
+
+ Lo revisamos en Dark, pero ahora hace falta ese paso que comentábamos de, bueno, cómo conseguimos que esa versión en Black se pase a Light de forma automática o con los parámetros del sistema. Entonces, también es importante que le eches un cable a Jeremy o le decinas cómo lo tiene que hacer para que ya podamos concluir el flujo en móvil, ¿vale? Y con esos elementos llevárnoslo al flujo de desktop, que ya también está conceptualmente creado Pero yo creo que ahí, Jeremy, lo que nos falta es definir un poco las bases críticas, ¿no?
+
+ De cómo se distribuyen los elementos, cómo pasa en desktop y tablet y mobile, o sea, cómo es la transición entre los tres. Y tenemos que resolver todavía el tema de la imagen, ¿verdad, Jeremy? O sea, que ahí hay que darle lineamiento a esa imagen.
+
+8:40 - Alan Jeremy Jasso Vargas
+Sí. A mí lo que se me ocurre es tener una sesión rápida con Jeto para que me dé retro. Sobre todo el header, que mencionas mucho de integrar los botones de back y de salir. Eso no los integré porque en el componente de header del rediseño de Hybrids no existe esa variante. Entonces ahí sería hablar con Beto si pudiéramos crear una variante o utilizar algún otro componente que no sea header. Y lo que platicas de la paleta de color, Sí, ya estuve leyendo ahí tus comentarios.
+
+ A inicio del día tomé en cuenta los comentarios que me hiciste en Notion. Ahí estuve ya subiéndote respuesta. Hay algunos que ya se están corrigiendo. Hay algunos otros que esto que hice el viernes no lo está corrigiendo. Entonces, me parece que nada más es uno. Entonces, eso voy lo a estar periodizando también. Y, entonces, la idea es que en esta sesión de las 5 presentemos el modo live, ¿verdad?
+
+ El flujo de login, registro, desktop y mobile. Correcto. Sí.
+
+9:52 - Iván López
+Y yo te diría ahí que para no sobrecargar a Beto, porque al final Beto hoy también tiene bastante tarea. Beto, tu misión es gobernar. No tienes por qué hacer tú las variantes, no tienes por qué tú hacer varias cosas. También delega este tipo de cosas. Jeremy puede perfectamente completar este modo light que tú ya has iniciado y crear variantes y lo único que necesito es que tú des el check. Confirmes que todo eso se está integrando correctamente en el sistema.
+
+ Así que no te preocupes en cuanto a que tú tengas que resolver el modo light o no te preocupes en que tú tengas que crear la variante que nos falta. Más bien define el modelo de trabajo para que Jeremy lo pueda hacer y que tú lo puedas dar el visto bueno y forme parte de las decisiones del gobierno.
+
+10:37 - Jose Alberto Montoya Santander
+De acuerdo.
+
+10:38 - Alan Jeremy Jasso Vargas
+Sí, de hecho, el viernes también ya hice una propuesta en Live, ya respetando lo que me platicaste justo el viernes en el finalizar el día. Y, pues, ahí podría darme al retro, Beto, donde estás, abajo, y les comparto la web. Vale. Perfecto.
+
+10:53 - Iván López
+Jeremy, adicional a eso, yo creo que sí sería bueno ya tener la estrategia de imágenes o por lo menos un par de imágenes ya OK en cuanto a las que vamos a utilizar. Entonces, si tienes la idea, nos vamos peloteando por Slack y vamos validando a ver con qué llegamos para la tarde. Pero tu foco... Y creo que hay algo también bastante importante de alguno de los comentarios. Yo te diría que para la sesión deberíamos llegar con el flujo revisado y con los requerimientos ya definidos con el equipo de Adrián.
+
+ Lo ideal sería que ya con el visto bueno de esta tarde ya podamos tener el diseño final y los requerimientos en Notion para poderlos enviar a sistemas.
+
+11:37 - Unidentified Speaker
+Ok, vale.
+
+11:38 - Alan Jeremy Jasso Vargas
+Sobre los requerimientos, ¿se refieres a por cada flujo documentar qué es lo que necesitamos, lo esperado? No sé, no sé cómo estructurarlo.
+
+11:47 - Iván López
+Si un requerimiento completo para todo el flujo o dividir el flujo en varios requerimientos. O sea, no sé. La verdad es que no lo tengo muy claro. De final, lo toca te haga más sentido, al final el objetivo es que el flujo se cumpla, ¿no? Entonces, si lo quieres trocear, trocéalo. Si quieres hacer un gran requerimiento con todas las instrucciones, también está bien, porque al final el flujo está integrado.
+
+ Pero sí ese requerimiento va a tener más contenido y más especificaciones. Pero la verdad es que cualquiera de los dos es correcta. Porque como no estamos a nivel épica de historia de usuario, pues, oye, necesito que me implantes este flujo. Y es así como funciona, ¿no?
+
+12:29 - Alan Jeremy Jasso Vargas
+OK, vale. ¿Te parece que comencemos o avancemos con la propuesta que ya está de las imágenes? A lo mejor ahí tú me des retro del panel izquierdo, ¿no?
+
+12:40 - Iván López
+Sí, pero pásame cuál es la final o etiquétame o pásame la liga y me dices dónde está y la revisto sobre eso y te paso comentarios. Ok, va. Super. ¿Alguna actividad más, Jeremy, que tengas para hoy? O sea, recuerden que tenemos que seguir avanzando con revisiones. No solamente estos flujos, sino, de repente, si van identificando otras cosas, pues también que las vayamos a repartir.
+
+13:09 - Alan Jeremy Jasso Vargas
+Pues, de mi parte, en cuanto a la auditoría, me parece que ya están cubiertas los comentarios de login y registro. Entonces, podría seguir con algún otro flujo que me interesa.
+
+13:27 - Iván López
+Yo creo que necesitamos... Tengo dos opciones. Uno, que es toda la parte de gestión de cuentas, que conecta con el flujo de login y ya los datos que tú has recopilado. Pero yo creo que la más urgente va a ser el registro de los vendors, todo el flujo de vendors. Pero te lo tengo que contar. Entonces, vamos a cerrar este hoy, a ver si conseguimos... Por eso para mí es tan importante validado y ya entregado para que mañana te puedas poner directamente con otro flujo y te pueda dar como un onboarding ese flujo.
+
+ Así que vamos a intentar no liarla. Ponte hoy con ese flujo, pero tiene que estar ya cerradísimo. Mañana ya nos tenemos que liar este flujo. Sí, listo. Vale, super. Gracias. Jessica, de tu lado ya revisé los requerimientos, ya te puse algunos comentarios, ya sé que quedaron enviados para Christian, sobre todo el del menú de categorías para las páginas de tienda o de marcas y también el de los atributos para PDP, PLP, etc.
+
+ Entonces eso ya quedó, ya se quedó enviado a Christian. Lo único que separé es la parte diseño porque te metiste en el de los menús, te metiste demasiado a temas de diseño y no es necesario por ahora. Lo único que podríamos activar el módulo, así que ya los separé, digamos. Y vamos primero a pedir que lo hagan y luego ya vemos cómo diseñarlo en interacción y en diferentes páginas, ¿vale? Para que quede chido.
+
+ Luego.
+
+15:04 - Jessica Tavira
+Sí, justo, por ejemplo, que era una de esas cositas que se llamaba la televisión. Y pues nada, o sea, está bien, pues, te voy a revisar en ese sentido. Antes de que sigas, ya ahorita pasé a crecer, Rafa, que tenemos en en. Eh? Voy a revisar con ellos ya para cerrarlo y veo que veamos con nadie. Te digo que ya tengo muy mapeado que tenemos, que no tenemos. Ya tengo por ahí un documento como de edad que tendríamos que cerrar para poder y horario de estructura.
+
+ Justo más bien ahí me estoy quebrando ahorita la cabeza en cómo voy a armar los tickets para que sea como muy entendido la diferencia entre PSP además. Y los módulos que faltan para completar esas estructuras. Vale.
+
+15:49 - Iván López
+Yo creo que ahí lo importante es... Ahora ya sí toca diseñar. Ya tenemos el entendimiento de la arquitectura, de los componentes y de qué tenemos y qué no tenemos, pero en los requerimientos que hagamos ya sistemas para conseguir resolver esos gaps, ya sí tenemos que entregar diseño final. Es decir, lo que quiero es este componente y quiero que se vea así en pantalla. Este es el UI final. ¿Vale? Avanzado Alberto.
+
+ De hecho, creo que vas a tener, aprovechando que ustedes están los dos ahí cerca, creo que está muy bien porque al final hay componentes que ya Alberto está creando y que ya forman, están consolidando una adaptación del sistema de diseño a la web. Creo que tenemos que hacer lo mismo con los que tú tienes que plantear ahora. Es decir, no es rediseñar de cero componentes, sino más bien ver de los que tenemos cuáles se adaptan mejor.
+
+ Y ahí nos aplican los banners, heroes, tarjetas de restaurantes, tarjetas de producto, tarjetas de marca, tarjetas de todo eso, porque ya hay algunos incluso que Alberto habrá resuelto. Entonces, pónganse muy a la mano para que esa entrega esté... Digamos que hoy ya deberíamos tener todos los componentes y cambios que necesitamos de la ROM, que eso ya lo está viendo Beto, pero muchos de esos componentes seguramente coincidan con los que Jessica está planteando para las páginas de categorías y de los y de marcas.
+
+ Entonces, yo les diría, identifiquen los diferentes componentes que hacen falta diseñar y levantemos un requerimiento por componente, porque la realidad es que esos componentes se pueden utilizar en diferentes lugares. Entonces, expliquemos en el componente dónde se puede utilizar y cómo se puede utilizar, porque al final la idea es que sea modular. Entonces, pensemos... O sea, en la análisis lo hemos hecho con una visión muy de home y muy de modelo de páginas marcas, categorías, subcategorías, etcétera.
+
+ Pero la realidad es que en el fondo hemos identificado 10 módulos diferentes, 10 componentes diferentes, que van a ser utilizados en diferentes lugares de esta fórmula y con estas condiciones. Eso es lo que hay que documentar a nivel requerimiento. Los diferentes componentes y cómo se ven y cómo se manejan esos componentes. ¿Sí?
+
+18:03 - Jose Alberto Montoya Santander
+De acuerdo, sí.
+
+18:04 - Jessica Tavira
+Entonces, más bien, estaríamos viendo es los tickets por componente y luego el ticket específico para armar el home, el PDP, el CDP, la página de marca. Si me hace sentido, porque la realidad es que esas digamos que hay dos niveles.
+
+18:20 - Iván López
+Yo lo veo así. A ver si estamos de acuerdo o si lo quieren cambiar para sistemas. Lo que tenemos que levantar es el rendimiento por componente, es decir, quiero este módulo, quiero este módulo cada tarjeta. Este módulo de VentoBox, este módulo de Hero para las homes internas. Ustedes deciden los 6, 10, los que ustedes habían definido. Y esos los levantan para los sistemas para que ellos los puedan habilitar a nivel interfase y a nivel backend.
+
+ ¿Vale? Con eso ya levantado, ahí tenemos las tareas para el equipo de negocio para que ya empiece a construir las páginas, para que construya la home y para que construyan todas las páginas de categoría o de submarcas, en crear con los componentes que ya haya habilitado sistemas. Para mí ese sería un poco el orden de las cosas y si me hace sentido separar en requerimientos para sistemas con todos los componentes, requerimientos para negocio con todas las páginas que tienen que componer.
+
+ Eso es como yo lo estoy visualizando. No sé si les hace sentido o quieren cambiarlo o plantearlo de otra forma.
+
+19:23 - Jose Alberto Montoya Santander
+Me ha sentido muy como Atomic Design, vamos primero con lo pequeño y después trasladamos a los patterns entonces más sentido.
+
+19:30 - Iván López
+Exacto, porque el negocio es el dueño de los patterns. El negocio es quien tiene que configurar las páginas que necesite con las reglas que ya ha definido Jessica. Jessica ha ido desde lo grande, desde la estrategia de los patterns hasta los módulos y ahora hay que ir al revés, desde los módulos a ver cómo conseguimos que los patterns se configuren. Ustedes no son responsables. Lo que necesitan es habilitar a que el negocio pueda hacerlo.
+
+ Entonces, a lo mejor, ¿qué veo yo? Que lo que podría hacer falta a lo mejor es una guía de Jessica. Que no es urgente ahora, pero quizá ya que lo tengamos todo definido, lo que necesitaría el negocio es una guía para saber cómo utilizar los distintos componentes, o cuáles son las reglas, o cuándo sí o cuándo no, que es un poco lo que estuvimos hablando la semana pasada, ¿no?
+
+20:17 - Jessica Tavira
+Pero creo que eso es un poquito más adelante. Entonces, ahorita el foco sí o sí en que nos habiliten los componentes, ya con todo esto ya lo hicimos. Y ya de ahí cambiará después a lo que dices, ¿no? A los tickets para que pueda el negocio ir a habilitar las distintas páginas y conozca hasta dónde da cada componente. ¿Es cierto o algo así?
+
+20:38 - Iván López
+Correcto. Entonces hoy, Jessica, de tu lado, digamos que la expectativa es que ya puedas presentar los requerimientos de asistirnos. O sea, de cada uno de los componentes que has identificado, de los módulos que has identificado. ¿Vale? Y por otro lado, algo que no sé, yo no sé si, yo creo que no nos vamos a meter todavía. Vamos a ver cómo. Más bien, hay dos requerimientos que son el del menú de las marcas y el de los atributos, que en realidad estoy seguro que Sistemas va a tener un montón de dudas, porque no tenemos ningún ejemplo, pero yo creo que eso más bien es, en todo caso, guía a la conversación si es que sucede o que Christian te busque, pero la realidad es que el negocio es quien tiene la visibilidad de dónde están los menús de marcas en el catálogo actualmente o dónde están los otros elementos que hacen falta para poder meter los atributos.
+
+ No sé qué atributos ha dado de alta, no tenemos visibilidad de eso. Otra cosa que nos queda pendiente y es después del infarto del jueves, de que nos dijeron que estábamos usando la mara en lugar del listado de arquitectura final de navegación, yo creo que no dejé hemos visto eso, o sea, hay que recuperar el catálogo final, eso darle seguimiento con Ayeli para que te lo pase el día de hoy, podamos concluir el análisis, porque está muy conectado con lo que hiciste, pero creo que la fuente no era correcta.
+
+
+
+22:15 - Jessica Tavira
+De hecho, fue parte también de las cositas que habíamos, me dijo que igual entre hoy y mañana quedaría chance porque justo tuve que actualizar y demás, pero ya traía, ya ya traemos ahí como embargo para dar el seguimiento.
+
+22:28 - Iván López
+Perfecto. Listo, pues yo creo que centrémonos hoy en eso. Yo creo que hoy pueden concluir ya muchas cosas de lo que pasó la semana pasada. De todo lo que han estado trabajando. Recomendación para que sea más ágil todo este proceso de auditoría. Lo ideal hubiera sido llegar con esto que tienen hoy, el viernes. Es decir, que hoy estuviéramos empezando ya un nuevo ciclo de cosas. Jeremy se centra en este flujo, o Jessica se centra en este tema, o Iveto se centra en este otro tema.
+
+ Entonces, sí es importante que estructuremos muy bien esta semana, porque la realidad es que si pudiéramos ir a semana como bloque de actividades sería mucho más exitoso. De todos modos, la semana pasada fue un poco aprender un poquito a trabajar en este sentido, pero yo sí les propondría que esta semana, el viernes, nos vayamos con la tarea hecha para el lunes, con otros descubrimientos, otros insets, porque si no vamos a estar ahí un poquito más acelerados en la semana.
+
+ Cerremos hoy como si fuera viernes, todo esto ya lo dejamos para mañana.
+
+23:37 - Jessica Tavira
+Yo creo que hoy estaría bueno, Iván, por ahí si nos vas a exponerlo en todo caso, con qué empezar mañana, justo para de ahí también, pues nosotros, no sé, organizarnos, empezar a ver justo si tenemos alguna dependencia o y no estar nomás... Está muy claro ahorita todo lo que queremos cerrar, pero para no esperarnos a mañana con qué aperturar, tener un poquito de noción. De hecho, me parece buena idea, Jessica, y es justo un poco lo que quería hacer hoy.
+
+
+
+24:09 - Iván López
+Yo quiero hacer una especie de roadmap o planificación de auditoría. Ya hemos empezado por aquí, pero el siguiente paso son estos elementos y que ya mañana, o incluso hoy al final del día, lo pasa por Slack, ya tengamos claro siguientes temas del backlog que podemos atacar. Yo ya tengo varios identificados. Tenemos una landing, por ejemplo, de toda la parte de sellers. Necesito a alguien que se ponga a diseñar los copies, a preparar el diseño final, etcétera.
+
+ Tenemos todo el flujo, que es bastante complejo y se nos va a llevar varias semanas, para toda la parte también de los sellers, de cómo hacemos el onboarding del seller a través de procesos digitales. Y luego tenemos que entrar en todo el proceso de checkout. Entonces, y hay varias cosas que tenemos que empezar a hacer. Así que, ya está en la mente. Lo único que, como bien dices, vamos a hacerlo con claridad y con estructura.
+
+ Y yo lo preparo hoy para que mañana ustedes ya puedan empezar a auto-asignarse incluso actividades. ¿Vale?
+
+25:06 - Jessica Tavira
+Ah, ¿y qué se puede hacer en su momento? ¿Qué se puede hacer con las chicas y con Juliette?
+
+25:12 - Unidentified Speaker
+¿Sí?
+
+25:13 - Jessica Tavira
+Hay como un poco variedad de cómo funciona incluso hoy en día su proceso. Algunas cosas que nos pueden servir ahí para que decimos, copie, me voy a definir el flujo, entonces, para que se avance.
+
+25:27 - Iván López
+Mira, yo tengo ya una, me dieron una explicación bastante integrada de todo lo que necesitan, y eso es justo lo que quiero desgranar y contarles, porque tiene que ver con páginas de landing, pero también con procesos y páginas de gestión que están por detrás que también hay que participar un poquito. Entonces, lo voy a intentar documentar todo y se los cuento mañana.
+
+25:56 - Jessica Tavira
+Para ver si es lo mismo.
+
+25:59 - Iván López
+Ok, hoy les pido a los tres una sola tarea de auditoría, ¿vale? Porque ya tienen varios. Una sola tarea de auditoría. Hagan una compra. Intenten hacer el flujo de compra completo de algún artículo. No se preocupen. Ahorita vemos el tema de los pagos y las tarjetas. Pero lo que quiero es que completen el flujo de compra a ver si los test pueden completarlo y si les llega el producto o si no les llega el producto.
+
+ Eso sí, recuerden que tenemos que pedirlo a las oficinas para que puedan hacer las devoluciones y gestionarla con Adrian. Entonces lo reviso con Adrián para ver cómo es el procedimiento y con qué tarjeta, cómo lo hacemos, y con eso completamos la acción, la actividad. Pero lo importante es que podamos hacer el flujo completo, que lo vivamos todo y que de ahí empecemos a notar cosas que vemos que no nos funcionan.
+
+ Ese es el único tema de auditoría que les pido hoy. Ni siquiera el 50%, pero al menos cumplir ese flujo, y llévenlo a cabo, porfa.
+
+27:09 - Jessica Tavira
+Va, yo nada más he ido sin poder crear una cuenta.
+
+27:13 - Iván López
+Yo sigo sin poder crear una cuenta. Ok, eso, pero o sea, ni mi teléfono ni mi correo.
+
+27:21 - Jessica Tavira
+Están bien cuidadosos, un contrato de Play y no puedo crear una cuenta. O sea, me quedo eternamente esperando el código que nunca llega.
+
+27:32 - Jessica Tavira
+Aunque ya pique Ramirez.
+
+27:35 - Jessica Tavira
+Entonces, yo sigo sin poder crear una cuenta.
+
+27:37 - Iván López
+Vale, háblalo con Cristian para que lo reporte como un incidente, en tu caso, ¿vale? Si no puedes, pues, no hay tema. Yo te puedo... Lo que puedo hacer es... O lo haces con la cuenta de otra persona, o que te dé Adrián o Cristian, incluso que te dé otra cuenta para que puedas hacer el flujo completo, ¿vale?
+
+27:54 - Iván López
+Sí, digo, más o menos, la pregunta va de cara...
+
+27:56 - Iván López
+Lo puedo hacer con la cuenta de mi mamá, porque ella se ha tenido muy obviada y todo en mi aplicación, Sí, lo único que pasa es que como va a vincular el celular, vas a tener que estar en comunicación con ella para que le mande el código y lo pueda registrar, etcétera. Pero sí, sin problema, con la cuenta que tú quieras. Vale. Sí, pero sí voy a decirle a Cristian que no puedo crear una cuenta ahí.
+
+ Bueno, súper. Yo me encargo de hablar con Adrián para ver cómo hacemos el tema de Paus.
+
+28:31 - Alan Jeremy Jasso Vargas
+Yo tengo una pregunta. ¿El flujo de compra tendría que ser de un cliente telco? ¿O podría ser de los dos? De cualquiera de los dos.
+
+28:41 - Iván López
+Yo creo que, de hecho, si quieren, repártanse casos y hagan cada uno uno diferente. Yo soy usuario telco, Jeremy.
+
+28:49 - Jose Alberto Montoya Santander
+Si quieres, tomo capturas de todo el proceso para que, si hay diferencias, las puedas tener bien.
+
+28:56 - Alan Jeremy Jasso Vargas
+Ok, entonces yo hago el que no es telco, el flujo que Jessica menciona que no puede hacer.
+
+29:05 - Iván López
+Vale.
+
+29:06 - Alan Jeremy Jasso Vargas
+¿Y algún otro que tengamos que probar?
+
+29:10 - Jessica Tavira
+Invitado no se puede.
+
+29:12 - Unidentified Speaker
+¿Quieres?
+
+29:12 - Alan Jeremy Jasso Vargas
+Puedo hacer el telco en móvil. ¿El de nuevo?
+
+29:17 - Jessica Tavira
+No, el telco normal, pero en móvil.
+
+29:21 - Unidentified Speaker
+Ah, va.
+
+29:22 - Alan Jeremy Jasso Vargas
+Ok, va.
+
+29:23 - Iván López
+Súper, pues ya con esos tres, al menos una compra. No hace falta que sea un producto muy complejo, o sea, busquen algo sencillo, pero sí ven...
+
+29:34 - Unidentified Speaker
+Incluso les diría...
+
+29:36 - Iván López
+que uno de ellos, Jessica, por ejemplo, haga la compra de un producto digital.
+
+29:40 - Iván López
+Por ejemplo, unas entradas o unos tickets para Kidsania, algo así, para que tengamos una compra de un producto físico que ya están haciendo los dos diferentes usuarios y Jessica como un usuario telco, pero un producto digital a ver cómo le completa el flujo, si le llegan las notificaciones correctas, etcétera, etcétera, etcétera.
+
+29:41 - Unidentified Speaker
+¿Vale?
+
+30:02 - Jessica Tavira
+¿Sabes cómo ya escorremos el número? Hoy justo ya escorremos algo que llamaba No recuerdo bien la terminología, pero era comprar algo que fuera mueble o algo grande, pues. Algo pequeñito y justo lo que tú dices, algo digital. Porque se comportan distinto incluso los envíos o cosas así.
+
+30:21 - Iván López
+Sí, lo único que no sé es cómo vamos a pagarlo, pero pudieras... Déjame hablarlo con Adrián a ver cómo le hacemos para los pagos. Si es que existe alguna tarjeta que podamos utilizar.
+
+30:33 - Jessica Tavira
+Yo creí que íbamos a... Rediseñar tu casa, como dijiste. Vale, pero para eso tengo que elegir la decoración.
+
+30:38 - Iván López
+Vienes?
+
+30:38 - Iván López
+No, no, no, Yo sí, Iván.
+
+31:03 - Jose Alberto Montoya Santander
+Hoy por la tarde de cara a la reunión, el equipo de marketing está haciendo otro home, no con respecto a la interfaz, evidentemente, pero sí con respecto a lo que ya habíamos cerrado. Ahí mi postura tendría que ser más como del lado de la interfaz, ¿cierto? Por si hay comentarios con respecto al UI, a los banners y ese tipo de cosas, ¿verdad?
+
+31:29 - Iván López
+No entiendo muy bien. A lo que te refieres con que el equipo está haciendo otra versión.
+
+31:36 - Jose Alberto Montoya Santander
+Selma está armando otra propuesta visual, entonces está enseñando un poquito, va a cambiar las imágenes que habíamos escogido, está algunas cositas con los logos, no sé qué tanto va a mover. Mi postura es firme con respecto a la interfaz, entiendo que esa parte pues ellos tendrían el control, pero como lo manejamos también para entender qué presento yo, qué presenta ella.
+
+32:02 - Iván López
+¿Y con Basa qué lo está haciendo? ¿Alguien se lo ha pedido? ¿Rafa o Anabel?
+
+32:09 - Jose Alberto Montoya Santander
+Ahorita todavía no me he acercado con ella, pero estaba platicando con esta Rafa y con Cris algunos ajustes. Entonces, hay este...
+
+32:18 - Iván López
+Yo diría, entonces, tengamos una sesión lo antes posible, Beto, con Rafa, con Cris, con Selma, tú y yo, y revisemos y validemos y qué vamos a presentar.
+
+32:29 - Jose Alberto Montoya Santander
+Sí, por favor. Ayúdame con eso.
+
+32:31 - Iván López
+O si quieres, deja, busco a Rafa y buscamos un espacio en la mañana. Pero sí, a mí lo que me gustaría es... O sea, al final... A mí me están encargando que haga la supervisión visual. Entonces, si no me están comunicando esto, es difícil.
+
+32:45 - Jose Alberto Montoya Santander
+Ah, bueno, mira, sirvió, para que sepas que de este lado están con esto.
+
+32:50 - Iván López
+Vale, perfecto. Pues busco a Rafa y te... Sí, por favor. Gracias por decirme. Nada, a ti. Listo, Tim. Pues nos vamos comunicando. Muchísimas gracias. Que tengan buen lunes.
+
+33:03 - Unidentified Speaker
+Gracias.
+
+33:03 - Jessica Tavira
+Buen lunes.
+
+33:04 - Iván López
+Gracias. Gracias. Buen día. Bye. Bye. Buen día.

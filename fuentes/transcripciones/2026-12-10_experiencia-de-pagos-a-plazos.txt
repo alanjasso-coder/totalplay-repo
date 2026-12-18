@@ -1,0 +1,279 @@
+Experiencia de pagos a plazos
+Thu, Dec 10, 2026
+
+0:12 - Jose Alberto Montoya Santander
+Hola Alex.
+
+0:14 - Unidentified Speaker
+Hola, hola.
+
+0:15 - Unidentified Speaker
+¿Qué tal Alex?
+
+0:17 - Conference Room (Alex SerranoTP) - Speaker 1
+¿Nos puedes escuchar? Yo sí. ¿Ustedes ya me escuchan? Sí, también. Buenísimo. A ver, la intención de hoy es. Bueno, disculpenme antes que otra cosa. Hay varios temas aquí. Se están alargando. Las juntas y pues bueno. Apenas pude estar por acá con ustedes, pero la intención es que revisemos la experiencia que tenemos en este momento en el portal respecto a plazos fijos. Nada más para darles un poco de contexto, plazos fijos es una nueva alternativa de pago a la que se le está apostando bastante para utilizar con tarjeta de crédito, porque esto nos tiene que ayudar mucho el lujo de ingresos, sobre todo Y este bueno, pues son alternativas de pago también para los clientes.
+
+ Este es algo muy similar a los clientes. Lo pueden ver en ocasiones como meses sin intereses, pero en realidad no lo son porque estamos cobrando un costo de financiamiento, es decir, del total que va a pagar el cliente. Se le cobra un financiamiento adicional dependiendo de el periodo que quiera este. Elegir y con base en eso, pues es la cantidad de plazos que se pagan, el costo y pues la experiencia.
+
+ Ahorita hay una experiencia muy básica a nivel frontend. Este tuvimos varias fallas incluso con el equipo técnico también idas y venidas para poder mostrar lo que hoy tenemos hecho, pero pues en un gran esfuerzo estamos tratando de prender esto ya la próxima semana. Y este me gustaría que le echaran un buen para ver cómo podemos mejorar la experiencia del cliente. No tanto promocionándolo con un banner como con comunicación, sino más bien en este flujo de inicio a fin de proceso de compra de un cliente.
+
+ Cómo puede irse enterando que tiene esas opciones de pago en los productos? Ok, entonces este si quieren voy a proyectar el portal. Lo vamos viendo. Vale. Yo creo que voy a ir haciendo algunas capturas de pantalla sobre la proyección.
+
+2:44 - Conference Room (Alex SerranoTP) - Speaker 1
+Sí, claro.
+
+2:45 - Conference Room (Alex SerranoTP) - Speaker 1
+O si quieren grabar la sesión.
+
+2:49 - Unidentified Speaker
+No sé si sirva más. Creo que no tenemos la opción de grabar.
+
+2:56 - Jorge Hashley Castillo Perez
+No vas a poder. Pero bueno, voy haciendo las capturas.
+
+3:01 - Unidentified Speaker
+¿Somos pobres en Google Meet o qué?
+
+3:05 - Jose Alberto Montoya Santander
+Bloqueos por todos lados más bien.
+
+3:08 - Jose Alberto Montoya Santander
+Ah ok.
+
+3:09 - Conference Room (Alex SerranoTP) - Speaker 1
+Bueno, este si no lo, lo que puedo hacer si quieren es, ahorita le doy al sistema que grabe mi pantalla. Y este, y les paso el video. Ah ok, si. Nada más que va a estar medio largo, pero ahorita vemos cómo lo compartimos. Ah, de acuerdo.
+
+3:38 - Unidentified Speaker
+Tamaño suficiente.
+
+3:41 - Conference Room (Alex SerranoTP) - Speaker 1
+Ah, pero perdóname. Listo.
+
+3:48 - Unidentified Speaker
+Entonces, para que no sea algo muy pesado, Ah, pero lo tendría que haber hecho en este. Listo. Me voy a tratar de ir rápido para que no sea un video que pese mucho.
+
+4:18 - Conference Room (Alex SerranoTP) - Speaker 1
+¿Sale? Estoy partiendo ahorita de que el cliente ya está firmado. Voy a vaciar los carritos que tengo. Y ahorita podrían hacer ustedes la misma configuración en sus cuentas si es que ya tienen un registro hecho en la tienda sale. Nada más que necesitarían inventarse un número de tarjeta ahorita y vaya con las promociones que dimos de alta. Las promociones son por seller. Eso significa que todos los productos de una misma tienda o de un mismo carrito son susceptibles a tener los plazos.
+
+ Entonces voy a poner aquí el producto que es de prueba. La tienda, perdón, que es de prueba. Es nuestra poderosísima Tepegó2. Y tenemos un producto en particular que es un tanque carísimo de 501 pesos. Creo que ya lo pasé. Ya no está. Y lo acabo de borrar de carrito. A ver, déjeme ver si este de tuna me sirve, porque también teníamos el de día.
+
+5:30 - Unidentified Speaker
+Sí, déjame agregar el carrito.
+
+5:34 - Conference Room (Alex SerranoTP) - Speaker 1
+Vamos al carrito. Otro ir al carrito. Sí, sí lo tienen. Este es el primer indicio que en este momento va a tener un cliente de saber que este producto tiene esa promoción. No está puesta ahorita nivel de PLP ni de PDP, porque eso significaría que el sistema tenga que replicar ese atributo en todas esas pantallas. Y eso podría ser un poco costoso en performance, pero no se fijen ustedes ahorita en esas cosas, pues definanlo desde que este, desde el punto de partida que a ustedes les parezca mejor.
+
+ Yo creo que si estamos poniendo, por ejemplo, una promoción exclusiva, por ahí en algunas cosas. Significa que si podemos poner cosas desde PLP ¿No? Entonces este no se dejen llevar por lo que yo les diga de limitantes técnicas ¿No? Esto pues simplemente es una leyenda. No dice nada más. Hay que proceder con el pago. Y dentro del segundo paso del checkout van a ver sus métodos de pago. Si y solo si alguna sus formas de pago con tarjeta de crédito o perdón, de sus tarjetas registradas.
+
+ Tienen esa coincidencia en los bienes con la promoción que se dio de alta. Entonces al picarla van a ver algo. Sabía ahorita que ya me cambiaron las tarjetas, por eso no está el producto. Estoy.
+
+7:14 - Unidentified Speaker
+Aunque estaba configurado, por eso ahorita no sirve aquí.
+
+7:17 - Conference Room (Alex SerranoTP) - Speaker 1
+Lo que debería pasar es que se va a ver un recuerdo Denme un segundo, voy a detener la grabación y a preguntar cuál es el producto que se está utilizando ahorita, por favor. Ah, para la prueba, ok.
+
+7:36 - Unidentified Speaker
+Porque se supone que era un Tang, pero no ese.
+
+7:41 - Conference Room (Alex SerranoTP) - Speaker 1
+Menos de que me hayan cambiado el precio.
+
+7:45 - Unidentified Speaker
+Déjenme ver.
+
+7:46 - Conference Room (Alex SerranoTP) - Speaker 1
+Porque también estábamos probando mínimos de compra. O sea, hay varias validaciones que se hacen en la lógica por atrás. Tienes que tener un límite de compra distinto. Perdón, un mínimo de monto de compra. Oye, Alex, ahorita que estamos haciendo este ejercicio, ¿qué pasa?
+
+8:09 - Jose Alberto Montoya Santander
+Ahorita estamos agregando todo de un mismo seller, ¿no? Pero ¿qué pasa si hay dos sellers? ¿A los dos sellers se les puede aplicar el tema a los plazos? Sí.
+
+8:22 - Conference Room (Alex SerranoTP) - Speaker 1
+Podría ser que a más de un seller esté activo. De hecho, la intención es que le vendamos este servicio a muchos sellers. Pero si te das cuenta, Beto, lo que te llega a suceder es que si es un seller distinto, te arma ahorita un carrito distinto, porque no tenemos una experiencia de carrito unificado. Entonces, el proceso de checkout se da por seller. Y entonces los meses también son condicionados al mínimo por cada celer.
+
+ Correcto. Ok, déjenme ver si en este está activado.
+
+8:58 - Unidentified Speaker
+Se apagó y prendió el micrófono.
+
+9:02 - Conference Room (Alex SerranoTP) - Speaker 1
+¿Me siguen escuchando? Sí, por ahí te escuchamos.
+
+9:07 - Jose Alberto Montoya Santander
+Oye, Alex, ahorita estamos haciendo este ejercicio de pagar pagar con una tarjeta de crédito. Pero qué pasa con el crédito de Total Play? Cómo convive el pago de tarjeta de crédito con el? Puede usar ambos o solamente tiene la opción de ocupar solo un?
+
+9:14 - Jose Alberto Montoya Santander
+crédito. ¿Pero qué pasa con el crédito de TotalPlay? ¿Cómo convive el pago de tarjeta de crédito? ¿Puede usar ambos o solamente?
+
+9:26 - Jose Alberto Montoya Santander
+tiene la opción de ocupar solo uno.
+
+9:28 - Conference Room (Alex SerranoTP) - Speaker 1
+No, solamente puedes seleccionar un tipo de forma de pago por carrito. Ok, no puedes seleccionar múltiples formas de pago porque eso te metería en otros problemas como dividir la cantidad de una forma de pago y luego con la otra.
+
+9:28 - Alex SerranoTP
+No, solamente puedes seleccionar un tipo de forma de pago.
+
+9:32 - Alex SerranoTP
+por carrito. Ok, no puedes seleccionar múltiples formas de pago porque eso te metería en otros problemas, como dividir la cantidad a pagar con una forma de pago y luego con la otra.
+
+9:43 - Jose Alberto Montoya Santander
+Justo para ir a mi otra pregunta, qué pasa cuando el monto supera el crédito que el
+
+9:46 - Jose Alberto Montoya Santander
+Justo para ir a mi otra pregunta. Qué pasa cuando el monto supera el crédito que el usuario tiene como límite? Puede pagar o de plano no hay manera de que pueda avanzar con la compra.
+
+9:49 - Jose Alberto Montoya Santander
+usuario tiene como límite. Puede pagar o de plano no hay manera de que pueda avanzar
+
+9:55 - Alex SerranoTP
+con la compra.
+
+9:59 - Conference Room (Alex SerranoTP) - Speaker 1
+Si no tiene el total disponible a pagar, este se rechaza la compra de ese carrito completo. No sé si eso fue lo que Dejadme preguntarle a Julio cuál es la promoción que está configurada ahorita.
+
+10:01 - Alex SerranoTP
+disponible a pagar, se rechaza la compra de ese carrito completo. No sé si eso fue lo que me
+
+10:07 - Unidentified Speaker
+me preguntaste.
+
+10:16 - Alex SerranoTP
+cuál es la promoción que está configurada ahorita.
+
+10:20 - Alex SerranoTP
+que ya venció la que yo tenía. Hasta ayer la seguía probando igual.
+
+10:20 - Conference Room (Alex SerranoTP) - Speaker 1
+Es que creo que ya venció la que yo tenía.
+
+10:29 - Unidentified Speaker
+Hasta ayer la seguía aprobando igual. ¿Me elimino entonces? Sí, por favor.
+
+10:31 - Alex SerranoTP
+¿Puedo hablar un poco?
+
+10:47 - Unidentified Speaker
+Tenemos importantes.
+
+11:02 - Alex SerranoTP
+Mientras me contestan, quiero que hablen de otro producto.
+
+11:04 - Conference Room (Alex SerranoTP) - Speaker 1
+Ah, bueno, nada más para unificar la experiencia. Ahorita que me digan cuál es el producto que se le tiene, les comento otra cosa. Hay otro flujo de checkout corto que se le llama One Click, actualmente, que es comprar ahora con este botón que está aquí. Siguen viendo la pantalla de web, ¿verdad? Ok. Este flujo lo que hace es ahorrarte, le voy a decir entre comillas, un checkout engorroso, aunque realmente lo que te está haciendo es ponerte todos los pasos en una mini pantalla.
+
+ Este que está saliendo aquí es algo importante que tenemos que pasar a una nueva experiencia.
+
+11:08 - Alex SerranoTP
+Bueno, nada más para unificar.
+
+11:13 - Alex SerranoTP
+la experiencia
+
+11:24 - Alex SerranoTP
+este, comprar ahora con este botón que está aquí. Siguen viendo la pantalla de web, ¿verdad? Ok. Este flujo
+
+11:33 - Alex SerranoTP
+lo que hace es ahorrarte, le voy a decir entre comillas, un checkout engorroso, aunque realmente
+
+11:39 - Alex SerranoTP
+lo que te está haciendo es ponerte todos los pasos en una mini pantalla. Este que está saliendo aquí es algo importante que tenemos que pasar un
+
+11:47 - Alex SerranoTP
+una nueva experiencia. Anótenlo también. Este loco es más como un loader
+
+11:50 - Conference Room (Alex SerranoTP) - Speaker 1
+Anótenlo también.
+
+11:50 - Conference Room (Alex SerranoTP) - Speaker 1
+Este es lo que es más este, pues como un loader. Que a lo mejor no es la mejor experiencia. Este es como un checkout simplificado en donde el cliente en realidad lo que está pudiendo hacer es seleccionar igual su dirección, cambiar los métodos de pago. Ahorita tengo seleccionado este y no me está habilitando para esta tarjeta de crédito que tengo preseleccionada como default. Pagos a plazos fijos.
+
+ Y si yo le pongo aquí el CBB y le doy a aceptar y le doy confirmar y pagar, o sea, uno, dos, tres, cuatro, aquí va a tratar ya de hacer el cobro del pedido, ¿sale? Y mostrarme el thank you page. Es una experiencia distinta que irnos por acá. Se cambió a 90 pesos. ¿Te cambió la vigencia porque se terminó a la 1.30 la promoción? OK. ¿Saben qué?
+
+11:56 - Alex SerranoTP
+que a lo mejor no es la mejor experiencia para el cliente. Pero miren, este es como un checkout simplificado.
+
+12:03 - Alex SerranoTP
+en donde Clinton en realidad lo que lo que está pudiendo hacer
+
+12:08 - Alex SerranoTP
+hacer es seleccionar su dirección, cambiar los métodos de pago.
+
+12:17 - Alex SerranoTP
+en la página web.
+
+12:25 - Alex SerranoTP
+los pagos a plazos fijos. Y si yo le pongo aquí el CBB y le doy a aceptar y le doy a confirmar y pagar, o sea, uno, dos, tres, cuatro, aquí va a tratar ya de hacer el cobro del pedido. ¿Sale? Y mostrarme el thank you page. Es una experiencia distinta que irnos por acá. Se cambió a 90 pesos.
+
+12:54 - Alex SerranoTP
+un rato. Se cambió la vigencia porque se terminó.
+
+12:59 - Alex SerranoTP
+de la
+
+13:01 - Unidentified Speaker
+Estamos haciendo pruebas forzadas.
+
+13:03 - Conference Room (Alex SerranoTP) - Speaker 1
+La configuración que se dejó ahorita también es para ver si termina en ciertos horarios específicos. Y ahorita está configurada que terminó a la 1.30. Por eso es que ya no me deja utilizarlo. ¿Y si va sobre este tanque de sandía de 90 pesos? Entonces, como ya venció el horario, ya no me deja seleccionarlo, pero esto es algo importante para ustedes. Si se fijan, ya venció el horario, pero si yo me voy a ver el producto al carrito de compras, de todas maneras me está haciendo.
+
+ Entonces, esto podría resultar en separar el cliente. ¿No? Porque primero le decimos que sí tenemos y luego realmente no. Entonces esto no es un error ahorita que nos va a detener la salida, pero es algo que tenemos que modificar. Hay que pedir que estos son muestres y ya no. Ya no es horario de vigencia de la promoción. Y no lo voy a poder probar ahorita, sino hasta en la tarde. Entonces déjenme checar con el equipo a qué hora lo van a volver a prender para que hagamos la grabación del video y volvamos a ver la experiencia.
+
+ Ok, si llegamos a tener espacio en la sesión de las cinco, pues ahí lo podremos retomar.
+
+13:09 - Alex SerranoTP
+ahorita también es para ver si termina en ciertos horarios específicos y ahorita está configurada que terminó a la 1.30 por eso es que ya no me deja utilizarlo y si va sobre este tanque de sandía de 90 pesos
+
+13:21 - Alex SerranoTP
+Entonces, como ya venció el horario, ya no me deja seleccionarlo, pero esto es algo importante para ustedes. Si se fijan, ya venció el horario, pero si yo me voy a ver el...
+
+13:34 - Alex SerranoTP
+producto al carrito de compras. De todas maneras, me está haciendo.
+
+13:42 - Alex SerranoTP
+Entonces esto podría resultar en que se pare el cliente.
+
+13:46 - Unidentified Speaker
+Porque primero le decimos que
+
+13:48 - Jorge Hashley Castillo Perez
+si tenemos y luego realmente no.
+
+13:50 - Alex SerranoTP
+Entonces esto no es un error ahorita que nos va a detener la salida.
+
+13:54 - Alex SerranoTP
+medida, pero es algo que tenemos que modificar. Hay que pedir que estos son muestres y ya no llames.
+
+13:59 - Unidentified Speaker
+horario
+
+14:09 - Alex SerranoTP
+el equipo a qué hora lo van a volver a prender para que hagamos la grabación del video y volvamos a ver la experiencia.
+
+14:19 - Jorge Hashley Castillo Perez
+Sí, si llegamos a tener espacio en la sección de las cinco, pues ahí lo podremos.
+
+14:24 - Alex SerranoTP
+en el país.
+
+14:25 - Unidentified Speaker
+Ok, sí, si quieren.
+
+14:27 - Conference Room (Alex SerranoTP) - Speaker 1
+Por ahí empezamos. Nada más déjenme que me digan qué es lo que vamos a revisar. Este en qué hora lo van a configurar?
+
+14:30 - Alex SerranoTP
+Déjenme que me digan qué es lo que vamos a revisar, en qué hora lo van a configurar, perdón.
+
+14:37 - Unidentified Speaker
+Perdón?
+
+14:37 - Jorge Hashley Castillo Perez
+Y depende si lo habilitan.
+
+14:39 - Unidentified Speaker
+Ok, va.
+
+14:40 - Conference Room (Alex SerranoTP) - Speaker 1
+Y pues ya no les quito el tiempo ahorita, chicos. Sorry. Gracias. Nos vemos.

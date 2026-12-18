@@ -1,0 +1,634 @@
+Planeación semanal
+Mon, Oct 26, 2026
+
+0:00 - Iván López
+Somos todos, ¿verdad? Sí. Hola, Jessica, ¿cómo estás?
+
+0:04 - Unidentified Speaker
+¿Nos escuchas?
+
+0:06 - Jessica Tavira
+Hola, sí, Jessica, escucho. Todo bien, gracias. ¿Ustedes?
+
+0:10 - Iván López
+Muy bien.
+
+0:12 - Alan Jeremy Jasso Vargas
+Qué bueno. Bueno, pues comencemos.
+
+0:15 - Iván López
+Vamos a dejar los primeros minutitos con Jessica y Beto para ver si tienen dudas o tienen algún bloqueo para avanzar. Cerrando el tema del footer, que te he visto ahí por Figma, entonces creo que se ya va a quedar. Del resto de temas, Tim, ¿algún tema que quieran revisar?
+
+0:40 - Unidentified Speaker
+Sí.
+
+0:41 - Jose Alberto Montoya Santander
+Yo ahorita ya me fui con Odilia, ya va a empezar a documentar el home, pero considero yo que sí necesito yo hacer de menos una documentación base para que ella tenga los registros registros de reglas que ella no tiene el conocimiento, entonces me voy a poner a hacer eso. Ya cerré algunos comentarios que me dejaste también en Figma y nada más por ahí me falta uno. Qué rápido comparto pantallas para estar alineados, que no logro entender bien qué es con respecto a un placeholder.
+
+ No sé, por ahí están viendo mi pantalla.
+
+1:19 - Unidentified Speaker
+Sí.
+
+1:20 - Unidentified Speaker
+Este mero.
+
+1:20 - Jose Alberto Montoya Santander
+Conserva el color morado para que haga macho con morado de categorías. Aquí la idea era que este componente fuera una imagen y aquí pudiesen poner en la esquina alguna textura, algo que no interfiriera con la lectura y el contraste del texto. Pero ya con estos comentarios ya no entiendo muy bien a qué va el alinearme con el morado de categorías. Vale. Hay dos opciones aquí.
+
+1:47 - Iván López
+Yo pensé que era un fondo de color y se le podía poner un pereje encima. O sea, yo me lo imaginaba así más que una imagen completa del módulo. Entonces puede ser esa vía, que es un color de fondo y le puedes agregar una imagen. O le damos la vuelta y decimos, no, aquí es un componente que es pura imagen. Pero entonces, en ese caso, ¿por qué está morado el borde y por qué están morados las categorías?
+
+ O sea, como que no me hace match, no se cierran. O lo hacemos neutro completo o lo hacemos con un color y sabiendo que ese color puede tener o no imágenes superpuestas.
+
+2:25 - Jose Alberto Montoya Santander
+Lo hacemos mejor, le quito el borde, el stroke morado que tiene el componente, lo había armado así con el stroke para que también el stroke fuera parte del componente y que se pudiese modificar con un hexa que se le ponga en el page designer, pero si no hace sentido mejor prefiero que sea más claro que le quito el stroke y que sea una imagen pero con la regla de que la textura o el foco solamente caiga en la esquina superior del leche para no interferir.
+
+ Con respecto a la imagen, como todo esto es categoría, aquí preferí dejar el color de, como si fuera una categoría, ¿sabes? Pero si también no hace sentido, como lo dejé también acá, por ejemplo. Aquí está, esto va a ser producto. Esto es imagen, pero para categoría. Entonces, dejé los colores de atrás. Que sea un poco más claro cómo va a ser la diferencia de producto, categoría.
+
+3:23 - Iván López
+Vale. Lo único es que no entiendo es cómo conectamos el color que estás dando al borde y a la categoría con una imagen que no sabemos cómo es. Ese es el único punto que no sé cómo expresar en este. Pero bueno, lo puedes explicar en la documentación, no hay problema. Y me parece bien que documentes al menos lo mínimo, lo que te sugeriría es en Notion no crees una nueva página para la home completa.
+
+ Más bien, ve identificando los diferentes componentes y en cada una de las páginas de Notion define completamente el componente. En este caso, todo lo que son estos ventos, cómo funcionan, qué variaciones tienen, cuáles son las reglas que tú determinas, pero para que no tengas que hacer la home completa.
+
+4:13 - Jose Alberto Montoya Santander
+de acuerdo si lo pensé de esa forma por componente y ya dejarlo registrado así y una vez que termine de hacer rápido la documentación que ya por ahí ya tengo una base comparto con odi las observaciones y cierro junto con ella todo en la documentación para que estemos alineados por ahí tengo una duda que surgió con ella por ejemplo este todo. Estamos en tiendas oficiales. Entonces, ¿qué pasa cuando el usuario le va a dar click aquí en ver todo?
+
+ ¿A dónde lo debería de mandar? ¿A una Store Change Page? ¿O estoy viendo en otra cosa? Aquí, ¿cómo podemos o quito este de ver todo? Y aquí es que solamente es a carrusel. Y que cuando le dé click, lo mande directo a la página de la tienda.
+
+5:08 - Jessica Tavira
+Yo entendería que eso es ahí. Perdón, no puedo. Eso es, por ejemplo, cuando tienes clases, esas tiendas oficiales y quieres poder hacer un partido de las tiendas. Hay de dos opciones o mandas a una especie de pdp, pero que sea de tiendas y que estén listas y demás. O es saber todo. Te muestra un moda y con las tiendas como organizadas y políticamente. Y ya nada más cada caso tendría que mandarte a su respectivo Starfish.
+
+ Si me preguntas por facilidad, tenemos todos los componentes para armar esa PDP de de marcas o de algunas tiendas oficiales, no? Y no se ordenarías alfabéticamente y demás. Ahorita tenemos más idea porque creo que modales personal Entonces, ¿qué pasa?
+
+6:04 - Iván López
+Yo creo que estoy de acuerdo con Jessica. Solo que hay que definir si tenemos que crear o una página específica con este directorio o es parte de los resultados de búsqueda, Jessica. Porque podría suceder... Al final, tenemos diferentes ítems en la búsqueda. Si yo busco, por ejemplo, no sé, pantalones, podrían aparecerme en los resultados de búsqueda, tanto productos como tiendas oficiales de Dockers o Levis, por ejemplo.
+
+ Entonces, esa decisión todavía no la hemos tomado. No sé si lo estás considerando.
+
+6:42 - Jessica Tavira
+Sí, y por eso nos ayuda más en esa parte, ese directorio. Y ya, por ejemplo, ya mejor, yo lo que he estado viendo es que ya cuando estás dentro de la página de categoría y le das click a una tienda, ya va como esa página, a una pdp donde uno de los filtros es la tienda, pero viene como que todas las prendas que pertenecen a esa tienda, me explico y que a lo mejor vienes de moda, en moda tienes esa tarjeta de pacar, por ejemplo, no?
+
+ Si vienes de esa página de categoría, si vienes justamente de moda y das clic en pacar, te va a mandar a una pdp donde vengan todos los productos de acá, pero uno de los filtros que va a ir como seleccionado es esa tienda. Me explico, o sea, que el primer paso ahí es ese ver todo que sea directoria. Es Oscar se atienda, que sea ver como que toda la oferta que tiene la tienda a su respectiva página de la tienda.
+
+ Llego ya dentro de un category page las marcas que tengas, que venga, mandan a su respectivo. Pero vienen como con el filtro ya de la categoría de la que vienes. Más el filtro del mercado, porque así más o menos es el mercado.
+
+7:59 - Iván López
+Yo lo haría más sencillo. Yo lo simplificaría un poquito ahora, porque creo que estás mezclando en ese nivel los diferentes productos de las tiendas. Yo creo que por ahora me quedaría en ese directorio general de tiendas, ya sea porque montamos una página específica o porque nos vamos a un filtrado de solo quiero ver mi búsqueda Tiendas. No quiero ver productos, quiero ver tiendas. Y ese doble nivel, creo que todavía no lo tenemos a nivel Miracle ni nos lo devuelve el sistema.
+
+ Habría que investigarlo. Yo creo que a día de hoy, Beto, no sabría decirte cómo levantar el requerimiento. ¿Tú tienes conciencia, Jessica, si podemos mostrar solamente tiendas en la búsqueda?
+
+8:49 - Iván López
+¿Te suena?
+
+8:50 - Jessica Tavira
+Solamente tiendas.
+
+8:51 - Iván López
+Es decir, que cuando busque cualquier cosa, no vea productos, vea tiendas. Es un poco lo que teníamos en la supermercado. ¿Te acuerdas que teníamos módulos de productos, módulos de tiendas, módulos de marcas, que coincidían con la búsqueda? Tenemos múltiples ítems. Igual que cuando tengamos restaurantes en algún momento, pues solo quiero productos de restaurantes, solo quiero restaurantes. Al final tenemos múltiples ítems que pueden aparecer en una búsqueda y, de hecho, Ya preparo incluso en el buscador, en los primeros ejercicios del buscador, mostramos nombres de categorías, productos, marcas coincidentes con la búsqueda.
+
+ Ese nivel, no sé si lo tenemos todavía a nivel de búsqueda. No, todavía no. Según yo, no nos han habilitado.
+
+9:39 - Jessica Tavira
+Y por ahí en su momento comentaba Odi, que es un tema que primero tienen que estabilizar que funcione. Y a buscar el producto para comenzar a contener justo lo que dices, ¿no? Tiendas, este producto destacados y demás, porque hoy no pasa.
+
+9:59 - Iván López
+Vale, entonces nos vamos a ir por la versión fácil. Tanto las tiendas oficiales destacadas para ver todo, lo que vamos Vamos a irnos a una página específica que cree el equipo con todas las tiendas o con todas las marcas. Es una especie de directorio manual por ahora, yo diría. O sea, ya veremos cuándo se automatiza o si se puede automatizar en el futuro, pero ahora mismo habrá que crear un espacio que sea un directorio donde estén todas las tiendas o todas las marcas.
+
+
+
+10:29 - Jose Alberto Montoya Santander
+Podríamos, entonces, decir que este de ver todo va a ser una página que vamos a construir. ¿Qué pasa ahorita con esa página? De momento no va a estar. Entonces, mi sugerencia aquí sería el ver todo, omitirlo, hasta que tengamos ya constituida esta página. Pero tú indícame.
+
+10:45 - Iván López
+Yo creo que más bien no... El ver todo es parte del componente que tienen que configurar. Es decir, igual que te configuran un título y una URL donde dirigir ver todo, te configurarán los diferentes marcas o tiendas que aparecen ahí. Todo es configurable. Manténlo y lo único que tendríamos que hablar con Leslie o con Nayeli es que tendrán que definir ahí a qué URL van. Si es una búsqueda, si es una página concreta y ya la pondrán ellas en el futuro.
+
+ Pero es configurable. Y si no tiene ninguna configurada, pues no aparecería. Sería como la regla. Listo. Y pues listo.
+
+11:35 - Jose Alberto Montoya Santander
+De mi lado es todo. Ya nada más es avanzar con la documentación. Se la presento a Odi y cierro con ella todas esas reglas que hay como por ahí pendientes. También, por ejemplo, salía este otro tema de cuántas tiendas debería vivir en este carrusel. Yo sugiero que sean ocho, no más, y mínimo dos, como lo había presentado de esta forma. Si hay una, lo ideal es no presentar este compondente, y evitar que quede un espacio en blanco y máximo 8 para evitar que el performance de la página se sature.
+
+
+
+12:10 - Iván López
+Vale, lo único que te ponía en comentarios es, revisa muy bien el tema del grid, porque de repente este componente en concreto como que no sea que el grid sea adecuado, la verdad. Entonces si revisa eso, por favor. Y el tema de las marcas, recuerda que si ponemos flechita, un poquito más hacia la derecha. Ahí está. Creo que ya lo pusiste. Igual, o sea, tenemos que poner una tarjeta como que se está saliendo, pero necesito que lo alineemos a algún grid.
+
+ Tampoco siento que esté alineado a ninguno. Cerra muy bien ese tema del grid para que en las versiones responsivas definamos cómo es el comportamiento. ¿Cuándo salta del número de columnas que hayas predefinido en desktop a un número menor si vamos a versiones anteriores? ¿Y cuántas columnas son esas? Porque de repente en ciertos componentes me bailan las columnas. El otro está súper bien marcado, pero en algunos siento que es más...
+
+ Bueno, así queda bien, más que se alinea un grid.
+
+13:07 - Jose Alberto Montoya Santander
+OK, también reviso eso, entonces. Super. Y pues de mi lado nada más es todo, entonces avanzo con eso. Me voy primero con los ajustes y me paso con Odi.
+
+13:17 - Iván López
+Vale, y porfa, habla con Selva, porque te tiene que dar los tamaños publicitarios que los tiene que definir ella. Vale, y no es tanto.
+
+13:27 - Jose Alberto Montoya Santander
+De acuerdo, igual lo reviso para que me pueda dar esos tamaños y que me comparta los assets para ya poder presentarlos mejor.
+
+13:36 - Iván López
+Super. Gracias, Beto. Jessica, de tu lado, ¿alguna duda de lo que traes?
+
+13:42 - Jessica Tavira
+Creo que ya el footer quedó. Según yo, el footer ya quedó con lo que me decías de tablet. Ya no hay mayor tema de las páginas. Me quedan claros los comentarios. Ya mandé un correo recordatorio a cristina y a leslie para que te ayuden con el contenido porque no hemos recibido respuesta a ver si nos dicen algo lo ideal que vamos a hacer es trabajar con el contenido que ahorita tenemos Y pues, o sea, sobre la marcha cambiar.
+
+
+
+14:25 - Iván López
+Sí, para que ya no tengas lo que de verdad.
+
+14:29 - Jessica Tavira
+Sí, pues es que hay copia y que género no está tan malo. O sea, es más como que revisar cifras que esté de acuerdo. Y bueno, no sé cómo se comunica realmente comerse de cargas, pero no hay mayor.
+
+14:44 - Iván López
+Perfecto, super. Y con respecto al tema de las de los módulos de categorías, lo revisas con Beto para empezar a normalizar sus componentes porque ya veo que muchos tienen que ver con lo que está haciendo Beto, pero si intentamos hoy que también al menos tenga la definición base Odilia para que también se lo podamos dejar ya y que lo vaya documentando.
+
+15:05 - Jessica Tavira
+Y de hecho seguir por ahí tu instrucción ¿no? De poner como de todo y ponchando imponentes que yo independientemente de la orden en que queden. Ahora yo termino de revisar con Beto como, con algunas cosas ¿no?
+
+15:18 - Jessica Tavira
+Consigo, que nos haga sentido a ambos.
+
+15:22 - Iván López
+Super. Gracias, chicos. No les quitamos más tiempo. Les dejamos trabajar y me quedo con Jeremy.
+
+15:32 - Unidentified Speaker
+Buen día.
+
+15:33 - Iván López
+Gracias. Bonito día. Igual. Bye, bye.
+
+15:37 - Alan Jeremy Jasso Vargas
+Bye. ¿Qué tal, Jeremy?
+
+15:39 - Unidentified Speaker
+Hola, Iván.
+
+15:40 - Alan Jeremy Jasso Vargas
+¿Cómo estás? Pues creo que bien. Creo, ¿por qué?
+
+15:46 - Alan Jeremy Jasso Vargas
+¿Por qué?
+
+15:47 - Alan Jeremy Jasso Vargas
+Ah, pues me metieron a una fiesta y estoy medio desvelado, pero creo que ya tomé café. Bueno, te voy a ahorrar los primeros minutos de concentración.
+
+16:01 - Iván López
+Te voy a dar yo un poco la intro de lo de Celes, pero luego te tengo que contarme un poco lo que haces por la parte de check out, direcciones y todo lo que estoy revisando. Comienzo yo y te cuento. Tengo aquí en esto que tenemos aquí de TPDesignPod. ¿Dónde está? En lo de Mejoras Total Play. En esto he metido una página donde te voy a ir metiendo la documentación de lo que tengo de Excel. Todavía es muy poquita, pero te voy a contar lo que yo sé.
+
+ Y a partir de ahí le voy dando forma. Estoy pasándole este esquema a Cloud y dándole ciertas instrucciones para tener mucho más claro esto con mi letra rápida en el pizarrón de Anabel. Pero ahorita te lo paso un poquito más depurado en lo que te lo cuento, ¿vale? Mira, te cuento dónde estamos. Ahora mismo, digamos que los sellers... Los sellers son todos aquellos posibles vendedores de productos dentro del marketplace.
+
+ Eso creo que es muy básico. Ya sabes que Jessica está trabajando en una landing, ¿vale? Hay una landing que es esta, que es esta primera página que estamos viendo aquí, que es la que está trabajando Jessica, que básicamente te cuesta... Un poquito el storytelling de por qué es interesante ser seller y cómo puedes ser seller. Esta es la prioridad cero. Por eso está aquí el cerito más o menos visible.
+
+ Y es un poco lo que necesitamos cerrar con diez, lo primero, para que ya lo vayan publicando. Pero después tenemos que trabajar en las prioridades uno, que son estas dos páginas, que ahorita te cuento, que son básicamente el proceso de registro. Y el proceso de onboarding. Cuando un seller, ahora mismo, se registra... Déjame ver si veo la página o la encuentro por acá. No sé si está funcionando ahora.
+
+ Me enseñaron una liga. Venden todo el playshop. No, esto es restaurantes. Esto está interesante. Producciones para negocios. No sé si es esto.
+
+18:37 - Unidentified Speaker
+No.
+
+18:37 - Iván López
+Te voy a buscar las vigas de acceso.
+
+18:42 - Unidentified Speaker
+Se supone que hay como un...
+
+18:45 - Unidentified Speaker
+Esto está, digamos, unificado.
+
+18:47 - Iván López
+No hay como tal un login, sino que te dan el login hasta que ya haces el onboarding, digamos. Y el onboarding es muchos formularios, mucha información, pero tienes que completarlo todo de una vez. No puedes ir avanzando en el proceso, ni pasar por ciertas validaciones. Como que todo es un formulario y va pasando el formulario, pero si no lo guardas, no se guarda, no puedes recuperar el momento.
+
+19:18 - Alan Jeremy Jasso Vargas
+Bueno, ya sabes de qué va esto. Hay una aplicación. ¿De qué, perdón? Hay una aplicación. Bueno, ahorita investigué rápido en Google. Ok. Hay una aplicación, Total Play Shop Sellers, y hay una...
+
+19:30 - Iván López
+Actualizo una última vez el 25 de mayo de este año. La publicaron dices? La última actualización viene el 25 de mayo de 2026.
+
+19:51 - Alan Jeremy Jasso Vargas
+Dejale, no sé, hay que preguntarlo.
+
+19:55 - Iván López
+Te convertiría por el chat. En Google Play, ¿verdad? Sí, está en Google Play. Entonces esta no tenía ni puñetera idea. Y creo que he dejado sin cuenta por acá. Según me pasa en una liga, pero no sé dónde está. La voy a tener que pedir porque a mí no me funcionó. Pero bueno, esta hay que investigarla. No tenía No tenía información sobre esta tienda de sellers. Es de Totalplay o de algún otro? Totalbox, por ejemplo.
+
+ Totalbox, ajá.
+
+20:53 - Alan Jeremy Jasso Vargas
+Sí, no?
+
+20:55 - Alan Jeremy Jasso Vargas
+Sí, sí, sistemas en teoría, sí.
+
+21:01 - Iván López
+No sé quién será. Lo voy a preguntar, porque no tengo ni idea. Creo que tendremos que hacer una llamadita con Cristina, pero ya que tengas un poquito de entendimiento. En teoría esto, por lo que estoy viendo, debería ser probablemente un mix de estos dos primeros que te comentaba, del login y de la parte de onboarding, que como verás aquí en algunas pantallas, pues tienes como No, pero eso es otra cosa.
+
+ No, esto parece otra cosa. Esto es como el video rápido.
+
+21:41 - Unidentified Speaker
+Oye, acabo de encontrar otra cosa.
+
+21:45 - Unidentified Speaker
+Multivende.
+
+21:46 - Iván López
+Esto es como para llevar un control de tus pedidos. Así? Sí, pareciera que sí. Y tu catálogo, pero no sé. Sí, esto es como... Bueno, hay que investigarlo, pero no es lo mismo. Esto debe ser, una vez que ya eres seller, cómo gestionas tus pedidas o tu catálogo. Este no es el precio que estamos viendo. Lo que estamos viendo ahora mismo aquí es cómo tú te registras como seller y te das de alta como seller y das de alta a tus sucursales con toda la documentación que requiere la plataforma para darte de alta.
+
+ Es como una parte de atracción, digamos, si quieres verlo así. Entonces, atraemos al seller y le metemos dentro de un proceso de onboarding que tiene que pasar por diferentes etapas y le pedimos información general, cómo es el nombre legal de la empresa, cuántas subursales tiene, quién es el representante legal, dónde están los documentos, todo eso para darte de alta. Y este proceso, tiene que pasar por un...
+
+ Por varias partes, ¿no? Por una parte tienen que visualizar los halters, que al final son los que tienen que checar por dónde está o contactar contigo para darte seguimiento y que completes el funnel, digamos. Pero luego hay dos elementos, que es mesa de control y gobierno y proveedor, que tienen que revisar la documentación y ayudarles a pasar a la siguiente etapa. Es decir, hay momentos en los que hay validaciones manuales, validaciones a través de ciertas tecnologías para confirmar si, por ejemplo, tu documentación es correcta o si ya has enviado, si el acta constitutiva es la real y no hay problemas en la información.
+
+ Es decir, hay ciertas interacciones y por eso se debería estar conectando con un CRM. Yo lo que veo es que este proceso de logging y onboarding tiene que ver con una plataforma que tiene que haber por detrás que todavía no existe, pero que sería toda esta parte de... Bueno, y detrás, ¿cómo yo visualizo lo que está pasando en estos paneles en simultáneo con muchos sellers? ¿O cómo doy la validación de ciertos momentos del proceso para que el seller pueda continuar con su proceso?
+
+ Entonces, no tenemos que diseñar todavía toda esta parte del CRM. No sabemos cómo lo están gestionando. De momento, lo vamos a dejar ahí en stand-by. Pero lo que sí tenemos que definir es cómo va a ser este proceso de onboarding. ¿Qué necesitamos? ¿Qué campos necesarios? ¿Cómo ayudamos a que el login sea, o sea, digamos que ya con tus primeros datos de acceso podamos darte un login? Y con eso ya puedes dar, primero recibir feedback del proceso de onboarding y poder reconectarte al proceso de onboarding y completarlo cuando vayas obteniendo la documentación.
+
+ Sería como el primer bloque. ¿Qué tenemos que tener en cuenta en este bloque? Dos cosas. Una, en teoría este login debería ser el mismo que tenemos en Miracle. Es decir, ahora mismo le damos el login en Miracle hasta el final. Pero la idea es que lo pueda obtener desde el principio, que ya con su primer registro pueda obtener ese login o esa identidad, que aunque todavía no pueda acceder a Miracle al 100% porque no pasa el proceso, pero que sí tenga, digamos, ya su correo y contraseña o lo que definamos que necesita Miracle para poder iniciar el proceso de onboarding.
+
+ Este proceso de logging, Jeremy, es completamente diferente al otro que has visto. Es decir, no es el mismo usuario. Si eres usuario de TotalPay, ese es tu logging y está bien, pero este es un proceso completamente diferente. No se basa por las mismas reglas que ya hemos revisado. Así que tienes que pensarlo de cero y, sobre todo, adaptado, en este caso, a Miracle y a lo que necesita Miracle para acceder.
+
+ Miracle, ¿sabes lo que es? Miracle es una plataforma, te voy a poner por aquí en la liga. Miracle es una tecnología para e-commerce y lo que hace es, de nuevo por aquí en la liga, es básicamente una especie... Te ayuda a tener toda la infraestructura técnica para generar un marketplace con todo lo que te permite un marketplace, que es tener un seguimiento de los productos, de los sellers, de las ventas, de las categorías de cada seller, etcétera.
+
+ Entonces, es como lo que se conecta con Salesforce Commerce por detrás para tener todo el ecosistema de marketplace estándar de hecho lo usan, la página lo irás viendo, Best Buy, Macy's, Leroy Merlin, Toyota, Carrefour, hay muchas marcas que lo utilizan, es como una gran plataforma para la gestión de marketplaces. Entonces digamos que es lo que está por detrás, ya está digamos todo su interface del seller preparado y ahí es donde administran absolutamente todos sus productos, precios, catálogo, etcétera, y ese digamos que es donde se tienen que conectar.
+
+ Como ya lo tienen ahí, la idea es que este onboarding, que en teoría no está viviendo en Miracle, de hecho no vive en Miracle, pues suceda en Salesforce. Digamos que al no tener este módulo directamente en Miracle, lo que sucede es que en Salesforce probablemente, o en alguna plataforma, tendremos que hacer todo el proceso de onboarding y, ya que esté concluido, conectarlo con Miracle. Eso sería un poco que yo no sé por qué no tiene la parte de onboarding, la verdad.
+
+ Se me hace súper raro. Pero bueno, lo voy a investigar. Porque debería tener como la parte de onboarding de captación, digamos, y de creación de cuenta. Pero bueno, no está. Ese es un poco... Tenemos landing, de la landing a íntegra el registro y el login para ya sea iniciar el proceso o continuarlo, todo el flujo que tiene que suceder en una pantalla o en varias pantallas para que tú puedas ver dónde está tu estatus de alta, de proveedor, y qué hace falta para completar ese estatus de alta, sea un documento o sabes que ese documento que subiste no es válido, hay que volver a subirlo, o sea que todo eso sea una especie de wizard que te ayude a ti a completar el proceso o conectado con un back que tiene que ser gestionado por los hunters, mesas de control y gobierno de proveedor, que eso todavía no está, pero sabes que pueden interactuar de diferente forma.
+
+ Y una vez que ese proceso se finaliza, ya lo que digamos que ya entrarías al ecosistema de seller y entonces aquí tendríamos probablemente un dashboard, donde tú puedes ver en función de tu tipo de usuario, pues las ventas y cómo vas y a nivel financiero cómo está el tema de facturas y cobros, etcétera. Y desde aquí podrías acceder a Miracle para gestionar tus diferentes tiendas o catálogos. Y esto ya es directamente el Miracle.
+
+ No necesita ningún portal. Esto ya lo tiene Miracle. Pero sí este dashboard de finanzas, digamos que está separado. Y por detrás de este portal de finanzas está un portal más administrativo en el que tú puedes ver a quiénes has pagado, a quiénes no has pagado, etcétera. Entonces es como que tienes el doble... Digamos que son tres elementos La experiencia del seller son tres elementos. La parte del onboarding, que es la parte inicial.
+
+ Miracle, que es la parte central donde tú administras absolutamente tus tiendas. Y la parte financiera, que es ese dashboard que tampoco está en Miracle y se ve aparte. Lo tenemos que gestionar definir y nosotros en conjunto con el portal administrativo que está aquí. Este sería el flujo completo, pero ahora mismo tu parte no entra nada más que en estos dos, en el login y el onboarding. El dashboard no lo vamos a ver todavía, el Miracle todavía no lo vamos a ver, el portal de administración todavía no lo vamos a ver y CRM tampoco.
+
+ Lo que tenemos que hacer es ayudar a mejorar la experiencia de entrada y de validación de celos para que en lugar de ser un proceso que ahora mismo es súper manual y que lo tienen que hacer los hunters y perseguir y llamar por teléfono y compartir correos, que sea un proceso guiado a través de esta vista, esta nueva vista y esta nueva conceptualización. Yo creo que es bastante sencillo desde el punto de vista visual.
+
+ Lo único que tenemos que entender es muy bien el proceso y cómo lo necesitan hacer a nivel... Bueno, pues a nivel hunters y gestión y mesa de ayuda, etc. Lo que me gustaría compartirte es que no encuentro la pinche liga. No sé dónde me la mandaron. No sé si fue a Navel, déjame ver si fue a Navel. ¿De Sellers actualmente? Sí. Porque, mira, te comparto... Compartir otra... A la pantalla. Si no te perdí, nunca te esta es la que me decías tú antes, verdad?
+
+ Sí, pero dices que no tiene nada que ver. Yo creo que esta tiene más que ver con el portal de Miracle, digamos con donde ellos gestionan pedidos y demás, pero no tengo ni idea. Lo que yo quería buscar era una... Ahora mismo, si eres de restaurantes, lo que veo es que desde aquí abajo tú puedes decir Venden Total Play Shop. Y aquí abajo, esto es lo que te piden. Ahora mismo esto es lo que sucede. Y con esto inicias el proceso manual.
+
+ Esto es lo que encontré. Vale. Pide nombre, apellido, nombre de restaurante, código postal, celular y correo electrónico. Y esto se envía y ya inicia un proceso manual a través de los... Fontes. Fontes, creo que se llaman. Pero se supone que Sistemas ha creado ya un flujo o un proceso No sé quién me lo pasó o dónde me lo pasó, pero supone que desde este modelo ya también tenían como la parte de vendedores.
+
+ ¿Ves que en este viene algo? No, no sé si ya lo tenga... Voy a preguntar al equipo, pero básicamente era un formulario enorme. Tenía ya como un chorizo formulario con un montón de campos. Lo que hay que entender es muy bien cómo son las etapas que pedimos en cada paso, cómo validamos la información, cómo ayudamos a que ese proceso fluya. Entonces... Yo creo que ahora mismo estamos bloqueados estaríamos teniendo una sesión con Cristina o con alguien de su equipo que vea el tema de los celers.
+
+ No sé si Odilia igual sabe. Probablemente sí. Entonces lo que voy a hacer es... ¿Tú tienes el contacto de Odilia? Sí, su correo. Contacta con Odilia, dile que tú estás revisando esta parte y que te paso toda la información que tenga, genera una reunión con ella, para entender cómo es ese proceso de alta de seller, porque en teoría Odilia es quien lo trae. Si no es ella, pues entonces que nos diga con quién lo vemos, ¿vale?
+
+ Para que tú puedas avanzar y entender qué se pide, cómo se pide, cómo es el flujo después, pero debería tenerlo Odilia. Déjame ver si por casualidad ya me lo mandó, pero no me suena, me mandó otra cosa. Ah, se me olvidó un tema, para que no te agarren culpa. Dentro de todo ese proceso, obviamente hay diferentes correos que recibe tanto el farmer, perdón, el hunter, como el seller. Esos correos necesita que Odilia...
+
+ O sea, Odilia necesita que los rediseñemos. Entonces hay que identificar muy bien cuáles son esos correos y cómo lo vamos a gestionar en el proceso. Porque me pidió tres correos, rediseñó tres correos, pero le dije, a ver Odi, antes vamos a entender la experiencia y ver en qué momento se mandan y qué se necesita en cada uno de ellos, porque la realidad es que pueden cambiar. Así que esos correos también tienen que formar parte de esa red de diseño.
+
+ Sería flujo en web, obviamente responsivo, y correos de feedback de cómo tendríamos que hacer la comunicación en los diferentes momentos que necesitemos comunicarnos con el seller y con el equipo interno. Entonces, escríbela, búscala, intentemos agendar una sesión hoy con ella. Si yo tengo espacio, lo vemos. Yo tengo bloqueado, déjame te digo. Yo creo que sería en la tarde. Yo me puedo sentar con ella en la tarde.
+
+ Entonces, si quieres hoy avanza con ella lo que puedas, que te pasen la documentación, etcétera, la vas revisando y podemos agendar una sesión en la tarde para revisarla. ¿Vale? Ajá. Listo. Eso es lo que yo tengo. Es poco, pero espero que te sirva para poder avanzar.
+
+35:57 - Alan Jeremy Jasso Vargas
+Ahora sí, no te libras.
+
+36:00 - Iván López
+Cuéntame lo que pudiste ver de los flujos de direcciones, por favor.
+
+36:14 - Alan Jeremy Jasso Vargas
+Ahí puedes ver en pantalla. Ya. Hay un tema. Bueno, te refieres a lo de direcciones. En qué punto Lujo solicita dirección, no? Hay más problemática, más fricción en la parte del usuario nuevo. O cliente nuevo. Porque el cliente telco, pues tal cual la dirección ya viene del contrato. El único issue que pues lo registré en Notion es que, pues tal cual no se puede cambiar una dirección. El botón cambiar dirección predeterminada te enlaza a esta, a este componente pero pues nada más te comunica qué direcciones tienes registradas, más no te permite crear una nueva.
+
+
+
+37:19 - Unidentified Speaker
+Ok.
+
+37:19 - Alan Jeremy Jasso Vargas
+Para eso existe el módulo de direcciones, que sí permite agregar direcciones, que de hecho ahí fue donde agregué la de Total Play. Pero pues te saca, te saca automáticamente del, te saca del flujo de la compra. Y bueno, esos, esas cuestiones, pues esa fricción la agregué en el Notion.
+
+37:46 - Iván López
+Sí, todas las tuyas fueron, todas las que tienen que ver con esto estaban ya, digamos, autorizadas, ya se las poseían.
+
+37:58 - Alan Jeremy Jasso Vargas
+Ahora suceden, sucede otra fricción que tiene que ver con direcciones del cliente nuevo. Cuando el el usuario nuevo comienza a registrarse, se le solicitan estos datos, los datos personales. Y aquí comienza la captura de la dirección. Esto de código postal, pues es un, automatiza la colonia y la alcaldía, la ciudad y el estado.
+
+38:28 - Unidentified Speaker
+Eso está padre. Después de que capturas, aquí no tomé la captura de pantalla.
+
+38:35 - Alan Jeremy Jasso Vargas
+de cómo capturé la información. Le das clic en continuar. Te solicita crear la contraseña. ¿Antes de crear la dirección?
+
+38:46 - Iván López
+No, después, después de crear la dirección.
+
+38:50 - Alan Jeremy Jasso Vargas
+Pero ¿no pasaba antes?
+
+38:52 - Iván López
+No, verdad. Porque no pasa lo mismo que con lo de los servicios, ¿verdad?
+
+39:00 - Alan Jeremy Jasso Vargas
+En este punto el sistema te solicita la dirección de tu contrato. Eso es igual que este, este paso. Entonces, una vez que capturas la dirección, te solicita crear una contraseña. Creas la contraseña y te manda a, pues como tu perfil. Tu cuenta. Aquí se dan dos cosas. El sistema no retiene la compra, no retiene el cartel y me manda direcciones. Previamente te digo que ya había guardado mi, bueno, había creado mi dirección y aquí me dice esto.
+
+ No pudimos comprar.
+
+39:46 - Iván López
+Acabas en el proceso de registro, en el formulario ese, que lo estoy dejando y aquí ya no te lo está guardando, ¿verdad?
+
+39:55 - Alan Jeremy Jasso Vargas
+Exacto. No sé qué sucede. Y me pide reingresar de nuevo la dirección. Tengo una pregunta aquí Jeremy.
+
+40:04 - Iván López
+este flujo que me has mostrado es del cliente nuevo, ¿verdad? Sí, sí. Entonces esta dirección de instalación y número de cuenta está rarísimo, ¿no?
+
+40:14 - Alan Jeremy Jasso Vargas
+Sí, eso también ya lo habíamos compartido. Este panel de dirección de instalación también se había agregado a Notion. Sí, ese no me suena. ¿No?
+
+40:24 - Iván López
+No me suena. Igual no me ha llegado todavía con mi etiqueta. Seguramente este, pero a lo mejor no me ha llegado para revisión. O igual... Me ha ido vaya, pero no me suena.
+
+40:41 - Unidentified Speaker
+Mi dirección.
+
+40:43 - Alan Jeremy Jasso Vargas
+Me suena el exacto, el del footer, pero ese no me parece tan crítico.
+
+40:54 - Unidentified Speaker
+Ajá.
+
+40:55 - Unidentified Speaker
+No.
+
+40:56 - Alan Jeremy Jasso Vargas
+Seguro yo que lo había agregado. De hecho Odilia también lo tenía en el radar eso de... Ah, ya se. Bueno, lo agrego para que tengamos en cuenta.
+
+41:22 - Unidentified Speaker
+Vale, supongo. Es eso.
+
+41:29 - Alan Jeremy Jasso Vargas
+Aquí lo que hice fue.
+
+41:35 - Alan Jeremy Jasso Vargas
+Bueno, aquí van dos veces, no?
+
+41:42 - Alan Jeremy Jasso Vargas
+Llevan dos ocasiones que el sistema, que el proceso, Solicita la dirección aquí. Y luego, pues en mis direcciones, porque forzosamente en la compra tienes que agregar una dirección.
+
+42:04 - Unidentified Speaker
+Claro.
+
+42:04 - Alan Jeremy Jasso Vargas
+Entonces van dos. Aquí pues se comienza a capturar la dirección. Aquí hice la simulación o la prueba de las opciones de Total Play.
+
+42:16 - Iván López
+Pero esto es otro, o sea, esto es agregar dirección también, pero tiene otros parámetros y otros campos.
+
+42:25 - Alan Jeremy Jasso Vargas
+Yo creo que por ahí viene la incidencia. No tiene la misma lógica y no la está capturando.
+
+42:33 - Iván López
+Y de hecho yo creo que la lógica validada yo creo que si deberías tener como referencia la superapp. Porque si tienes que meter los datos pero además validarla con un punto de referencia Del pin. Del pin, exacto. Yo creo que es como que es de las dos. O sea, más bien que las dos están incompletas. Las deberían estar como más integradas y ser el mismo modelo, digamos. Ok.
+
+43:08 - Alan Jeremy Jasso Vargas
+Pero bueno.
+
+43:09 - Alan Jeremy Jasso Vargas
+Bueno, al final te pregunto cuáles son los siguientes pasos.
+
+43:14 - Iván López
+Aquí, porque de aquí, Lo que pasa es que aquí, aunque afecta al login, nosotros no deberíamos entrar en el login, como nos dijo Anabel, pero quizá en esta parte del login, sí. Es decir, aquí en el login estamos identificando un problema con la dirección. No te voy a cambiar el flujo del login, pero esta fórmula del login tiene que tener toda esta información y validarse con el PIN y registrarse correctamente.
+
+ Creo que lo podemos atender así, porque Anabel nos quitó esa prioridad, pero esto sí nos está afectando a la compra. Lo único que cambia es la información que se solicita en este paso del proceso. Entonces yo creo que sí deberíamos atenderlo con esta visión integrada, digamos. Entonces aquí, por ejemplo, yo te diría, a la hora de diseñar esta parte de... A la hora de preparar el entregable para Odilia y para darlo de alta, Básate en lo que hay.
+
+ Es decir, el diseño que está ahora mismo en el login, o incluso si quieres un wireframe, ni siquiera te metas en diseño. Necesito que se estructure así, que se cargue esta información y que estos sean los pasos para de repente validar una dirección o lo que sea. O sea, tú define a un nivel wireframe, porque nosotros no nos vamos a meter a diseñar ahora la pantalla. Más bien, nos está faltando esta información, esta validación, este mapa, este pin, todo esto que sabemos que hace parte del flujo.
+
+
+
+44:41 - Alan Jeremy Jasso Vargas
+Ok. Pero me dijiste que un poquito acoplándome a la Super App, ¿no?
+
+44:46 - Iván López
+La visión del Super App ya está validada y creo que es bastante válida, es decir, porque te pide información básica de dirección, incluso hasta un nombre de la dirección para que la puedas identificar entre todas tus direcciones y una validación del pin con geolocalización. Entonces, por eso te digo que es como una mezcla de estas dos, ya más estructurada y ya ha pasado por validación. Entonces, chécala como base y esa es la que vamos a solicitar.
+
+ Si identificas algo que no te funcione por lo que ya conoces de Total Play Shop, pues entonces dímelo. Oye, ¿Iván Estofi va o no va? Y ya te ayudo yo a tomar esa decisión. Pero, en principio, yo entendería que esa visión es válida. O sea, no debería ser un decrecado, digamos. Ok, va. Aquí... Perdón, ahí tienes luego, a ver, este es el primero confirmas la ubicación y después en la otra pantalla que me ibas a enseñar.
+
+
+
+45:48 - Alan Jeremy Jasso Vargas
+Aquí como que te arroja las coincidencias, seleccionas este, se guarda, confirmas la ubicación. Aquí no moví el pin porque pues si lo arrojó exacto. Vale. Y cuando, este es el siguiente paso, Aquí están los wordcroms, ubicación, datos y... Bueno, si recupera el registro, puedo ir allá. Aquí está toda la información. Pero este issue también ya se pasó. Fue el que presenté el jueves, me parece. Lo que sucede aquí es que, no, fue el miércoles.
+
+ La página, el portal, no te avisa que Bueno, solo con estos rastros de los asteriscos rojos, que el alias, el nombre de dirección, que es lo que dices de esta etiqueta representativa para el usuario y el teléfono de contacto son, son necesarios. Entonces aquí lo que sucedía es que yo no estaba culturando estos datos, daba clic en guardar dirección y me arrojaba esta notificación. Completa este campo.
+
+ Ya. Y en el formulario te lo ponen como arriba.
+
+47:04 - Unidentified Speaker
+Sí, sí. Odil.
+
+47:05 - Alan Jeremy Jasso Vargas
+Sí, yo creo que fue Odil que me dijo que subiera ese issue. No recuerdo si tu, el miércoles, pero eso ya está lo subió.
+
+47:25 - Unidentified Speaker
+autorizada.
+
+47:26 - Unidentified Speaker
+Carrito.
+
+47:27 - Alan Jeremy Jasso Vargas
+No. Bueno, me pidieron que lo subiera. Bueno. Como vamos a tener que rediseñar muchas cosas.
+
+47:41 - Iván López
+Si me suena ese rollo. Ya están girando. Ya está autorizado, pero no lo han... Bueno, tú sigue o vamos a cambiar un poquito el proceso para hacer que sea más sencillo, pues vuelve a levantarlo todo el requerimiento. Que lo vayan corrigiendo, pero pues que hay muchas más cosas que corregir. ¿Estás de acuerdo?
+
+48:07 - Alan Jeremy Jasso Vargas
+Bueno, eso sucede. Y después me di cuenta que pues hacían falta esos dos datos. Y pues los terminé capturando.
+
+48:17 - Unidentified Speaker
+Y ya se registró.
+
+48:19 - Alan Jeremy Jasso Vargas
+Ah, pues el, por geolocalización. Yo hice la prueba aquí en la casa, entonces me estaba, me estaba avisando ¿No? Decías cambia la dirección porque estás lejos. Y pues sigo, o sea, seguía capturando la dirección. Entonces, como no se retuvo la compra, tuve que volver a hacer el proceso de la selección de mi chicle hasta el checkout.
+
+48:57 - Unidentified Speaker
+Y.
+
+48:57 - Alan Jeremy Jasso Vargas
+Ah, bueno, pues es que aquí suceden dos cosas, Iván.
+
+49:02 - Alan Jeremy Jasso Vargas
+Y cuenta que hay dos tipos de vistas. Cuando tú das click en comprar ahora, y agregar carrito que la vez pasada te proyectaba. Cuando das clic en comprar ahora, ahora te arroja este, este checkout, como dices, rápido, ¿No? Pues capturas los datos de tarjeta y todo eso. Yo veo que aquí pues hace falta demasiados como, como componentes o mecanismos que ayuden a al usuario, pues para que todo esto es transparente, no.
+
+ Es decir, robotipos de, de las tarjetas. Si se está integrando con una pasarela de pagos, a lo mejor el logotipo de la pasarela de pagos. Entonces se me hace muy sobrio, ¿No? Como muy, pues muy tricky esta, esta pantalla. Cosa que cuando tú das clic en agregar carrito y vas hacia el carrito, el checkout es muy diferente. Cuando capturas la, la, el método de pago es muy diferente, es muy visual. Ahí sí se agregan el logotipo de tarjetas y hasta si eres usuario telco pues te ayuda, te proporciona lo de pagar con crédito, con presto y tus tarjetas seleccionadas o registradas.
+
+ Entonces, a ver si tiene que ver con eso.
+
+50:25 - Iván López
+Déjame entender una cosa, Jeremy. O sea, este formulario, a ver, vete al anterior. Ok, primero te abre esta. Y aquí ya puedes cambiar la dirección y te sale una vista de cambiar dirección y otra de pagar con y agregar método de pago. Entonces, esta que me estás enseñando, si pulsara en agregar método de pago, ¿verdad? Exacto. Vale, vale, vale. Y entonces aquí, como no tengo método de pago, o sea, deberíamos estar replicando básicamente el formulario del checkout, pero aquí, en versión modal, pero no está pasando.
+
+ Lo que hacen es simplificarlo a la mínima esencia y ni siquiera con ayuda visual, ¿verdad? Exacto.
+
+51:02 - Alan Jeremy Jasso Vargas
+¿Qué es este? Mira. Cuando, de hecho, en usuario nuevo, bueno, en usuario telco, también sucede lo mismo, cuando da clic en ese botón.
+
+51:11 - Iván López
+Pero si quieres ahorita...
+
+51:13 - Iván López
+Pero una pregunta, ¿no deberían...? A ver, quiero entender algo. Si tuviera métodos de pago, la vista debería mostrarse aquí las tarjetas que yo tengo. O sea, digamos que debería ser una réplica de esto el modal, cuando tengo los métodos de pago para seleccionar, ¿no?
+
+51:30 - Alan Jeremy Jasso Vargas
+Y no está pasando tampoco. No, ahí está.
+
+51:33 - Alan Jeremy Jasso Vargas
+No sé, está sucediendo algo raro.
+
+51:36 - Alan Jeremy Jasso Vargas
+Ya te caché. La misma. Mira. Eso que dices pues tendría que estar sucediendo aquí. Pero te digo que tanto en usuario nuevo como telco. Cuando das click en comprar ahora.
+
+51:52 - Unidentified Speaker
+Eso está sucediendo.
+
+51:54 - Alan Jeremy Jasso Vargas
+Mira. Ah, bueno, aquí lo que sucedió, yo capturé mis datos de tarjeta. Como usuario nuevo aquí si hay una está detectando que por mi número telefónico ya tengo una una dirección de facturación entonces aquí si arroja esa captura automática pero porque la realidad es que la dirección de facturación tiene que ver con tu tarjeta, no con tu instalación.
+
+52:29 - Iván López
+De hecho, no sé si es dirección de facturación, creo que es un término incorrecto, es más bien dirección de tu tarjeta, o sea, es dirección... No sé si se llama así de... Investígalo, no me acuerdo cuál es el nombre. Pero esta, en realidad, es la que utilizan los servicios financieros de validación de tarjeta para confirmar que es correcta. Lo que haces es que contrastan tu número de tarjeta y tu...
+
+ Tus datos con tu dirección para confirmar si puedes pagar o no. Entonces ahí creo que ese es un error. Y de hecho no te suele pedir toda esta información, suele ser más simple. Lo que me extraña también es que aparezca, bueno son tus datos, los nombres de la tarjeta, bueno son cuenta del sentido, que sean los tuyos.
+
+53:19 - Alan Jeremy Jasso Vargas
+Tal vez podríamos darle la posibilidad de reciclar o seleccionar la dirección que proviene de su contrato. Y si no, pues que capture a otra dirección. Exactamente.
+
+53:32 - Iván López
+Sí, debería ser. Es la misma que mi dirección de entrega, por ejemplo. Correcto.
+
+53:39 - Alan Jeremy Jasso Vargas
+Entonces capture todo y clic en guardar tarjeta. Ah, y aquí sucede la misma cosa que te dije, no?
+
+53:48 - Unidentified Speaker
+Hay un tiempo.
+
+53:49 - Alan Jeremy Jasso Vargas
+¿Qué está sucediendo ahí? De nuevo hice todo el flujo. Bueno, no, cierto, agregué el nuevo, di clic en agregar método de pago, creo. Y pues al final no pude comprar. Siempre me salió esta etiqueta. No pudimos confirmar el registro con el servicio. Revisé todas las etiquetas antes. Ahora, eso sucede con las direcciones, ¿No?
+
+54:13 - Unidentified Speaker
+¿Por qué te digo que sucede lo mismo en Telco?
+
+54:20 - Alan Jeremy Jasso Vargas
+Cuando das clic, es que solo sucede cuando das clic en comprar ahora, a comprar ahora. Este checkout rápido o resumido. Le das clic en agregar método de pago. Y te manda lo mismo. Pantallita. O sea, no te manda esta. Yo estaba haciendo la compra con mi usuario Telco. No me manda esta. Ah, OK. A ver, vuelve atrás entonces.
+
+54:52 - Iván López
+A ver, ya entendí. A ver, vuelve un poco más atrás. Vale, aquí. Ahora, cambia de dirección. Ahí sí te aparece una dirección, pero no te aparece un método de pago. Pero tú en tu Telco tenías un método de pago o no?
+
+55:07 - Alan Jeremy Jasso Vargas
+Sí, estos son mis métodos de pago.
+
+55:10 - Iván López
+OK, vale. ¿Tienes el préstamo o la tarjeta Santander? ¿No? Ok. ¿Y eso no te está apareciendo? Vale, listo. Ese le puedes levantar de una vez. Pero solo en comprar ahora.
+
+55:21 - Alan Jeremy Jasso Vargas
+¿Te das cuenta? Solo sucede en comprar ahora. Si yo le doy clic, agregar al carrito y voy al carrito... De hecho, ahorita está la situación así. Si yo voy... Mira, aquí está mi carrito.
+
+55:34 - Iván López
+¿Ya viste?
+
+55:34 - Alan Jeremy Jasso Vargas
+Entonces, si yo voy a mi carrito...
+
+55:39 - Iván López
+Ya te he borrado el carrito, seguramente. Se borró, pero no me lo dice. A ver. Ah, ya se fue. Bueno. Ah, no. Ya se fue. No, no tengo.
+
+55:57 - Alan Jeremy Jasso Vargas
+Cómprate un chicle.
+
+55:59 - Unidentified Speaker
+A ver.
+
+56:01 - Unidentified Speaker
+Era...
+
+56:01 - Unidentified Speaker
+Tp...
+
+56:02 - Iván López
+Go... Chike bubalufas. Ahí lo tienes abajo. Sí, sí.
+
+56:09 - Alan Jeremy Jasso Vargas
+Mira, agrega el carrito. Ah, me va a pedir. Ahorita vamos a hacer la prueba de hecho. Se supone que tendría que retener la compra. 4 1 Ah, si lo retuvo. Bueno, ahí está. Ahora agregar al carrito. Tengo que ir a revisar mi carrito.
+
+57:13 - Unidentified Speaker
+Aquí ya aparece ese checkout. Proceder a pago.
+
+57:20 - Alan Jeremy Jasso Vargas
+Aquí están todas mis tarjetas.
+
+57:25 - Unidentified Speaker
+Ok, ahora vamos a realizar el producto.
+
+57:50 - Alan Jeremy Jasso Vargas
+Comprar ahora. Agregar método. ¿Ya viste? Si no te salen, sí. Pues eso lo puedes levantar ya, eh.
+
+58:01 - Iván López
+Ah, ok. De hecho, hay varios otros temas que me has estado contando que yo los levantaría de una vez.
+
+58:13 - Unidentified Speaker
+Ok.
+
+58:14 - Unidentified Speaker
+Va.
+
+58:14 - Unidentified Speaker
+¿Qué más?
+
+58:16 - Alan Jeremy Jasso Vargas
+Ah, pues eso. Existe este bug, pero pues no creo que sea como un impedimento, ese no lo subí el viernes.
+
+58:24 - Iván López
+Vale, no te preocupes, yo creo que céntrate en justo esto que ya tienes mapeado y estos errores de usabilidad básica que están pasando de que no te está cargando información, no te está, incluso, ¿cómo es el formulario? A ver, muéstrame por favor la web, el formulario de checkout, o sea, en el carrito ya cuando quieres parar, cómo es y a qué te refieres, con qué es diferente para entenderlo.
+
+58:53 - Alan Jeremy Jasso Vargas
+Proceder a pago.
+
+58:54 - Unidentified Speaker
+Tarda muchísimo, ¿no?
+
+58:56 - Unidentified Speaker
+Sí.
+
+58:56 - Iván López
+Es diferente porque aquí ya me está guardando todo el histórico de mis tarjetas.
+
+59:04 - Alan Jeremy Jasso Vargas
+¿Y por qué te está poniendo actualizar datos?
+
+59:08 - Iván López
+Ah, pero aquí en el campo, en los datos, tarjeta es lo mismo que teníamos antes, ¿no? O sea, no te pone nada de ayudas visuales en el formulario.
+
+59:22 - Alan Jeremy Jasso Vargas
+Ah, no. No, exacto. Pero a lo que me refiero es simplemente esto. En el otro, en el check-out corto, digámoslo así, no me menciona lo del préstamo ni las tarjetas. Solamente me lleva a este formulario de capturar.
+
+59:40 - Iván López
+Pero ¿En esta vista te marca tarjetas predeterminadas?
+
+59:45 - Unidentified Speaker
+Sí, existe.
+
+59:46 - Iván López
+¿Cuál sería la predeterminada?
+
+59:48 - Alan Jeremy Jasso Vargas
+Ah, ¿Predeterminada?
+
+59:49 - Iván López
+Sí. Ah, no. Predeterminadas no, pero me muestra. Debería poder marcar.
+
+59:56 - Alan Jeremy Jasso Vargas
+Ah, sí. Puedo marcar. Mira. Aquí está. O sea, ahí ya seleccioné.
+
+1:00:02 - Alan Jeremy Jasso Vargas
+Ah, pero...
+
+1:00:07 - Alan Jeremy Jasso Vargas
+completa los datos del titular de facturación. Me está volviendo a pedir mis datos. Vale, pues checa esto.
+
+1:00:16 - Iván López
+O sea, yo creo que enfócate en reportar todos estos errores que ya tienes identificado, porque esto sí es importante y vamos a generar mucho valor porque no te permite la compra. Y en paralelo, vete diciéndole a Odilia que te pasa la documentación y agendamos una sesión con ella en la tarde para revisar el tema de sales. Pero esto que quede documentado por la mañana, porque verás que son temas críticos, es que no puedes completar la compra.
+
+ Y no te ayuda tampoco a que haya permanencia en el carrito, a que tengamos las tarjetas predeterminadas, o sea, creo que toda esta parte ya lo tienes súper identificado y aunque no tengamos que diseñar, realmente no tenemos que diseñar nada, más bien hay que dar instrucciones de aquí falta esto, aquí falta esto otro, aquí no está cargando la información que debería, y creo que eso es algo muy rápido de documentar y que podemos tener ya listo para la tarde.
+
+
+
+1:01:05 - Alan Jeremy Jasso Vargas
+Ok, vale. Subo y para el Ampam, comunicación con Oilea. Genial, Jeremy.
+
+1:01:11 - Iván López
+Muchas gracias. Gracias a ti. Bye.

@@ -1,0 +1,1502 @@
+Sistema de diseño y componentes de categoría
+Wed, Dec 16, 2026
+
+0:00 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Dónde van a quedar situados estos componentes y poder avanzar rápido de ambos lados?
+
+0:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Eso es chiquito, porque apuesto también al lado de ODI. Y aquí ya se va checando más si estoy necesario o no ya. Casi todos cumplían sobre todo lo que nos habían pasado en la documentación, excepto de uno. OK. No siquiera el proyecto de educiones, sobre todo, que nos ponen muy especial.
+
+0:23 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Si quieres proyecto de educiones.
+
+0:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Puedes entrar? Ya, tenía acceso, pero no sé.
+
+0:59 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Debo estar en la sala de espera.
+
+1:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Dice que el anfitrión me tiene que ayudar.
+
+1:08 - Unidentified Speaker
+Creo que se ve todo.
+
+1:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+De todas maneras, si quieres, te puedo seguir por Facebook.
+
+1:18 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ya está.
+
+1:19 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Es que todavía aquí lo hemos enseñado. Bueno, de las éticas, la ética que subió a oír, se refiere a todo lo que sean componentes dentro del CDP. Sin embargo, notamos que está diferente.
+
+1:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Hay una HU que se refiere al. ¿No la aceptaste?
+
+1:43 - Unidentified Speaker
+¿No la aceptaste?
+
+1:44 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, sí, la acepté. Ah, claro. Bueno, hay una HU que se refiere al category discount card. Y especifican que el texto vaya justificado a la izquierda en el lado inferior de la carta. Pero el problema que notamos ahí es que, por ejemplo, si tú ves los componentes que traemos en el home, donde tenemos las cartas de la imagen completa y luego las partículas de 2x2, siempre los textos todos están arriba.
+
+ Y en cuestión de proporciones, para las category discount cards, que esas se parecen o deberían de seguir como en cierto sentido la proporción de las que tienen los polvos en el fondo, porque tienen como medidas similares.
+
+2:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Dos polvos?
+
+2:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Cuál es para estar alineados?
+
+2:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Cuál es la que te refieres?
+
+2:44 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Déjate comprobar.
+
+2:45 - Unidentified Speaker
+¿Estás ahí?
+
+2:46 - Unidentified Speaker
+Sí.
+
+2:47 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Muy bien. ¿Sí? Entonces, bueno, lo único que tenemos diferente al archivo que levantaron es que ese texto lo tenemos arriba, no abajo.
+
+2:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Exacto.
+
+2:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Por lo tanto, el degradado que propongan va a tener que ser de arriba hacia abajo. Nada más era ver cómo ustedes pudieran hacer ese cambio para que vaya, haga más sentido para el design system.
+
+3:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+OK. Aquí el tema del degradado, no sé cómo lo verás, lo pusimos de abajo hacia arriba para que justo si ponen una imagen con un fondo blanco, la tipografía tenga una lectura, una mejor lectura.
+
+3:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Mira, de hecho, este, si te, no sé si van a ver el VHU, el que le compartimos a él.
+
+3:34 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Yo voy a coger. Ya se ve. Ah, cierto.
+
+3:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, que eso es exactamente lo que lo hicieron en Excelente por cómo estaba la documentación.
+
+3:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Entonces, lo único que se cambió para que usted aporte a nuestro design system y todo, es que el texto va arriba. Y ya que va a tener este gradado, que va de impasto oscuro a más clarito, pues, obviamente, se cambió el color de la tecnología a blanco.
+
+4:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+OK. Esto va a depender de las proporciones de los colores. Ajá, que tiran de imagen completa, y estas que son encuadrículas. Pero si bien el texto y el archivo no siempre van a arribar, creemos que es importante respetar eso en todas las Cards. Sobre todo porque en las de Mini Discount Cards, ustedes tenían el texto afuera, abajo y centrado. Y en la HV, ya que lo querían justificar a la izquierda, y nosotros lo metimos adentro de la Card como lo llevan trabajando en todo hasta ahorita.
+
+ Entonces, en cuestión de seguimiento, si hacía sentido mantenerlo para ver si Colombia puede modificar un poco ese requerimiento para que ya desarrollo lo pueda trabajar y hoy no piense que hicimos caso, nada más creemos que sea adecuado mejor hacerlo así.
+
+4:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, para este componente, el categoría que es CONCART, creamos que va a quedar así como lo tienen ustedes pintado, que nada más, lo único que veo que faltaría es el degradado.
+
+5:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ahí ya lo tenemos en esta, el componente. La variación ya trae el degradado y así se ve en línea.
+
+5:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Es la ficha, se llama ficha Category Discount Card dentro de HBus CLP.
+
+5:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Este componente ya tiene el degradado de arriba hacia abajo.
+
+5:32 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+De arriba hacia abajo.
+
+5:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Estoy viendo esto, me gusta mucho este tema de cómo estás proponiendo esta variante de la tipografía.
+
+5:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Estás en la primer cap, tienes color blanco y el texto en la la siguiente enero, entonces podríamos.
+
+6:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Va a ser todo blanco, falta como homologar, ya más que nada. Porque también, este, falta ver qué tipo de arte va a ir adentro. Si justamente va a ir un banner de imagen completa, si van a hacer esta idea de de cortar un elemento y pegarlo, o sea, creo que eso sí es algo que se ha clarificado una vez de cuál va a ser.
+
+6:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Para dejar nosotros la realidad.
+
+6:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Si quieren, lo podemos trabajar con una variante del mismo o sea, degradado en negro con el texto en blanco o sin degradado con el efecto en glass y el texto en negro. Se los podemos dejar. Lo único es que nos especifican si sí va a ser una variante que en el futuro piensan utilizar o no, sino para solamente componentizar la del degradado y no tener cards que no se vayan a utilizar.
+
+6:53 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Yo prefiero que dejemos solo una variante porque este tema de dar tantas libertades con el sistema luego se presta que hagan cosas muy raras.
+
+7:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Correcto, entonces vamos a actuar con la primera barra.
+
+7:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es la que tienen con la imagen.
+
+7:09 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ajá, es correcto, sí.
+
+7:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y con respecto a la talla, también estamos tratando de atiñarnos a la tipografía. Con respecto a los tamaños, consideran que estos tamaños los podemos tener. Por ejemplo, el hasta 30% podríamos darle un peso un poco más ligero, también para diferenciar. El punto del CAP es que podamos darle prioridad a la copia del título y en un segundo escaneo por característica tengamos el hasta 30% un poco más ligero.
+
+ No mucho. Nosotros lo sugerimos a algo mucho más pequeño, pero con el CAP que estamos revisando.
+
+7:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Pueden poner site to site ese y el de ustedes, para visualizar la diferencia? Lo único que sí diré es que como se estaba trabajando también así en el home, no creo que afecte mucho, porque al final son componentes distintos. Mientras se mantenga la jerarquía que llevan todos y la estructura, no creo que sea un tema. ¿Ok?
+
+8:20 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+¿Podemos correr más?
+
+8:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Sí?
+
+8:22 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Digo, el tamaño es bastante justo.
+
+8:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Qué tienen ustedes regularmente?
+
+8:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, es que también como el tamaño era distinto.
+
+8:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Acá ya lo moví. Tenemos semi-volt y tenemos volt y regular.
+
+8:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+A mí me hace sentido que damos un poquito más de protagonismo al copy y en segundo plano porque aquí adecuamos el descuento.
+
+9:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Está bien bien? ¿O quieren que revisemos este? Ese cambio también se tendría que aplicar a las cámaras ¿A las cárceles se quedan sin tocar?
+
+9:28 - Unidentified Speaker
+¿A las cárceles te refieres a...?
+
+9:32 - Unidentified Speaker
+¿Son alguna de estas?
+
+9:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, ahí hubo un comentario de su lado que estoy de acuerdo.
+
+9:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Estábamos ocupando otro tipo de tipografía. La idea es que tengamos todo el sistema conservado. Y el tema del tamaño, sí lo podemos evaluar. Pero si te das cuenta, ahí no tenemos como tipografía secundaria. Y este valor, el texto, la petición que nosotros hicimos en la documentación es que fuera incrustado desde la imagen.
+
+10:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, tenemos esa variación también. Nada más hablemos la versión de texto aquí, por si llegan a querer utilizarla. Porque nos hemos dado cuenta y digo, bueno, ya no está mal más que es más bien reconocido. Pero si se mete la foto en Play Shop, nos dicen ahí abierto.
+
+10:33 - Unidentified Speaker
+¿Directamente dónde?
+
+10:34 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Ahí abajo, donde está.
+
+10:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+como las main cards. ¿No les molesta a veces que el texto se vea medio desalineado con las de 2x2 y que se vea, o sea, no se note tanto la diferencia? Digo, no tenemos mucha opinión porque eso lo hace marketing, pero a veces llega a pasar que ponen el texto de las main cards, este, como en el centro. ¿Qué es, este, el casting? No, no tiene una jerarquía tan distinta a las de 2x2 en cuestión de porción, a veces parece que hay como un error en el rango móvil.
+
+ Digo, vuelvo a lo mismo. O sea, ni a ustedes ni a nosotros podemos hacer nada. Pero la única razón de haber puesto la tarjeta con el texto afuera era por si se llegara a utilizar y ya no quisieran poner la imagen y estar con el texto. Pero, en todas maneras, se las podemos agregar aquí con una variación para que la tengan.
+
+11:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No está de más. Ahí sí la petición por parte del negocio fue que el texto quedara incrustado para que ellos tuvieron el control de cómo van a hacer la jerarquía y cómo eso no está en nuestra cancha. Sí, no. Pero no está de más tener la variante bolsing. Por cualquier cosa.
+
+11:43 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Ellos, el incrustar el texto, ver el índice exacto. No es de este componente, pero necesitamos a ODI para que vayamos muriendo dudas también.
+
+11:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Pues aquí yo comentaba, Beto, que si hay una H1 donde el texto tiene que ir arriba, que ella la pone en todo abajo, todo lo demás está exactamente en la H1. Por cuestiones de que la creatividad y el diseño existen, deberíamos hacer ese cambio. No sé si hay algo que venga o ustedes le comenten ahora.
+
+12:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Si es la única cosa, podríamos.
+
+12:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Porque ya estamos un poquito apretados. Podríamos continuar y ya al final vemos si es pertinente. O sea, se va a venir o le mando yo un correo con todo lo que hay. Perfecto. ¿Para cuando? ¿Continuar? De las actions que revisamos ayer, de la categoría de Minix, ahí no había ningún comentario, más que de su lado iban a meter el texto dentro de la card y lo iban a aplicar, máximo dos líneas, eso no se tocó.
+
+ De los Categories Built-in Chips, ahí nos habían pedido que creáramos un color default y un activo para cuando ustedes no configuraran esos colores hexadecimales. Que se propuso fue que este fuera el color, este fuera el color default, como el azul clarito y el lácteo fuera el azul fuerte. O sea, y ese fuera el comportamiento. Es drástico, sí, podríamos hacerlo más tenue. Daniela había propuesto que fuera un azul como más, un tono más arriba que el de para que no se notara tanto el contraste, pero bueno, solo lo queríamos venir a discutir con ustedes.
+
+
+
+13:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, yo creo que aquí podríamos ir a evaluar el tema de la accesibilidad, ¿sabes? Este siento que no va a pasar a accesibilidad y eso puede generarnos problemas. Entonces, prefiero que, si quieren, hagamos rápido el ejercicio de ver cómo funciona la accesibilidad del color. El que sí creo que sí va a pasar y sin tema es este. Ese no creo que haya tema. Ahí ya nada más estoy viendo que están agregando bordes al ¿El borde blanco?
+
+
+
+13:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, ese tenía del rojo.
+
+13:57 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, asumimos que el borde CAD, ¿cómo se va a estar ocupando?
+
+14:02 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+En todas las CADs tiene, y en Stroke va en blanco. Lo único es que no lo notas, porque en efecto, las sombras ayudan a darle dimensión, pero no es como para que se vea.
+
+14:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y en este, que si se nota, o sea, digo, en la página ya montada, Sí, tampoco se va a notar, o sea.
+
+14:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, porque cuando es blanco, lo único que hace es tener un poco más de volumen al botón, pero no será tan blanco.
+
+14:32 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+De acuerdo, no tengo tema con eso. Ya nada más ir con la accesibilidad, si podríamos revisar si el default pasa. Ya, si quieres, me hablo contigo de dónde estamos.
+
+14:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Y le corrojo. ¿Quieres que le explique dónde está el tenedor?
+
+14:46 - Unidentified Speaker
+Sí.
+
+14:46 - Unidentified Speaker
+Muchas gracias.
+
+14:47 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, es que no soy este. No, no puede ser. Entonces. Hay un plugin que se llama.
+
+14:53 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Con qué ves que te lo pegue y te lo manda alguien? Ah, sí, por favor. ¿Me puedes poner a mandar el link? Sí. Es que a veces siempre es un problema con esquemas de las licencias que hago. Es igual, por ahorita queda más rápido. ¿No te acuerdas ahorita que revisas ahí en Sploins el gabeto cual, el corto?
+
+15:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es que no puedo entrar a su archivo.
+
+15:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, claro, porque estoy compartiendo tiempo. ¿Con qué pegas el componente en mi archivo? Ya me está abriendo, ¿eh? Ya te lo voy a traer.
+
+15:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Aquí la idea entonces es llevarnos esta corrección.
+
+16:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, ya traemos el componente y ponerlo en formal. Justo eso. Esta es la que ahorita donde considera que que vamos a tener para ambos y ya. De ahí es nuestra fuente de verdad de ambos. Entonces, yo considero que debe vivir en el costo de su lado, pero si ustedes son de una manera diferente, pues lo instalamos de nuestro lado.
+
+16:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+No, estoy a favor que viva con nosotros en general de cuentas.
+
+16:35 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Nosotros también nos llevamos la tarea de cambiar el peso a la tipografía. No venía el churro de Odi, pero son cambios que podemos que vamos a hacer y ya que después de comentamos.
+
+16:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+No. No.
+
+16:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Pero ellos nos comentan por bajándole el peso, estábamos de acuerdo, si se ve un poco los pesadas acá. Sí. Si quisiéramos hacer esos cambios. Uh-huh.
+
+17:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Y como no están como tan documentados, nada más tenerlos en cuenta en la minuta para que después se ¿Sabes que UDI se concentra más en la parte de funcionalidad y los factos? Me parece correcto.
+
+17:19 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+¿Sabes que? Porque los los perdonan en los pesos. Funciona más que nosotras también estamos deteniendo. Desde el diseño. Desde el diseño y el diseño sistema. Entonces. Sí.
+
+17:30 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Me parece perfecto que sería así que UDI se concentra en la parte.
+
+17:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+De funcionalidad. En esta parte. No, en esta parte ya la podemos Sí. Suben la documentación, nosotros necesitamos que cumpla todo lo que especifiquen, y ya después darnos los puntos. Creo que ahí es donde funciona.
+
+17:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, sí, esa cosa, como que estas especificaciones las mandemos en nuestra docu y que pasa sin el texto normal. El texto normal no pasa, es decir, con textos pequeños vamos a tener un poco de problemas, pero en realidad tenemos doble A, entonces para mí está bien que tengamos este color default y el otro, el ARC, como mencionaste. Entonces sí, ya nada más, también quería revisar eso. No, perfecto.
+
+18:20 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Entonces sí pasó? Sí, pasó. ¿Las dos?
+
+18:22 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Las dos.
+
+18:23 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es que se ve muy diferente aquí. ¿Ven? El color no se ve igual que acá.
+
+18:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Yo creo que es un término súper chiquito. Y ya en el ámbito de los dos temas no pasa eso. Súper. ¿Quieren ir a la siguiente? ¿Quieren ir a la Category Description? Ahí nada más comentarles que justo les íbamos a avisar cuando acabaron los cambios. Porque yo creo que al ir a las 2, ya les decimos qué quedó. Pero, bueno, aquí nada más íbamos a agregar en la de Category Description, en nuestro archivo, íbamos a agregar la versión tablet y mobile.
+
+ Porque ya en la CLP, que es un JOD, ya especifica que aplican los títulos y descripciones para mobile.
+
+19:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿No va a haber una ocasión en la que el negocio en tal decida que no aparezca?
+
+19:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Digo, ese ese caso podría existir o de plano.
+
+19:17 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No, siempre va a existir y dentro de la documentación no lo detectamos nosotros como obligatorio, es en las opciones. OK. Lo que sí debe de haber un caso de uso sin que ellos eh decidir. Ah, perfecto. Para el título de sección.
+
+19:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, el caso de uso ya está presentado.
+
+19:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+No, hay que.
+
+19:43 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+OK. Y por ejemplo, ¿cómo nos dividimos este tema de los casos de uso? Yo quiero pensar que ustedes nos puedan ayudar con la CDP eh general y nosotros extraemos esta CDP general y sobre esa CDP nosotros levantamos los casos de uso que ¿Les hace sentido? Sí. O sea, nosotros pintamos en Altro Figma estos casos que Audi nos dice, oye, ¿qué pasa cuando no tenemos el texto del category description?
+
+20:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Eso siempre nos funciona, también, que nos mandan igual un blog sobre las reglas. Y nosotros también lo actualizamos y traemos ahí un traje. Lo que ya se sabe que se va a cambiar. Hablando de las discount cards, bueno, eso nos llevamos de tarea. Nada más ver el código y que lo puedan mantener abierto el texto. Después, la de category name, ya sabemos que es obligatorio en la descripción. Ahí ya no estoy proyectando, ¿eh?
+
+
+
+20:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+¿Qué? No tengo acceso al derecho.
+
+20:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Igual si quieres proyectar? Ay, perdón a mí. Es que como.
+
+20:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Este es el de adecuación. Es más de clínica.
+
+20:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+¿Sí? Espero revisar, ¿no? Pero igual tienes acceso.
+
+20:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Claro, sí, sí que me das. Ya compartí. Vale. Gracias. Sí. Muchas gracias. Luego, el de category results, que es la ficha, ahí básicamente estamos implantando todo lo que sea de lo vamos a mandar a un cementerio ahorita para no hacernos bolas. Por favor. Y nada más, aquí nos llevamos el tarea de preguntarles varias cosas. De esto todavía no levantan una H1 como tal, pero nada más queremos saber, ¿los resultados por categoría siempre van a salir en todos los niveles del CLP?
+
+
+
+21:24 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No, solamente en el último nivel del árbol de categorías.
+
+21:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+En la N4.
+
+21:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+En la N4 o N5. ¿Y N5 sigue siendo CLP?
+
+21:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Oye, pero ahí ya habíamos quedado ¿Qué?
+
+21:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Nivel cinco? Sí.
+
+21:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Lista de resultados y que o sea, eso está fuera de la cárcel.
+
+21:44 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, ahorita todavía no.
+
+21:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, no.
+
+21:47 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+N5 o N4. O sea, ahorita en este momento digamos que es N4 es donde nosotros eh tenemos el registrado CLP. Después es PDP. No. No, en el cuatro. Ah, sí, en el cuatro, sí. Nada más una duda también.
+
+22:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ayer comentabas que ya en vez de que salga uno de tres mil resultados para tal cosa, solo te va a servir como. Cuatrocientos cincuenta. Cuatrocientos cincuenta de tal cosa. ¿Cómo exactamente se tiene que ver ese costo?
+
+22:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Se lo trae el sistema. Lo que hace es regresar el número total de productos que hay en ese nivel y te pinta el número exacto. Actualmente lo que habíamos propuesto era un página Entonces, el paginador ya no va a existir, porque tenemos este tema de ADC loader. Entonces, lo único que nosotros estamos empujando es que sea el dato exacto de lo que trae el backend.
+
+22:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+O sea, nada más sería 3,500, 200 resultados, ¿verdad? OK. Sí. Perfecto.
+
+22:44 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Pero eso no tiene que ver con el CLP, o sea, para documentarlo aquí. Sí. Exactamente.
+
+22:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Estamos bajando esas dos. Pero sí, de eso ya no es de CLP. Bueno, este que tienes seleccionado. ¿Dónde está?
+
+22:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Es que es una HU que aparece que, ajá, te sale en el nivel. Bueno, aquí lo tenían que solo aparece en el N5, pero como se descartó, dice que no aparece en el N1 y N4 de la CELEPRE. Ahorita estamos pidiendo que sí va a aparecer en el N1 y N4 de la CELEPRE, porque no existe en el N5.
+
+23:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es lo que acaban de decir. No, en BLP. En el nivel cuatro, el nivel es el no, cinco. Ok, en ese es el único lugar donde va a aparecer ese en el cuatro no, en el cuatro no.
+
+23:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+También así entendió lo mismo que yo, ¿Verdad?
+
+23:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, sí.
+
+23:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Me estás disculpando. Ya estaba en tanto para no levantar ese ticket.
+
+23:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Sí.
+
+23:47 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, ya le había dicho el comentario.
+
+23:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Entonces, lo vamos a dejar en el el que solo sale en el PDF número 5 y que solo va a mostrar el número de resultados.
+
+24:03 - Unidentified Speaker
+Exactamente.
+
+24:04 - Unidentified Speaker
+Ahora déjame ver.
+
+24:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Eso creo que se lo habíamos documentado aquí, ¿No?
+
+24:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, lo tienen en sus actions. Hay una clínica de Word Results, los vieron en Drive. Ah, sí. Ahí la tienes. En esta campaña donde venían, en el nivel 2, tenían...
+
+24:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+No me acuerdo cuál era.
+
+24:32 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+En el nivel 2 de dos categorías.
+
+24:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Algo así.
+
+24:37 - Unidentified Speaker
+¿Era verdad?
+
+24:38 - Unidentified Speaker
+Sí.
+
+24:39 - Unidentified Speaker
+Ya.
+
+24:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Voy a agregar un comentario para agregar esa mejora, ¿no?
+
+24:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+En este invento horizontal, ¿no hubo cambios?
+
+24:53 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, ¿sabes qué pasa ahí con los cats?
+
+24:57 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, no me acordé. Ahí nosotros tenemos identificado con negocio variantes que necesitamos pintar. Sí, es verdad. De hecho, lo tengo aquí.
+
+25:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Una disculpa. O sea, no hay cambios en cuestión ni la cantidad que sale en mi composición, pero quieren agregar unas etiquetas. Y las etiquetas son de Producto Internacional, que esas ya sabemos cómo se ven, van en azul marino con el texto blanco. Pero de venta no tenemos ni idea de cómo se ven, o sea, qué color lleven. Patrocinados sabemos que hemos estado poniendo el texto como hasta abajo en gris, con un como warning sign, igual que en las, en las cartas de producto.
+
+ Y la promo exclusiva tampoco sabemos específicamente qué color tienen. Entonces, de su lado, les anotamos que que nos definan qué colores van a llevar esas etiquetas para poder pintarlas, porque eso es lo único que faltaba para hacer las modificaciones de las Leto Cards en los carruseles de Einstein.
+
+25:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Hay varios comentarios con respecto al carrusel, con respecto a la composición van a ser cuatro visibles para desktop y la quinta con un bit. Aquí no tengo para cambiar. Para tablet van dos completas y la tercera para mojar igual dos visibles y la tercera bien pique. Eso y con respecto al color, yo me llevo esa tarea, pero necesito que me den oportunidad de consumir su librería para que el color que yo ya instale en el producto recomendado, ya sea de color.
+
+
+
+26:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Puedes consumir con lo que te compartimos en Design System, ¿no?
+
+26:35 - Unidentified Speaker
+Déjame verlo una vez.
+
+26:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Es el que se llama Total Glitch Show. Sistema final. Y bueno, sí, de aquí también les avisamos cuando quieren la cantidad de en los tres modalidades también para que sepan.
+
+26:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Cómo se llaman? A esos pueblos diferentes. No, no es tan raros, pero no, no, Sí, el archivo sí, pero poder instalarlo en mi.
+
+27:15 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, se tendrán, te compartimos la librería.
+
+27:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, por favor.
+
+27:23 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ok.
+
+27:24 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Perdón, en lo que te la comparte, te voy a presentar el siguiente componente para ir avanzando. Pero bueno, en el carrusel de Einstein, teníamos la indicación de, ven la, ¿dónde está? La carte promocional, creo que llama. Ah, la carte promocional, creo que llama.
+
+27:57 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ah, la carte promocional, creo que llama. Ah, la carte promocional, creo que llama.
+
+28:00 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, la carte promocional, creo que llama. Ah, la carte promocional, creo que llama. Ah, la carte promocional, creo que llama. Ah, tipo de shadow selector, y este es un degradado, y este es un degradado rastro.
+
+28:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Cuál es la respuesta? Pero lamentablemente no queda la respuesta. Eso lo presentamos al negocio, y el negocio toma la decisión.
+
+28:18 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Si me preguntan esta, es la que funciona bastante bien. Estas son nuestras propuestas, y que nos ayuden a votar cuál es el paso. Con que nos dejen un comentario sobre la primera, ya. No, no, no. Esta es la de experiencia. Es que no vamos a tener que publicar para que se pueda, ¿verdad? Se lo tengo que pedir a Raúl, si tú quieres, al administrador. Ah, está excelente.
+
+28:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ahorita subo y le digo, ¿verdad? Sí, sí. Pero entonces, ese me lo llevo como pendiente para revisar el degradado del plan. Igual, si quieren hacer el ejercicio y nada más presentarme, no tengo tema, pero si no, yo me llevo cómo se ve ese degradado para el carácter producto. Super promo. Porque ya nada más de mi lado queda que yo les defina cómo va a ser este color, ¿no?
+
+29:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Con que puedas presentar nuestras opciones. Sí. Es que todas.
+
+29:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+No, ok, no. Lo meten. Ajá, sí, justo. Porque. Mejor les enseño para que estén.
+
+29:17 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Esta. Esta caja de promo exclusiva.
+
+29:19 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, sí, es la que tiene el degradado. Eso no lo cambiamos más. Exactamente. No, ese sí ya queda fijo.
+
+29:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ah, ese es fijo.
+
+29:30 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Pero para que yo les pueda levantar, por ejemplo, necesito el acceso a sus colores para que yo ya defina cómo va. Sí, eso.
+
+29:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, ahorita lo vamos a contar. Sí.
+
+29:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Bueno, vamos por partes, pero sí, continuemos.
+
+29:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Bueno, eso era en esa, ¿no?
+
+29:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+¿Puedes regresar al evento para hablarlo de la que nos levantaron? Yo tengo una duda.
+
+29:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+El viernes se va a presentar lo de la propuesta del PLP con servicios. Entonces lo que veo es que las CARTs, tu CART.
+
+30:08 - Unidentified Speaker
+¿Qué es el PLP?
+
+30:10 - Unidentified Speaker
+PLP en servicios, ¿lo acuerdas?
+
+30:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Con lluvia. Con lluvia.
+
+30:15 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Entonces, lo que veo es que tu Cart ya tiene un diferente diseño, ¿no?
+
+30:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Hay un descuento ya por debajo, solamente para irnos en esa línea. ¿Consumimos? Sí.
+
+30:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, también ese es justo el Cart que necesitamos revisar, porque nosotros estamos pintando variantes, lo de la superfície estamos totalmente en el mercado internacional. O sea, si tendríamos que bajar una variante general con todas las etiquetas que va a competir.
+
+30:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+La pintura a mí, que ahorita le traemos el taller a preguntarles junto a las preguntas.
+
+30:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, OK, ya. Entonces, me estoy adelantando.
+
+30:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí. Sí.
+
+30:56 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Nada más nos queríamos regresar porque decían que para el CLP aquí está. Para el que tenían que seleccionar las variantes en una en una en vez de entrar a seleccionar esas variantes que apareciera un modal para seleccionar sin salir del CDP. Exacto. Ese modal este ya hizo unas propuestas a mí, o sea, no son oficiales, pero por si las quieren checar y se lo copiamos a Amazon. Ajá. OK.
+
+31:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, si se lo copiamos a Amazon está excelente.
+
+31:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Bueno, esta es como la primera versión, ¿no?
+
+31:34 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ahí está, ahí le das, le das, coge, por ejemplo, si es una tele, qué tamaño de pulgadas quiere, el color. Aquí yo creo que habría que cambiar esta variación a los escurritos con el color sólido, como lo tenemos en las otras.
+
+31:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, exacto.
+
+31:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+La cantidad, el precio, y si tú quieres agregar el carrito.
+
+31:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Es lo mismo, solo cambia los tamaños. El cómo se vería tu carrito. Al bendito Amazon. Y se tiene la idea de utilizar lo mismo en la sidebar, donde ahí se te van agregando todos los productos que tú hagas.
+
+32:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No lo han pedido, pero sí en el futuro lo van a pedir. Entonces, ya no estamos empezando a trabajar.
+
+32:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Sí, también de este lado ya ha salido a saludar.
+
+32:17 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Este modal que nos han presentado a mí no hace mucho sentido. Ya nada más tendríamos que revisar a detalle cómo estamos ocupando los paggings de los componentes.
+
+32:26 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, pero nosotros tenemos que refinar y cambiar.
+
+32:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Un recorredor, sí. Pero si nosotros no lo hemos documentado porque queríamos llevar esta recorrer cuando atendamos PDP, empezar a hacer ese comportamiento. Ahorita lo que pasa, cuando está este campo con los tres puntos, te manda a PDP, tienes varios clics en medio. Entonces, la idea es que este modal le dé la oportunidad al usuario de configurar el producto que quiere sin tener que salir de ese PDP.
+
+ Sí.
+
+32:53 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Es correcto. Igual estaban metiendo como esto de, Agreguemos el carrito sin que sea necesario que llegue a la página del carrito. Del login y que se meta y todo eso.
+
+33:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y Amazon, al final Amazon.
+
+33:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Una pregunta, sobre esa propuesta, ¿han tocado base con el driver que nos compartiste? ¿Con el qué? ¿Han tocado base con un desarrollador?
+
+33:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+El desarrollador que les trajo. No, es que todo esto fue propuesta, es un, nos vamos adelantando a cositas que vemos que tiene Amazon y a nosotros podríamos complementar y esto todavía no sido un request formado.
+
+33:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, no hemos tenido la orden del producto de hacerlo. Sí lo hemos visto con mi desarrollador, es el que hace las cosas de la página. Pero no han tenido la instrucción de implementarlo hasta que ustedes pasen las reglas y verifiquemos que todo haga chico.
+
+33:43 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, pero está bien, como un primer acercamiento, nosotros ya tomamos cómo va a ser eso. Si nosotros necesitamos, hacemos el refinamiento. Ya nos presentamos cómo queda ahí.
+
+33:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Bueno, aquí dan un tipo ya como las variaciones que puede tener una tarjeta.
+
+33:59 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Tienes más aquí?
+
+34:00 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, ya está. ¿Tienes más aquí al lado? Sí, sí, sí.
+
+34:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Primero nos sugiere la duda de si podrían convivir dos etiquetas, como la de dos por uno internacional. Sheila nos comentó que en la app actualmente sí conviven esas etiquetas. Entonces, creamos una visualización con las etiquetas, pues, ya juntas que conviven. Tenemos la parte de las estrellas. Que nos dieron que adelar. Sé que a nivel servicio todavía no existe nada para vecinos, pero puede estar para cuando se necesite.
+
+ Luego tenemos los colores, que existe hoy en día, nada más lo agregamos. Creo que la diferencia es que a nosotros ya le damos shadow a los círculos de atrás y el stroke es en blanco. Y esta es la duda, que creo que era la misma que la tuya. Nuestra pregunta es, hoy en día en el portal el precio sale, no sé, $7,000 y al lado te ponen taxas que costaba seiscientos este pesos por así decirlo. La duda es, ahí no le estamos especificando qué descuento se le hizo, pero asumimos que hubo uno porque el precio bajó.
+
+ En los diseños que ustedes tenían, sí se les está especificando el descuento que se le aplicó. La duda es, ¿le va a aparecer la etiqueta de descuento siempre? Y por ende, entonces, ¿el precio está para que haga sentido con lo que hemos pintado en otras cartas, tendría que ir en la esquina derecha al lado del porcentaje, ¿no?
+
+35:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí. Por ejemplo, este, este, vamos por partes. El tema de la etiqueta aquí me hace un poco de ruido. ¿Podemos hacer un suma, por favor? Porque tenemos en esta sección el 2 por 1. Entonces, yo sugeriría que, bueno, es que si este 20% empujaría mucho internacional, pero tengamos solamente una etiqueta para el n por n los descuentos y hay otra etiqueta que ayer no conocía que es la de envío gratis. Este también no está ahorita con ustedes, entonces también habría que contemplar dónde va a vivir esta etiqueta.
+
+ Y con respecto al acomodo, tenemos este primer acercamiento de un car con el mínimo de elementos.
+
+36:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Es que fíjate que en el sitio y justamente o es internacional, o es envío gratis, o es envío gratis por $999 pesos, o sea, particularmente, lo que tú quieras. Entonces, por lo que estoy viendo, no sé cómo los maneja el negocio o quién maneja esa parte. Decidir cuál es el badge o la promo que sale en el cartel. En el cartel. O sea, sé que ustedes las continuan utilizando.
+
+36:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿A nosotros no nos afecta? Porque literal su servicio es gratis. ¿Qué más pasa? Nada más, si quisieran visualizar los cines teníamos a ver los colores que utilizan, etcétera. Porque, por ejemplo, ahorita tenemos lo que está visible en el portal, ¿no? Internacional. Creo que la de envío gratis es naranja.
+
+36:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Es naranja.
+
+36:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Y hay varias etiquetas que no tenemos ni idea del color. Entonces, al igual que en la del pento carrusel horizontal, para las color cards necesitamos que nos definan los colores de los patches. OK. Y siguiendo el mismo punto de etiquetas ya de una vez para tocar el tema, es que tienen etiquetas con títulos súper largos, como las de, ¿dónde? ¿Dónde las tenía, César? En otro churro. Bueno, no importa.
+
+ Tienen justo las que les comenta Daniela, ¿no? Que dice, como envío gratis a partir de 499 pesos. Y el texto se trunca porque, pues, no cabe en la la etiqueta, así que hoy en día lo hacen así en la no podían como sintetizar esos copies para que no se trunquean texto y el usuario pueda verles, o sea, como de primera vista, este, a partir de cuánto tengo envío gratis, o sea, podría ser como envío gratis desde cuatrocientos y noventa y nueve pesos, como a partir de, son tres palabras que ya te permitiría tener en toda la etiqueta, el beneficio Pero ahorita que estoy recordando este tema de envío gratis, se decidió quitar de el cart porque justo consume mucho y casi todos los productos tienen envío gratis.
+
+
+
+38:18 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, no tiene caso que en el cart aparezca envío gratis. Entonces, se quedó con la regla de que en PDP van a venir esas etiquetas que en el cart no aparecen. Entonces, limpiamos un poquito más el cart para dejarlo. Configurable para ese cart. Y ya nada más ahí lo que veo, por ejemplo, es que si estamos proponiendo el tema de las estrellas, aquí no sé cómo ver, podríamos poner las estrellas al lado de los colores para que ocupemos mejor el espacio.
+
+ Estamos empujando mucho. ¿Y sabes qué va a pasar? Este cart gigante que tenemos va a ser un tema con el Media Wrapper. El Media Wrapper sí viene con un ancho fijo. Sí, el largo, ¿no? Exacto. El largo viene fijo. Entonces, si el kart viene con todas las etiquetas perdidas, va a empezar como estos saltos, así como el montaña rusa, ¿sabes? Entonces, definimos nosotros que el kart tenga siempre un ancho fijo.
+
+ No sé. Un largo. Un largo fijo, perdón. Un largo fijo. Y así evitamos que este salto, que van a tener las diferentes alturas, se noten y así el media tenga mucho mejor adaptación al carrusel.
+
+39:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Me da de acuerdo contigo, me parece perfecto, y de hecho así siento que se pinta mejor en todos los sentidos. Pero entonces sí tenemos que definir súper bien qué quieren. ¿Cómo está? Porque, por ejemplo, está arriba a pantalla, si creen, que es la parte de categoría. Lo que envía una Ana, lo dice la categoría. Pero es que en algunas sí aparece la categoría y en otras no aparece la categoría.
+
+40:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+La categoría no va a vivir dentro de la carta. En ninguna.
+
+40:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ni en lo del evento, ni en algo.
+
+40:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+OK, perfecto.
+
+40:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Eso ya para empezar a agregar, a limpiar bien.
+
+40:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí.
+
+40:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+El título se va a quedar, por ejemplo, en las ventas queda truncado en una línea. En las cards se queda truncado a dos líneas. A dos líneas truncadas. Perfecto. Eso ya lo tenemos bien. Colores y estrellitas juntos. La misma duda igual.
+
+40:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Vamos a mirar la etiqueta del porcentaje cuando un precio venga tachado. Sí.
+
+40:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y el acuerdo que estamos utilizando. Así, etiqueta y enfrente el precio tachado. Mi duda era esa.
+
+40:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Dejas el precio total arriba y abajo el porcentaje con el tachado?
+
+40:48 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Justo tenía duda con eso, porque ahorita sí lo veo como un poco confuso. Entonces, quedaría arriba el porcentaje descuento, luego el precio tachado y abajo el precio final.
+
+41:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, me gusta. No, es abajo, ¿no?
+
+41:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+O sea, tú, el número tachado es abajo del número.
+
+41:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No.
+
+41:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Siempre en la esquina inferior derecha y en frente del tachado. Y este cart que aparece en el Vendo es el cart en su mínima expresión, es lo mínimo que puede contener nuestro cart para informar precios, nombre y descuento. Es lo mínimo que podamos mostrar.
+
+41:36 - Unidentified Speaker
+Ok.
+
+41:37 - Unidentified Speaker
+Cosa. Este, vale, ¿cuánto?
+
+41:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Se tiene un máximo para los colores?
+
+41:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+¿Y cuándo aparece el más? Porque mira, aquí están viviendo estrellas y colores juntos, pero digamos que va a tener cinco variaciones de colores. Nosotros deberíamos definirla. Yo espero que sea tres.
+
+41:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y en el caso de que haya un cuarto o quinto color, Ok, me parece correcto para ir afinando. Sí, porque si son 6 colores y empujamos a que aparezcan los 6 colores, ese componente va a empezar a empujar las estrellas, entonces. Correcto.
+
+42:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Entonces, y nada más para tomar en cuenta el espacio que va a tener el más, el tamaño que va a tener el más con las estrellas, que no será muy apretado.
+
+42:20 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y a ver, aquí lo que yo veo es que cuando superemos el máximo de 3 colores, en vez de agregar un botón más, este que el color sea el del más.
+
+42:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Aunque este mismo traía el sismo de más. Sí. Bueno, pero es ideal para ya una vez que lo ponemos.
+
+42:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Así, hay que tomar en cuenta también cuando ya, no sé, digamos, que la el tercero está con el botón de más.
+
+42:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí. ¿Cuándo? Creo que solo puede ir de uno a cinco, porque son extremitas.
+
+42:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+No, o ¿No? La clasificación, claro.
+
+42:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, ahorita no son solo es ¿Cuántas tres?
+
+43:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+La cantidad que tiene la. Entonces.
+
+43:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Cinco punto cuatro. Y ahí nosotros. Sí, o sea, gente aparecería en el número, sí, te saldría gigante, pero chance puede ser que a partir del tercer decimal sea un trucado. Porque si tiene mil cuatrocientas eh. No, pero tienes todas las razones. De cinco estrellitas.
+
+43:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Aquí, aquí lo que te aparece es su calificación Entonces, ¿quién es 4.9? Sí, sí. No, yo estoy con policía. Nada más para saber que no se va a cambiar el tamaño de las estrellas, así se va a quedar, y que todos esos tamaños que ya tenemos se van a respetar, sin importar qué le agreguemos o qué le quitemos.
+
+43:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, el largo.
+
+43:43 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Exacto.
+
+43:44 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Para que no tengamos como estas montañas abajo de, con el medio grado.
+
+43:48 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Correcto. Entonces, perdóname.
+
+43:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, ya nada más ahí tendríamos que también levantar el ejercicio. De cómo se ve la cart cuando no tiene nada, como por ejemplo, las estrellas, quitar las etiquetas, quitar el precio tachado, el descuento y dejar a ver, déjanos enseñar más. Sí, nada más seguirlo en el producto y va a ser desarmado.
+
+44:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Exacto.
+
+44:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Y cómo se ve con los demás?
+
+44:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+La idea aquí es que tú mencionabas que el, ¿cómo le llaman? El PentoCard o Pento Product Card tiene una ventura y corresponde a la carta que tiene más elementos. Pero cuando hay cartas que tienen muchos elementos, o sea, a ver, esto es proporcional. Si tienes todas las opciones, todas las cartas, aunque las que sigan tengan menos información, el espacio en blanco se va a tener que dejar porque respetan la altura para que se vean alineadas.
+
+ Si fuese la ocasión donde yo no tengo muchos productos y solo ¿Cómo decirlo? Muchas características. Ahí sí quería estar proyectando, ¿eh? El nombre. Sí, esa es la sección, ¿no? El precio. Sí. Entonces, la Venture Cards tiene que adaptar a la que tiene menos elementos. Exacto. Para, así sí pensamos las reglas, pero igual para enfatizar ahorita que sí se están adaptando.
+
+45:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, porque justo hicimos ese ejercicio y ¿sabes qué pasa? Que este, esta concordancia de las imágenes, que esto se vea alineado, pues sí tenemos que dejar este espacio en blanco. Entonces, si nosotros dejamos que estos elementos se suban.
+
+45:28 - Unidentified Speaker
+Sería la primera, creo.
+
+45:30 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Y ese espacio ya concederá otras tags que pueden incluir como la que tienes el porcentaje de descuento y el precio tachado. Exacto.
+
+45:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Aquí la variante puede ver cómo se ve con toda la información pintada. Este componente, pero que es cuando la categoría solamente tiene un título.
+
+45:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Entonces, las imágenes tendrían a subirse y se vería...
+
+46:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es básicamente este ejercicio.
+
+46:09 - Unidentified Speaker
+Entonces, aclaremos.
+
+46:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Esa parte está perfecta. En esas únicamente viene el título, el precio y porcentaje o promoción. Son las únicas. Es el mínimo, es nuestra tarjeta mínima.
+
+46:26 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Y la máxima? Sería la que estamos configurando ahorita con las estrellas, los colores, el presupuesto.
+
+46:34 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Entonces, en la mínima tampoco van a venir las estrellas.
+
+46:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No. Aquí es limpiarlo. No, no, no, No, en el mérito de cartecería como lo tenemos.
+
+47:14 - Unidentified Speaker
+Aquí.
+
+47:15 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Es el mismo.
+
+47:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Nada más las imágenes son un poco más grandes. Y aquí ya nada más hay que, en general, viene lo mismo. O sea, como traes, entonces, título, precio, etiqueta, y cuando aplique, el precio está echado.
+
+47:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Es que ahí está en la barra que llevando bi. Ah. Y pidieron más cosas. Por eso, creo, acá.
+
+47:35 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+La etiqueta solo es el porcentaje o no hay de ¿Puede tener etiqueta de pre-venta?
+
+47:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Puede llevar el de patrocinado aquí abajo? ¿O puede llevar el de promo exclusiva? De este, este y este necesitamos que nos definan colores para pintar. Son etiquetas que aparecen aquí. O sea, tenemos entendido que la única variación que afectaría en cuestiones de actuar sería la de patrocinado. Pero nada más sería, pues, que se recorre a un punto, ¿no? Un poco más hacia abajo, eso, o sea, no afecta que ahorita no se esté pintando.
+
+
+
+48:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ya te cacho, pero está mal esa documentación. Ahí lo único que va a aparecer es esta información, el nombre, el precio, la etiqueta, y cuando cuando sea importante, el precio.
+
+48:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Así como lo tienen, pero sin la categoría.
+
+48:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Nunca va a tener una cuqueta adentro de.
+
+48:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+OK. ¿Me pueden comentar algo?
+
+48:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Oye, pero nos va a decir que en la como lo vemos ahí, no sé entonces cómo podemos definirlo. Porque ella quiere que este carrusel sí tenga esas etiquetas. Pero ya le explicamos que como está Amazon, estamos construyendo una tarjeta con el mínimo viable. Y quiere que a fuerza agreguemos etiquetas.
+
+48:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Pero eso ya rompe con lo que ya habíamos documentado del home. Sí. Es que el día de Amazon tiene prioridad la de home.
+
+49:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+es el caso porque si levanta un chingo de incidencias con que no se moló en la app. Por ejemplo, hace poquito pidió que la thank you page fuera exactamente igual a la app. Dicen que no es el mejor, pero pues no tenemos mucho que hacer en relación a sistemas porque han vuelto de producto. Entonces, nada más que nos definan si sí van a salir o no.
+
+49:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Y eso nos va a sacar, nos va a meter en muchas situaciones también. Sí. Pero bueno, entonces de la ¿Esto necesitas los colores, no?
+
+49:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Nos dijiste que la definición de colores del evento. Aquí ya lo agregué.
+
+49:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, el evento en general como tal, porque eso lo configuran ustedes, pero las etiquetas se aplican como pre-venta y promo exclusiva. Pero en esa no lo ven.
+
+49:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No.
+
+49:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Exactamente, en esas no se escriben.
+
+49:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Pues no, pero Lanshow lo trae y dice...
+
+49:57 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No, nosotros nos llevamos una técnica para que quite eso de Lanshow.
+
+50:02 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Esas son técnicas que se aplican en todas las etiquetas.
+
+50:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+El Gripper, claro, ¿no? Exactamente. Que lo que supieron es que construyamos este carro en sus componentes y este carro ya queda cerrado.
+
+50:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ah, ya, ya, para comprar y y otro. Sí. Ese carrusel eh sí necesito que me digan bien en qué parte del CLP lo quieren porque en unos tenemos como ese carrusel en otros tenemos el vertical en donde arriba tenemos el botón de ordenar por y tal. Ajá. Entonces nada más como que sí me digan bien en qué parte quieren en sus carruseles donde entran donde no entran.
+
+51:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+En qué nivel lo tenemos definido.
+
+51:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Lo defino, se los comparto igual, pero el grid vertical que es este, debajo de este grid no puede haber nada, no puede haber carroceros, no, es porque es easy log. Arriba estos componentes que estamos listando, no importa tanto el orden porque el negocio va a poder configurar la posición.
+
+51:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Exacto, no, ahí nada más la duda es que en algunos sale que que que llevan lo más visto en otro tenemos tarjetas de descuento, tenemos las minicarts, tenemos el vento, luego tenemos justamente este, el de más visto, y demás.
+
+51:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Entonces, no importa si se está abajo en las tarjetas, ¿Este también va a venir en el nivel 2, 3, 4?
+
+52:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí. Y es un Einstein.
+
+52:09 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Va, súper bien.
+
+52:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Una, también de los Einstein.
+
+52:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No viene creo que como tan documentada, pero ayer nos decían que si hay más de seis elementos, si no me equivoco, en un carrusel de Einstein, ahí es cuando llaman los controladores.
+
+52:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Más de cuatro, ¿no?
+
+52:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Más de cuatro.
+
+52:30 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Justo también hice yo la adecuación. Ustedes, porque está mal la documentación. Nosotros estamos contemplando que haya cuatro visibles.
+
+52:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, pero por nuestros tamaños salen más. Si quieren menos, saldrían como en ordenar porque sería en la sección de producto y van centradas.
+
+52:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+O se puede cambiar.
+
+52:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, es que separaría mucho espacio en blanco porque Como tenían medidas distintas del frame general, por eso no les hace.
+
+53:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y o está esta opción que ocuparon nuestros componentes, que el componente se ve muy grande en la pantalla. Entonces, a mí me gusta mucho cómo se ve esto porque los productos de Marketplace son muchos.
+
+53:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Entonces, a mí me parece mejor que se vayan más.
+
+53:20 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No, en realidad sí ponen muchísimos más. OK. No, quedémonos con su opción, esa definiendo que los castos ustedes tienen son la verdad.
+
+53:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Oli ya subió esto a la realidad. Ya, ya lo subió.
+
+53:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Y de este se quita el ver todo y se quedan los controladores.
+
+53:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Exacto. Se quita el ver todo porque no está definida la página. Se quedan controladores cuando el máximo de cards, por ejemplo, es 1, 2, 3, 4, 5.
+
+53:48 - Unidentified Speaker
+El sexto activa los controladores.
+
+53:50 - Unidentified Speaker
+Justo.
+
+53:50 - Unidentified Speaker
+¿Vale?
+
+53:50 - Unidentified Speaker
+OK.
+
+53:51 - Unidentified Speaker
+OK.
+
+53:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y para tablet y mobile no aplica controladores. Es un site, pero sí tenemos que dejar claro el tick para que el usuario vea que hay más servidores.
+
+54:01 - Unidentified Speaker
+Sí, perfecto.
+
+54:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+¿Este cambio también implica en Responsive que caben más cards, no? Sí. Sí. Es que ya lo definimos también, cómo se ve el data, si fuera.
+
+54:09 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí. ¿Eso lo puedes confirmar cuándo va a ir?
+
+54:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Cuál sería el cambio?
+
+54:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+O sea, ¿cuál va a ser la situación con lo que ya tiene?
+
+54:17 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y se lo comparto para que lo pueda actualizar en el archivo.
+
+54:22 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, es la tercera.
+
+54:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+OK. A partir de la tercera se pingen. Y en Darlet, creo que es a partir de la.
+
+54:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, Juana, estaba la regla de que este carrocero iba a No, si aplica a todos los carruseles del Einstein, si está...
+
+54:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, era lo que yo puse aquí, que ellos ponen que no, bueno, se muestra, pero que hoy ayer nos dijo que sí.
+
+55:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, nada más este... Sí, esta documentación que tenemos ahí está descompensada, pero sí, aparece que los tres estaban...
+
+55:17 - Unidentified Speaker
+de que ya sí se aparece y sí está bien.
+
+55:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+¿Por qué?
+
+55:47 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Nos saltamos el de CategoryMe, DiscountCard, este de aquí. Este tiene también ustedes el tema de la tipografía. Ahorita dejémoslo como está. Nosotros no tenemos documentado el texto indexado. Más bien nosotros tenemos documentado, ¿sí? No, no lo tienen documentado.
+
+56:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, lo tienen documentado.
+
+56:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+En la HO, en su Figma lo tienen afuera. Ajá. Que está adentro de la carta. OK. Entonces, ustedes no.
+
+56:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No dicen que está comportada de acuerdo, pero mencionan que está justificado a la izquierda y las dos líneas máximo se truncan. Lo que no especifican es ni el peso ni el tamaño. OK. Les vamos a ir adivinando.
+
+56:30 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ese que ustedes levantaron, ¿está bien? Es solamente el tema del texto. Sí, vamos a revisar que sea opcional. Porque ahorita lo que está haciendo marketing es subir la imagen. Con el texto ya realizado. Hace una variación.
+
+56:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí. Sí.
+
+56:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Eso y yo estoy definiendo un tamaño que es básicamente creo que ustedes tienen que es de 130 por 130 y en web hay un tamaño así gigante.
+
+57:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Tenemos un tamaño diferente a 130 por 130.
+
+57:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+¿Y cuál es en América?
+
+57:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No, las mínicas nuestras son ligeramente rectángulares. Les parece que lo dejemos cuadrado para que también se vea un poco más compensado. Que ópticamente si se siente un rectángulo, un cuadrado, entonces...
+
+57:35 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+El largo por si hay un texto más largo. Está bien.
+
+57:48 - Unidentified Speaker
+Me parece bien, lo cambiamos.
+
+57:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+¿158 por 158?
+
+57:57 - Unidentified Speaker
+Sí.
+
+57:59 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Son las mini, ¿no? En el cambio proporcional a la lengua veritable, pero eso también lo dejamos en su propia lista. Sobre las cosas que nos faltan revisar, faltan lo de facets. Daniela ya aplicó el cambio en lo del rango de expresión. Porque sí hace más sentido. Que en el ver más nada más va a desplegar este todas las opciones que tiene. Se pintó eso, perdóname.
+
+58:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí. Se pinta el móvil. No lo pinté. Está bien, güey, pero el móvil está. ¿Aquí?
+
+58:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ajá. Ahí está. ¿Aquí, no? Sí. Bueno. Ya. Sí. Sale como el comportamiento que tiene actualmente el. El de Amazon. No, no. Primero me han dicho que cuando, o sea, le picaras tú a ver más en este tipo de facets se iba a gobernar alfabéticamente y así te iba a parecer. Luego, no sé si esa regla se mantuvo o no, o qué chingados pasó, porque solo la levantaron como a nivel de incidencia de desarrollo. Estaría nada más bueno que ustedes pudieran establecer esas reglas para que cuando el trámite se desarrolle sepas y se sigue respetando en que cuando tú abres ver más te salen alfabéticamente y cuando ves nada más las primeras marcas son las que tienen como mejores reviews o no sé cómo lo estén catalogando, creo que son las destacadas.
+
+ Y cuando empiezas a ver más, se hace ordenar armonéticamente. Nada más preguntar si esa regla sigue igual.
+
+59:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No, ahí lo que pasa es que el negocio va a poder configurar los facets, puede poner las marcas que quieren tocar en las primeras posiciones y posterior de esas marcas sí se hace un ordenamiento de manera establecida.
+
+59:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, entonces sigue funcionando igual. Bueno, entonces nada más se espera o se colapsa.
+
+1:00:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Y bueno, en la versión móvil lo único que se cambió es que antes el abarcaba una parte de la pantalla, no era como toda la pantalla. Y luego nos fuimos a la biblia del diseño que es Amazon y vimos que tiene full pantalla, el categoría con el tachecito de foto que me dijeron que iba a llegar adentro.
+
+1:00:22 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y ese es por lo que va a ser sticky, ¿verdad?
+
+1:00:25 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Exactamente, sí. Porque de otras maneras, si no se pone sticky, pues al momento que tú estuvieras levantando el todo, pues ya desaparecía tu cerradura.
+
+1:00:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+¿Cómo te da la salida sticky? Exactamente.
+
+1:00:35 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Entonces, hay que se va a quedar, se va a cambiar el login, hay que poner filtros y no sé, cuando me va avanzando, se va a cambiar, ¿no? Este, se puede decidir.
+
+1:00:48 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Bueno, esto es por parte de los facets. Fuera de lo del rango de precio, no teníamos. Ah, pero, perdón, estamos agregando también un buscador en.
+
+1:00:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Esa es una propuesta. No, a mí me encanta, nada más que sí hay que documentar entonces.
+
+1:01:05 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Va, perfecto.
+
+1:01:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Lo documentamos. Y también las modos de componer. No, ellos también lo documentan.
+
+1:01:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ah, yo digo documentar en nuestro DCI.
+
+1:01:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí.
+
+1:01:13 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Y ellos también como archivos, ¿no?
+
+1:01:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Para desarrollar. Sí. Y también entender cómo va a ser esta, la funcionalidad. ¿Qué pasa cuando escriben más? ¿Va a haber una búsqueda predictiva? Todas esas reglas que tiene un buscador también.
+
+1:01:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí. Creo que eso va más al alcance de negocio, ¿no?
+
+1:01:32 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y cómo defina. Estoy viendo, prefiero que lo saquemos, y si posterior es una necesidad, lo levantemos. Ahorita, definir algo ya en este punto, prefiero no, prefiero empujar para hacer mejor. Sí, mejor. Sí, porque sí, hay varios comportamientos que no teníamos registrados, que estaban buenísimos, pero nosotros no teníamos detectados, es levantar cómo va a ser, es las reglas del uso del buscador, y ahorita lo que nos apura ya es cerrar lo que ya habíamos cerrado.
+
+
+
+1:02:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, perfecto.
+
+1:02:02 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+OK. En los featured brands ya levantó la épica, pero no la ha llenado. O sea, sigue vacía. Entonces, no tenemos como idea de las reglas. Me imagino que son las mismas que tiendas destacadas, que cuando hacen picking, aparecen los controladores, porque tienen el título de ver todos. Sin embargo, no lo hemos cambiado porque no hemos visto todos. Si habíamos, no.
+
+1:02:26 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, nada más estamos esperando que haya Y el tema también aquí de ver todo en ambos tiendas oficiales y marcas destacadas. Se quita. Se quita. Sí, sí, lo hemos logrado. Lo agregamos posteriormente.
+
+1:02:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Luego el tema de Hero Manor. Como tal, no hubo ningún cambio. Nada más vamos a pintar una pantalla con los stickers cuando haya más años.
+
+1:02:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+OK. Y de Milagro me llevé el tema de los tamaños. Los tres anclas. Ajá. Pues, nada, el tamaño más, Ese es el que ya tenemos definido.
+
+1:03:00 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Quién gusta? Yo te puse que ahí no saben. Yo puse las 6 variantes.
+
+1:03:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Bueno, sí, las 6 variantes, tanto para desktop, tablet y mobile. Es el grande, mediano y chico. Super. Ya nada más documento las reglas, lo comparto en el archivo y les anuncio que ya están listas.
+
+1:03:20 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, ya lo pongo en el archivo. Luego tenemos lo de official stores. Si ya nos las mandaron, nos queda nada más quitarlo, bueno, quitarlo de ver todo y dejar nada más los controladores. Y ya, por último, en la NavBar, ya vi que levantó la historia del usuario y ya definió que inmediatamente se quita el fill. Y cuando estás en el estado active de hover, nada más se queda lo de tecnología en azufocos.
+
+ Y ya que estás seleccionado, pasas a primer lugar, cuando ahí estás en, bueno, Tengo las anotaciones. No sé por qué ustedes no responden. Ah, creo que es porque está en un hotel. No sé.
+
+1:04:00 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, está en un hotel. Bueno, pero aquí están. Tengo variante activo default y hover y activo.
+
+1:04:07 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Entonces, nosotros consumimos eso, ¿no?
+
+1:04:09 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Porque fue una tarea que me llevé.
+
+1:04:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y a ver, con respecto a todos estos componentes que venimos planchando, ¿podríamos entonces esperar de su lado que nos compartan estas ya cerrados de su lado, ya los casos de uso, nosotros los levantamos.
+
+1:04:24 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Totalmente, sí, sí, por nuestro lado, yo, yo creo que a las dos que nos mando, ya lleva todo el documento, este documento que tenemos ya está todo súper bien, todo homologado en los carnes que que acabamos de aclarar entre todos, y ya de ahí ustedes lo pueden tomar y ya a partir de eso.
+
+1:04:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Los casos de uso nos lo llevan con nosotros. Exacto. Y en sesiones de síntesis de COVID-19 ya se levanta este caso de uso, esta regla no la que esa documentación se vaya cumpliendo.
+
+1:04:51 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Perfecto. Igual, además, con lo que ya levantó con mi enginar, comentarlo en los cambios, para que les hable yo con la gente del trabajo. Y, además, con que los UI y los ANSI que ya se actualizaron, ya empieza a luchar para trabajar.
+
+1:05:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Perfecto. Hay otro componente que necesitemos revisar. Creo que los que siguen es básicamente lo mismo. Se repiten en los siguientes niveles.
+
+1:05:17 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+el programa que me regresé una dudita justo que cada vez estamos hablando del carrusel de los más vistos que aparecía en nivel uno, dos, tres, cuatro, pero que ustedes tenían como tres opciones de carrusel, los más vistos, volver a comprar, y otro que no me acuerdo. Este, ahorita que estoy viendo que tenemos citados únicamente uno, ¿cuánto pueden llegar los tres o eso lo decide el negocio?
+
+1:05:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es el mismo carrusel, ahí es lo que cambia más bien. La regla es que es un carrusel de Einstein. ¿Solo uno?
+
+1:05:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí.
+
+1:05:50 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Es uno que se comparte en los tres niveles.
+
+1:05:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Entonces siempre es un carrusel de Einstein por nivel de celebridad? Exacto. ¿Nunca van a vivir los tres? No. Va, perfecto.
+
+1:06:02 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+A ver, yo digo una cosa, pero una cosa que no tenía nada que decir. Pensamos seis carruseles.
+
+1:06:09 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Yo te lo agrupo, pero no está comprobado. Es un clásico. Así nos pasa a todos. ¿No?
+
+1:06:15 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí. Bueno, ahorita solo vamos a dejar.
+
+1:06:19 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, sí, por favor.
+
+1:06:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Bueno, nosotros vamos a trabajar en esto, ¿Va? Pero te dieron su trabajo.
+
+1:06:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, sí. ¿Ya viste algo?
+
+1:06:30 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+¿Quiénes no son a falta?
+
+1:06:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 5
+Pues la sesión pasada con Anabel, mencionó priorizar este, ¿No?
+
+1:06:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, ese ya lo tenemos trabajado. Es un y el tema de los tamaños, de las alturas de los banners es el que ya nos mostró ¿Ya se pintó?
+
+1:07:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+¿Ya se pintó? ¿Qué pasó?
+
+1:07:15 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Los componentes son los mismos.
+
+1:07:18 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Utilizan los mismos que en el fond de la proporción de los fondos. Entonces eso no se respeta. Lo único que cambia es que le agregaron un fond. Y ya. Y la simbografía.
+
+1:07:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+únicamente de... ¡Oh!
+
+1:07:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Está difícil.
+
+1:07:39 - Unidentified Speaker
+Ya.
+
+1:07:39 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Aquí está. Sí. Únicamente la regla de que pues, bueno, no romper tanto la card y demás, porque vi que me metieron como estos pequeños detalles súper cute. Está perfecto. Nada más justo, ¿no? Se ponen arriba y el showroom se va para abajo y le saca el específico. Y ya. Es el único comportamiento que veo.
+
+1:08:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ah, sí.
+
+1:08:03 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Está documentado, pero que no ¿Qué notamos? Que este igual, este componente se lo pasamos a, porque este componente sí lo vamos a poner en el design system para tocar la referencia del que querían hacer en campañas. Lo del tappanger y el banner y demás, no sentimos la necesidad de componerizar esta página. No, es una excepción. Es una excepción. Exacto.
+
+1:08:24 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Pero igual no vendría mal que lo definieran, porque a nosotros nos afecta. Es visualización. Que si es componente, eso es 4K. Exactamente. Pero que si le afecta es el page designer, nada más para que contemplen de cuánto van a querer hacer ese espacio, tomando en cuenta las fechas de desktop que nosotros usamos.
+
+1:08:41 - Unidentified Speaker
+Y el título, la descripción, o sea, cómo se va a replicar esto.
+
+1:08:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Justo, de si quieren que venga adentro de la imagen del banner o si quieren que, como aquí se pinta que está fuera.
+
+1:08:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Si vayan afuera, le van a andar especificando nosotros a, ustedes podrían especificar con los tamaños que definan, dónde queda en el texto, Y ya, con eso Andri deja los espacios pintados. Cuando se rompe, lo pueden subir a Page Design. Ese lo tenemos ahorita a un Dropscope.
+
+1:09:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No tenemos todavía rastreado esto. Entonces, no sé si yo puedo. ¿Ahora usted hay atención?
+
+1:09:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Sí, sí.
+
+1:09:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+O sea, sí, no nos entregó, pero no nos han mencionado nada. Y con respecto a este, a mí sí me causa mucho río que simplemente el Chevron tiene que bajar para que le demos espacio.
+
+1:09:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Entonces, sí puede que sean... Está más bien como por detrás.
+
+1:09:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, y de hecho, sí lo tenemos muy diferente. Nuestro Chevron va alineado a la segunda línea.
+
+1:09:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Entonces, está súper... Todos nuestros design systems siempre salen...
+
+1:09:45 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+al design Entonces, system, adecuándonos subamos el Chevron, pero si prefiero este tema de los elementos, lo que yo pensaba es que quedaran por detrás.
+
+1:09:56 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ah, como un PNG.
+
+1:09:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, un PNG. Ok, podemos mover el componente y que queden por detrás. Considera chance. Eso es lo que hicimos con estas, fue que le subimos el screenshot de que ya lo habíamos trabajado a ODI, a las HOS que levantó en girar, pero justo lo que les decíamos es que también vienen documentos aquí para que las revisen. Entonces, ¿qué vamos a cambiar ahorita? Por ejemplo, las adecuaciones en tabletas de Einstein, las voy a tocar.
+
+ Se van a aparecer para que también salgan así, porque no haya de qué inconsistencias es.
+
+1:10:41 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Vale, me late.
+
+1:10:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+De mi lado, ya nada más, ¿me podrían también ayudar con el tema de su librería? ¿Le pueden decir a Ramsey que la publique para que la pueda consumir? Y esperamos los archivos para que los casos de uso que no estén cerrados ¿Cuáles son las dudas que quieren compartir con UDI para planteárselas? Esas.
+
+1:11:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+No, el discount card, el texto va allá arriba con el chiflón arriba.
+
+1:11:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Que las main discount cards que son las minis, las minis, que quieran una variación con imágenes que ya contengan el texto, que lo vamos a hacer porque era relevante. Que en el CNP comenta que... Ah, en los ventocards de carruseles de Einstein, comenta que quería meter las etiquetas de India Internacional.
+
+1:11:47 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Ah, sí, todas esas que...
+
+1:11:49 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí. Que definan, que las va a entrar. No sé qué es... Bueno, pero en... ¿Qué más?
+
+1:11:57 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+que se ha hecho una por los médicos por.
+
+1:12:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí. Ah, que esto fue comentado, pero que lo documenten, que la título y categoría siempre es obligatorio, la descripción. Ah, sí. Es opcional. Sí, también el tamaño de las médicas. Ah, sí, que vamos a cambiar el tamaño de las médicas para que siempre sean cuadradas.
+
+1:12:22 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Eh, las chips ya tienen No, no, no.
+
+1:12:26 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Solo estoy repasando la noticia.
+
+1:12:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+¿Y esto de las chips cómo? Es que llegué justo cuando estaban revisando estas zonas de compartimiento. ¿Esas zonas por el estado de emergencia?
+
+1:12:38 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, OK. Yo lo siento. El resultado de categorías solo va a funcionar en VLF. Entonces, por esta versión no lo vamos a pintar. Y solo te va a mostrar el número de resultados. Ah, en FACET se llama investigar si van a querer meter a un buscador adentro de las FACETs y cómo se van a comportar. Y los clientes y marcas destacadas van a tener el mismo comportamiento que tiendas oficiales. ¿Está bien? ¿Está bien?
+
+ Este ahorita nos dijeron que solo apareció en la mensa pero que no. Ah sí.
+
+1:13:36 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí. Y nada más esto es miedo de las cartas que va a tener dependiendo el componente. O sea, que las cartas de red vertical van a venir con tal, tal, tal información. Las del vento normalito van a venir con tal información. Ah, sí, sí. Y las de cuadrado, las de dos por dos, digan qué información tienen y ya para tener eso súper claro.
+
+1:14:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, eso también. Esa documentación ahora tengo, eso la llevamos para que también la podamos ver.
+
+1:14:09 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Va, perfecto.
+
+1:14:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Y igual de este, ah, pues, hijo, sobre, me dijiste que de categoría ya se elimina de todo, ¿verdad?
+
+1:14:22 - Unidentified Speaker
+Sí.
+
+1:14:23 - Unidentified Speaker
+OK.
+
+1:14:24 - Unidentified Speaker
+Perfecto.
+
+1:14:24 - Unidentified Speaker
+Muy bien, eh, algo más que acabar.
+
+1:14:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, con respecto a estas, este, casos de uso, por ejemplo, me van a pedir que levante cómo se ve, eh, el ordenar por, o sea, este elemento, cómo se va a ver desplegado. Puedo ocupar lo que ya tú estás aquí presentando y lo revisamos. Pero no tienen una variante de cómo se ve desplegado.
+
+1:14:55 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Y no te la hago, te la pinto. Nada más, sí, sí, voy a utilizar texto dummy para arreglarlo y ya. Cualquier cosa, no sé cuáles son los resultados. Para ver si es necesario poner un límite en el tamaño y empezar a usar un scroll.
+
+1:15:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, no creo que sea necesario, pero lo regular es organización de alfabética AZ, ZA, orden de precio. Favoritos destacados. Sí, pero lo reviso también con negocio para ver. Nada más para ver si se tiene que empezar a diseñar como.
+
+1:15:29 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Pero este ordenar por no sea de PLP o también lo tenemos en CLP.
+
+1:15:34 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+En CLP está. Y otra cosa, también ahorita que van a ayudarnos con el tema del card, este ícono que aparece aquí en el de préstamo Total Play, la indicación es quitarlo. Y al parecer este de préstamo Total Play es un logo. Pero nunca me lo han compartido. Yo lo que hice fue homologarme a lo que hay en la app, degradado, pero me dijeron que esto es un logro.
+
+1:16:06 - Unidentified Speaker
+¿Tenemos un logro de esto?
+
+1:16:07 - Unidentified Speaker
+No tengo ni idea.
+
+1:16:08 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Si no nos los pueden dar, es a decir, que como no somos usuarios del ICOBA, también no contó el BASHO, pero ya está. Pues me dio una cuenta en Kuwait y se lo echaron, pero no sé cómo también está. Y no tenía ni idea de dónde era un logro. Sí.
+
+1:16:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Yo lo que hicieron fue, pues nada más meter el degradado, que es lo que nos pedí, y ya está.
+
+1:16:27 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Tiene degradado en la pila?
+
+1:16:32 - Unidentified Speaker
+Pero es diferente.
+
+1:16:35 - Unidentified Speaker
+Sí.
+
+1:16:36 - Unidentified Speaker
+Ah sí, justo.
+
+1:16:40 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 4
+Es un degradado distinto.
+
+1:16:44 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Yo lo cambié para que estuviera acorde a los colores los colores que en el licenciamiento.
+
+1:17:02 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, yo también hice eso, pero sí me dijeron.
+
+1:17:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+No sé. No. Confirmar el color.
+
+1:17:18 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Tenemos colores que se pueden para que no nos los levanten como accidentes. Pero ahorita en el shop sí tiene exactamente los colores de la, pero a nivel diseño estaría bien que nos pudiera dejar por poner, que siga la misma paleta pero con nuestros tonos. Y entonces siempre que tienes préstamo Total Plate no te dice de cuánto. O sea, como lo están trazando, solo te dice que tiene prestado un total.
+
+ Sí. Aunque hay para hacer ese cambio.
+
+1:18:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí. Y para ver con el usuario.
+
+1:18:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Este.
+
+1:18:10 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+En el header hay un una sección eh en la parte de arriba que está nosotros no la tenemos registrada. Esto ¿Cómo va a funcionar?
+
+1:18:24 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+¿Cómo va a convivir con?
+
+1:18:26 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Ah, no le haga caso ahorita.
+
+1:18:28 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+OK, es una propuesta para. No es, no es una propuesta, es que son cosas que van a acabar conviviendo, pero el sistema burocrático que va a tener que hablar con la gente de entonces no nos funciona a nosotros. Ahorita, omitarlo. OK, entonces. OK. Lo vamos a dejar, pero ustedes con respecto a los componentes que estoy viendo como sueldos, esos ya podríamos también estar aquí, ya los van a componentizar para que ya podamos eh alarnos.
+
+
+
+1:19:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Una vez que que tengas la librería, porque de hecho ya está componentizada.
+
+1:19:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Entonces, cuando ya tengas la librería y ya los vas a poder ir.
+
+1:19:11 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Por si hay una actualización, ya se actualiza en todos lados.
+
+1:19:16 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, exactamente, pues de hecho va a No, el préstamo solo cambia las cards. Eso y ese solo le aparece a la gente que tiene préstamo activo. Quien no tiene, no le sale ese baño.
+
+1:19:31 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ahí, por lo que entiendo.
+
+1:19:33 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+No, solo si tienes. O sea, si tienes oportunidad de préstamo, te sale. Si no tienes, no.
+
+1:19:40 - Unidentified Speaker
+Y si solo te sale así.
+
+1:19:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Si tienes oportunidad de préstamo, te aparece otra cosa. Tendría que salir justo lo mismo. Tienes tanto de crédito disponible. O sea, Porque es si el lo mismo pinzas, copy. No cambia. Si tú ya tenías crédito en tu web, porque eras usuario antes. No, también nada. Si no tienes, no te sale. Ajá. Y si fueras usuario que pudieras sacar, este, creo que tendrías que ser usuario. Para que lo veas recabado.
+
+ Entonces, si no, nada más no sé.
+
+1:20:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Desde que más adelante la petición de Annabelle es que desaparezca el monstruo.
+
+1:20:21 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+O sea, es muy intrusivo porque cuando entras y estás con otras personas que ven cuando tienes, no sé, no es muy discreto.
+
+1:20:34 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, igualmente, ¿No? Eso quiero que lo oculten.
+
+1:20:37 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Medio melón sí puede ser, ¿no?
+
+1:20:40 - Unidentified Speaker
+Un poquito más.
+
+1:20:41 - Unidentified Speaker
+Sí.
+
+1:20:42 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Ya en onda más píclico con respecto a los espaciados, los podemos revisar después.
+
+1:20:47 - Unidentified Speaker
+Pero, por ejemplo, veo que este, el GEO va a ser un pegado al secundario naval.
+
+1:20:54 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Entonces, ya nada más definir cómo va a ser más adelante estos espaciados para ponerlos como tokens semánticos.
+
+1:21:01 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Ah, sí.
+
+1:21:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+que se define. Si es que falta actualizar las hhus porque luego si lo tienes con el espaciador, bueno, más o menos. Eso les digo que nos den chance a que acabemos de hacer los cambios en una y ya publicarlo en todas.
+
+1:21:24 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Y hacerlo completamente publicado en la librería para que si hay cambios, yo puedo deshacer el componente y hacer mis casos de uso cuando sean necesarios. Pero si hay un cambio, que desde el GOR lo puedan administrar.
+
+1:21:46 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+¿No has puesto a pegar esos tamaños de panel?
+
+1:21:52 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí. Bueno, vamos a despegarlo, si quieres. Lo puedes retirar.
+
+1:21:58 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+todo documentado, ¿Sí?
+
+1:22:00 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 1
+Sí, gracias. No, no está bien. Igual.
+
+1:22:04 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+No me dejes.
+
+1:22:06 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Mándame link, mándame link, que así puedo entrar a la página.
+
+1:22:12 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 2
+Sí, sí, sí.
+
+1:22:14 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, sí, sí. Sí, sí, sí.
+
+1:22:18 - Unidentified Speaker
+Te mando el link.
+
+1:22:26 - Unidentified Speaker
+Perfecto.
+
+1:22:27 - Unidentified Speaker
+Pues muchas gracias por este espacio.
+
+1:22:37 - Unidentified Speaker
+No, muchas gracias.
+
+1:22:41 - Unidentified Speaker
+Siempre.
+
+1:22:43 - Conference Room (Alan Jeremy Jasso Vargas) - Speaker 3
+Sí, no, en verdad, que sí, ¿Eh?

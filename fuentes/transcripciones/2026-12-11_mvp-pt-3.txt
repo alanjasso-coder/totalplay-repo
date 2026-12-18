@@ -1,0 +1,558 @@
+MVP pt 3
+Fri, Dec 11, 2026
+
+0:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+esperamos que funcione al momento de definirlo. También deberíamos de tener muy, muy taggeado toda la cuestión de datos, sobre todo en cuanto a visitas, conversión, compra y recompra, porque justo lo estamos poniendo como factores o indicadores que estarían midiendo el éxito, ¿no? Y medir el éxito en este punto sería importante porque si vamos a estar trabajando por MVPs o demás, pues debemos de conocer, ¿no?
+
+ Desde que saquemos MVPs, cómo se está comportando, si en efecto está creando el impacto que queremos, y de ahí apalancarnos para las siguientes entregas, ¿vale? Y, pues, finalmente también vemos como actor importante dentro de las áreas internas de Total Play, los mismos colaboradores que somos nosotros para ser, pues, esos primeros usuarios y ser ese primer piloto para justo, pues, validar, ¿no? Vivir de primera mano la experiencia y desde ahí detectar, no sé, posibles huecos o posibles hallazgos que se nos hayan ido o simplemente decir, ¿sabes qué?
+
+ La experiencia estuvo che con este proveedor, ABCD, y de ahí comenzar a retroalimentar, considerando que mucho de lo que genera confianza para elegir una consulta médica o un laboratorio es toda esta parte de comentarios, de opiniones de otros usuarios, porque a fin de cuentas, pues, es un digital lo que queremos y no algo de boca en boca entonces sí o sí debe de estar esa traza digital vale y finalmente tenemos por fuera todo el entorno de socios este reguladores y competencia pudiéramos ver a lo mejor alguna otra empresa del grupo que ya lo intentó o no la competencia directa que vemos que ahorita se plantea que pudiera ser un doctoral y a los consultorios de asistencia farmacias, algunas otras clínicas de bajo costo.
+
+ ¿Tenemos? Es como una competencia, al contrario, yo veo los socios potenciales.
+
+1:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ok, pudiéramos verlo de cualquiera de las dos maneras, ¿no?
+
+2:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+O sea, y eso es muy válido, ¿no? También, pues, no sé, está el IMSS o el ISTE, que es una alternativa, o es un socio, o más bien es un competidor al que no le alcanza la demanda que hoy tiene, por cubrir esa demanda en cuestión a créditos y demás pues ya vemos que pues afuera hay todo un ecosistema de créditos de tarjetas etcétera que te ayudan a veces a poder comprar o facilitar ciertas necesidades económicas sin embargo no se comportan igual que nosotros ahí también tenemos otro actor importante no que más que competidor tendríamos que revisar qué onda también con aparte de consumidor y reembolsos de los servicios que queramos ofrecer y más de carácter médico.
+
+ Tenemos también la cuestión de el registro de las cédulas profesionales, perdón, para poder validar realmente. Creo que nadie había mencionado, pero yo tengo internamente esta parte de COFEPRIS, ¿no? Por todas las regulaciones sanitarias y demás, que aunque directamente no pongamos un consultorio, probablemente sea de las validaciones que hay que hacer cuando nos salimos, no sé, con clínicas, con médicos o demás.
+
+ Entonces aquí se vuelve un poquito más grande, pues, la vea de nieve, alcance y cosas que deberíamos estar revisando. Y las aseguradoras justo pueden entrar aquí más bien como parte de nuestros partners estratégicos, aunque hoy parecieran competencia porque ya dan un servicio, pudieran ser un partner muy estratégico también por la idea mencionaban de los seguros ahí sería importante a nivel comercial no ver cómo nos podemos mover para hacer ahí esta alianza y poder proveer de ese servicio que queremos farmacias de ahorro pues hoy en día no aunque lo percibamos como competencia pues también hay varias posibilidades de que sean aliados porque al final de cuentas ya tiene toda una red física en cuanto a instalaciones y demás a donde puede acudir el usuario tiene toda una red de médicos que aunque algunos sean cubanos y venezolanos que hay médicos disponibles ciertas necesidades de medicina general yo mismo pasa con no sé un farmacias cuadrajara o similares y finalmente también salió digno no creo que hoy parece justo un competidor puede ser ese socio posible por confirmar pero hay que revisar para poder pensar cómo quedaría esta cuestión este de crear alianzas y cerrar esa esa brecha, ¿Vale?
+
+
+
+4:48 - Unidentified Speaker
+No, pero si. Dale, dale. No, pero si hay ganas.
+
+4:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+A ver, no, dale. No.
+
+4:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si quieren participar en algo, Daniel.
+
+4:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Es el momento.
+
+5:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 5
+No. ¿Qué?
+
+5:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+No, encontramos un que hace toda la parte de financiamiento y también por ahí hay alguien en el mercado que se llama Many. Ok. Para tocarlo en cuenta. Este ya hay quien lo resuelve todo.
+
+5:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sin embargo, podríamos tomarlos o como modelo de referencia. Sí, bueno. Entonces, elegir qué servicio quieres, se hace como todo el cálculo, como un simulador, y te da como una idea de dónde te va a salir todo el tema. Eso es todo.
+
+5:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Eso es todo.
+
+6:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+lo que hay inicios de año y en todas las partes también. No hay más para excedir. Y sobre todo esta parte de salir que tenemos que cuidar, así como toda la parte de las personas con discapacidad. Y me parece que o sea, si ya te diagnostican a alguien realmente, que es muy importante traerlo.
+
+6:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y ojo, todo este mapa de archeología surge de información que hemos aviado de archeologías que hemos tenido, que han colocado en el blueprint. Entonces, ¿qué es importante ahorita?
+
+6:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Hay varias cosas que ahorita, bueno, no sé si lo vamos a mantener todo en un solo círculo, Jess, pero sí creo que faltan, a ver, de un poco más. Por ejemplo, hablando de socios, el equipo comercial ya va avanzado en servicios. Yo lo recuerdo con Chopo. Luego, a la vez también, a mí sí me gustaría que consideráramos aquí también las técnicas de bajo costo. No sé si lo dejamos así como frente, así, serio.
+
+ O ya tal cual ponemos, por ejemplo, el grupo más ya tiene avanzado el tema de bajo costo. ¿Grupo qué, perdón?
+
+7:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Grupo más?
+
+7:33 - Unidentified Speaker
+¿Grupo más? Grupo más.
+
+7:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+O hospitales más, también lo puedes encontrar. Que tienen presencia en el Bajío principalmente, pero entiendo que sí están haciendo más cosas y tengo un contacto se dedica a científica de bajo costo climático para buscar. Y el otro punto que también pudiera ser un socio estratégico es Pensa. Pensa es dueño de farmacias ISA.
+
+8:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Qué pasó? Que ya lo intentamos con farmacias ISA.
+
+8:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Bueno, pues hay que ver si nos podemos tocar doble. ¿Qué es lo que está pasando? ¿Qué es lo que está pasando? ¿Qué es lo que está pasando? ¿Qué es lo que está pasando?
+
+8:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Qué es lo que está pasando?
+
+8:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+más completo, terminamos de hacer los ejercicios de viewpoint, entonces en este momento tienen 15 minutos más y les presentamos ya cómo estamos viendo el MVP o los MVPs y por qué, hasta el vídeo vamos a ver. Vaya, es de ahí entonces esos 15 minutitos y pues adelante. Gina creo que no tenía no tenemos a ningún equipo, pero sí, o igual, ¿cómo querías para ayudar?
+
+9:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Con menos de los de acá? Digo, el de fuego, perdón. El juego, adresa, y tú llévese el juego. Bueno, ya está, pero está marchas forzadas con la versión que tenemos que sacar con un plástico.
+
+9:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Va, entonces así hacemos este Rafa termina de llenar el equipo para poder rellenar el que tiene Marilu y Faustino. Sí. Y sí. Entonces eso es sus quince minutitos y dentro.
+
+10:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Vamos. Mientras.
+
+10:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Está completo el suyo?
+
+10:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y vamos revisando entonces.
+
+10:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Empezamos a las ocho a revisarlo.
+
+10:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Sí?
+
+10:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No, si fueron las que escribieron.
+
+10:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Oigan, tengo acceso al board. ¿Cómo que te desbloqueaste, Rafa?
+
+10:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Siempre estás desbloqueado. Empezaron sus 15 minutos, ¿vale?
+
+10:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Creo que impresionó, pero ya. Vamos a regresar. ¿Qué tal?
+
+11:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cómo estás?
+
+11:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cómo estás? ¿Cómo estás? No, no, no, Yo también digo mis bebés y son los No, pues ya ¿Insectos? Sí, insectos. Unidades y nuevas conservaciones de vida. Por ejemplo, está la primera. A ver si lo identifica. Esto es lo que tratamos de hacer. Esto como una secuencia también está bueno. Pues tal cual. Qué es lo que el usuario tiene? Y el usuario entra por una necesidad, no buscando un crédito del monto a través de las alternativas.
+
+ Creemos que lo haría. Luego el simulador. El simulador retorza antes de dar el resultado. Para nosotros es muy importante que el cliente del inicio sepa cuánto va a ser el trabajo. Aunque tenemos cronófobos en el transcurso y puede haber algunas debilidades adicionales, creo que es más o menos un monto estimado. Luego, pues aprueba aprobación de su línea de crédito. También pagar por otras personas que han hecho esta parte, porque yo, por ejemplo, en caso de que sea otra vez para mí.
+
+ En ciertos momentos. No es tan especial en estos temas. Yo soy la directora de Pulsex. Ok. Y luego, ¿cuál es el proceso para enseguida? ¿Cómo es? Pues es hacer la cita. O sea, por ejemplo, en la marca, depende como muchos temas de estudios neurológicos y psicodélicos. Sí, sí, sí, sí. Por aparte. Este es el profesor, laboratorio. Con base universitaria, profesor, profesor, laboratorio, sumario, instructor, tema de pedido, precios, horario, todo eso.
+
+
+
+14:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+¿Tienes la apertura para ti también?
+
+14:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, la debería de hacer, pero no. Sí, debe ser. ¿Para la publicación si te sirve? No, me paga mi papá. Ah, entonces no. Pensé que te imparabas. No, pero sí hago como todo lo previo. No, pero son grandes, como que les doy error el teléfono y algunas cosas. Es una copia de la aquí estamos utilizando tu crédito es que estamos acuerdos. Ajá. O estás habilitando tu crédito. Ajá.
+
+15:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y esto es por la parte como financiera. Cuando lo habilites literalmente Entiendo que puede ser que se vaya a comprar un medicamento cuando solicitamos. Entonces, si usted se acuerda que primera vez el usuario tiene una receta o tiene la necesidad de hacer una receta o tiene que asociarse. ¿Han visto todo eso? ¿Para qué tienen que asociarse? Entonces, usted debe estar incorporado con tu receta.
+
+16:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Tiene que estar conformado.
+
+16:24 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Y ya luego, cuando empiezan con toda esta receta, de. Además, además, por. En las opciones, además, pudiera quedar si es agregado o demás y se puede ejecutar mejor que en otra partícita, pero este es el específico. Y de aquí parte como esto es como hacer previado o previado.
+
+16:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Saben que todo tu carrito está donde que si hay.
+
+16:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Pero a ver, termina, termina y vamos a tener.
+
+16:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok. Y el estado de las citas. Sí. La compra por la tratamiento y que le estaría bueno que los dos carreros y si yo quiero ser así, eso está bien. De hecho, podrían ser correcto, pero por necesidad, por ejemplo, y se hace por parte de ese cambio. Qué necesidad? Pero por eso No, no, no, ¿Qué tal? ¿Cómo estás? Obviamente salieron gastos extras cuando, no sé, pero por los menores. Sí, está cubierto.
+
+18:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+OK, comisión por venta al centro de América.
+
+19:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso debería ser considerar que dioses de algún término. Bueno, es un poco un enfoque de aquí. Sólo me salgo a hacer un pago de condición por estar en esta plataforma. También sacamos a la membresía de salud de salud como fuerza de una membresía anual. En el momento, pues puedes contar con el centro. Así como ya han asegurado que no puede ser seguro. Entonces, por ahora, seguro. En pero forma pasada, en la parte de mi importancia.
+
+ Ah, le he hecho de cerveza. Sí. Ah, OK. Va. Sí. Y eso es también una cuestión de a ver cómo funciona. Entonces, está interesante. Y el último, pues no es un test, es un test por el proveedor. La clínica, por lo menos, se acuerda ¿Qué debe ocurrir en el en el de responsabilidad ¿Qué puse?
+
+21:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ah este.
+
+21:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Sí, pues pusimos las cosas que podrían ser más básicas. La primera, evidentemente, para poder dar un financiamiento necesitamos ayudas básicas. Eso es algo que ya hacemos, ya tenemos un presupuesto.
+
+22:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Saber cuál es la tolerancia de la persona. Hacer una validación de los biométricos también. Sí, porque ya lo tenemos. Estos tres ya lo hacen, el uno, dos y tres ya lo hacen. ¿Cuántas horas?
+
+23:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+¿Cuántas horas? ¿Cuántas horas? ¿Cuántas horas? ¿Cuántas horas?
+
+23:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cuántas horas?
+
+23:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cuántas horas?
+
+23:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+¿Cuántas horas? ¿Cuántas horas? ¿Cuántas horas?
+
+23:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+¿Cuántas horas?
+
+23:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cu No, no, no, que se va a aprobar el crédito.
+
+23:54 - Unidentified Speaker
+Todo eso tiene que estar definido.
+
+23:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Y bueno, sí, sí, sí Es un sistema de estados de cuenta, cualidades de biométricos, un sistema de la cartera de crédito, salud y cobranza.
+
+24:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y a inicio el nivel de lo que es.
+
+24:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Después interpasa el intercese o se parece. También ya lo tenemos en el Chicago. Miracle para modelar. Este es aprovechar toda la plataforma. O sea, de su infracciones, de ser enfocado. Y hay que hacer algunas cosas importantes, que no son productos, sino que son servicios distintos, que no se llaman enviados o agendados, no se llama entregados, sino que son atendidos.
+
+25:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y esa misma plataforma no se puede utilizar para hacer para tener cinco minutos más. Términalo porque van a exponer Ya casi acabamos, nos están portando ahí de la prima.
+
+26:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+y que no la tenemos que fabricar nosotros.
+
+26:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Para una ampliación de acceso.
+
+26:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso tampoco tiene que ver con el tema de financiamiento.
+
+26:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Eso es muy importante.
+
+26:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Luego el cinco es completamente para que las empresas puedan mirar con falsedades nuestras plataformas importantes.
+
+26:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y luego el que sigue es la pasada de para hacer así.
+
+26:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Así de muy embarazada, ya sé que te duela tener que operar este la rodilla que vayas formando que no lo tengas que venir a hacer a nuestra play, o a Costa Rica, las salidas españolas son más lejanas, ¿No?
+
+27:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+La que podemos hacerlo.
+
+27:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Vale, verdad? La de cargo al recibo totalmente. Esa dijo Ricardo, ¿sí?
+
+27:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Que la puso en su mensaje.
+
+28:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Va a estar aquí acá abajo.
+
+28:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Puedo exponer?
+
+28:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Puedo exponer? ¿Puedo exponer? ¿Puedo exponer?
+
+28:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Puedo exponer?
+
+28:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Puedo exponer? ¿Puedo exponer?
+
+28:14 - Unidentified Speaker
+¿Puedo exponer?
+
+28:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Puedo exponer? ¿Puedo exponer? ¿Puedo exponer?
+
+28:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Puedo exponer?
+
+28:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Puedo exponer? ¿Puedo exponer?
+
+28:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Puedo exponer? ¿Puedo exponer?
+
+28:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+de biométricos, círculo de crédito, círculo de crédito. Agencias de cobranza.
+
+28:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Que son también algunas cosas que ya tenemos. Ya. Pero no sabemos cuáles van a ocupar. A ver.
+
+28:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Y alguna pinta de crédito, de crédito. Nosotros queremos que ya ofrecen incluso los servicios también. Y este el último tema pusimos hospitales y clínicos privados las caras o porque eh la oportunidad que tenemos ahí es más grande para la gente que lo recomienda alcanzar con la gente Riesgos son de muchos, pero enfocándonos exclusivamente al tema de autofinanciamiento. No va en función de la empresa.
+
+ Por todos, pues es una gente situación de no emergencia importa cuánto sea el costo, yo lo firmo, lo autorizo, ahorita quiero salir del paso y luego Otra más, este, ver, este, claro, cuáles son las listas de servicios que se hacen en las ciudades a lo mejor. Pudieran, no, costearse todo, salido con mucha discusión. Hay algunos temas estéticos que a lo mejor alguien no quisiera que entrara. Yo lo veo más bien como una reunión con comunidad de, ah, ¿qué quieres operar?
+
+ La nariz, ¿no? Por no entrar en algunas otras partes del coche. Entonces, sí lo puedes hacer porque es un tema estricto, pero aquí te ayudamos a ahorrarlo. A financiar. En algunos de los lados, este este sistema se ve en realidad. Realmente es una urgencia o algo que sí son parecimiento de esa operación. Todo lo que ya sabemos hoy de prensa o como el vago a través de la postura del efecto que está con el sistema de reforzamiento de operaciones y la comunidad.
+
+
+
+31:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+a ver, el nuestro era identificar y elección de proveedores conviables, ayudar a las Luego, en el punto escribe y hace el usuario. Veo un artículo del portal de Total Play Salud. Es de fácil y rápida navegación. Debe seleccionar el tipo de servicios que requiere, estudios, medicamentos físicos o consulta y servicios virtuales. Luego de consulta virtual, dice visualizar el costo de la consulta, rating and review del médico, considerando ranking con base de encuestas de clientes atendidos y visualizar un comparador de costos por tipo de consulta.
+
+ De las físicas están poniendo visualización de costos, visualización de ratings and reviews, y igual comparador de costos por zona. Luego pone recibir servicio médico, físico o virtual con base en las condiciones de pago definidas en los modelos anteriores. Y una vez finalizado, de servicio contratado, paciente visualiza una sección de evaluación del servicio con secciones, evaluación de plataforma, evaluación del servicio prestado y seleccione sección de comentarios.
+
+ Para incentivar la respuesta de clientes al llegar al módulo, obtiene un porcentaje de descuento en su siguiente compra. OK. ¿Hay más? ¿Está lleno?
+
+33:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Para completar, sí. Es el paso a paso.
+
+33:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Creo que entonces la teniente nada más se cuestione ¿Qué onda?
+
+33:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Podemos ponerlo en generalización, el método de pago se realiza, le llega un correo con confirmación de pago, pues se lee los datos de su consulta, etc. Y ya cerramos. ¿Cómo lo tienen? Pero serían los pasos que faltan, ¿Vale? O sea, como el proceso. Ajá. Falta ese paso, pues. Digo, todo el mundo se está como muy confiando, pero se queda como ese boquito ¿Y qué pasó con el pago? Porque si cerraron incluso un proceso de posuelda, es decir, incluso no llevan devaluación, podemos darte este, o motivarte a ver cómo recuperes más plata.
+
+
+
+34:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+En el segundo punto, que es cómo se cobra o monetiza. Y ponen cobro de PIB a los proveedores de servicios por especialidad y por evento generado. Espacios publicitarios que generen ingresos adicionales en la app o web. Están poniendo aquí lo único y eso es lo que leí por los va a poner no son los proveedores de servicio por especialidad, también por venta de productos a ellos. Productos porque no debemos de olvidar.
+
+ Este. Las palabras. Entonces, ahí no solo es por el servicio, también. Luego, ¿qué debe ocurrir detrás? Esto es, yo creo que de las más. Bien, a ver. Generar alianzas con plataformas existentes, redes de médicos, laboratorios, hospitales, a través de modelos de negocios de PemaSalud. Y entonces, viene el cobro de condición por evento, incremento de pacientes a través de consultas sin línea, mayor alcance de quiebres, no está limitado a su pantográfica, y mayor presencia de las carcas.
+
+ Otro punto. Ay, me lloraron los ojos.
+
+35:24 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+¿Qué? ¿Por qué te lloraron? ¿Todo bien?
+
+35:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Por el dolor. Por la presencia, yo creo. Ajá. Sí, exacto. Otra. Ah. Tienen maris. Tienen maris. Sí. No, no voy a buscar. Me voy a hacer zoom out, Daisy. Genera ataque de médicos a través de herramientas de hija que crucen puestas de calidad de clientes en otras plataformas o metálicos de satisfacción de clientes. Siguiente, generar filtros de ingreso para los proveedores, o sea, de laboratorios certificados de salud vigentes y apropiaciones de EPRIS, resultados de ranking anterior.
+
+ De médicos, apreditaciones médicas, certificaciones, diplomados o cursos de actualización. En el tiempo mínimo de esta última actualización. Resultados del ranking anterior, consulta en bases de datos de cédulas profesionales y consulta con COFEPRIS, la validez de clínicas y consultorios médicos. Así que la verdad es que con esto garantizaría no sólo que sean médicos conviables, sino lo que decía el FED, que estén actualizados si le ponemos un avión.
+
+ A sus certificaciones. Para los médicos que tienen consultores independientes, se debe generar una certificación que permita confirmar que el consultorio cuenta con las características para proporcionar el servicio, ubicación, limpieza, seguridad, etcétera. No, no, no, o sea, más bien dicho, o sea, como garantizar dónde está dando el servicio. Es como los restaurantes. No, no, no. Ahí, ahí es un poco como el restaurante.
+
+ Ellos pueden tener la certificación. Por ejemplo, el restaurante puede ser un local y el local es su cochera. Tienen autorización de vender comida, que no puedes tener nada abrido y decir, yo aquí les vendo comida. No sabes qué cosas están, pero es en una cochera. Entonces, Lo mismo debe de ser al clínico, mucha certificación que tengas. Si no es un consultorio como tal, o sea, que sí esté como validado que las audiciones donde va a prestar el servicio estén por lo menos con un mínimo, no lo podemos subir, porque si no, tal vez, exacto, tal vez, haz de cuenta, el doctor dice, ah, muy rápido, voy a consultar en mi sala.
+
+ Nosotros, como doctor, al final, vamos a dar la palabra. Le vamos a dar la cara al cliente. Entonces, yo hace lo que cualquier persona que la consulta ahí en su sillón, aunque sí sea un médico, o sea, si me entiendes, tenemos que tener un mínimo de decir, no, tiene que ser un consultorio 100% para que te puedas subir con nosotros. Porque si no, pues, se va a subir desde el doctor, que sí es doctor, pero desde el doctor que es buena onda, que ya tiene en tu casa hasta el doctor que tiene una clínica clínica.
+
+ Yo creo que sí, como Total Play deberíamos de pedir un mínimo de cómo son las condiciones para que te puedas olvidar la planta.
+
+38:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Hay por ejemplo, Cris, en el caso de restaurantes, mencionaste que ya tienen como muy, muy candelado el caso mínimo de asfixia. Ese caso o esas condiciones mínimas? Quién es model? Nosotros.
+
+38:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, nosotros con el negocio de por ejemplo, cómo lo hace? Pues. Con base en lo que hay en el mercado, por ejemplo, tú te puedas subir en un restaurante mínimo, debes de tener cinco mesas, vamos a decirlo así, en tu local. Este. No puede ser una coche. Ciertas ciertas características que se hizo la tarde al mercado para que es lo mínimo que debe de tener el coche para poder conseguir no quiere decir que no es un negocio, los pasajeros no nos interesa que el chacarrito de la esquina que no tiene ni mesas, se suban, porque pues le estamos ofreciendo algo a nuestros clientes, lo mínimo es cierta cantidad de servicio.
+
+ ¿Y cómo lo verificaron? Lo ve con fotos. Te mandan ellos las fotos, la ubicación. O sea, te comparten la ubicación. Entonces, con eso nosotros validamos con la ubicación. Y aparte, en ese caso, si llegan a hacer solicitas al lugar. Entonces, sería algo similar acá. Ellos deben de compartir su ubicación del lugar. Para que nosotros podamos validar en Google dónde se encuentra. Si realmente se ve que es un un establecimiento y no vaya a ser, por ejemplo, un terreno baldío.
+
+ Ese tipo de cosas que no necesariamente son un coche, por decirlo así, sino validar que el lugar que nos esté compasión, compartiéndose a real. Es una situación donde está la presidencia de una educación en un terreno.
+
+40:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Entonces, por eso es que la entrada con el fris tiene que darte como un certificado de nuevo de la cédula del consultorio para ser realmente reconocido, ¿no? Aunque sí puede haber muchos médicos que tengan, hagan sus consultorios y no tengan discurso bueno de compromiso. O sea, todos los requisitos tendrían que ser necesarios que tengas el discurso de compromiso. Aunque entiendo que para consultorios que no tienes actividades de llamar cuando son muy intensivos.
+
+ Sí, tratamiento invasivos, se le llaman. Si no haces tratamiento invasivo, en teoría creo que no es necesario un equipo de cofretristos, eso es lo que el equipo legal tendría que indicarnos, ¿no? Por ejemplo, un consesorio que pone inyecciones, forzosamente, como ya se considera un tratamiento invasivo, sí tienes que tener las fuerzas o un certificado de cofretristos, pero si no, no se hace que lo pida, ¿no?
+
+ Y podrías poner un consultorio sobre, así tal cual, consultas, inyecciones, nada de ese estilo. No sé si Cometriz te exija un registro. A lo mejor este no sería nuestro primer check-up.
+
+42:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Segundo, si es algo médico. O sea, si tú, segundo, si te piden, ¿no? ¿O no? De verdad, no te piden nada. Segundo, para todos, si te piden un registro. ¿Quién dice de Cometriz?
+
+42:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Pero, bueno, yo creo que nos llevó cosas. Que vamos a tener que resolver en este momento. Ahora que hemos oído y denominados ciertos puntos ciegos, no por llamar de alguna manera, o cosas que ustedes ya han oído, es que esto se tiene que resolver. Hay personas que están jugando en este nivel, pero por eso, pues, ahora que estamos identificando para tratar de modelar ese modelo más o menos candadeado, pues, revisario ahora sí con edad, ¿no?
+
+ De las primeras consultas legales va a entrar, va a tocar un papel bien importante para incluso decirnos, ¿no sabes que esto nos puede llevar tantísimo tiempo de efectivo? Ya trabajamos, pero no va a salir para esta noche, ¿no? Entonces, dejémoslo ahí sobre la mesa.
+
+43:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Oigan, bueno, estoy viendo que justo Cofepris sí tiene que certificar todo tipo de consultorios, pero según el nivel de riesgo es la validación y los requerimientos que tienen, pero sí valida todos.
+
+43:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+¿Con los últimos carreres? Siempre está en servicio. Pusimos todos, ¿no?
+
+43:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Hospitales y clínicas, laboratorios, médicos, farmacias, y, bueno, ópticas. Porque en hospitales y clínicas va incluido, bueno, también con los doctorios, por ejemplo, pediatristas y así. Y médicos lo dejamos abierto para que puedan ser médicos especializados o, en general, no pasa nada y no importa si están dentro de un hospital o son médicos independientes. En el siguiente punto, riesgos y guardias que debemos validar.
+
+ Autentificación de los documentos de los proveedores, o sea certificaciones que estén vigentes, cédulas profesionales, servicios en redes sociales, computadores en las plataformas, la parte del código contrato con Total Play a salud, términos y condiciones dentro del contrato donde no se excluyan este Malapraxis y demás, y justo incluir las documentación de COFEPRIS. Este y por último cumplimientos fiscales para el giro de la plataforma, así como administraciones respecto a multas relacionadas con el cumplimiento.
+
+ Este también, ese punto yo creo que también es muy importante, así como o lo hacemos con shop y restaurantes, todos si deben de tener habilitado el poder hacer facturas. No importa si es un médico o no, él debe de poder facturar a los clientes. Si no está habilitado para poder generar facturas, no podríamos subir porque no podríamos nosotros darle la factura al cliente. Eso es posible. Y por último, quién atiende incidencias?
+
+ Primer nivel, no sean esto lo que son ellos, pero más diferentes incidencias relacionadas con uso de plataforma, pago, dudas, quejas en servicios serán atendidas por el Centro de Soluciones de Total Play. Segundo nivel, fallas en el sistema de pagos a cualquier plataforma de soporte serán escaladas con el equipo de Y luego incidencias relacionadas con malapraxis que generó complicaciones médicas. Aquí están ellos poniendo que se debe de capacitar al centro de solución para dar una respuesta, pero realmente quién debe de realizarlo al COC va a tener que estar legal de nosotros, obviamente legal del proveedor médico o hospital o lo que sea.
+
+ Comercial porque al final es quien lleva la relación con el servicio y el equipo de operaciones total para saber qué queda esa solución para ver al final un tema de si se paga o no se paga, si se regresa el dinero al cliente o qué hace. Y eso es todo. Gracias, Tris. Adelante, Odette. Y ahí el máximo acceso a agencias médicas para facilitar que las personas presenten un padecimiento como el nivel de idea de lo que pensamos que puede el usuario dentro de él.
+
+ Entonces, lo que estuvimos colocando es que, uno, el usuario tiene acceso a datos de tratados de médicos especialistas. El usuario puede ver la disposición de este especialista. También el usuario puede ver los costos del servicio. Puede programar una cita médica de acuerdo a la disposición. Especialidad, pueden filtrar médicos dispuestos por especialidad, pueden filtrar por médicos de color dorados.
+
+ Estamos considerando que además de médicos, puede haber pacientes de laboratorio para las diferentes necesidades de acceder a su habitación y el usuario tiene acceso a sus recetas médicas. Ese es para el primer punto. Para el segundo punto de cómo se cobra o cómo se monetiza. Ahí vimos como varias ideas. Es uno que vendía a Total Play. Puede hacer pago con Créditos Total Play. Es la tarjeta que se usó Paypal, que estábamos considerando como una tarjeta, pero de repente se pasó.
+
+ Y ahorita tenemos esos pesos de pago que se puede cobrar una comisión por el uso de la plataforma o también que se cobre una comisión pero de acuerdo con la atención que está dados en el servicio que te cobre un la comisión por cardiología que por médico también que podamos tener publicidad que te medicamentos o para ciertos médicos que quieran como patrocinar. Y también promocionando medicamentos delante de este pasado.
+
+ Ciertos medicamentos o ciertas farmacias que se puedan hacer. Y por último, que pueda haber un cobro de incumplimientos, pues en la. Por él, pero como por el proveedor, o sea, para el proveedor. Esto todo es monetizar de la misma manera que ahora monetizamos. Por detrás, a nivel total Play Shop, ¿qué esperamos que pase?
+
+49:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 5
+Ahí tenemos tener validaciones para registrar médicos como identificación, comprobantes de estudios y estudios certificados y una serie de documentos necesarios.
+
+49:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Esto para probar qué es la misma persona.
+
+49:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 5
+Contar, eh, contratar un médico que evalúe a los médicos y profesionales de la salud que ingresan para evaluar que sean médicos sectorizados. Equipo de atención al cliente debe de estar listo con todos los posibles escenarios para darle respuesta al al cliente. Eh, También de igual manera se debe avisar al médico una vez que se realice la compra del servicio para que pues cuando el cliente se pueda fijar en la consulta que se requiera, ¿No?
+
+ Sugerir médicos especialistas de acuerdo a padecimientos que haya ingresado el usuario, generar publicidad para dar a conocer nuestros servicios o nuestros médicos, tener un expediente clínico del cliente para seguimiento de consultas de una manera más efectiva la perspectiva por parte del médico, tener un catálogo de médicos especialistas con su historial para justo conocer el detalle de su especialidad y contar con calificación de médicos de acuerdo con comentarios de los usuarios y su experiencia realmente a veces uno como como paciente tiene ciertas perspectivas del del médico.
+
+ Es tecnología que integraciones hacen parte. Visualizamos integrar pasarelas de pago. OCR para validar información e indicaciones contra el renato, lo que tenemos para validar. Habilitar una plataforma que agende a los doctores y para conflictos y les facilita las videollamadas. Aquí vemos la parte de Marketplace, Total Play Shop. En la parte del CRM, Salesforce Analytics. Y motor de pago, justo con todo lo que hoy en día tenemos que esté, pues, ahí soportado sobre estas plataformas, ¿No?
+
+ Y y una plataforma para obtener información de los médicos, las especialidades, sus horarios, expedientes, que al final tenemos que estar consultando para ir este robustecido a todo lo que queremos. En la parte de proveedores, ¿Quién presta el servicio? Desde la visión del cliente debemos notar quién brinda la consulta, en qué horario se beneficio y beneficio también ártico para su familia. Proveedores verificados que sepan que sepamos dónde y en qué están actualizados.
+
+ Red de médicos y especialistas clínicas y hospitales asociados para tener como todo ese detalle y de igual manera las farmacias que estarían asociadas al servicio. Como riesgos, ¿de qué debemos de ayudar? Antes de activar el servicio, el cliente deberá tener ¿Cuánto pagará? ¿Qué incluye? ¿Cuáles son o cómo se manejarán sus datos de salud? Recuerdo de información clasificada de acuerdo con protección de datos personales y el expediente que se busca tener de ambos lados, ¿No?
+
+ Tanto del médico como del paciente, variedad de información de médicos especialistas, la parte de la de la cédula y demás este historial que tengan. Hospitales o clínicas asociados que cuenten con las certificaciones y cumplan con las normas clínicas y clínicas establecidas que cuenten con los permisos sanitarios correspondientes para que sepamos que vamos a dar un buen servicio y que hacer si necesitas atención presencial o de urgencia, ¿No?
+
+ Valida como todos esos escenarios. Sí. Y en la parte de la operación de incidencias es capacitar al equipo de atención para que puedan responder ante todas las posibles fallos para defender las consultas comerciales, consultaciones, refuerzos, por todo este tipo de servicio y soporte de TI para tener incidentes en lab y diferentes procesos que ocurran durante la operación.
+
+53:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Vale, perfecto.
+
+53:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Muchas gracias, Julio.
+
+53:43 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Tu turno, Rafa.
+
+53:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Bueno, Juan Francisco, lo que nosotros queremos que debe ver el usuario es que, primero, tenemos que mostrar un directorio estructurado para hablar de los servicios, pensando que los servicios que debe de encontrar son laboratorios, diagnósticos de imagen, de radiografías, etcétera, ópticas. Un directorio de doctores por especialidad, lo que pueda buscar tal cual por especialidad. Clínicas, farmacias y tiendas.
+
+ Y a la vez también contar con asistente virtual. ¿Con qué? Eh, si me quitan el mouse ahí para ver también cómo lo están viendo.
+
+54:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, soy yo, ¿verdad? Pues de los cinco Rafas del multiverso de Rafas en Pyjama.
+
+54:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ese es el misterio. OK.
+
+54:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y la idea es que teníamos un asistente virtual que donde pudiéramos hacer una hoja de salud, ¿no? También como un tipo de consultor la razón es de de del asistente virtual es que de entrada podamos aconsejar al al paciente porque habrá pacientes que que podrán ser muy malos así como yo eh nomás saben que oye pues ¿Qué síntomas tienes? Pues le duele aquí, le duele acá, este y que con eso a lo mejor ¿Qué tipo de doctor debería de irse?
+
+ A lo mejor un médico general, un internista, o alguien allá de especialidad, ¿no? Porque a lo mejor lo rápido sería, voy a buscar a lo mejor un cardiólogo bueno, pero algunos no saben ni quién carajo es un cardiólogo, ¿no? O un angiólogo, o uno a tal modo, o sea, habrá clientes que no van a saber ni a qué se dedican Y luego por siguiente, debería de haber como que alguna sección de expedientes clínicos donde se pueda hablar ya de un paciente en lo personal o que yo tenga a mi familia registrada.
+
+ Puedes consultar ahí también en un solo lugar los resultados de estos estudios y tu receta. Otra sección también que debe poder ver es la discusión disponibilidad del crédito y qué métodos de pago pueda haber, ¿no? No solamente va a ser todo con crédito necesario. Y luego, pues, un sitio o página donde se pueda procesar todas las necesidades. En el siguiente apartado, en el siguiente capítulo, que es el de cómo se cobra, pues, bueno, en principio, pues, patrocinios que pudiéramos arrancar, que ya estamos hablando, que podrá arrancar el foro de FII a los aliados.
+
+ Otro es priorización de las marcas en los medicamentos, aunque a lo mejor habrá algunos que quieran estar más arriba para un mismo padecimiento. Y el otro es que pudiéramos hacer también productos y servicios gratuitos, conseguir productos y servicios gratuitos medicamentos o intercambio, ¿No? Eso funcionaría este medicamentos regalan muchos medicamentos, sobre todo en los consultores. Bueno, parte de esto es también que esto se pueda considerar como como una monetización, ¿No?
+
+
+
+57:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Ahí en esa parte de de los medicamentos que regalan, a lo mejor también podríamos los proveedores que sacan un nuevo medicamento.
+
+57:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Exacto, también, ¿No?
+
+57:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Que siempre lo andan colocando, regalando esto en los de cajas a los doctores. También que pasen por. Quizás con lanzamientos, ¿No?
+
+57:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso ya es más a nivel con farmacéuticas.
+
+58:00 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+laboratorios. Laboratorios, sí. Un par de oportunidades porque justo tiene que ver como viene a mapear a ustedes con atención médica, pero es una oportunidad que a lo mejor no habíamos visualizado. Y adelante, Rafa.
+
+58:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok, seguimos con este.
+
+58:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+También yo creo que muchos han dicho, yo voy a la hora de tener otro, otro, otro matiz, pero sí tiene que haber una para más de 60. Luego, la validación de aliados, ¿no? Porque debe haber una validación por parte de aliados y otra para parte de usuarios. En el caso de aliados, pues que con todas las integraciones podemos validar precios, agendas e inventarios. De cara a los pacientes o a los usuarios, pues tenemos que poder validar los saldos disponibles, los scoring de créditos, los riesgos potenciales y avales, ¿Qué quiero decir con riesgos potenciales de avance?
+
+ Bueno, pues si yo tengo una enfermedad, no sé, crónica, terminal, o a lo mejor voy a entrar a una cirugía, pues yo no sé si me voy a plantear en la plancha, ¿no? Entonces, pues es un riesgo que ahí, ¿quién va a pagar? ¿No? Entonces, debería de haber de alguna manera una relación también entre familiares o ¿Quién va a parar?
+
+59:29 - Unidentified Speaker
+¿No?
+
+59:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+O si le tenía que ver a lo mejor, quizás ahí un seguro, ¿no? Que nosotros estemos contratando un seguro para este tipo de escenarios donde, ok, si el paciente tiene un riesgo o no lo tiene, y ¿no? A la mera hora por X o Y se muere el paciente. Pero en el expediente, pues tener justo antecedentes de enfermedades de una manera concentrada, porque no solamente como ministro de la clínica de empadecimientos, sino de todos, ¿no?
+
+ Todos los medicamentos recetados y el control de uso de medicamentos. ¿Qué quiero decir con estos dos lo que justo se pueden evitar las malas prácticas o abusos. Yo tengo identificado, por ejemplo, como antecedente a alguien que tenía, que iba con un psiquiatra por un padecimiento, pero luego se dio cuenta del hueco y entonces iba con muchos psiquiatras y todos les daban medicamentos antidepresivos ansiolíticos y luego pues se aventaban las fiestas con que teníamos.
+
+ Luego, ¿me cambiaron de carril? Ok, no, ya. Estatus de recetas y estudios justo, pues puede ser que a lo mejor vayas en una receta, pero no necesariamente las usas, ¿no? Ya sea porque te fuiste por una segunda opinión o porque no lo compraste, porque tuviste una idea, o porque a lo mejor ya tienes el medicamento, que es algo que también pasa, ¿no? Puede ser que a lo mejor a ti tú vas a un médico, te dan una receta y los tres medicamentos que tienes, ya tenía a lo mejor uno de ellos en casa, ¿no?
+
+ Que sean recetas y expedientes digitales, ¿no? Que todas las recetas, pues al final algo que nos piden de alguna manera, cuando son medicamentos controlados, o antibióticos, pues es que tengas que entregar la receta. Entonces, si es digital, bueno, hay que ver cómo vamos a ver que son los resultados de la receta. Los pagos puntuales a los aliados, es algo que también tenemos que verificar. Y pagos y referencias transparentes al usuario, ¿no?
+
+ En tecnología, lo que creo que en genéricos, pues, es integrar a las y agendas de médicos, clínicas y farmacias. Igual, validación de precios, agendas y inventarios, y luego tecnología, pues una IA, justo lo que mencionaba al principio, como para esta ayuda de diagnóstico preliminante. La IA no es para que recepte o haga actual delitos y diagnósticos, sino más bien para dirigir a la especialidad o el consejo correcto.
+
+
+
+1:02:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Sí, que siempre tenga ahí uno de, si es una emergencia, llama al 911, no, no se busque.
+
+1:02:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ni se aguante, que es aquí.
+
+1:02:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y luego, bueno, tener un sistema de medicamentos para equivalentes y genéricos, ¿no?
+
+1:02:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+No, Juan, sí. Proveedores. OK. ¿En farmacias? De momento que se me ocurrieron es por alcance y por magnitud. El ahorro es de seis millones. En agregadores de citas, doctores, laboratorios y centros diagnósticos, esto puede ser Iglesia de Chocó o la Plata y Bióticas. Clínicas de bajo costo, propongo por un ejemplo, hospitales Maxi, yo sé que tiene clínicas de bajo costo. Hay también igual dispensarios, hospitales universitarios y vacunaciones y voluntarias, ¿no?
+
+ Que vacunaciones y voluntarias es algo que pudiera ser algo que se puede explotar todavía más, ¿no? Este, riesgos, ¿no? Pues que los farmacéuticos digan, no me, no le entro, igual que algunos centros de diagnóstico, ¿no? Este, burocracia legal, este, impago o muerte del paciente, ¿no? Y tratamientos inconclusos, por causas ajenas al paciente. Puede ser que a lo mejor tengas un doctor esperando el seguimiento del tratamiento y de repente se pelea con nosotros y se baja de la red, ¿no?
+
+ Este, otro es complicaciones de tratamiento, ¿no? A lo mejor tú estás en un tratamiento que se complica o una intervención y a la mera hora a lo mejor tu presupuesto era de 20 mil pesos, pero algo ocurrió en el tratamiento y tienes que parar estas, ¿no? Entonces, ese es un peligro que también te puede pasar. En este, en la operación, pues, yo ahorita aquí la tiene y después yo te entraré en lo que entonces son las áreas cortas.
+
+
+
+1:04:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Vale, muchas gracias, Rafa. Creo que, si se dan cuenta, este ejercicio que hemos hecho, de poner, o tratar de poner paso a paso, nos hace ver que si bien ya tenemos cierta experiencia con todo lo que hemos hecho en el marketplace, con los distintos tipos de proveedores y demás, hay toda una brecha que realmente no conocemos porque no la conocemos. Estamos hablando mucho desde lo que hemos vivido, desde lo que hemos investigado, desde esas cuestiones que vemos en el mercado, que incluso nos regresamos a cuestionar en este momento.
+
+ Que nos sentamos a ver más a fondo lo que implica una solución de este tipo, ¿vale? Y esto confirma patrones que ya habíamos identificado nosotros para traerles, pues ahora sí que una propuesta de MVP. La realidad es que de las dos oportunidades que vemos más alcanzables por la experiencia que ya tenemos por los habilidades este tecnológicos también que ya tenemos y porque a fina y de cuentas también se tiene esa experiencia con el incluso con esos ayer no farmacias algunos este análisis que ofrecemos lo que mencionaba rafa nos he hecho y demás creemos que las dos primeras estos primeros candidatos no que tenemos de acuerdo a las oportunidades que estuvimos mapeando es número uno, la parte de la experiencia centralizada para descubrir y adquirir estudios de laboratorio y productos de farmacia, con este jugar un poquito a lo que ustedes comentaban, ¿no?
+
+ Hacer paquetes, adquirir un poco más de oferta y demás. Esto tiene mucho que ver con las oportunidades 3, 5 y 6 que mapeamos en el mapa de oportunidades. Vemos que aquí ya tenemos actores muy confirmados, ¿no? Y experiencia con cierto tipo de actores porque ya tenemos los productos de farmacia, ya tenemos ciertos paquetes o ciertos estudios y puede ser más fácil desde ahí comenzar a ampliar la oferta, ¿no?
+
+ Ahora faltaría la parte de, pues, justo hacer algo más visible porque ustedes en muchos momentos mencionaron justo, ¿no?, una plataforma nueva o un espacio nuevo en Marketplace porque en efecto, si queremos posicionar todo esto que incluso el equipo amarillo y Faustino ya le habían dado un nombre de salud para más salud para todos, algo así, si quisiéramos posicionarlo, entender que a lo mejor como hoy este marketplace, como hoy tenemos colocado nada más farmacias, hoy a poca visibilidad, incluso hemos visto que tienen los servicios que tienen lluvia ya de salud, no termina de cubrir esta necesidad porque porque no es visible porque porque no tiene un posicionamiento orgánico entonces sería muy y porque también nos falta una variedad mucho más amplio no sin embargo ya tenemos cierto camino recorrido y por eso creemos que este es de las primeras que pudiera calificar para este primer MVP vale la segunda la segunda es que los paquetes esté preventivos los paquetes de estudio con alcance precio cobertura y condición transparentes.
+
+ ¿Por qué? Porque justo también ya tienen un camino recorrido, estamos hablando de que actores como el Choco vienen a incorporarse y demás. Eso reitero, abre muchas puertas a que si tú empiezas a tocar y a puerta de otros laboratorios y decir, oye, ya tengo este arriba, ya tengo esta farmacia arriba, ABCD, ayuda mucho a crear como esa confianza en que se suban otros. Entonces creemos que realmente eso son las dos primeras grandes oportunidades que tenemos con lo que ya tenemos también a nivel tecnológico, con lo que ya tenemos en marketplace y con lo que ya tenemos también de experiencia de cara de negocio, ¿vale?
+
+ Y todo esto también apalancado o tomando el financiamiento como una capacidad para adquirir. Y lo que decíamos, a fin de cuentas, esto ya lo tenemos. El chiste es, número uno, ampliarlo. Número dos, visibilizarlo. Pero antes de correr a ampliar y visibilizarlo, tenemos que regresar a validar ciertas hipótesis que aquí planteamos. Y estas hipótesis son más de cara al usuario, ¿no? Por ello, si quisiéramos comenzar con este MVP, nosotros todavía tenemos un trabajo que llevarnos, que es validar con posibles usuarios o con posibles clientes, si esto realmente es esa tragedia.
+
+ Como lo han vivido por otras experiencias o demás, para traernos las mejores prácticas al Marketplace, ¿vale? También aquí, ¿por qué elegimos a estas como un primer MVP? Porque tienen ya actores y capacidades compartidas, ¿no? Está la parte que ya hablábamos de Marketplace, ya hay una claridad sobre cómo manejan ustedes a los proveedores en cuanto a la alta, la validación del catálogo, precios, cómo plantear cobertura y demás.
+
+ Ya hay una operación corriendo, aunque tendría que ampliarse si crece la oferta de este tipo de partners y sellers. Eh ya también está habilitado la cuestión este tecnológica, la cuestión de pagos, eh la cuestión de datos también, ¿no? Ya hoy hay hay un camino recorrido, hay un camino tragado, podemos potenciarlo y decirles específicamente que tendríamos que estar midiendo con mayor rigor para ver si esto está funcionando y si esto se está reflejando a nivel negocio como esperamos y también es importante importante que pues tendríamos que estar incluyendo para esta exploración un poquito más de lo que ya decíamos, los estudios, no solo nuestras farmacias existentes, buscar otras más, ser todavía más explícitos en cuanto a precios, cobertura, condiciones claras de cómo funciona este servicio.
+
+ Ya tenemos también muy pulido y aparte de atención e incidencias, Y finalmente, al entender cómo conviven estas dos oportunidades que les estamos planteando y los que ya comparten, es aquí donde ya parte del directorio, de Agenda América, la telemedicina, psicología, especialistas, recetas y experiencias, difieren porque no comparten todavía ese ecosistema. No tenemos todavía esa experiencia. Y justo el momento en que ustedes estuvieron mapeando, comenzaron a salir muchas necesidades interesantes a nivel tecnológico, a nivel legal y demás.
+
+ Ojo, esto no quiere decir que lo estemos sacando, que lo estemos matando y con el único que vamos a llegar es, oye, vamos a potencializar, a surtir farmacias y a cuestión de estudios, ¿no? No, sino más bien esto es lo primero que podemos enfrascar en un MVP, englobarlo en una experiencia justamente que sea de más salud para todos, salud, un precio más accesible de salud desde la comodidad de tu teléfono con este respaldo y que si sigamos trabajando justamente en un segundo MVP, ya volarnos por poder cubrir esta necesidad que es bien importante, ¿no?
+
+ No lo estamos desechando, simplemente es una manera en que estamos planteando los MVPs y con toda esta chamba de taller que ya hicieron, de hacer este paso a paso de blueprint, de identificar no solamente oportunidades, sino cosas que nos falta cubrir. Pudiéramos estar llevando estos procesos como muy o estos dos MIPs de manera muy sincronizada, pero con su distinto foco y sus distintas fechas para liberación.
+
+ ¿Vale? No sé si eso hace sentido, si quieran agregar algo más. Y ya de ahí, pues, les vamos comentando nosotros qué tendremos que estar desenmarañando de nuestro lado. Que estaríamos pidiendo de ustedes para trabajar sobre la marcha de estos en mi piso y comenzar a calcularizarnos o hacernos un rollo de valor.
+
+1:13:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Vale.
+
+1:13:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 5
+Una pregunta, vamos a votar sobre si nos vamos por.
+
+1:13:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Esto es el individuo o el dos.
+
+1:13:10 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Si van a votarse, los vamos a acudir de hecho a dejar y escoger si queremos envidio, no envidios y cómo lo ven ustedes a nivel en este prioridad. Se los vamos a dejar muy claro ya en un board muy limpio. Ahorita ya les platicó un poco de cómo lo vemos, por qué lo vemos así, pero si ustedes deciden otra cosa, lo podemos comenzar a apalancar. Y justo les vamos a entregar ya radiografía de ambos MVPs para que ustedes estén muy conscientes de todos los riesgos, de todos los gaps y demás que tenemos hoy abiertos para poder avanzar y comenzar a trabajar.
+
+
+
+1:13:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Hay tres criterios de éxito que creo que deberíamos de agregar.
+
+1:13:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ok.
+
+1:13:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+O tenerlos todos en mente, porque seguramente servicios de farmacia existen muchos allá afuera. Vamos por el MVP de los productos de farmacia. Si no tenemos algunas cosas que son clave. Realmente no vamos a ser. Me parece que el primero es el surtido. O sea, si vamos a hacer una red de varias farmacias y no solo ser la extensión de farmacias de la Oro, de San Pablo, de Simi, deberíamos de poder construir ese sueño guajiro que tenía el gobierno de la super farmaciotada, pero nosotros virtual y lo que no tengamos lo conseguimos.
+
+ Eso creo que sería el diferenciador ante otros. Cuando una farmacia como Farmacias de la Oro Pablo tienen la mercancía seguramente físico, pero no tienen más allá como para poderla suplir, cuando a lo mejor otras farmacias pequeñas tienen un par de piezas, no lo sé. Lo que sí tienen es visibilidad de las farmacéuticas, de cuándo va a ser la fecha de surtido de alguna medicación, eso es complicado.
+
+ Luego, el otro criterio de aceptación que veo, es no vamos a poder entregar o competir si no, no, no vamos a poder competir si no entregamos las, las medicinas este, en el mismo día, y horas después, o minutos después, porque eso ya lo saben, ya lo hacen las farmacias. Y la otra, que creo que este es el, que tenemos, es que tiene excepciones de si o si se tiene que poner. A lo mejor está, eso lo va a complicar bastante, pero si no hacemos algo en nuestro territorio, seguro no vamos a ser exitosos por, por, por eso.
+
+ Bueno.
+
+1:15:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, y muchas gracias por traerlo además, Alex.
+
+1:16:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Creo que justo con toda esta información que nos dieron y no más, vamos a tratar de identificar qué cosas tendríamos que hacer para ser un diferenciador, porque en efecto ya nos dieron mucha data de la oportunidad que ven, de necesidad, de incluso cómo va funcionando la solución. Entonces eso vamos a compartir la siguiente semana, te confirmo bien qué día, para poder votar en el centro de servicios y sensibilizarnos mucho de qué implica cada cual a nivel de qué tenemos que robustecer, a nivel que tendríamos que desarrollar y a nivel realmente que podamos cumplir hoy en las fechas como más cortas con lo que ya hoy tengo, nada más sumando de ciertas cosas, ¿vale?
+
+ Y pues nada, solo me queda agradecerles su participación. La verdad es que ya comentaba ayer a María Fernanda y a Lluvia que han sido de las audiencias más conocimiento real y con ganas de aportar algo que pues al final de cuentas vamos a terminar construyendo todos entonces gracias por ello y pues los buscamos o les compartimos a la brevedad esto de los MPs para poder votarlos y tomar ya la decisión de formar de nosotros ¿Vale?
+
+
+
+1:17:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero muchas gracias. Han hecho un muy buen discovery y un muy buen.
+
+1:17:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+y gracias por liderar.
+
+1:17:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, muchas gracias.
+
+1:17:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Gracias.
+
+1:17:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 4
+Seguramente es un propicio de que participamos.
+
+1:17:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Claro. Pues adelante, seamos héroes. Ahí sí. Les compartimos siguientes pasos y información.
+
+1:17:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahí va ahí. Bye. Subtítulos por la comunidad de Amara.org Subtítulos realizados por la comunidad de Amara.org

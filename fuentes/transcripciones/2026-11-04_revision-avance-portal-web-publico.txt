@@ -1,0 +1,595 @@
+Revisión Avance Portal Web Público
+Wed, Nov 4, 2026
+
+0:00 - Unidentified Speaker
+¿Cómo están?
+
+0:10 - Conference Room (p3a3) - Speaker 1
+¿Y tú?
+
+0:19 - Unidentified Speaker
+Muy bien.
+
+0:29 - Conference Room (p3a3) - Speaker 1
+Entiendo que no tuvimos acceso a una demo en forma para lo del portal de Celes, ¿no?
+
+0:37 - Unidentified Speaker
+Todavía.
+
+0:38 - Jeremy
+Sí, pero me compartieron una grabación y en la grabación ya localicé que llegan hasta el punto donde se les solicita la cuenta bancaria y también la solicitud de documentación, dependiendo ahí del tipo de perfil. Me gustaría saber cómo actualmente se solicita la documentación en cuanto a los restaurantes, cómo se sube el menú, si a través también de este xml del Excel o ya al final.
+
+1:13 - Conference Room (p3a3) - Speaker 1
+Puede ser varias cosas, puede ser un archivo de Excel o puede ser una imagen Ok. O lo pueden escribir directamente.
+
+1:26 - Unidentified Speaker
+¿Dónde?
+
+1:27 - Conference Room (p3a3) - Speaker 1
+Déjame acuerdo. No, en XML, no.
+
+1:30 - Conference Room (p3a3) - Speaker 4
+Nada más en Excel o una imagen.
+
+1:33 - Conference Room (p3a3) - Speaker 1
+Incluso también PDF.
+
+1:35 - Jeremy
+Ah, PDF, gracias. Ok. Ok, vale.
+
+1:37 - Conference Room (p3a3) - Speaker 1
+Excel, CLS o imagen. Y de ahí, la idea es que se transcriba y eso es lo que se publique como menú.
+
+1:48 - Jeremy
+Ok. También, ¿no tú en la grabas? Alex, que se muestra un Figma. Desde un inicio nosotros solicitamos ese insumo, se nos platicó que no, entonces creo que ya en este punto ya no nos sirve nada ese Figma, porque ya también el equipo ya está trabajando sobre los componentes de la interfaz de usuario con base a la landing page, pero pues hubiese un buen ínsumo para avanzar más ágil en todo eso y en comprender cómo habían construido el flujo del registro de seller.
+
+
+
+2:28 - Conference Room (p3a3) - Speaker 1
+Mira, si de bote pronto ya no tengo un Figma en mente que se haya utilizado.
+
+2:34 - Conference Room (p3a3) - Speaker 4
+Sí, según ya fuera algo ya construido, creo que ya como tal Figma nos lo trabajaron y tío, ¿qué fue lo que se ponía y de ahí no se fueron los puntos?
+
+2:45 - Conference Room (p3a3) - Speaker 1
+No, es que Figma no hemos visto de esta parte, Si se hace mención algún figma, tal vez mencionamos algo del portal. Que de ese sí teníamos figmas, pero no tiene nada que ver con el portal de Cellers. No identifico ahorita alguno. No sé si más bien nos desviamos en la plática en algún momento en la sesión. Porque, mira, te voy a platicar la historia de que yo entré, la primera vez que platicamos de esto con Tei, nos citaron una sesión en la que nos pusieron en una sala a hablarle a la inteligencia artificial describiendo el proceso.
+
+ El proceso de onboarding, platicando acerca del flujo. El flujo sí lo tenemos y ese creo que, no sé si se los compartimos. Sí, el flujo sí se los compartimos. Un diagrama. Y lo que les íbamos diciendo es pues cuáles eran los pasos importantes para nosotros. La verdad es que en ese paso de la conversación nunca le dijimos a TI que necesitaba como un proceso de onboarding para la afiliación. Eso salió después, yo lo entendí, yo creo que demasiado tarde, cuando a mí Anabel me dijo, es que ese portal no tiene la cara sexy que yo estoy pidiendo, y por eso se la pidieron a Iván y ahí los involucramos con ustedes.
+
+ Pero en esa primera presentación no llevamos Figma y solamente platicamos la funcionalidad a grandes rasgos, Y la intención es que la inteligencia artificial les desglosara a ellos, minuta, procesos macro y funcionalidades. Y de ahí nació el producto que hoy ves. Está un poco muy distinto al diseño de muchas cosas que tenemos acá, pero digamos que se fue el proceso. No sé si ellos internamente y hayan construido un Figma.
+
+ La verdad es que lo desconozco.
+
+4:46 - Jeremy
+Mira, en la grabación proyectan este Figma. Este es un archivo Figma. Aquí están todas las pantallas.
+
+4:55 - Conference Room (p3a3) - Speaker 1
+¿Y es un proceso de onboarding?
+
+4:58 - Jeremy
+Ah, es el flujo del registro de seller. No es la landing page, es... Aquí. De hecho, tienen ya pantallas. A no ser que sean capturas, pero creo que no. Mira, ahí.
+
+5:14 - Conference Room (p3a3) - Speaker 4
+Bueno, es muy similar a lo que nos presentaron como tal.
+
+5:19 - Conference Room (p3a3) - Speaker 1
+Yo creo que construyeron el Figma después de construir el producto con la inteligencia artificial, así como lo veo. ¿Sabes qué pienso?
+
+5:28 - Conference Room (p3a3) - Speaker 2
+A mí me igual y le hicieron como un Marketplace, que a lo mejor, sí, eran pantallas así detrás de ella y no, no están bien o después de esa estructura.
+
+5:41 - Conference Room (p3a3) - Speaker 1
+Pero bueno, ¿qué ganaría yo con mentirte?
+
+5:45 - Jeremy
+El mencionarlo solo es para nosotros adecuarnos a ese proceso. Si ya hay un avance por ahí en ese lado de ese equipo, porque puede ser que estemos replicando cosas, estemos tal vez no respetando lo que están haciendo del otro lado. En este punto, ese Figma, sí llegué a pensar eso. Sobre todo para que nosotros fluyéramos, ¿no? El trabajo, la colaboración entre nosotros y ustedes. Solamente lo menciono por eso, Alex.
+
+
+
+6:17 - Conference Room (p3a3) - Speaker 1
+Sí, no, sin ningún tema. Yo nada más estaba jugando. Entonces, mira, yo creo que lo que hay que apegarnos es tal cual al portal que ya está desarrollado, que está basado en lo que te comenté. Yo sí creo que los del Figma, que me estás mostrando, más bien ha sido como para cubrir el requisito, le dijeron allá a la inteligencia artificial, créame también las pantallas y créame el Figma. Y eso es lo que salió.
+
+ No fue el proceso al revés. Entonces, y yo no creo que hayan actualizado tampoco el Figma, porque en las tres sesiones que hemos tenido de revisión de esto, lo hemos estado haciendo directamente con revisiones en el portal, jugando con él y cómo está, digamos, el set de datos, qué validaciones de datos hay, qué funcionalidades queremos de captura, de ir para delante o para atrás, y las han estado adecuando directamente en el portal en esa liga que les pasamos.
+
+ Entonces, yo creo que mejor, por eso les decía desde ayer, apeguémonos a esa funcionalidad, y no pues por el Figma, yo creo que lo van a volver ellos a actualizar cuando tengamos la versión final.
+
+7:30 - Jeremy
+Bueno, me gustaría comenzar a lo que estuve avanzando entre ayer y hoy. Ya hice la comparación de esta información que actualmente se solicita en el entorno de desarrollo. Ya agregué varios campos de input con el que actualmente existe.
+
+7:56 - Jeremy
+Les muestro.
+
+7:57 - Jeremy
+Estos son los, el primer dato que se solicita, ¿no? Ya se dividió la información. Oye, que quedamos que estos son wireframes sin diseño todavía, ¿verdad?
+
+8:12 - Conference Room (p3a3) - Speaker 1
+Sí, exacto. Sí.
+
+8:13 - Conference Room (p3a3) - Jess Tavira
+Ahí debe haber una aproximación ya del diseño de los TEDx, pero de traer a las primeras pantallas. Estamos entrando en eso, justo ahorita que termine Jeremy mostraría eso. Si queremos que vean para que nos vayan a ver si hay una gráfica satisfecha, lo que estamos buscando. Y ya de ahí, pues, comenzar a iterar con Jeremy, ¿no? Lo que está haciendo Jeremy es nos ibera como white frames y ya de ahí nosotros vamos tomando para comenzar a pasar esa meta.
+
+
+
+8:46 - Jeremy
+Sí. Y justo tomamos la estrategia de comenzar a implementar los componentes ya con el estilo de la landing sellers. Porque vimos que las primeras pantallas ya estaban liberadas por parte de ustedes, ¿no? Donde inicia la sesión el posible seller. Entonces, eso ya me estuvo apoyando mi compañera Jess. Y, pues, lo que sí estoy dejando es que una vez que el usuario termine de capturar esta información, su nombre completo y su teléfono, cree ya la cuenta, ya tenga la plataforma de Celler.
+
+ Cosa que no sucede en la instancia de desarrollo. El posible Celler está en contacto con ese formulario, con los inputs muy saturados en la interfaz. Nuestra propuesta es que una vez que capture estos entre a la plataforma, a la plataforma de SLR, para que en esta plataforma termine su registro. Entonces ya implementamos lo mismo que está solicitando la plataforma en el entorno de desarrollo. Estamos esta estrategia de si en un principio ya se captura la información como un teléfono, se replique aquí el dato y si necesita el usuario cambiar ese teléfono, pues el propio sistema lo permitiría.
+
+ Por ejemplo, estamos simulando aquí que selecciono productos y agregamos ya tal cual el catálogo de esas categorías que provienen de lo que está actualmente en el entorno de desarrollo. Sucedería lo mismo en restaurantes.
+
+10:39 - Jeremy
+Y agregamos esas categorías.
+
+10:41 - Jeremy
+Y en cuanto a servicios y experiencias, aquí, en esta tercera categoría, proviene de lo que nos platicaba Chris. Creo que esta categoría todavía no está tan aterrizada en todo el flujo. Necesitaríamos de su punto de vista, si nos vamos por esa tercera categoría, o lo cerramos con las dos que actualmente existen en el entorno de desarrollo. Crear esta tercera categoría creo que le pegaría demasiado a lo que ya está en desarrollo.
+
+ Entonces, aquí nada más necesitaríamos su punto de vista si nos vamos por esta tercera categoría o la quitamos. Y, pues, lo mismo. Aquí simulé estas seis opciones que van encaminadas un poco a lo que creemos que un CEO le pueda ofrecer en esta tercera categoría. Y también integramos la parte de si existe esta parte del integrador tecnológico. Lo reforzamos con algunos copies para darnos a entender y estar seguro de qué seleccionar el usuario.
+
+ Si seleccionas.
+
+11:51 - Conference Room (p3a3) - Speaker 1
+Nada más me quedo pensando, Jimmy, si en la parte de servicios, experiencias hay un integrador de por medio, que lo veo literalmente con restaurantes. En servicios tú tienes más visión que yo.
+
+12:08 - Conference Room (p3a3) - Speaker 4
+Actualmente no hay como notar en servicios experiencias, es más a nivel de productos y restaurantes, entonces probablemente no aplique para este tipo de.
+
+12:19 - Conference Room (p3a3) - Speaker 1
+Sí, pero no lo descartemos para dejarlo como opcional al futuro. Lo que no sé, si ya seleccionas servicios y experiencias, de lo que tenemos actualmente como virtuales, ¿tienes algo que requiera integrado o no? Eso no sé, no sé si realmente se requiera o no.
+
+12:41 - Conference Room (p3a3) - Speaker 4
+Y yo creo que igual para restaurantes yo animo en las categorías, porque probablemente ahí estemos tomando la de los comercios de incluir tal vez las que tenemos en shop. Probablemente no hagan clic si las tenemos que unificar para que justo vean. Las acabo de poner, Jeremy.
+
+13:01 - Conference Room (p3a3) - Speaker 1
+¿Las puedes volver a desplegar, Jeremy, por favor?
+
+13:04 - Conference Room (p3a3) - Speaker 1
+¿Y en restaurantes si vienen las categorías?
+
+13:06 - Conference Room (p3a3) - Speaker 1
+¿Son esas a las que te refieres?
+
+13:09 - Conference Room (p3a3) - Speaker 4
+Sí, exacto.
+
+13:09 - Conference Room (p3a3) - Speaker 4
+Pero es que si tenemos comercios on demand que precisamente no tendrían a lo mejor, no harían match con alguna categoría de aquí. Pero nosotros tenemos Varia, que es propio de no sé, bebidas alcohólicas y demás, nada más como para así contemplar o complementar las categorías.
+
+13:26 - Conference Room (p3a3) - Speaker 1
+Pero a ver, una europea, por ejemplo, que tienes, tienes On Demand, ¿no?
+
+13:31 - Conference Room (p3a3) - Speaker 1
+Sí, es On Demand.
+
+13:32 - Conference Room (p3a3) - Speaker 1
+¿Y lo pondrías en productos o en restaurantes?
+
+13:35 - Conference Room (p3a3) - Speaker 4
+Pues, la vería más en productos. Nada más sería justo, tal vez, analizarlo, si se mantiene o se abre en restaurantes o viva dentro de la parte de productos.
+
+13:45 - Conference Room (p3a3) - Speaker 1
+¿Dentro de productos tienes una categoría? En el catálogo, Jeremy, que diga vinos y licores. Sí.
+
+13:52 - Jeremy
+Todo esto proviene de la instancia de desarrollo. Ahí sacamos todas las categorías.
+
+13:58 - Jeremy
+Respetemos eso, así como ya está.
+
+14:01 - Conference Room (p3a3) - Speaker 1
+Ok, vale. Y la de servicios de experiencia, si quieres, sí déjala, es algo que vamos a platicar con ellos después. No está Cristina o Nayeli para que me digan. Es que aquí es importante que ellos nos digan si eso les hace sentido o no. A mí me hace para el futuro y para crecer. Entonces, déjalo ahí por si en algún momento necesitamos esa visión que ya está hecha. Pero muy probablemente en el producto terminado, ahorita en una primer versión, vas a ver solamente productos.
+
+
+
+14:36 - Jeremy
+OK, bien.
+
+14:37 - Conference Room (p3a3) - Speaker 2
+Eso vemos también porque en ese momento con Chris nos decía, es que Ya voy a tener tres tipos de contrato, no?
+
+14:47 - Conference Room (p3a3) - Speaker 1
+Entonces también por eso estamos.
+
+14:49 - Conference Room (p3a3) - Speaker 2
+Si está trabajando en el contrato, si yo voy a tener un tercer contrato, entonces por eso se está contemplando y así.
+
+14:57 - Conference Room (p3a3) - Speaker 1
+Entonces me lo llevo para sin platicarlo así con Mariana. Los cambios con un conte y perdón. Ok. Peor de los casos, te digo, este no va a quedar ahorita y ya, no? Pero si me sirve.
+
+15:12 - Jeremy
+Si el usuario selecciona productos, implementamos esta otra sección. Cómo entregar estos productos proviene de lo que actualmente está en desarrollo. Ya agregamos también el catálogo que está en desarrollo. Tienen estas tres opciones. Pues también agregamos este otro input. Si el usuario selecciona que reparte sus productos desde sus sucursales, en desarrollo están estas dos opciones, se pueden seleccionar las dos o solo una.
+
+ También ya lo implementamos. Aquí tiene que ver con la parte de los datos fiscales, el nombre de de la marca, nombre comercial. Lo que ustedes nos platicaban ayer. Primero tendría que seleccionar qué tipo de persona. Como ven, la pantalla está dividida en dos. Por un lado, el lado izquierdo, el usuario continúa registrando información. Del lado derecho aparece una especie de resumen. Este resumen creemos que es importante por si comete errores A partir de aquí, podría editar esta información.
+
+ Esto nos ayuda para que ya sea Mesa de Control o el propio Hunter pueda recibir la mayor información ya pulida, sin ningún error. A partir de aquí, el usuario podría corregir algunos datos. Se agrega el RFC, el CURP, en cuanto si es una persona física, si es una persona moral, se agrega el RFC. Como ven, el sistema, bueno, el wireframe tendría, estamos proponiendo que le mencione, le comunique qué documentación se le va a solicitar en los siguientes pasos.
+
+ Entonces, en todo momento, el usuario se entera qué es lo que le va a solicitar el sistema. También ayer nos hacían mención que es importante que los datos fiscales se capturen tal cual provienen en la constancia de situación fiscal. La constancia de situación fiscal se sube en el siguiente paso. Nos platicaban que también es importante para que el sistema o mesa de control haga match entre esto que está capturado el usuario y tal cual el documento.
+
+ Aquí ya agregamos todo el catálogo de régimen fiscal, el uso de SFDI, el correo administrativo y el domicilio fiscal. Estamos dejando la parte del código postal. En desarrollo, en la instancia de desarrollo, viene esta especie de automatización una vez que el usuario captura su código postal, se llena la colonia, el municipio y el estado.
+
+18:39 - Jeremy
+Entonces dejamos esa opción y en el siguiente paso se sube la constancia de citación fiscal.
+
+18:53 - Jeremy
+En desarrollo está esta otra solicitud donde le pedimos quién es el representante legal. Aquí se recupera la información que se capturó al inicio, el nombre completo, el teléfono, el correo. Si dentro de su negocio no es la misma persona que es representante legal, podría capturar esa información. Esta es el último punto donde se solicita los datos de la cuenta bancaria. Y bueno, da clic en continuar.
+
+ Bueno, llena todos estos campos. Ya todos estos campos también provienen de de la ese grabación. Actualmente en desarrollo no podemos pasar hasta acá, porque hay un issue en el RFC. Ah, que ahorita Odi ya me dijo que ya está corregido, entonces voy a hacer la prueba. Pero en la grabación muestran esta pantalla, entonces va adecuada a eso.
+
+20:02 - Conference Room (p3a3) - Speaker 1
+Sí, se pone un RFC y no avanzábamos, ¿no? Sí, ajá, exacto.
+
+20:06 - Jeremy
+Pero me platica Odi que ya se corrigió. Terminando la sesión, hago la prueba. A partir de aquí, el sistema le muestra todos los datos, una especie de resumen. En esta pantalla, el usuario puede corregir algunos datos que crea Optimus. Aquí, en la instancia de desarrollo, una vez que capturan los datos bancarios, hay una parte inferior donde el usuario comienza a subir toda esta documentación. Aquí se parte el flujo.
+
+ Esta única sección va destinada a subir toda la documentación. Previamente ya subió la constancia de situación fiscal y le hace falta toda esta información. Este es el escenario de una persona física. Entonces, el sistema o... O mesa de control solicita toda esta información. Entonces, aquí existe otro cambio. Esta pantalla está destinada nada más para subir información. Como ven, el flujo está dividido en dos, donde el usuario captura meramente información.
+
+ Solamente la parte de constancia de situación fiscal se sube. Y esta otra parte, el usuario se dedica documentación se sube la documentación y como ayer les les proyectaba se manda a revisión y el sistema aquí le comunica que estos documentos están en revisión hasta este punto yo ya no he validado dentro de la instancia de desarrollo pero en la grabación me parece que una vez que sube la documentación internamente en TotalPlayShop le abren la puerta a la plataforma del seller y tienen varios módulos entonces Ahí yo ya no he validado.
+
+ Necesitaría revisar cómo está esa plataforma. ¿Sí? Te cuento cómo es, Jeremy.
+
+22:35 - Conference Room (p3a3) - Speaker 1
+Ahí, cuando ya está el proceso de revisión, se pidieron algunos perfiles para diferentes áreas internas. Entonces, lo que se dispara es un flujo en donde cada quien entra para revisar sus pendientes de área. Y dependiendo el perfil que tengan, se definieron estos permisos para ver quién puede ¿Quién tiene que revisar qué documento y quién puede aceptar o rechazarlo? Entonces, aquí en esta pantalla, lo que se mostraría sería el avance de qué ya se aceptó, qué se rechazó, y no me acuerdo si el motivo de rechazo, Julio.
+
+ Sí, te debe de indicar qué fue lo que te rechazó.
+
+23:14 - Conference Room (p3a3) - Speaker 4
+Si, por ejemplo, tuviste tema con tu INE, te debe de marcar en específico qué hay que ajustar. La INE es la que está más... Que no coincide algún dato.
+
+23:24 - Conference Room (p3a3) - Speaker 1
+Sí, sí. El pone palomita en el documento que ya está bien. Y te pone un touch en el que está mal.
+
+23:32 - Unidentified Speaker
+OK.
+
+23:32 - Jeremy
+¿Estamos hablando de esta?
+
+23:34 - Unidentified Speaker
+¿De esta interfaz?
+
+23:35 - Jeremy
+Sí, nada más que esta ya es la interna de administración, ¿no?
+
+23:39 - Conference Room (p3a3) - Speaker 1
+Ah, de administración. OK. No es la del teléfono, ¿verdad?
+
+23:43 - Jeremy
+El día es cuando yo...
+
+23:45 - Conference Room (p3a3) - Speaker 1
+Lo que no hemos visto justo es la separación de vistas por los roles, ¿no? Exacto.
+
+23:51 - Conference Room (p3a3) - Speaker 4
+Porque cuando yo me registro como célula, Yo nada más tendría acceso, si regresa a la pantalla de Jeremy, nada más te debería demostrar el de mis afiliaciones para que yo pueda entrar a ver el proceso de cómo está mi fase de registro y ya a nivel detalle ya identificó pues mi tienda es esta, ya veo la solicitud y ahí me debe demostrar el desglose.
+
+24:11 - Conference Room (p3a3) - Speaker 1
+Digamos que esta vista, lo que tienen aquí es un perfil de si es del seller, pero cuando ya ha pasado por todo el proceso completo, por eso tiene, todas las opciones de la columna de la izquierda. Inicialmente pues tendría nada más la primera.
+
+24:26 - Conference Room (p3a3) - Speaker 1
+Esta que se debe a AYA tendría acceso a ver las demás.
+
+24:30 - Conference Room (p3a3) - Speaker 1
+Para tener las las discusiones y pláticas que tuvimos con TI pues nos la habilitaron toda junta digamos y lo que está pendiente que nos muestran ahorita que les estamos pidiendo una sesión para verlo el viernes es justamente la separación de las vistas y los Ese es el pendiente más grande que traen. Y ahí, la idea de pruebas sería jugar el rol de cada área, ¿no? Ver que no se puedan mover los documentos más que los que te tocan.
+
+
+
+25:04 - Conference Room (p3a3) - Speaker 1
+Y que en la pantalla central del seller le vaya apareciendo el status.
+
+25:10 - Jeremy
+Aceptado o rechazado. OK. Bien. Pues, entonces, yo voy a estar revisando con ODI, a ver si me pueden dar acceso a esta plataforma y revisarla. Y bueno, pues también adecuar el flujo un poquito a esto. ¿Qué me podrían decir de estas correcciones, de este refinamiento? Como pueden darse cuenta, el flujo está comunicando todas las etapas al usuario. En cada etapa, el sistema tendría que retener todas las información, toda la carga o la captura de información que está haciendo el usuario.
+
+ Existen estos botones que le permiten al usuario guardar el avance. Y bueno, también ya el día de ayer proyectamos esta estrategia de correos que en todo momento se le van a estar lanzando. El sistema tendría que lanzar al posible para retener el registro y que complete. Tal cual, podríamos decir que la estructura, el backend, que actualmente está en desarrollo, está implementándose aquí, pero está este cambio de secuencia de pasos, el cambio visual también, en cuanto a la interfaz de usuario.
+
+ ¿Ustedes qué nos podrían decir? ¿Seguimos de esta manera? O tal cual, tendríamos que respetar la interfaz que está actualmente en desarrollo.
+
+26:47 - Conference Room (p3a3) - Speaker 1
+Mira, como este es un paso un poco delicado, porque sí involucra varias cosas en las revisiones de los estatus de cada documento, yo preferiría respetarlo. A menos de que... Y mira, se me estaba ocurriendo ahorita mientras estabas hablando. Si logramos conseguir la sesión para el viernes, Yo creo que estaría bueno que nos acompañaras. Nada más que la estoy viendo desde ayer y no me la han agendado.
+
+ Deja que pase nada más el rush que traemos del tema del portal con Ricardo mañana. Y te dejo saber si podemos agendar la sesión para el viernes y nos acompañes. Lo que me gustaría que le muestran son estas adecuaciones. No sé si valdría la pena en tus wireframes que pusieras todos los elementos que añadiste como experiencia adicional en otro color o con alguna anotación, no sé, que te sea más fácil.
+
+ No te quiero poner a trabajar doble, nada más quisiera tener una conversación con ellos mucho más rápida. Decir, este está igualito al que ustedes nos dieron. Vamos a pedir el diseño final, que va a ser este. Pero los cambios adicionales que sí necesitamos de experiencia son estos que están marcados en otro color para que los revisemos, y ellos puedan evaluar muy rápidamente si es algo que les genere mucho retrabajo o no.
+
+ Yo veo muchas cosas que son simples, pero la verdad es que en el nivel de conversación que estamos ahorita, cualquier cosa, pegan el grito en el cielo. Entonces, ahí no se espanten. Puedes ser resiliente en el proceso y ya, ¿sale? Pero te dejo saber, Jeremy, si tenemos chance de incluirte en la sesión, si es que se da. ¿Tienes manera tú de distinguir aquí lo que tú recomiendas o lo que ustedes recomiendan como equipo de los cambios?
+
+ Que lo que veo es toda la barra, por ejemplo, del proceso, la de arriba. No me acuerdo si el guardar y salir fue una recomendación tuya o ya estaba.
+
+28:58 - Jeremy
+No, no existe. Existe, en la instancia de desarrollo retiene la información, pero el usuario no lo sabe. O sea, puede cerrar el formulario, regresar y, pues, no sé cómo es que ustedes o desarrollo retiene la información, pero no existe un botón guardar, no hay ninguna etiqueta que le haga saber al usuario que puede salir del flujo.
+
+29:25 - Conference Room (p3a3) - Speaker 1
+Los botones. Lo que yo veo es que tienes ahí el continuar. Una vez que pasas de ese botón al otro, se supone que todo lo que ya grabaste en esa pantalla ya queda guardado.
+
+29:38 - Unidentified Speaker
+Pero no está explícito para el...
+
+29:40 - Conference Room (p3a3) - Speaker 4
+De hecho, habían mencionado que habían metido una validación en el paso uno, que metes la información, ya sea que metieras el teléfono o el correo, con eso hacía match, que si te salías del proceso, con eso leía para retomarlo.
+
+29:54 - Conference Room (p3a3) - Speaker 1
+Podrías continuar. Que no estaba funcionando. Sí, pero justo lo que quiero es que, si ellos no dan suficiente tiempo como para que tú les puedas platicar el beneficio de cada feature nuevo, Que lo vean visualmente y les haga sentido. Pero que los marques como, o sea, que no se vayan a perder como algo que ellos creen que ya pusieron y realmente sí. Las recomendaciones nuevas, ¿no? Sí. O sea, si me puse una marca o algo, que sea sencillo.
+
+
+
+30:28 - Jeremy
+Sí, se me ocurre agregar una especie de emoji para que comunique eso. Algunos campos que, bueno, los campos que se están retomando de desarrollo y que no se está cambiando y que nada más a lo mejor un poquito el orden de los pasos, algunas etiquetas, por ejemplo, esto que le hacemos mención al usuario sobre la documentación que tiene que tomar en cuenta en el proceso, eso lo puedo agregar para que se les comunique.
+
+
+
+31:02 - Conference Room (p3a3) - Speaker 4
+Una duda, en el proceso de Cuando tú ingresas el correo, te manda un OTP.
+
+31:10 - Conference Room (p3a3) - Speaker 4
+¿En esta experiencia se mantendría?
+
+31:13 - Conference Room (p3a3) - Speaker 1
+Sí. Sí, creo que ya lo evaluamos, ¿no?
+
+31:17 - Unidentified Speaker
+Sí.
+
+31:18 - Jeremy
+Sí. Contraseña y OTP, ¿no?
+
+31:21 - Unidentified Speaker
+Sí.
+
+31:21 - Jeremy
+Ajá.
+
+31:22 - Conference Room (p3a3) - Speaker 1
+¿Cuánto tienes lo del OTP, Jeremy?
+
+31:25 - Jeremy
+Hoy, hoy, hoy.
+
+31:27 - Conference Room (p3a3) - Speaker 1
+Y que ayer no estaba lo de contraseña y lo pidió Dino.
+
+31:34 - Jeremy
+Sí, se agregó. Aquí está. Una vez que el usuario capture su correo, tendría que aceptar los términos y condiciones. Se genera el OTP, el sistema verifica y capturaría su contraseña. Ayer nos platicaban que estos dos datos serían los mismos que el usuario capturaría en Miracle y agregamos esta etiqueta para que el sistema le que es importante que el correo y la contraseña sean los mismos para que entre a Miracle.
+
+
+
+32:12 - Jeremy
+De acuerdo, gracias.
+
+32:13 - Jeremy
+Sí, gracias a ti, Julio.
+
+32:16 - Conference Room (p3a3) - Speaker 1
+Bueno, pues eso quería mostrarles. Bien. ¿Quieren que hagamos la parte de la idea gráfica que tiene?
+
+32:26 - Conference Room (p3a3) - Speaker 2
+Sí, claro, si quieres.
+
+32:28 - Conference Room (p3a3) - Speaker 1
+Comparto la pantalla. Les adelanto, o sea, yo no les voy a decir ni si me gusta ni no. Si ya tenemos una aprobación sobre el landing, entiendo que esa ya se le enseñaron a Anabel y le gustó. Yo nomás, aunque vea que esté homologada en las demás pantallas, con eso estoy yo.
+
+32:46 - Conference Room (p3a3) - Jess Tavira
+Sí, estamos retomando toda la estructura del landing que hemos visto en el Marketplace y también lo que habíamos visto en su momento de otro y demás para retomarlo aquí, ¿no? Entonces, lo que estamos haciendo es, para no desaprovechar el layout y que solo sea te pido y te pido datos, también a verte un poco, lo que decía Jeremy, ¿no? Comunicar beneficios o comunicar por qué te lo pido o qué vas a obtener.
+
+ En este primer paso, pues, básicamente, yo que te estoy terminando de vender es porque este Total Trade Shop es una opción para hacer crecer tu negocio. Conforme vamos cambiando, pues esta información cambiaría, ¿no? Ya que no sea un correo, justo el siguiente paso que es pedir el OTP, pues hablamos un poquito de qué va a comenzar su registro, de forma segura, por qué lo estamos verificando y demás, todo de este lado, para no interrumpir acá la experiencia de ingresar los datos.
+
+ Y básicamente, de manera visual, eso que estamos haciendo, homologando los estilos, traernos toda esta parte que he comentado ayer en mí, le daría más ayuda al usuario. Y también de que, pues se va a permanecer la identidad que ya veías en el ending, versus el que vas a ver aquí en el portal. ¿Vale? Todavía nos faltan hacer más pantallas.
+
+34:01 - Conference Room (p3a3) - Jess Tavira
+Esto nada más es para ahorita validario con Chris, que nos diga si late un poco o no.
+
+34:07 - Conference Room (p3a3) - Speaker 2
+¿Y demás?
+
+34:08 - Unidentified Speaker
+¿Y?
+
+34:08 - Unidentified Speaker
+Hace un poco grande la pantalla.
+
+34:10 - Conference Room (p3a3) - Speaker 1
+Ah.
+
+34:11 - Conference Room (p3a3) - Jess Tavira
+Creo que hice un poquito más. Sí. Ya despejé el área. ¿Vale?
+
+34:15 - Conference Room (p3a3) - Speaker 1
+Muchas gracias.
+
+34:16 - Conference Room (p3a3) - Jess Tavira
+Y así es como estamos jugando en general con el layout, y es lo que planteamos para cada uno de los wireframes que ya tiene J. Y por otra parte, esta misma identidad visual, es lo que ya estamos dando a los correos, ¿no? Retomamos como tal los elementos que traemos de headers, lo que queda más simple para el correo y demás. Retomamos todo esto, yo creo, que ya generó Beto para de cómo se verían las imágenes que vamos a usar.
+
+ Y, pues, esperemos que sean correos como muy, muy sencillos, pero que retomen todo lo que visualmente hemos establecido, que visualmente den al usuario todos los inputs y cosas así. Y que también visualmente estemos marcando como con estos corchetitos que es el dato adicional que debería de estarse planchando desde backend para poderlo traer y que de manera front lo vea hacia el usuario. Igual estamos haciendo una decoración, perdón, de footer para estos correos, pero retomando todo lo que ya traemos.
+
+
+
+35:19 - Conference Room (p3a3) - Speaker 1
+¿El diseño del landing aprobado lo tienes tuyos?
+
+35:23 - Conference Room (p3a3) - Speaker 1
+Sí, aquí sí también lo tengo.
+
+35:25 - Conference Room (p3a3) - Speaker 1
+No, nada más porque si concretamos la sesión con TI, necesito que me ayudes a mostrarlo también. Sí.
+
+35:33 - Conference Room (p3a3) - Jess Tavira
+De hecho, pues, todo este proyecto básicamente hemos trabajado ahora sí que los tres. Beto nos ha dado la pauta. Con los estilos, ahí Jeremy justamente se... Estaría bueno. Y pues básicamente esto es ahorita lo que nos vamos a llevar con Chris, nada más para que nos vaya a nivel visual. Y de ahí pues ya se desprendería todo. En algún punto creo que les comentamos, ya tenemos todo esto a nivel YFrench, ya tenemos copy sugerido.
+
+ Entonces se los vamos a ir compartiendo sobre todo para que nos revisen copy, les haga sentido o si hay algo que cambiar.
+
+36:11 - Conference Room (p3a3) - Speaker 1
+Las imágenes que nos comentaban ayer, que estaban por inteligencia artificial y que las necesitamos cambiar, se siguen pendientes, ¿verdad? Sí. Esta es una de ellas. Sí. Y la otra, ¿tienes alguna ejecución del diseño, pero con alguna del formulario? ¿Con alguna pantalla del formulario? No, todavía no. Justo queremos revisar qué es justo esto, pero si me dices que marque una del formulario para esa sesión, tomamos alguna convieja para que se pueda ver y También no me clavo mucho en esta imagen que está aquí, que la veo y digo Liverpool contra Suburbia.
+
+
+
+36:46 - Conference Room (p3a3) - Jess Tavira
+Estamos tratando un poquito de lo que traíamos, no sé si te acuerdas del login que traíamos para el Marketplace. Sí, sí, sí. Les estamos trayendo un poco esa esencia, pero creo que todos decían y claro que se tiene que poder ir a final de cuentas.
+
+37:01 - Conference Room (p3a3) - Speaker 1
+Eso ya es lo de menos, nada más es ocupar el espacio con otra imagen y ya.
+
+37:06 - Conference Room (p3a3) - Jess Tavira
+Justo, justo, pero pues si queremos aparecer como que muy indicado que es lo que estamos visualizando para también poder pedir esas imágenes en su momento con la idea.
+
+37:16 - Conference Room (p3a3) - Speaker 1
+Si quieren las penas tengan una ejecución con los formularios, nada más déjenme echarle un ojito.
+
+37:21 - Conference Room (p3a3) - Speaker 2
+Así, ni sin junta, ni nada.
+
+37:23 - Conference Room (p3a3) - Speaker 1
+Sí, ahorita nos...
+
+37:24 - Conference Room (p3a3) - Jess Tavira
+En el pasillo me dicen ya. Nos quedamos en una para que vayas a la vecindad. Y por ahí Beto trae este adicional, collo de pedidos de Jakarta sobre el problema, nada más para ver si es ok.
+
+37:40 - Conference Room (p3a3) - Speaker 3
+Ah, y bueno, está Rubius diciendo de esa parte también, que no es verdad.
+
+37:47 - Conference Room (p3a3) - Jess Tavira
+Sí, en esto de la landing, me pidieron que revisara... Es Augusto, es la documentación que estás haciendo.
+
+37:55 - Conference Room (p3a3) - Beto Santander
+Me pidieron que documentara el tema de la tipografía, cómo la estamos nombrando, o cuál es la tipografía que estamos ocupando, los píxeles. Eso no estoy seguro muy bien por qué lo estamos haciendo así. La idea es que lo van a inspeccionar en el Figma y el Figma te regresa toda esa información.
+
+38:16 - Conference Room (p3a3) - Speaker 1
+Creo que el tema, Beto, era por si nuestros amigos lanzaban a crearlo con IA. Ah, ok. Es decir, aquí está el Figma y entre más características le das a la IA, más es... Sí, eso es precioso.
+
+38:30 - Conference Room (p3a3) - Beto Santander
+y sobre todo también para nivel historia también incluir como todo ese detalle como es que también va a ser configurable especificar muy bien las secciones para que quede muy claro porque si luego nos piden como hasta ese detalle para incluir entonces en la documentación agregó todo este detalle no este sí me lo dejo aquí también cerrado en el figma para que quede como visual y en la documentación y en la presentación del Notion agregó todo el tema del uso de la tipografía.
+
+
+
+39:00 - Conference Room (p3a3) - Jess Tavira
+Y mientras estamos trabajando los estados que veíamos ahí de Header, de cómo se ve cuándo ha pasado clic, cuándo se cae con la herramienta y eso, ahorita que esté, entonces ahorita te vamos etiquetando y también lo que nos comentaste, ¿no?, de cómo se ve el menú abierto de Target y Move, ya lo etiquetamos, ya tenemos ahí la idea. Y también trae vetorio de Super Pro.
+
+39:23 - Conference Room (p3a3) - Beto Santander
+Fue la etiqueta que me solicitaste, estimado Julio. Aquí la idea es que te comparta este link para que vean cómo se está ocupando la etiqueta de promo exclusiva para el card. La idea es que tengamos esta etiqueta flotante en la parte de arriba y que sobresalga por el resto de las demás cards. Estoy aquí compilándote todo el uso de las cards, todas las variantes que tenemos registradas, desde la de patrocinado, la de promo exclusiva, la variante mínima que tenemos como cartas y la variante con el máximo de etiquetas y elementos que contiene la carta.
+
+ Después también te estoy colocando el uso del carta dentro del home. Te estoy dejando notas, las reglas de cómo se va a ocupar. Por ejemplo, cuando haya un producto patrocinado, la regla es que sea el primer producto que aparezca y enseguida aparezca el de, el Cardae Super Promo. Y cuando no haya un producto patrocinado, el primer, la primer posición del carrusel debe de ser de la promo exclusiva.
+
+ Esas reglas todas las estoy documentando por acá. Estoy dejando todos estos comentarios para que también puedas entender cómo se está ocupando en la web. Me pediste también que agregara CLP. Esta es la CLP con todos los elementos que hemos construido. Y por aquí, cómo se está ocupando la carte de promo exclusiva. Igual te estoy dejando como las anotaciones. Es primer posición siempre. También agregamos PLP.
+
+ La PLP que es también como la de resultados. Te estamos mostrando que siempre es regla. El primer CAD que mostramos debe ser promo exclusiva. Después maqueté la PDP. Esta todavía no la tenemos validada. Esto lo estoy maquetando para que tú puedas darte una idea de cómo lo estamos pensando, cómo lo visualizamos. La idea es que cuando entres, la carta al pdp, mostremos de la siguiente forma la información, tengamos una etiqueta de promo exclusiva, los dividers cambien de color al degradado que se está ocupando para la promo y en la parte de abajo repetimos el mismo estilo que tenemos de la carta, la idea es tener como esta etiqueta por la parte de atrás flotante y hacer énfasis, este tema del énfasis con los elementos de la UI es importante, entonces lo dejamos de esta igual el degradado y por debajo pusimos promo exclusiva esto es en pdp para carrito aquí cuando agregas un producto del mismo seller lo que pasa por ejemplo este ejercicio que encontré es agregar el nintendo switch y el juego de grande faulo que es el que estoy como en promo exclusiva el nintendo switch no tiene ningún tipo de promo lo estoy marcando como el de faulo Y el de arriba es el que estamos promoviendo como promo exclusiva.
+
+ Y la variante aquí es la etiqueta y el outline stroke alrededor de la imagen. Y ya nada más. Este son las, todo el flujo que tenemos contemplado para promo exclusiva. Ya nada más, por ahí queda pendiente lo del checkout. Saber si en checkout vamos a agregarlo. Y el thank you page, si se va a agregar de, ¿no?
+
+42:50 - Conference Room (p3a3) - Speaker 4
+Sí, cualidad más. Nos dijeron que no, no tenemos una etiqueta, ya lo revisé con el equipo, entonces sería prácticamente esto, porque lo que me decía Chris es que no sólo quería tal vez porque se contemplara para la parte web, lo que también parte del requerimiento es que se incluya esta nueva etiqueta o visualización para la actual, entonces al final para poder levantar la historia y especificar justo en las pantallas y cómo debería de pintarse, entonces también nos Llevamos documentación de esto en Notion y te la comparto.
+
+
+
+43:23 - Conference Room (p3a3) - Beto Santander
+Para que sea mucho más claro como, aparte de lo visual, como las reglas de la etiqueta que siempre tienen que aparecer en primer lugar. En caso de, por ejemplo, si el juego de Grand Theft Auto es importado, la primera etiqueta que se tiene que mostrar siempre es promo exclusiva y después la etiqueta de importado. Todas esas reglas las documento en el Notion y te comparto el link tanto de esto como la documentación en Notion.
+
+
+
+43:48 - Conference Room (p3a3) - Speaker 4
+¿Y no habría, por ejemplo, tema que tengamos ahorita esta vista, digamos, a nivel web, mobile, para empatarlo con lo que ahorita tenemos en la app? Sí, sí.
+
+43:57 - Conference Room (p3a3) - Beto Santander
+Son estilos completamente diferentes. Ahí lo que yo sugiero es que si tienen el Figma, me lo compartan y yo adecúo todos los estilos a lo que hay en app. Y yo inserto todas estas etiquetas para que no se vea tan un chorizo, ¿sabes? Sí. Así que le damos con Figma y te lo compartimos. Evitar que tengan eso.
+
+44:17 - Conference Room (p3a3) - Speaker 1
+Oye, te digo una cosa. ¿El retenimiento era solo web o también lo quieren parar?
+
+44:23 - Conference Room (p3a3) - Speaker 4
+También lo quieren parar.
+
+44:25 - Conference Room (p3a3) - Speaker 1
+Porque hoy incluso ya tenía.
+
+44:27 - Unidentified Speaker
+Actualmente.
+
+44:27 - Conference Room (p3a3) - Jess Tavira
+Y de hecho, inicialmente, nosotros llevamos como 15 años en web y 15 años en pay-to-pay, ¿no? Sí. Nunca puede a tu mesa ver en el Product Detail o ver si hay check-outs. Eso sí. Entonces, estamos aquí para hacerlo.
+
+44:42 - Conference Room (p3a3) - Speaker 1
+Sí.
+
+44:43 - Conference Room (p3a3) - Jess Tavira
+Y creo que. Pero algo que platicaba una mañana con Adrián y con Julio, pues a medida de lo posible, ya vamos a empezar a preguntar, oigan, ¿abarca todo Iphone o es hasta aquí? Pero también si de ellos nos pueden decir, bueno, de producto en general nos pueden decir, ¿sabes qué? ¿abarca todo Iphone o no abarca todo Iphone? Estaría bueno para justo comenzar a... Está perfecto, hay que doblechecar siempre.
+
+
+
+45:09 - Conference Room (p3a3) - Speaker 1
+Justo. Si nos puede ir también a nosotros. Sí, sí, sí, sí.
+
+45:13 - Conference Room (p3a3) - Jess Tavira
+Entonces, si nos van preguntando nada más por si abarca todo y con él, ya saben por qué es. Bueno.
+
+45:21 - Conference Room (p3a3) - Speaker 1
+Entonces, busco el fin, ¿no? Sí, de acuerdo.
+
+45:24 - Conference Room (p3a3) - Beto Santander
+De momento, yo levanté todo lo que les estoy mostrando de lo que es el Marketplace de web. Pero sí, como dice, si se va a adaptar, si puede haber algunas variantes que prefiero yo tenerlas.
+
+45:39 - Conference Room (p3a3) - Speaker 1
+Oye, ¿y de este qué expectativa tenían para sacarlo?
+
+45:43 - Conference Room (p3a3) - Speaker 4
+No, es para el config, ¿no? Pues, les quería entregarlo para priorizarlo justo hoy en web. Pero si también lo quería en la app.
+
+45:53 - Conference Room (p3a3) - Speaker 1
+Entonces, ahorita, como le dijimos que íbamos a priorizarlo. Todo eso involucraba muchas partes. Y ahorita ya nos volamos los espacios de, bueno, no nos volamos, ya sobrepasamos los slots que teníamos para para buen fin.
+
+46:09 - Conference Room (p3a3) - Speaker 4
+Motel no me dijo que eso sea para poder en buen fin. Ya debería estar. Pero si lo quiere ahorita como prioridad.
+
+46:17 - Conference Room (p3a3) - Speaker 4
+Como si quiere le doy doble check para igual comentarles.
+
+46:21 - Unidentified Speaker
+Les mandé un mensaje.
+
+46:23 - Conference Room (p3a3) - Speaker 1
+Ojo para alinearnos si quieres ahorita les mando que les puse este a los directores para que nos alineemos nosotros internamente. Este Adrián ya lo sabe porque es lo que platicamos con Javi pero para que ustedes también lo sepan. Y ahí tenemos un frente común. No es por no hacerlo, es simplemente porque vamos a distorsionar los acuerdos que ya tenemos con IPTB. Y si les agregamos ahorita otra cosa más, o sea, vamos a provocar una Segunda Guerra Mundial.
+
+
+
+46:57 - Conference Room (p3a3) - Beto Santander
+Ahora sí que agotamos los recursos.
+
+47:00 - Conference Room (p3a3) - Speaker 1
+Sí, es que en realidad la ocupación siempre está desbordada. Entonces, lo que más bien vamos haciendo es, conforme vayan urgiendo las cosas, es como lo van a tener. No hay otra forma de administrar el caos.
+
+47:15 - Conference Room (p3a3) - Jess Tavira
+Sí, creo que ahí mismo entramos nosotros, ¿no?, para ayudar a esta pandemia.
+
+47:21 - Conference Room (p3a3) - Speaker 1
+Lo que les pido es, pues, tengamos mucha paciencia y sean resilientes. Sí, y creo que... Y alineense un poco a cómo ven el ritmo de las cosas acá. Yo ahorita que he estado entrevistando a los product owners, lo que les digo es, a ver, tú vas a trabajar en Ayay, vas a estar con los chicos en la célula como Ayay, tal vez, pero las piezas ya de fabricación, pues las tenemos que esperar y mandarlas como si las mandábamos a maquilar externamente.
+
+ Porque no tenemos integración de la célula de recursos técnicos. Eso sería otra cosa. Como bien para el día de mañana actividades necesitan alguna definición ahorita que les demos tiene trabajo pues yo sí para poder abrir la fila si me pueden compartir éstas como es el pp pdp carrito por todos lados donde vaya a tener que estar la etiqueta eso te lo agradecería para sí voy a buscar porque creo que los tenemos por fin más separados los voy a buscar si tengamos un completo jalasado porque si no así lo tienen lo están por partes ok si por favor pues creo que es nuestra única dependencia de momento nada más les invitamos a la sesión con t y apenas la tengamos confirmada si por favor ya nada más ahorita revisamos con crisis todo lo cambió si parece correcto seguimos ¿De tu lado, Jeremy, algo que te preocupe?
+
+
+
+49:01 - Jeremy
+Pues el portal tal cual de Zeller. Ya me platicaste que posiblemente sea este que les mostré, ya en cuanto a un escenario donde el Zeller ya tiene toda la información y está utilizándolo. Pero me gustaría entrar a revisarlo igual y lo puedo tocar con para ver si me puede dar acceso. O en esa misma sesión que tengamos con TI, ver de qué manera podemos entrar.
+
+49:34 - Conference Room (p3a3) - Speaker 1
+Sí, podría ser más bien en esa, porque lo que te decía es que está pendiente todavía que nos entreguen justamente las vistas por perfil. Esas todavía no las hemos visto. Ya la encuentres, trae un tema personal. No sé si mañana. Pero si no la encuentras mañana, me dirías por qué no vino. Depende de lo que. OK. Atienda su tema hoy.
+
+50:11 - Unidentified Speaker
+Bien.
+
+50:12 - Unidentified Speaker
+Bueno.
+
+50:13 - Conference Room (p3a3) - Speaker 1
+Si no, cualquier cosa con Julio, conmigo o con Adrián, por favor.
+
+50:22 - Unidentified Speaker
+OK.
+
+50:23 - Unidentified Speaker
+Entendido.
+
+50:24 - Conference Room (p3a3) - Speaker 4
+Listo.
+
+50:24 - Conference Room (p3a3) - Speaker 3
+Gracias.
+
+50:25 - Jeremy
+Gracias.
+
+50:26 - Unidentified Speaker
+Bye.

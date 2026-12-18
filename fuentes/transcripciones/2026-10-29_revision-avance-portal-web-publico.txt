@@ -1,0 +1,1075 @@
+Revisión Avance Portal Web Público
+Thu, Oct 29, 2026
+
+0:00 - Conference Room (p3a3) - Speaker 2
+Porque mi cerebro suena muy corriente, pero en ejecución...
+
+0:07 - Conference Room (p3a3) - Speaker 1
+Oye, Iván, ¿dónde está?
+
+0:10 - Conference Room (p3a3) - Speaker 3
+¿Te metiste de vacaciones?
+
+0:14 - Conference Room (p3a3) - Speaker 4
+Está arreglando una situación administrativa.
+
+0:18 - Conference Room (p3a3) - Speaker 2
+Bueno, nos vemos pronto, muchachos.
+
+0:22 - Conference Room (p3a3) - Speaker 4
+Esta semana no van a ser de mí por cuestiones que no se entera. Desde el martes que no sabemos nada.
+
+0:35 - Conference Room (p3a3) - Speaker 1
+Ay, espérense, voy para allá.
+
+0:38 - Conference Room (p3a3) - Speaker 2
+¡Paz!
+
+3:54 - Jeremy
+Hola, buenas tardes.
+
+3:55 - Conference Room (p3a3) - Speaker 3
+Estábamos en el chilisme, Jeremy, no te dejamos escuchar. Bueno, ahora sí, pues empecemos.
+
+4:02 - Conference Room (p3a3) - Speaker 1
+Voy a compartir pantalla.
+
+4:04 - Conference Room (p3a3) - Speaker 4
+Ya te puse también los comentarios.
+
+4:06 - Conference Room (p3a3) - Speaker 4
+Fueron muy pocos, pero...
+
+4:08 - Conference Room (p3a3) - Speaker 1
+Sí, con esos son...
+
+4:10 - Conference Room (p3a3) - Speaker 2
+Ajá, pero eran más como palabritas, ajá, de copies, sí.
+
+4:15 - Conference Room (p3a3) - Speaker 1
+Ana, la verdad es que nada más me dijo, Cristina, somos yo.
+
+4:21 - Conference Room (p3a3) - Speaker 4
+Claro. Exacto.
+
+4:21 - Conference Room (p3a3) - Speaker 4
+es volumen, ¿no?
+
+4:38 - Conference Room (p3a3) - Speaker 1
+Nada más.
+
+4:49 - Conference Room (p3a3) - Speaker 2
+Yo sé, pero tengo que decirle a Susi. Sí, está en el micrófono. No, es usted.
+
+4:56 - Conference Room (p3a3) - Speaker 1
+Ajá, este era, a ver... Sí, ese era uno, el amarillo, con eso. Y luego tienes el tercero, ¿no? A mí me gustó más el tercero.
+
+5:08 - Conference Room (p3a3) - Speaker 3
+¿Tú cuál?
+
+5:09 - Conference Room (p3a3) - Speaker 3
+A mí el primero.
+
+5:11 - Conference Room (p3a3) - Speaker 1
+¿El primero? Ajá, ese me gustó más.
+
+5:14 - Conference Room (p3a3) - Speaker 4
+Pero ahora mi comentario va relacionado Entonces, ¿toda la vista la quiere en blanca?
+
+5:20 - Unidentified Speaker
+Si se puede, yo te diría que sí. Aunque el puro HDR...
+
+5:25 - Unidentified Speaker
+Quede oscuro.
+
+5:25 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Quede oscuro la plequita. Pero si pueden hacerlo todo blanco. Todo blanco. Porque nuestros sitios, si se fijan...
+
+5:32 - Conference Room (p3a3) - Speaker 4
+Yo lo haría todo blanco. Sí, yo también ya nada más acentuaría algunos elementos de la interfaz que son importantes. Creo que este es de los más importantes.
+
+5:44 - Conference Room (p3a3) - Cristina Taboada Acevedo
+ese lo dejaría en gris este es que si lo haces te vas al tercero que es como lo tienes ahí en la parte de abajo me gusta más la otra esta de cuadritos no me encanta si lo vi en oscuro y dije hace nota más pero con los cuadritos de abajo cuando me gustó más el acomodo del primero. Si ya lo haces todo blanco, sí podrías destacar ese en otro color. Eso es justo lo que quise. Sí, sí, sí lo podrías hacer.
+
+ Además, ahí muy importante porque lo que te ponía, del 15 al 25. Sí. Porque siento que, digo, no sé si porque solo trae el wording de productos físicos y eso trae el 15, pero sí es muy importante que sea muy transparente que en restaurantes es 25. Ah, sí.
+
+6:39 - Conference Room (p3a3) - Speaker 2
+Justo porque se está mostrando como un producto, ¿no? Se puso eso. Y va a cambiar como por cada uno, ¿no? Ah, sí. De hecho, te decía en algún punto es, este, en los barriles, todo de cierta edad. Mira, así se ve con productos seleccionados.
+
+6:54 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Esto es restaurante, y comprida en restaurante, y demás. Y también les iba a decir. Ah, sí. Justo lo estaba viendo, bueno, fuera de que te puse que le ponga verticales y no categorías. Este, servicios y... Entretenimiento y boletos y eso, nosotros lo tomamos como uno, porque todo es digital. Entonces, no sé si lo quieran dejar separado o junto. Al final, para mí son tres verticales. La vertical de productos normales, la vertical de restaurantes y on-demand, o sea, todo lo que te entrego rápidamente.
+
+ Y la vertical de digital, todo lo que se entrega por medio de un código, con el puro número de pedido. Entonces, el contrato de productos digitales, antes estábamos ocupando el mismo de productos normales. Ahorita ya pedimos al Egar que nos hagan un contrato diferente, porque se trata de diferentes productos. Si lo pones a nivel contrato, tenemos tres tipos de contrato. El de restaurantes, el de productos y ahora el digital.
+
+ Yo lo dejaría en tres.
+
+8:04 - Conference Room (p3a3) - Speaker 4
+pero quiero entender la diferencia entre servicios y entradas de experiencia.
+
+8:08 - Conference Room (p3a3) - Cristina Taboada Acevedo
+¿Y en servicios qué estamos ofreciendo? Es que servicios, ajá, justo, es masajes, cortes de cabello, este, viajes, ahorita no, pero ya lo trae en pláticas ahí a Hertz, por ejemplo, la renta de autos, ese tipo de cosas.
+
+8:23 - Conference Room (p3a3) - Speaker 4
+Es que si te das cuenta es un servicio y es que hablo con entradas, o sea, sí me hace sentido dejarlo en para que sea más sencillo, porque aparte ya tienen tres contratos, así no tienen que tener como ahora un contrato para servicios.
+
+8:41 - Conference Room (p3a3) - Cristina Taboada Acevedo
+De hecho, normalmente lo que nosotros lo hacemos es que ponemos en entretenimiento y experiencias, así se llama como todo lo de servicios, pero tal vez lo podrían poner nada más como servicios y experiencias o servicios y experiencias, porque al final un cine era el cine pues es como una experiencia, un concierto, se lo podrían basar en los servicios de experiencia.
+
+9:05 - Conference Room (p3a3) - Beto Santander
+Ok, entonces unificamos estos y te presentamos el contenido que va a vivir dentro de cada uno para que le eches un ojo y le des visto buen par. Ok, vale, perfecto.
+
+9:16 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y nada más, lo que sí es súper importante es lo de categorías, que sí, que después se cambia la importancia de decir, porque categoría, la gente va a pensar que no tenemos tecnología hablar, porque si son teorías.
+
+9:30 - Conference Room (p3a3) - Speaker 4
+Más bien es la vertical.
+
+9:32 - Conference Room (p3a3) - Speaker 3
+Y supermercados, ¿no va a estar aparte con farmacias?
+
+9:37 - Conference Room (p3a3) - Cristina Taboada Acevedo
+¿O va a estar igual? No, vive igual. Tiene el mismo. Entonces entra en el mismo de productos.
+
+9:45 - Conference Room (p3a3) - Jess Tavira
+Oye, pero creo que vamos a decir vertical de negocio de cara al usuario es muy técnico. ¿No nos funciona mejor modalidades?
+
+9:55 - Conference Room (p3a3) - Speaker 1
+¿Cuáles modalidades?
+
+9:56 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Ustedes ponganlo como crean que puede entendernos mejor el usuario, pero no hablen de categorías. Para no confundir con el Airwell, ¿no? Sí, porque Si hablas de categorías, el que venda tecnología va a decir, no estoy ahí. Aunque tú pongas productos, te va a decir, pues, no estoy ahí, porque la categoría es restaurante.
+
+10:20 - Conference Room (p3a3) - Jess Tavira
+Sí, yo con modalidades y que digas producto, restaurante, ya te engancho por dónde. Esta ya no te queda. Ahorita afinamos si quieres el copy y ya afinamos el AY Frame Factor.
+
+10:33 - Conference Room (p3a3) - Beto Santander
+Con respecto a este, también hice un pequeño ajuste a este bloque y lo teníamos en penúltimo, lo pasa al último como para el cierre de la landing. Nada más es un ajuste de ubicación y lo pasa acá para que preguntas frecuentes sean lo penúltimo que ven y otra vez un cierre invitándolo a...
+
+10:54 - Conference Room (p3a3) - Speaker 1
+Sí.
+
+10:55 - Conference Room (p3a3) - Beto Santander
+Entonces como que hacía sentido que cerráramos con preguntas frecuentes. Prefiero que cerremos otra vez con el remate de, por favor, se parte del total plazo.
+
+11:05 - Conference Room (p3a3) - Speaker 4
+se me ha sentido a mí.
+
+11:07 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, sí me gusta.
+
+11:08 - Conference Room (p3a3) - Beto Santander
+Y pues nada, entonces me llevo estos comentarios, que es pasarlo al aire y presentarte cómo se va a ver esta... Lo que vive aquí adentro y unificar lo que platicamos ahorita.
+
+11:19 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Va, y ya con eso ya estamos. Solo un punto muy importante, justo Anabel hoy me preguntó, por eso ya te pedí el acceso, porque estaba viendo con ella, que ¿cuándo podría quedar? Mañana. Mañana. Ah, perfecto. O sea, ya mañana cerrado, ya no nada más la documentación veremos si tenemos espacio para que acá mis ojos la voy a subir ajá para el landing yo casi que ya lo arco pero mi nombre no es tanto con Tei me acuerdo que Arthur me dijo ve con Arthur si es con Tei porque la landing se la manda se la dieron a Sheila pero sí sí pero no es que la construya de hecho también la vio cuando le presentamos la landing con Arturo pero no sé si vayan a ser ellos o...
+
+ Me dijo Arturo a alguien pero también es de sistemas la niña esta que luego hace los fronts no no ella hace UX pero la que justo no sé si ya no se si lo reporta ella esta Mich no sé si sea Mich la que luego vaya a armar en este especial.
+
+12:31 - Conference Room (p3a3) - Speaker 3
+Oye, en vez que habíamos dicho que tenía que estar dentro de como un botón adicional de Total Play Shop y no como no adentro de una pestaña, ¿sí lo vamos a dejar ahí?
+
+12:43 - Conference Room (p3a3) - Cristina Taboada Acevedo
+No, va a ir, o sea, dentro de Total Play, Total Play, donde está ahorita el de restaurantes, ahí va a ir, en vez de restaurantes, va a ir a Total Play Shop y dentro de Total Play Shop del Marketplace, también va a estar. Con nosotros exactamente este va debería una aquí lo deberíamos de poner hasta acá abajo en el fútbol y sólo para que no se dejen como esos para que ustedes sean felices es importante así de quieres mandar con nosotros le das click y te manda ahí y no sé si en algún momento le metamos algún banner si yo así alguna pliquilla de quieres vender con nosotros pero por lo menos aquí sí o sí tiene que estar en el fútbol de quieres vender con nosotros y en total play total play ok porque me acuerdo que había practicado antes con él y dijo si nosotros somos otra vertical más de negocio que no queremos ocultos no no esa parte o sea en la parte de total play si quieres ahí donde queda total presión eso ya lo ya rafa ya lo revisó con marketing porque eso lo hace marketing no lo hace te lo hace marketing o sea bueno marketing de tona donde va y ellos son los que le dan instrucciones sistemas no nosotros Eso ya está.
+
+ De hecho, ya se pusieron. Ahí está, mira. Ah, eso es el banner, decía, ahí. Aquí lo van a dejar. Aquí vamos a meter un banner aquí. También va a vivir en lo de los planes. También va a vivir acá como las unidades de negocio. Ah, mira, ya la pusieron. Total Play Shop. Creo que lo único que no encuentro es el banner porque les pedimos que lo quitaron.
+
+14:15 - Conference Room (p3a3) - Speaker 1
+Sí, lo que platicamos.
+
+14:16 - Conference Room (p3a3) - Speaker 3
+Pero, entonces, ¿en Total Play Shop va a ir adentro o en la de la pestañita?
+
+14:21 - Conference Room (p3a3) - Cristina Taboada Acevedo
+No, no, no. Esta landing de ¿Quieres vender? Va a ir debería de ir a parte. Ahorita está Total Play Restaurantes, pero debería de ir a parte. ¿Quieres vender en Total Play Shop? Porque este te manda acá, un Total Play Shop.
+
+14:35 - Conference Room (p3a3) - Speaker 2
+¿Tienes que mostrar? Estos son los puntos que me acuerdo que vi con Rafa. Para el acceso de Total Play al Marketplace, ¿no?
+
+14:43 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Entonces, una cosa. Ahora, debería de haber aquí una landing page. ¿Quieres vender en Total Play Shop? O sea, un.
+
+14:50 - Conference Room (p3a3) - Speaker 3
+Pero es donde tienen ellos.
+
+14:52 - Conference Room (p3a3) - Cristina Taboada Acevedo
+¿Dónde lo vayan a poner? Es más bien dicho, Rafa es el que lo va a definir.
+
+14:57 - Conference Room (p3a3) - Speaker 3
+Rafa lo debería de definir, pero si Rafa no va a estar, más bien no me van a preguntar.
+
+15:02 - Conference Room (p3a3) - Jess Tavira
+¿Y dónde lo voy a dejar? Déjame ver eso, porque esos puntos los revisé yo con Rafa. Entonces, si quieres, ahora me llevo en dónde debería de vivir el punto de contacto para... La Atlantic.
+
+15:12 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y los compremos. Pero ahorita, ahorita no importa, ahorita que lo dejen, sí lo tenemos. O sea, el que usamos para restaurantes, en vez de restaurantes, El que dice Total Play Restaurantes es este. Nada más que en vez de ser Total Play Restaurantes, va a ser esta nueva landings. Ahorita, ahoritita, por si te dice, va a sustituir la que tenemos de Restaurantes, la que ellos están haciendo. En lo que ya se ha analizado y lo que sí es que nada más si no lo pusieron para que en el footer de lo que ya entregaron de la SLP, la individua le requiere tener el total precio.
+
+ Esa es como básica la trayectoria de los marketplaces.
+
+15:58 - Conference Room (p3a3) - Jess Tavira
+Sí, de hecho, está en venta con nosotros, vende en total precio. Y como decís, en un putter todavía tiene como espacios interesantes para poner un llamado de acción. O buscamos el espacio que yo llevo para ella. Pero sí.
+
+16:15 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, está perfecto. Ahí está. Ah, bueno, de hecho, sí. Sí, es cierto. Ahorita está. Venden todo en PlayShop.
+
+16:22 - Conference Room (p3a3) - Speaker 3
+Y ese es el que nos falta.
+
+16:25 - Unidentified Speaker
+Exactamente.
+
+16:25 - Conference Room (p3a3) - Speaker 2
+Y esos mismos links, o sea, sí hicimos el cambio de exceder y footer en cuanto a estructura, porque sí hay estructura. Pero los links siguen siendo los mismos, ¿no?
+
+16:36 - Conference Room (p3a3) - Speaker 3
+Sí, porque, mira, ahorita los links nosotros generamos y no los mandan PDF.
+
+16:42 - Conference Room (p3a3) - Speaker 1
+No, ya ahorita te mando aquí. Sí, porque les dijimos, ¿no?, que...
+
+16:48 - Unidentified Speaker
+Sí.
+
+16:49 - Unidentified Speaker
+Vale.
+
+16:49 - Unidentified Speaker
+Saludos.
+
+16:50 - Conference Room (p3a3) - Beto Santander
+Nada, me llevo los ajustes para presentar. Y Ana te lo estaría enseñando. A mediodía yo creo que ya lo tenemos listo.
+
+17:02 - Unidentified Speaker
+Perfecto.
+
+17:02 - Conference Room (p3a3) - Jess Tavira
+Vale. Vale. Y yo nada más quiero validar contigo las landing listas. Y también no sé si vamos a necesitar el voto de Anabelle, yo creo que sí, antes le mandaré todo a Odilia.
+
+17:16 - Conference Room (p3a3) - Speaker 1
+¿De cuál?
+
+17:17 - Conference Room (p3a3) - Speaker 1
+De S.L.P.
+
+17:17 - Conference Room (p3a3) - Speaker 2
+y demás, o tú te haces el voto.
+
+17:20 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Yo le puedo dar, no pasa nada, pero aún así, por ejemplo, como ahorita... Sí, se lo mando a Anabelle, y Anabelle, o sea, el comentario de Anabelle fue, claro, lo demás, tu voto. Y dije, ok. Entonces, por eso es que...
+
+17:35 - Conference Room (p3a3) - Speaker 4
+Ajá.
+
+17:35 - Conference Room (p3a3) - Speaker 4
+No, lo puse así.
+
+17:37 - Conference Room (p3a3) - Speaker 2
+Sí. Bueno. Bueno, pues justo. Ya está. Ay.
+
+17:40 - Conference Room (p3a3) - Speaker 4
+¿Me veo?
+
+17:41 - Conference Room (p3a3) - Speaker 1
+¿Me veo? No. No. Ay, sí, yo seguro estoy compartiendo. O sea, sí estás compartiendo. Porque... Pero no me veo ahí, ¿verdad? No, más bien, yo creo que se ha quedado friseada tu pantalla. A ver, déjame compartir y vuelve a compartir. Como que se trabó.
+
+17:59 - Conference Room (p3a3) - Speaker 2
+¿Ya no quiere trabajar, jefe?
+
+18:01 - Conference Room (p3a3) - Speaker 1
+Sí, aquí es jueves de diciembre.
+
+18:04 - Conference Room (p3a3) - Jess Tavira
+Ah, ya. Ah, justo, Cristina. Nada más para, te voy a checar, es de Store Bench. Aquí sí viene con su breadcrumb, todos los componentes que habíamos, se puede tener un banner, su menú que ya nos ayudó a habilitar ODI, pero ya con espacios como más en orden, ¿no? Y cómo deben de comportarse.
+
+18:27 - Conference Room (p3a3) - Speaker 1
+No, esa idea de tienda.
+
+18:29 - Conference Room (p3a3) - Jess Tavira
+Ah, de tienda también. Yo digo que a ver, ambos, ¿no? Que pueda tener estas grandes cards donde puedo poner, ya sea alguna categoría o campaña que, por lo que quieran, puede posicionar. Aquí todo el espacio para el resto de sus categorías.
+
+18:45 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Oye, el de categorías, nada más para que sepan, como está homologado, va a jalar, no en la misma forma de los cuatro cuadros que tenemos en pero si va a jalar, por ejemplo, si tiene un fondo de color, te lo va a jalar porque es el mismo componente. No, no, digo, si está bien, está bien, nada más es como para que estén enterados.
+
+19:12 - Conference Room (p3a3) - Jess Tavira
+Sí, no, no, eso está perfecto. Entonces, entre más homologuemos esas cosas, Cristina, mejor para que no hagamos ahí una cosa rara. Tenemos este segundo nivel de categorías. Mucho más pequeñitas y todo. Hoy vamos a tener más hero banners. Tenemos este juego de imágenes que lo que vimos es que las tiendas normalmente lo usan como para sus categorías. Aquí están los casos de eso que como les muy, comentábamos, muy dinámicos para que las puedan armar de distintas maneras.
+
+ Ya están en sus versiones responsivas para que no se rompa nada, nada, nada. Después vienen los carroceros que comentabas, ya algunos con estos espacios o de patrocinado o este anuncio que también podemos tener. Tenemos un carrocero de custodios más destacados, un carrocero de más de lo que buscamos, de esa tienda y hoy podemos ofrecer a la tienda este juego como de mosaicos, de sus productos más simplificados, pero con estos juegos y con estas reglas, que si todos solo te dijeran Cristina, tengo 3, ah bueno, lo llenamos con publicidad, pero si tu regla de 5 se cumple, es donde no quedan espacios vacíos, pero cuando son de 3, por ejemplo, podemos jugar incluso con este balón, en distintas disposiciones, como habíamos visto.
+
+ Para que no sea siempre lo mismo. También como regla es, o pueden tener un máximo de dos mosaicos de estos de cinco cards, o un mosaico de tres y un mosaico de cinco para que no se supersature. Pero eso sería como que dijo voy a revivir.
+
+20:55 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y el orden que estás proponiendo, o sea, ya es variable, ¿no? Sí, la fleca amarilla.
+
+21:01 - Conference Room (p3a3) - Jess Tavira
+O sea, yo, ah, sí, entonces, tus componentes, Cristina?
+
+21:05 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Los puedo mover y escuchar.
+
+21:06 - Conference Room (p3a3) - Jess Tavira
+Es que ustedes jueguen como ustedes gusten y manden, ¿no? O sea, nosotros somos totales de componentes.
+
+21:12 - Conference Room (p3a3) - Speaker 1
+Y ya todos los aportes lo tienes. Es correcto.
+
+21:15 - Conference Room (p3a3) - Jess Tavira
+Porque creo que vimos en Amazon, ¿no? Que justo hay una constante de componentes en todas, pero cómo juegan a armarlas ya es...
+
+21:22 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, porque, por ejemplo, normalmente los pones más arriba para que luego te inviten a la compra, pero no todos.
+
+21:29 - Conference Room (p3a3) - Jess Tavira
+Sí, hay quien dice, oye, quiero presumir de mis categorías, primero, ¿no? Como voce, voce es de, oye, tengo toda esta gama de productos y digo, ah, estos son mis productos más destacados. Entonces, es jugar mucho, pero igual todo está en comportamiento ya responsivo. Hay ejemplos llamados en responsivo, tanto en tablet como en mobile, que ya, pues, justo, ¿no? Lo que vemos es que los componentes que estamos proponiendo, pues, ahora sí son a prueba de responsivo y un responsivo no bonito y que siga como respetando mucho esta parte de lo que queremos comunicar que a fin de cuentas es estas páginas son demasiado visuales y eso es atractivo sdp igual ya están los otros carruseles que nos comentabas chris lo que faltaba de también te puede interesar y volver a comprar este botoncillo que hace falta por si querías ver todos los resultados correspondientes a esta categoría tanto de final como aquí este ver más, porque tenemos un usuario que puede o querer ver desde aquí, o hasta que termine el circuito ver todos, entonces estamos ahí cerrados.
+
+ Ya lo vimos y es una práctica que tiene tanto Amazon como MercadoLibre. Ya estandarizamos aquí que no va a ser una caja única de filtros, como hoy está, que es un scroll infinito, sino más bien como que cada tipo de filtro va a tener su cajita para que el usuario, pues, es decir, ahora sí que seleccionando o abriendo las que quieran, ¿no? Aquí como regla es, no voy a tener más de 3 cajas abiertas, el resto se van cerradas y el usuario ya se va abriendo.
+
+ Yo también les estamos dejando reglas en cuanto a marcas y materiales, porque fue lo que detectamos en los distintos marketplaces que no tienen más de 8, ¿no? Entonces, ya más de 8 es ver más marcas o ver más materiales. Y va abriendo o desplegando hacia abajo. En precios vimos que no hay más de cinco rangos de precios, entonces así lo estamos dejando. Y este es un ejemplo, como ya les decía, de nuestro árbol actual de categorías, ¿no?
+
+ Donde está autos como primer nivel, accesorios como segundo nivel, y el resto que lo componen de tercer nivel, ¿vale? Veíamos que, por ejemplo, cosas como, no sé, llantas, ¿no? Que tienen un cuarto o así, pueden jugar con este tipo de para ir entrando a los distintos niveles, como hoy lo hacen en A Y importante también que estamos ahí considerando para esta documentación es que se respeten los colores basados en tu categoría, ¿no?
+
+ Por eso estamos trayendo como tal el evento, para que se cumplen esas reglas del evento. Y, pues, esos son los cambios como relevantes. Y también las versiones, este, ahí, responsivas, de cómo quedarían, qué estarían viendo y demás. Y, pues, vamos, yo soy una persona más responsivo, más friendly con los dispositivos, y no solamente es un Zoom ahí como que hecho raro, ¿no? Y sobre todo ya está muy homologado a la experiencia que vendía, pues, les tratamos de dejar en el Home.
+
+
+
+24:33 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y, por ejemplo, aquí igual, si yo quisiera poner antes de los productos, por ejemplo, los corosales, ¿puedes hacer? Vendido y eso también, ¿no? Sí, sí, sí.
+
+24:43 - Conference Room (p3a3) - Jess Tavira
+O sea, aquella regla que estamos poniendo, Cristina, es que tú puedas jugar con esto, como si fuera un juego.
+
+24:51 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Ajá, te lo armo como quieras con uno de estos componentes.
+
+24:55 - Conference Room (p3a3) - Jess Tavira
+Sí, de hecho, también de este lado, y lo que bajé, que todavía no está terminado, es documentación de cómo te recomiendo yo que los uses, pero te he dado desarrollo y las solicitudes, dame todos estos juegos para que Comercial pueda jugar y no tenga limitantes. Y pues finalmente, El PLP, ¿qué cambia con el CLP? Puede ser mejor número 1, como es una búsqueda muy directa, decirle al usuario cuántos resumitados tenemos, que los pueda ordenar.
+
+ Aquí se limpia un poquito de otras cuestiones de categorías, nada más porque la búsqueda es muy directa. Sí se pinta como el árbol de categorías de acuerdo a lo que haya buscado. Se conservan los filtros y demás. Puedes jugar aquí a insertar. Pero si se lo estamos poniendo después de las cuatro tiras de productos porque queremos que se vuelva una constante donde puedes comenzar a recomendar estos banners.
+
+
+
+25:51 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Justo eso te iba a decir. Sin embargo...
+
+25:53 - Conference Room (p3a3) - Jess Tavira
+Las reglas están buenas. Sin embargo, en principio, si te estamos dejando, pues, promo exclusiva, patrocinado, porque sí lo ocupas en esa PLP. Correcto. Y, pues, igual, ¿no? Al final, si tú quisieras poner Coca-Rosa y demás marcas recomendadas o más de lo que buscas, pero considerar que está demás ahí, ¿no? Lo mejor es jugar con esta opción que tienes, de banner incrustado, llamar bien tu carta de estos dos, que creo que son de los espacios que mejor te van a pagar, porque son de búsqueda de él.
+
+
+
+26:23 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, el otro, digo, sí lo puedes meter, pero está bien porque justo cuando le decíamos a Tei, nos decía, y la regla es a partir de cuándo entraría tu banner, entonces está perfecto.
+
+26:34 - Conference Room (p3a3) - Jess Tavira
+Sí, justo esas reglas son las que está bien. Estamos documentando, Cristina, pero antes te mandaría ya audio de esa documentación. Pues nada más que nos ayudes a, te doy los links exactos, ya para que nos des cómo hice Google.
+
+26:52 - Unidentified Speaker
+¿Vale?
+
+26:53 - Conference Room (p3a3) - Speaker 2
+OK. Y pues ya terminado esto. Y ya te llegué a mí.
+
+26:58 - Jeremy
+¿O no? Sí, sí. Bueno, solo quería. No se ha escuchado.
+
+27:03 - Conference Room (p3a3) - Speaker 1
+Ya, espera, espera.
+
+27:05 - Jeremy
+Hola, hola, ¿me escuchan?
+
+27:08 - Conference Room (p3a3) - Speaker 1
+Espera, espera.
+
+27:09 - Conference Room (p3a3) - Speaker 2
+Es que no te oímos.
+
+27:12 - Conference Room (p3a3) - Speaker 1
+Estás muy bajito acá.
+
+27:14 - Conference Room (p3a3) - Speaker 3
+No, fíjate si no tiene ahí algo.
+
+27:18 - Conference Room (p3a3) - Speaker 4
+Hola, hola, ¿me escuchan?
+
+27:21 - Jeremy
+Sí, te escuchamos.
+
+27:22 - Conference Room (p3a3) - Speaker 1
+Te escuchamos, pero en la sala no.
+
+27:26 - Jeremy
+OK.
+
+27:27 - Conference Room (p3a3) - Speaker 1
+Hola, hola, ¿me escuchan? Sí, ¿viste? Hola, hola. ¿Me escuchan?
+
+27:35 - Unidentified Speaker
+¿Listo?
+
+27:36 - Jeremy
+Sí, ya.
+
+27:37 - Unidentified Speaker
+¿Me escuchan?
+
+27:39 - Conference Room (p3a3) - Speaker 1
+Porque ahora te escuchan hasta en Timbuktu.
+
+27:44 - Conference Room (p3a3) - Speaker 2
+Sentimos el eco de tu voz ahora sí.
+
+27:50 - Conference Room (p3a3) - Speaker 3
+Listo, ahora sí ya.
+
+27:53 - Jeremy
+Bien. ¿Por dónde empezamos? Bueno, estuve revisando el flujo que nos compartió Marilu y hay ligeras variantes del primer flujo. Entonces he estado trabajando con eso, pero yo creo que este ejemplo que les voy a mostrar Muestra bien la intención que nosotros queremos dar.
+
+28:37 - Jeremy
+A ver ahí, ¿pueden ver en pantalla?
+
+28:45 - Conference Room (p3a3) - Speaker 2
+Se está cargando todavía en la pantalla.
+
+28:53 - Conference Room (p3a3) - Speaker 1
+en blanco.
+
+28:55 - Conference Room (p3a3) - Speaker 1
+Se puso modo fantasma.
+
+28:59 - Conference Room (p3a3) - Speaker 1
+Esto viene a la por el reflejo del vidrio.
+
+29:07 - Jeremy
+Sí, justo está haciendo blanco.
+
+29:12 - Conference Room (p3a3) - Speaker 2
+Lo que les propongo es hacerlo desde cero. Empecemos con las ideas.
+
+29:24 - Conference Room (p3a3) - Speaker 2
+¿Quieres que te ayudemos a compartir algo?
+
+29:30 - Conference Room (p3a3) - Speaker 2
+Sí, pero no sé cómo.
+
+29:35 - Jeremy
+Les paso la boda, ¿vale? Ajá, y te seguimos. Pero quiero mostrarles el sitio de... El registro de vendedor de Amazon.
+
+29:51 - Conference Room (p3a3) - Speaker 2
+Ah, ese está muy bonito.
+
+29:55 - Conference Room (p3a3) - Speaker 4
+¿Por qué no intentas apagar tu cámara?
+
+29:59 - Conference Room (p3a3) - Speaker 4
+A ver si...
+
+30:01 - Conference Room (p3a3) - Speaker 4
+eso también.
+
+30:02 - Jeremy
+Muy bien, muy bien.
+
+30:07 - Conference Room (p3a3) - Speaker 2
+O sea, el que ir regresa.
+
+30:10 - Conference Room (p3a3) - Speaker 4
+Sí, si no carga así de plano mejor.
+
+30:14 - Conference Room (p3a3) - Speaker 2
+¿Puede salir mal, no?
+
+30:15 - Unidentified Speaker
+Sí.
+
+30:16 - Unidentified Speaker
+¿Puede salir mal?
+
+30:17 - Conference Room (p3a3) - Speaker 4
+No, seguimos viendo...
+
+30:19 - Conference Room (p3a3) - Speaker 2
+Se produjo un error. Digo, ¿qué sucede?
+
+30:22 - Conference Room (p3a3) - Speaker 3
+Si te da razón, lo podrías compartir tú, ¿no?
+
+30:26 - Conference Room (p3a3) - Speaker 2
+Sí, pero no sé si ya se lo veo, pero ahorita lo compartimos, a ver. ¿Listo? Sí, ahora sí tenemos.
+
+30:50 - Unidentified Speaker
+Ya te ves.
+
+31:01 - Jeremy
+es que ya estamos aterrizando a tres categorías, ¿no? Sí. Es productos, restaurantes, servicios y experiencia, ¿cierto? Sí. Y por ahí mencionó Cristina que hay un landing de restaurantes.
+
+31:24 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Ah, ya existe, sí.
+
+31:28 - Jeremy
+Esa se sustituiría por este landing de Sellers? Correcto. Ok, eso está bueno, porque no sé si lo platicó Beto, pero nuestra intención es que a partir de esta sección del landing comience esta especie de registro del seller o de la persona interesada en colaborar con Total Play. Es más o menos como lo tiene Amazon. Aquí tiene un call to action que te lleva al registro. Te comienza a capturar el correo.
+
+
+
+32:13 - Jeremy
+Pero existe esta otra sección.
+
+32:17 - Jeremy
+Hay tres opciones. El sistema le pregunta al interesado Ya sabes qué vender. No, aún estoy explorando qué vender. Sí, pero aún no vendo en línea. Sí, ya vendo en línea. Entonces me parece que estas tres opciones, la intención del portal es comenzar a perfilar al seller, al tipo, a la persona que quiere colaborar con Amazon. Después explican algunos beneficios. Sobre reforzar la confianza con este testimonio, está padre, y aquí creo que podríamos...
+
+ Tantita, tantita, tantita, tantita pausa.
+
+33:01 - Conference Room (p3a3) - Jess Tavira
+Si quisiéramos hacer eso, Cristina, en algún punto, dijimos, estaría bueno, pero no sabemos si tenemos ese tipo de feedback, de quien hoy en día vive ya en Total Patient Government con nosotros, o si lo puedes obtener, o...
+
+33:20 - Conference Room (p3a3) - Cristina Taboada Acevedo
+si podríamos pedirle a un seller que nos ayude o a un restaurante que nos ayude porque al final pues la relación ya la tenemos entonces nada más sería pedirle o sea si lo quisiéramos si podríamos pedirle a alguien digo ahí el que están poniendo pues es un medio desconocido entonces pues sí sí o sea si lo pueden porque es México como que está muy enfocado sí sí o sea sí sí lo podríamos hacer para cualquiera Y ahorita entrando, lo que me acabo de dar cuenta es que existen estos dos componentes también que informan al usuario.
+
+
+
+34:03 - Jeremy
+Sí, en la opción de Beto también. Entonces, un poquito lo que queremos hacer con el flujo es eso, lo que he estado trabajando es integrando esa especie de perfilamiento desde el landing. Solo quería compartirles esta idea de que a partir del landing va a comenzar esta especie de filtro de perfilamiento del seller. Va a haber un punto en donde, esta es una idea, la sigo refinando, de hecho voy a tener una sesión con el equipo, con el team, para que me dé retroalimentación y llegamos con ustedes y pues ya esté más cimentada, más consolidada esta propuesta.
+
+ Pero nuestra idea es que una vez que el interesado registre su correo electrónico y el sistema lo autentifique por medio del token, entra a una especie de portal, de plataforma, en donde el propio seller va a conocer el estatus de su proceso. Pensamos que es una buena manera de que esté enterado del tiempo que va a tardar en registrarse con TotalPlay. De esa manera estamos proponiendo. También entiendo que el diagrama de Marilu tiene esa misma idea de crear una plataforma donde el seller esté enterándose del estatus.
+
+ También estoy visualizando cómo retener el interés del seller. Desde un primer momento ya va a tener el correo. Entonces, a partir de ahí podríamos generar una especie de campañas de retención para que logre el registro con TotalPay. Eso es lo que quería compartirles, esa idea. No sé qué opinen.
+
+36:23 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Mira, creo que es buena idea porque a nosotros nos da ese conocimiento de cómo vamos a tratar primero en el perfilamiento. Si no es muy buena idea, nos da una idea de cómo vamos a tratar el seller, porque si se trata bien diferente a los sellers que ya saben vender, que ya han ocupado la herramienta, porque son esos sellers que les molesta que estés muy encima de ellos, porque es como, no me quites mi tiempo.
+
+ A ver si es el que no sabe y al revés, se enoja y se asusta si no lo llevas muy de la mano, Entonces, sí, esa me encanta. En cuanto a las campañas de retención, sí, creo que es bueno.
+
+37:13 - Unidentified Speaker
+No sé.
+
+37:14 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Más o menos lo tenemos. O sea, eso veo como algo paralelo. ¿Por qué? Porque al final necesitamos un presupuesto. Y ahorita no hay presupuesto. Entonces, no, lo que sí quiero, No lo deseches, es una buena idea, pero no te centres tanto en eso ahorita.
+
+37:37 - Jeremy
+De hecho, lo que estaba pensando también es la importancia del CRM, ¿no? Ah, sí. El usuario ya va a tener su plataforma. Básicamente el Hunter y todo el equipo de gestión del usuario de TotalPlay ya va a tener toda esa información, ¿no? Va a enterarse de en qué momento está subiendo la documentación, en qué va todo el traqueo, por medio de este portal. Entonces sí va a ser de suma importancia que en paralelo se esté trabajando con él, con el CRM.
+
+
+
+38:12 - Conference Room (p3a3) - Speaker 1
+Correcto, sí.
+
+38:13 - Jeremy
+O sea, el CRM ya nos lo enseñaron, eso ya lo tenemos.
+
+38:18 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Se te cuenta que el portal ahorita lo que ya nos construyeron es que cualquier uso, bueno, de los cinco roles que se solicitaron, que son cinco, ¿no? El sailer es un rol, el comercial es otro rol, consulta es otro rol. Todos van a entrar al mismo portal y en algún punto toda la información viaja al CRM.
+
+38:39 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y el tema es que cuando Ana lo dijo, un poco lo que por eso les pidió a ellos no solamente la landing, lo que Ana le dijo, ay, pues solo es una landing. Pero ya que les explico más a detalle, es que Ana, el portal lo estaban haciendo, que ya en las siguientes versiones ya, porque no nos habían enseñado el CRM, sólo nos habían enseñado el portal, el CRM lo enseñaron en la última sesión, la última que estuvo aquí Alejandro, Ana justo no lo estaba viendo, entonces pidió a ellos que nos ayudaran a hacer un flujo, o sea, de cómo debería de ser ese flujo, que es el que está haciendo Jeremy, no solamente es el landing, sino qué debería de pasar después y cómo debería de pasar después.
+
+ Por eso ellos también lo están haciendo.
+
+39:29 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Pero todo el portal que ya tenemos, ¿ese es el que tendría que en todo caso rediseñar? Algo así. O sea, porque al final ya existe, ya es una herramienta que podemos probar, ya nos dieron la demo y todo. O sea, no podría ser algo nuevo.
+
+39:44 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Bueno, como tal, a mí no me lo han dado.
+
+39:47 - Conference Room (p3a3) - Speaker 3
+Exacto, no lo han dado, pero es algo que ya me sabe.
+
+39:51 - Conference Room (p3a3) - Jess Tavira
+Lo que nos decían es, número uno, y que eso que está haciendo Jeremy, entiendan cómo está la experiencia ahorita, y busquen cómo mejorar, ¿no? Por eso... Y número dos, creo que la promesa era la misma que con el marketplace, o sea, esto es lo que tenemos, ¿Cómo lo mejoramos para que él haga match con esta nueva experiencia que se está proponiendo? Más que como tal decir, oye, bajo este nuevo parámetro, quiero esta experiencia nueva, ¿no?
+
+ Sino más bien hacer esos fixes como le hicimos al...
+
+40:26 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Lo que ya tenemos, ¿no? Eso es importante.
+
+40:29 - Conference Room (p3a3) - Jess Tavira
+Sí, y que se pasen cosas interesantes como lo que se está diciendo. Oye, ¿podemos mover este parámetro? Al principio, y ustedes dicen, sí, sí, más sentido por experiencia, ah, bueno, será algo que nos tenemos que llevar de lado, con quien haya desarrollado y decidido todo este paso, se va a poner en el párrafo que esté racional, ¿no?
+
+40:52 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Justo, o sea, la idea, la idea de esto, es, o sea, ustedes, síganle, digo, al final, por eso Ana se lo pidió a Iván, porque lo que medio vimos, porque aparte, nos dieron a nosotros, ni siquiera podías entrar bien, no te daba el seguimiento, o sea, teníamos un buen de cosas, Ana por eso les pidió, ustedes háganlo, o sea, háganlo de toda la experiencia y cómo debería de funcionar. Ya, ni siquiera lo ha dado a sistemas, yo sé que ya nos lo enseñaron, no lo han liberado, y la verdad es que no sé cuándo lo vayan a liberar.
+
+ Entonces, por eso es que ellos lo están haciendo. Y, pues, la idea es que ustedes síganlo haciendo, o sea, lo único ahí, pues, es eso, que la parte de de retención, dejen un poquito más de lado, pero sí, sí, o sea.
+
+41:36 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Pero entonces, de todo lo que se le ha pedido Sistema, ¿sí se presiona para que nos den una fecha? Porque Alejandro le dijo en la última sesión a Sheila, te vamos a mandar de lo último que necesitamos de todos los feedback que hemos estado teniendo y que nos diga la fecha de entrega.
+
+41:56 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, o sea, Sistema se le sigue presionando. Entonces vamos a decirlo así un poco como en pandemia.
+
+42:05 - Conference Room (p3a3) - Speaker 3
+¿Y ella ya tiene la demo Jeremy?
+
+42:09 - Conference Room (p3a3) - Speaker 1
+Nunca se va a pasar. Porque yo le pedí a Mariana si me pasara a las relaciones.
+
+42:19 - Conference Room (p3a3) - Speaker 3
+Y vamos a buscar la demo también tampoco ya, ¿no?
+
+42:25 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, buscarla. Tal cual es que habíamos dicho para que la pudieran ver ellos un poco más real también tampoco lo han hecho es que es lo que te digo o sea ese es el punto de Ana a mí y me llevé la gritoniza de mi vida por decirle Ana es que si estaba porque me lo enseñaron a ti, enséñamelo y yo tienes razón no está no tengo acceso cómo te lo enseño dijo a ver diles que te den acceso nunca me lo dieron entonces es un no puedes decir está, si a ti nunca te lo han dado.
+
+ O sea, está construido bien bonito en maqueta y dice que avanza, pero tú no sabes si realmente, o sea, qué tan realmente está construido. Porque si ya estuviera todo, no me lo das. Entonces, por eso ese apunto. Pero bueno. Y creo que dijiste un tema importante que es de esto, así como Marketplace, ¿hay algún stigma o algo que pueda ser nuestro Debería de, porque yo creo, y no solo por yo, o sea, no solo por la parte de Joens, por cualquier desarrollo, parte de algo, no desarrollas del aire.
+
+ Así no fue. O sea, hasta el que te compartí de él, por ejemplo, de Ana Ceci, que tuviera mil y un cosas, Partes de algo. O sea, la fuerza tienes que partir de algo. Que ese algo se haya modificado en el vuelo, esa parte. Pero por algún lado tuvieron que haber empezado. ¿Y eso con quién lo podríamos ver? Con sistemas, pero es lo que le solicité, pero que no nos ha pasado.
+
+44:07 - Conference Room (p3a3) - Speaker 2
+Ya me entiendo.
+
+44:08 - Conference Room (p3a3) - Speaker 1
+O sea, no sé si sea Figma, pero de que de algún lado partieron. Sí, sí tiene Figma, porque también me dijo, o sea, ¿sabes qué tal Figma?
+
+44:16 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y yo, ¿cuál Figma? Yo tengo un Figma. Les enseñé mi firma y le dije, pues ese es el firma que a ustedes no les gustó. Nadie nunca le dijo que no nos gustó, más bien que estaba incompleto. Dice, pues ya tenemos otro firma. Entonces le dije, a ver, pásame tu firma entonces, para ver qué tienes.
+
+44:33 - Conference Room (p3a3) - Speaker 1
+Y nunca le gustó. O sea, de que existe, existe. De que.
+
+44:37 - Conference Room (p3a3) - Speaker 2
+¿Puedo volver a solicitarlo?
+
+44:38 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, sí, sin problema. No, y aparte, fue lo que les pedimos. O sea, que ahí sí, tú sigue presionando.
+
+44:44 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Si quieres, en el correo que les mandé, les vuelvo a preguntar cuándo revisamos todas las modificaciones y si nos pueden compartir el Figma y la fecha. O la demo, como quieran.
+
+44:55 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Lo ideal sería el Figma, pero yo, que sea la demo. Porque con esa demo la grabamos y ya ustedes la pueden ver sin problema, o los invitamos y ustedes lo ven. Pero el puesto es ese, o sea, de que hay algo, hay algo.
+
+45:13 - Conference Room (p3a3) - Speaker 4
+No lo usaron pasado, es diferente.
+
+45:15 - Conference Room (p3a3) - Cristina Taboada Acevedo
+por eso por eso a la vez los involucró ustedes porque en su pensar es pues si habrá pero nosotros no tenemos nada entonces de lo que te enseñaron que pudo haber sido una maqueta desarrollada es un desarrollo por un desarrollo de fronte y si nada ha unido realmente entonces porque me dijo de Puede ser, y más ahorita con Ian, el que viene a haber hecho un desarrollo de maqueta, que tú digas, ah, mira, tiene este Periqui, o sea, accionables, y realmente esté construido.
+
+
+
+45:54 - Conference Room (p3a3) - Speaker 2
+Está construido.
+
+45:54 - Conference Room (p3a3) - Speaker 3
+Y el otro día me dijo, César, que, ¿cómo están con la de plazos fijos?
+
+45:59 - Conference Room (p3a3) - Speaker 1
+¿Qué? Ahorita todo es plazos fijos. Nadie es plazos fijos.
+
+46:03 - Conference Room (p3a3) - Speaker 3
+Ahorita me dijo eso. Ahorita lo de hoy es plazos fijos.
+
+46:07 - Conference Room (p3a3) - Speaker 1
+Sí. No te voy a poner a entender.
+
+46:10 - Conference Room (p3a3) - Speaker 4
+A ver, después.
+
+46:11 - Conference Room (p3a3) - Speaker 1
+No, eso no debe ser el círculo acá.
+
+46:14 - Conference Room (p3a3) - Speaker 2
+Es que esa no nos tocó.
+
+46:16 - Conference Room (p3a3) - Speaker 1
+En esa sí, ustedes no, porque no involucraban nada. Experiencia de los dos. Dice Cristina, ¿no?
+
+46:22 - Conference Room (p3a3) - Jess Tavira
+Ahí miren esto. Dicen, oye, Cristina, por ejemplo, esto a nivel visual, ¿ha visto alguna o no lo ha visto? Nada. ¿No? Nada.
+
+46:30 - Conference Room (p3a3) - Cristina Taboada Acevedo
+O sea, más que esto que le enseñaste al landing, sí. Todo lo demás no ha visto. Esta puerta ya no lo ha visto.
+
+46:39 - Conference Room (p3a3) - Speaker 2
+que es esta persona, no tiene acceso ni nada.
+
+46:42 - Conference Room (p3a3) - Cristina Taboada Acevedo
+O sea, Ana, no, ¿verdad? Ella nunca vio el portal de Cellers, solo vio el de afiliación.
+
+46:48 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ana, Ana no ha visto ni siquiera la de afiliación.
+
+46:51 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Ah, porque cuando se... Ah, es que a Barbara sí le dieron el acceso y nunca pudo acceder. Porque supuestamente, ¿ves? Supuestamente se lo liberaron para que lo viera y cuando trató de acceder no puedo.
+
+47:04 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Nos podrían compartir la liga de producción, porque te acuerdas que nos dijeron, ya está en producción.
+
+47:11 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Incluso sí, que te comparten la liga. O sea, producción, cuadro, lo que quieran, nos te comparten la liga para echarle un ojito.
+
+47:22 - Jeremy
+A mí ya me salió otra pregunta, sobre todo para estar alineados. Esta propuesta que nosotros venimos dándoles, si modifica varias cosas en lo que he entregado. Como se dan cuenta, pues el usuario, el interesado en colaborar con DotaPlay, inicia el registro por medio de este formulario.
+
+47:45 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Inicia el registro con su correo.
+
+47:48 - Jeremy
+Ah sí, perdón, desde acá. Aquí captura su correo. Y comienza el flujo capturando toda esta información. Hay un punto donde como les platicaba ayer, se suben sus productos con esta plantilla y hay otra parte donde como que autentifica al usuario y comienza el registro de datos fiscales. Aquí fue donde me quedé en la prueba. Pero nuestra intención es que desde el momento en donde el sistema le brinda el token al al usuario, al interesado.
+
+ A partir de ahí se crea el portal y comienza a subir toda su información. Entonces esto pega en el desarrollo. Lo que platicaba ayer es por qué visión ustedes nos necesitan. Por solamente arreglar algunas funcionalidades. En solo refinar tal vez esta esta experiencia, no hacer modificaciones de alto impacto en el desarrollo, o sí mejorarla para que se pueda concretar este fórum de conversión de los sellers.
+
+ Básicamente, podríamos reestructurar toda la experiencia que les entregó Dev, que es esto, o solamente hacer cambios para salir rápido, digámoslo así.
+
+49:26 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Mira, yo te diría, a ver, no existe como, o sea, sí existe, pero no existe ese portal como tal, porque no lo tenemos, o sea, ya lo construyeron, pero no lo La tenemos. Idea sí sería mejorar la experiencia, o sea, armar la experiencia de cómo debería de ser. Porque aunque ya lo tengan armado, si sí lo llegan a liberar, con lo que tienen armado podemos salir. Entonces, más bien dicho, lo que estaríamos buscando es mejorar esa experiencia.
+
+
+
+50:05 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, conservando todos los elementos.
+
+50:09 - Conference Room (p3a3) - Cristina Taboada Acevedo
+El flujo sí lo pueden modificar. Hay cosas que por cómo funciona internamente, totalmente, no podemos cambiar. O sea, es cierto. Hay tres pasos de tres.
+
+50:22 - Conference Room (p3a3) - Speaker 2
+Mesa de control, gobierno, proveedores.
+
+50:25 - Conference Room (p3a3) - Speaker 1
+Sí.
+
+50:25 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Mesa de control, gobierno, proveedores, contrato y creación de tienda.
+
+50:30 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí. Eso, hay cuatro pasos que no podemos modificar. O sea, esos son. La fuerza tiene que ir en ese orden, que es, de mesa de control primero te valide la información, sí o sí, fiscal, no hay forma en que no. Después, el gobierno de proveedores... Se genera el control. Ah, bueno, sí, con eso de mesa de control se genera el contrato. El gobierno de proveedores te dé el acta dentro del grupo, te da el contrato.
+
+ Y después de eso, la creación de la tienda. O sea, bueno, del seller. Esos cuatro pasitos en ese orden.
+
+51:12 - Jeremy
+En ese orden.
+
+51:13 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Es lo único que sí o sí no se puede modificar.
+
+51:17 - Unidentified Speaker
+Ok.
+
+51:18 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Todo lo demás, lo puedes poner que los productos se vayan al final, al principio, que, este, no sé, que te crees sucursal. No importa.
+
+51:28 - Conference Room (p3a3) - Odilia Gomez Vasquez
+El orden de queda de alta, los datos de comercial fiscal o representante legal, en el momento en que va a cargar sus documentos, pero obviamente todo tiene que suceder antes de que le llegue a mesa de control.
+
+51:45 - Conference Room (p3a3) - Cristina Taboada Acevedo
+¿Cómo pidan información o no pasa nada? ¿Dónde pidan cierta información tampoco pasa nada? Lo único que si no puede cambiar es que si lo quieres ir viendo en de mesa va el contrato, y en paralelo la creación de acreedor con gobierno de proveedores. Después de eso, ya puedes crear la tienda, subir productos, lo que quieras. Antes de esos pasos no puedes crear nada. Entonces, es lo único que sí no podemos modificar.
+
+
+
+52:26 - Conference Room (p3a3) - Speaker 1
+Ok, ok, ok.
+
+52:28 - Jeremy
+Perdón, perdón Jeremy.
+
+52:29 - Conference Room (p3a3) - Jess Tavira
+Y hay como ese odio, o sea, si nosotros vemos que los campos de estructura mejor de X, Y, Z manera, es súper válido. Se vale. Mientras esos pasos queden intactos por esa dependencia que tienen.
+
+52:46 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Exactamente. Perdón Jeremy, ¿vale?
+
+52:48 - Conference Room (p3a3) - Speaker 1
+Sí, una pregunta.
+
+52:49 - Jeremy
+¿Sabrán el dato de en qué momento, en su experiencia, no? Gestionando los sellers. ¿Sabrán en qué momento hay un break? ¿Se rompe? Sí. ¿En qué momento? En la firma del contrato.
+
+53:06 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Es donde más se nos quiebra. ¿Por qué? Porque la firma del contrato, como no todo el mundo acepta todas las cláusulas, los que son muy chiquitos son los fáciles. Casi casi nivel del contrato, la comisión, ya lo firma y lo que sea. Los que son más grandes, el contrato es nuestro punto de quiebra siempre, así de ley, porque no aceptan todas las cláusulas. Entonces se nos llegan a quedar muchísimos sellers en la firma de contrato y algunos, ahí les va, algunos son todavía más grandes, nos piden que les vayamos aunque no tengan los datos llenos, quieren el contrato para irlo validando.
+
+ Ahí, en el momento en que se los compartimos y empiezan a hacer preguntas, igual se nos quiebra, porque ya ven que ciertas cláusulas nosotros no las vamos a modificar, y la documentación ya ni siquiera la terminan de compartir, porque ya no lo van a firmar. Entonces, sí o sí, si firman el contrato, es muy raro que no se terminen de subir. Se pueden tardar. La otra donde se nos han llegado a tardar hasta un año es en la carga de productos.
+
+ Porque no tienen toda la información como deben, no tienen fotos, ese es el otro. Pero es raro que aunque sea un año después no se suban. Solo se puede llegar a tardar mucho en el proceso de carga de productos o carga de menú.
+
+54:48 - Unidentified Speaker
+Ok.
+
+54:49 - Jeremy
+Otra pregunta. En esta primer salida, ¿qué tipo de sellers ustedes estarían priorizando?
+
+54:56 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Mira, la verdad es que para el registro automático, la mayoría son sellers medianos. Sellers que venden casi en todos los marketplaces o que en vrapididi, que son los que ya conocen como este tipo de modelo de negocio, y que solo quieren un canal más. Entonces, son como los más, entre comillas, sencillos. Por este medio, las marcas muy grandes normalmente, ellas nunca se suben por un link. Tú las buscas, y todo es personal.
+
+ Y quien hace esta carga, este flujo, hace el mismo comercial. Entonces, pues ellos se aguantan y ellos siguen todo el proceso. No importa cómo, qué tan complejo se lo pongan, lo van a hacer. Pero por el link, yo te diría son como los medianitos. O sea, si hablas de restaurantes, son esos restaurantes que tal vez tienen una, dos, hasta cinco sucursales que son fuertes localmente o que tienen una sucursal pero muy conocida.
+
+ Ese tipo de restaurantes son los que más llegarían por aquí. Y en cuanto a marketplaces, son casi puro distribuidor, que ya venden casi en todos los marketplaces.
+
+56:26 - Jeremy
+OK. Y estos mismos sellers medianos, llamémoslo así, se rompen en este punto de firma de contrato?
+
+56:35 - Conference Room (p3a3) - Cristina Taboada Acevedo
+No, no, no, porque ya te digo, son normalmente aquellos que ni leen y solo ven la comisión y ya, o sea, solamente ven ¿cuánto me vas a cobrar? Ok, estoy de acuerdo y ya lo firman, porque de hecho te aceptan. Nosotros no, realmente, sobre todo más para shop, bueno, para producto, no tenemos una comisión fija. Nuestro modelo no es una comisión fija, es una comisión por categoría. Los que te aceptan una comisión fija son normalmente esos, que ya venden en todos lados, son medianos y nada más están viendo qué tan diferente le cobras tú versus Amazon versus no sé qué.
+
+ Son los mismos que se van a subir aquí. Entonces, ¿qué se son muy difíciles.
+
+57:23 - Jeremy
+En la captura de información, ¿ustedes qué priorizarían? ¿Qué nosotros tendríamos que poner foco para que sea lo más amigable posible y que sea lo más ágil posible? ¿En qué punto Yo te diría hay dos puntos, hay dos como tiempos.
+
+57:52 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Uno es el fiscal, el fiscal es detalle porque si no está bien capturada la información nunca va a pasar el CELG. Mesa de control si se pone bien pesado para dejar pasar a un CELG porque tiene que venirse información idéntica a su información a la hoja, vamos a decirlo así. O sea, si en la cédula le falta un acento de lo que él capturó, no lo deja pasar. O sea, si es hiper estricto. Entonces esa, sobre todo, porque si no, no vas a poder pasar.
+
+ Entonces sí tenemos que ser muy claros con los mensajes, cómo lo debe de llenar, si es con mayúsculas, minúsculas, con acentos y no todo eso, ahí es, yo creo que es la más específica de Torres. Y la siguiente son los datos de las sucursales, porque sobre todo la dirección y las coordenadas, bueno, la dirección, perdón, porque si no está bien capturada la dirección, todos los pedidos se crean mal, porque no los conectan en el lugar correcto.
+
+ Entonces, esa No es que sea crucial, pero sí es bastante delicadita para nosotros operativamente. Pero así, fiscal. La fiscal es la que... La más pesada. Sí. Sean lo más detallados posible, que les pongan ejemplos, todo, de cómo se debe de llenar.
+
+59:28 - Unidentified Speaker
+Ok.
+
+59:29 - Jeremy
+Que ahí, lo que estoy entendiendo es que se está solicitando la constancia de situación fiscal, ¿no?
+
+59:37 - Unidentified Speaker
+Correcto.
+
+59:38 - Jeremy
+¿Podríamos automatizar y que a partir de ahí se vaya capturando de manera automática algunos campos?
+
+59:46 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Justo, justo estaba, ya lo habíamos pedido porque la constancia de situación fiscal traía un QR que te jala toda la información. Nos dijeron que no se podía, luego dijeron que sí, Entonces, lo único que les pedí a ellos que me enseñaron, y en teoría sí lo hicieron, es dejar ciertos campos no para escritura, sino para selección. Por ejemplo, tu tipo de régimen fiscal tiene un desplegable, para que no me vayan a poner los datos mal.
+
+ El uso de ese FDI también es un desplegable. Por ejemplo, les pedí que cuando escriban en automático, todo se vaya a mayúsculas, porque La razón social se captura en mayúsculas, aunque tenga salidos, pero se captura en mayúsculas. Luego, por ejemplo, les pedí que aunque el seller ponga la determinante de la razón social cuando es personal moral, determinantes SADCB, RCDCB y ese tipo de cosas, la quite.
+
+ Yo le mandé un listado, yo tengo un listado de todas las determinantes que existen en México, Yo lo que hice a sistemas fue, yo te lo paso, si ves alguno de estos, quítalo en automático. ¿Por qué? Porque para el SAT, si tú capturas con eso, el SAT ya lo tiene por atrás. Tú mandas tu razón social, ahora te cuenta TotalPlayz, TotalPlayz y ADS-B. El SAT, tú meter el RFC y meter TotalPlayz, Por atrás, ya saben que es SADSB.
+
+ Si yo lo capturo, lo que hace el SAT es poner TOTALPLAY SADSB, SADSB. Y entonces manda error. Se debe de capturar sin la determinante. Entonces, ese tipo de reglajes de la espaciosistemas para que me ayudara a quitárselo, aunque el seller lo escriba, no lo capture. Para irle quitando... Errores. Errores manuales. Sabiendo que no puede jalar el cfd, que sería lo ideal. No sé si eso puede ayudar. O sea, es de lo que más podemos hacer.
+
+
+
+1:02:09 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y sobre todo era para contrastar, porque puede haber por error cargar un documento que realmente no querían cargar y nosotros ya lo jalamos, cuando realmente es otro, no es el que quieren poner. Entonces, es de alguna manera contrastar la información de lo que capturas y lo que subes para saber qué quieres, ¿no?
+
+1:02:28 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí. Y también, por ejemplo, en la dirección les pedí que lo primero que puedan capturarse al código postal, porque el código postal en automático te va a traer colonia, te va a traer la alcaldía o el municipio, el estado. O sea, más o menos, trae la alcaldía, municipio y el estado y la selección de colonias que pertenecen a ese código postal. Y lo único que ellos van a capturar manual es la calle, número interior si es que existiera.
+
+ Entonces, fue como mi única protección. No, sí. Antierrores. Antierrores que hay. Ahí está.
+
+1:03:07 - Conference Room (p3a3) - Speaker 2
+Está bien pensado.
+
+1:03:09 - Jeremy
+Pero todas esas sugerencias estarían implementadas en este flujo que está actualmente en desarrollo?
+
+1:03:18 - Unidentified Speaker
+Ajá, correcto.
+
+1:03:21 - Unidentified Speaker
+Correcto.
+
+1:03:22 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Más bien hay que validar que estén ejecutadas. Exactamente. Y también hay validaciones de si eres persona física no te va a mostrar ciertos regímenes fiscales que solo le pertenecen a morales o viceversa.
+
+1:03:49 - Conference Room (p3a3) - Speaker 2
+Hay muchos errores.
+
+1:03:50 - Conference Room (p3a3) - Cristina Taboada Acevedo
+¿Las tienes documentadas, tú crees? No sé si las documentamos todas, ¿verdad?
+
+1:03:55 - Conference Room (p3a3) - Speaker 3
+¿Qué tenías?
+
+1:03:56 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Por ejemplo, lo del moral y física, de que cuando eres persona moral solo te aplica estos regímenes fiscales. La mandé por correo gratis. Sí, lo tenés. Sí.
+
+1:04:07 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Todo lo tenés. La mayoría de las incidencias que se pidieron sí están documentadas. Unas que tú mandaste y otras que yo ¿Crees que no las pongo?
+
+1:04:17 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Bueno, ¿se las vas a compartir?
+
+1:04:20 - Conference Room (p3a3) - Speaker 2
+Sí.
+
+1:04:20 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y si ustedes en todo esto que están haciendo, pues, ven más. Sí, te las ojo.
+
+1:04:27 - Conference Room (p3a3) - Speaker 4
+Sí, por favor, porque...
+
+1:04:28 - Conference Room (p3a3) - Speaker 1
+De verdad, lo trate de dejar que...
+
+1:04:31 - Conference Room (p3a3) - Jess Tavira
+Y yo creo que el día de hoy mi reto va a ser no solo que estén implementadas, ¿no? Sino justo cosillas, no sé, de tipo tool tips o mini tutoriales, o cuestiones de ese tipo, que le ayudan a los usuarios a ver qué onda con ese paso, creo que van a sumar bastante valor en lo que mejoremos esa experiencia.
+
+1:05:00 - Conference Room (p3a3) - Speaker 3
+¿Cuál es tu código preferido? Me parece el de...
+
+1:05:05 - Conference Room (p3a3) - Speaker 2
+Es que yo no soy de Montpellier. ¿Cómo?
+
+1:05:09 - Conference Room (p3a3) - Speaker 1
+José Montpellier.
+
+1:05:12 - Conference Room (p3a3) - Speaker 2
+Mira, te voy a copiar a, bueno, ¿qué te parece?
+
+1:05:20 - Conference Room (p3a3) - Speaker 3
+Sobre la cadena de correos que les voy a mandar a Irene.
+
+1:05:29 - Unidentified Speaker
+Sí.
+
+1:05:30 - Jeremy
+Una última pregunta.
+
+1:05:32 - Jeremy
+Este celular mediano que mencionan, ¿es común que tenga, Bueno, ¿tenga un integrador tecnológico? Sí.
+
+1:05:43 - Conference Room (p3a3) - Speaker 1
+No, a ver.
+
+1:05:45 - Conference Room (p3a3) - Speaker 2
+No es inmediato, grande más bien.
+
+1:05:48 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Pues más o menos, es que no es, te diría 50-50. En shop no tanto, muchos no tienen integrador, de hecho la mayoría no tiene integrador porque es más caro. En restaurantes es efecto más común.
+
+1:06:06 - Unidentified Speaker
+Ok.
+
+1:06:07 - Unidentified Speaker
+Porque es más sencillo de administrar.
+
+1:06:10 - Conference Room (p3a3) - Cristina Taboada Acevedo
+En shop no tanto. Entonces, sí es común, o sea, sí existe, pero no es tan común en shop.
+
+1:06:20 - Jeremy
+En restaurante sí. Ok. ¿Podríamos decir que todos los sellers están relacionados con el concepto integrador tecnológico?
+
+1:06:29 - Conference Room (p3a3) - Speaker 2
+Sí.
+
+1:06:30 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Bueno, no sé si Bueno, sí, sí, o sea, no sé si tecnológico, pero sí integrador. Integrador, ok. Sí, sí, sí, si le preguntas qué integrador, pues sí. Sí, los muy chiquitos no creo, pero los medianos sí.
+
+1:06:52 - Jeremy
+Ok, ok, bien. Pues, en mi parte eran las preguntas. Como ven, pues hay un avance en la diagramación. Mañana tengo presentación con los chicos para que me den retro con toda esta información que ya nos acaban de dar. A lo mejor se me fuera algo. Pues yo les propondría la siguiente semana ya tener una sesión con ustedes, presentarles el diagrama. No sé si el diagrama tenga ¿Podríamos ya, con base a ese diagrama, comenzar a hacer Y-Frames o ya algún prototipo?
+
+
+
+1:07:38 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Mira, el diagrama que tienes, que es el que trae Marilú, a ver, si tú lo quieres cada uno, ya lo pueden ir trabajando. No necesitan validarlo con alguien. O sea, de cómo está el diagrama, vamos. Si le cambias el flujo, si le quieres modificar el flujo, sería, o sea, con nosotros mismos. Nada más para que no haya algo que vaya a ser demasiado ruido. Pero si tal cual tú quieres ir trabajando ya los Warframe de cada cuadro, por decirlo así, lo puedes hacer.
+
+ De cada paso lo puedes hacer ya sin problema.
+
+1:08:24 - Unidentified Speaker
+Ok.
+
+1:08:25 - Conference Room (p3a3) - Jess Tavira
+Yo creo que aquí, como dices, Shigami, los pasos, con todo este retro que ya tenemos y lo que has visto en mejoras, sería, como dices, número uno, internamente entender cómo queda ese flujo, va a ayudar en efecto con el equipo para que digamos, ah, sí, ya los pasos me hacen sentido, y con esos pasos ya nos vamos primero a Y-Frames, incluso ya con las cositas que tienes ahí como de notas de mejora de experiencia y eso, y ya que como que esos Y-Frames hagan sentido con el diagrama, pues ya sería como vestir la experiencia como tal, ¿no?
+
+ Porque ahorita igual también usé muy distinto a Marketplace, usé muy distinto a Landing, entonces hay que encontrar cómo, pues se hablen entre ellas, ¿no? Una identidad que conecte con todo.
+
+1:09:19 - Jeremy
+Pero creo que ese sería un espacio chévere. Va, bien.
+
+1:09:23 - Unidentified Speaker
+De acuerdo.
+
+1:09:24 - Unidentified Speaker
+Sí.
+
+1:09:24 - Conference Room (p3a3) - Jess Tavira
+Entonces, de nuestro lado, Cristina, está... Jeremy se lleva este diagrama para que lo veamos de manera interna, y te lo compartamos a brevedad para que nos den el bobo. Beto se lleva lo de Dani, y yo también les quiero enseñar.
+
+1:09:42 - Conference Room (p3a3) - Odilia Gomez Vasquez
+nos faltaría de más cómo se llama de las páginas que también no sé si a retro ya para darle documento y ver a la documentación ahora de los que me enseñaste si ya ya nos vamos ok perfecto entonces es así ya y nada más de las ya algunos lo aplicaron y otros no, pero nosotras Mariana contestó, no cambiaremos diseño, agréguenlo en sus historias. No cambiaremos diseño, agréguenlo en sus historias. Sí, pero es una incidencia que se levantó sobre esta parte que queríamos que quitaran aquí, el de Ola, identifícate que es donde estuviera afuera y el enlaceado que tienen porque que dificultaba, ya hicieron una parte, pero la otra parte dice que no lo van a hacer.
+
+
+
+1:10:41 - Conference Room (p3a3) - Beto Santander
+¿Y qué no van a hacer? A ver, yo la documenté esa, pedí que quitaran lo del inicio de sesión.
+
+1:10:47 - Conference Room (p3a3) - Speaker 1
+Eso ya.
+
+1:10:48 - Conference Room (p3a3) - Beto Santander
+Que quieran el touch. Eso ya. Que la opacidad la mejoraran para accesibilidad.
+
+1:10:52 - Conference Room (p3a3) - Beto Santander
+Es lo que falta.
+
+1:10:53 - Conference Room (p3a3) - Speaker 3
+Ajá.
+
+1:10:53 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Oye, ¿esa es lo que no van a hacer?
+
+1:10:56 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Dice que no, que lo meten en la historia.
+
+1:10:59 - Conference Room (p3a3) - Beto Santander
+A ver, por lo que yo estoy viendo, así funciona. Ya nada más hay que revisar.
+
+1:11:04 - Conference Room (p3a3) - Jess Tavira
+accesibilidad me lo llevo y ver si eso no pasa y si o sea que te digan que lo cambies en la historia pero ese tipo de detalles chris justo sean o se documentaron o nos hicieron mucho ruido porque no pasa accesibilidad entonces creo que hay un argumento más que decir puedo entenderte que si es diseño porque en efecto es diseño pero si necesitamos el cambio porque eso nos pega en performance, en posicionamiento, o sea, no es un capricho.
+
+
+
+1:11:35 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, más bien dicho, la respuesta de Mariana es de, oye Mariana, es que traemos, o sea, se hizo un estudio de accesibilidad, o sea, de lectura, y el problema es que no se lee correctamente, o sea, dificulta la lectura, por eso estamos pidiendo que le aumenten la opacidad.
+
+1:11:58 - Conference Room (p3a3) - Jess Tavira
+muchos por accesibilidad mucho es porque no se lee y últimamente es una prueba de accesibilidad entre paréntesis contraste y que aumenten la opacidad, ¿no?
+
+1:12:35 - Conference Room (p3a3) - Speaker 1
+Mejora.
+
+1:12:37 - Conference Room (p3a3) - Speaker 1
+Mejora la lectura.
+
+1:12:43 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Mejora la lectura y ¿Dijiste otra cosa?
+
+1:12:56 - Conference Room (p3a3) - Jess Tavira
+En lo corregido es algo que nos va a pegar en performance y posicionamiento orgánico, por la calificación que nos otorgue Google, simplemente.
+
+1:13:12 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Corregido es algo que nos va a pegar en performance y posicionamiento orgánico, ¿no? Adiós, a Google nos va a condenar.
+
+1:13:25 - Conference Room (p3a3) - Jess Tavira
+Oye, Odilia, creo que abajo también ese comentario tiene que ver con el estilo del dragware.
+
+1:13:33 - Jeremy
+Ahí mencionan algo de glass. O no sé si tenga que ver con el hilo.
+
+1:13:41 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, este tiene que ver con el hilo. Se puso aquí eso que el dragware.
+
+1:13:49 - Conference Room (p3a3) - Odilia Gomez Vasquez
+El contraste y el efecto glass dificultan la lectura. Y aquí se puso algo de drawing.
+
+1:13:56 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Aquí, la persona de percibir y decir el contraste del drawing. Pero eso ya está, ¿no?
+
+1:14:02 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Integrando el surgidor y alineado con el contenido y diseño del premotivo.
+
+1:14:07 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Sí, eso sí, nada más sería, lo único que falta es eso, ¿no?
+
+1:14:12 - Conference Room (p3a3) - Speaker 2
+Sí, con el diseño. Pues, entonces, nos van a regresar el pelo y Sí, sí.
+
+1:14:18 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No, pero eso es la mentira y la historia de eso. Es que esta les pega porque les están metiendo como una incidencia.
+
+1:14:32 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Y nos están rebotando las incidencias. Entonces es... Sería el único... El Drawer se llama, ¿no? Drawer. Ya lo vemos bien, ¿no?
+
+1:14:44 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí. Y ya cualquier otro ya ya nada más mañana y pues entonces ya tendrías como medio día todo y ya para decir que ya ven que me están documentando y así le ponen para que intenté poder administrar música que no es malo que más o menos y que más ya les puse y ya No, solo eso. Apenas lo está revisando Leo y Leo me los está mandando a mí porque les ponen así... Insinuidades y respuestas de este tipo.
+
+
+
+1:15:49 - Conference Room (p3a3) - Cristina Taboada Acevedo
+Yo creo que también fue porque le escribí directo a Adair. Pero como Adair no es como César. César sí, porque César sí me... A mí me dice un... O sea, yo le pregunto y me ayuda con cosas. Y Adair nada más me dijo, ¿de qué hablas? Y yo, ¿de esto? Y dice, ¡ah, de lo que me mandaron! Sí, y ya lo he contestado.
+
+1:16:12 - Conference Room (p3a3) - Speaker 3
+A ver si lo tienes más controlado.
+
+1:16:17 - Conference Room (p3a3) - Speaker 1
+Pues entonces así hacemos.
+
+1:16:19 - Conference Room (p3a3) - Speaker 1
+Gracias, gracias. Gracias a ustedes.
+
+1:16:23 - Conference Room (p3a3) - Speaker 3
+Tengan un buen día.
+
+1:16:25 - Jeremy
+Adiós.

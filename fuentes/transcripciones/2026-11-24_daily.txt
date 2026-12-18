@@ -1,0 +1,448 @@
+Daily
+Tue, Nov 24, 2026
+
+0:01 - Jorge Hashley Castillo Perez
+Hola, Jorge. Buenas tardes. Hola, buenas tardes.
+
+0:05 - Jose Alberto Montoya Santander
+Hola, Jeremy.
+
+0:06 - Alan Jeremy Jasso Vargas
+Hola, ¿qué tal?
+
+0:07 - Alan Jeremy Jasso Vargas
+Ya no nos falta Jessica.
+
+0:10 - Jorge Hashley Castillo Perez
+Sí, sí. Me imagino que la autoridad que me comentó ayer, Jessica, te sale nada con lo que hemos estado revisando hoy, ¿no?
+
+0:22 - Jose Alberto Montoya Santander
+Perdón, no te escuché yo bien, Jorge. A ver, ¿ahí me escuchan mejor?
+
+0:29 - Jorge Hashley Castillo Perez
+Sí, sí, sí. Ahora, me imagino que lo que ayer mencionó Jessica sobre nuevas prioridades es lo que ha estado en revisión durante la mañana.
+
+0:40 - Jose Alberto Montoya Santander
+Correcto? Sí. Que a ver, esa petición salió Bomberazo seis y media de la noche. Yo fui quien vio las instrucciones para lo que se debía de haber presentado hoy.
+
+0:53 - Jorge Hashley Castillo Perez
+Va, ok. Y este es alguien ¿Quién te lo mandó? ¿Cómo es el canal? ¿Quién te manda esa solicitud? ¿Cómo es el canal? Rafa me escribió por WhatsApp.
+
+1:03 - Jose Alberto Montoya Santander
+Me preguntó tal cual. Oye, ¿tú andas en oficina? Dije que sí. Y me dice, oye, ¿puedes venir a la oficina de Annabelle? Necesitamos que nos ayudes con un problema. Y pues ya, me lancé para allá.
+
+1:15 - Jorge Hashley Castillo Perez
+No hubo como un proceso. No. Ah, ya. OK. Este, pues nada más esperamos a leer lo escribo. Entonces este es un pedazo, pero son seis y media y es lo que presentaste ahorita como 9 y media con.
+
+1:42 - Jose Alberto Montoya Santander
+Sí, pero ayer se mencionaron mucho cosas de las que en sesión nueve y media de la mañana me buscaron para ver lo que había armado. Presenté tal cual lo que se había platicado en sesión, pero pues que no entendí al parecer la solicitud. O sea, fue para atrás, se molestó conmigo y entramos hacia la sesión. O sea, no hubo nada bien planeado, nada con un proceso de entendimiento. O sea, nada más fue en 15 minutos.
+
+ Entiéndeme lo que necesito. Entendí. Tomé nota de todo porque ya, o sea, ya me ha pasado que por no tomar nota se me va algo y con un detallito es suficiente para que no cumpla, ¿sabes? Entonces, yo me llevé todas las anotaciones, me junté con Jessica para que me ayudara a revisar este tema.
+
+2:33 - Jose Alberto Montoya Santander
+Entre Jessica y yo levantamos la propuesta y, pues, que no entendimos el requerimiento.
+
+2:38 - Jorge Hashley Castillo Perez
+Ya sí, justo no tenía ese contexto hacia atrás. Cuando me avisó Jessica que había nuevas posibilidades, fue... A ver...
+
+2:50 - Jessica Tavira
+Nisto, una disculpa, se reinició el señor Windows, pero ya estoy por aquí.
+
+3:01 - Jorge Hashley Castillo Perez
+Hola, Jessica.
+
+3:03 - Jorge Hashley Castillo Perez
+Va buenísimo. Estaba platicando con Beto y Jamie, Bueno, recapitulando cómo salió la solicitud de ayer, como revisando en tiempo para ver justo cómo había sido el proceso, entiendo que fue un buen pedazo y que lo empezaron a abordar casi sobre las 7, ¿no?
+
+3:26 - Unidentified Speaker
+Así es.
+
+3:27 - Jorge Hashley Castillo Perez
+Bueno, OK. Sí, pues ahorita hice también como un corte con Alex de lo que sucedió en la mañana y sobre todo para entender cuál es la priorización, ¿no? Ahorita, pues, justamente sería el portal de e-commerce. O sea, aunque verbalmente se haya manifestado lo de la aplicación, pues, realmente en cuanto a ejecución, pues, no hay actualizaciones. Entonces, pues, vayamos por esa línea. Entonces, pues, justo esta parte de la comprensión de los ¿Está reservado, verdad?
+
+ Sí. Disculpa. ¿Listo? ¿Jessica? Sí, creo que ahí antes, sí, así me gustaría que sumamos algo bien importante y es También, ¿cómo llegan las solicitudes?
+
+4:47 - Jessica Tavira
+¿No? ¿De cara a dónde? Porque la realidad es que es muy fácil que justo, ¿no? Busquen a Beto, busquen a Jessica y que a lo mejor ustedes, tanto tú como Alex, ni visibilidad tienen, ¿no? Realmente de qué está pasando o demás. Entonces, creo que sí sería también bueno ahí con Alex, pues pedirle de favor, ¿no? Que comience a ser y hincapié en ese proceso. Digo, entiendo que al final, pues, ¿te acuerdas?
+
+ Entonces nuestro cliente, pues sí, es este, claramente, ¿no? Comercial de hallado de Chris, este, Rafa de hallado de datos y demás. Pero creo que sí va a ser bien importante, pues, comenzar a poner ese orden, ¿no? Porque creo que algo que hoy vi en las sesiones, no tenemos orden realmente, en ningún lugar, ¿no? Tanto ellos de hallado de TI tienen un proceso muy raro y recibe X y recibe Y, X y nosotros estamos cayendo en esa misma línea, ¿no?
+
+ Entonces, comenzar a hacer ese, pues, esa cuestión, ¿no? De que, de verdad, esas solicitudes, este, igual a lo mejor el punto de contacto inicial eres tú como nuestro product owner de la célula, ¿no? Y que vamos, ¿no? Que tú también, y de ese lado, pues, tú nos ayudes a bajarlo, a entender bien la solicitud y demás. Porque creo que también hay un tema bien interesante que, y ya nos ha pasado, no es la primera vez que nos pasa, que parece que la solicitud es una, cuando realmente es otra.
+
+ O se cambia. Y creo que eso tampoco está muy, muy padre en el sentido de cualquiera de nosotros puede aguantar los regaños de cualquier manera y las veces que sean necesarias. Es chamba, ¿no? Pero creo que lo que más pasa en estos casos es que aparte del retrabajo, por esa falta de querida, por esa falta de visibilidad, y por esa cuestión de simple y sencillamente saltarnos el proceso, ¿no? Porque aunque sea un bomberazo, creo que lo correcto hubiera sido llegar contigo.
+
+ Oye, Jorge, tú que estás a cargo de Acelda, necesitamos que hagan esto los chicos. Sea marketplace, sea seller, sea aplicación, pero que pases el litro por ti.
+
+7:02 - Jessica Tavira
+¿Me explico?
+
+7:03 - Jorge Hashley Castillo Perez
+Sí, claro, y canalizar para no priorizarlo, ¿no?
+
+7:07 - Jessica Tavira
+Sí, y tú también, honestamente, decirnos, ¿no? ¿Saben qué, chicos? Pues sí, llegó ahorita, pero no sé, lo quieren hacerse mañana. ¿Cómo le hacemos?
+
+7:19 - Jorge Hashley Castillo Perez
+¿Cómo sumamos esfuerzos? ¿No? Claro. Este, sí, no, o sea, realmente, o sea, el tiempo estaba muy limitado. O sea, justo tuve impresión como de que había hecho falta más discovery o así, pero pues creo que el tiempo no.
+
+7:38 - Jessica Tavira
+Y ojo, haciéndote un poquito más de, anota más contexto, toda esta cuestión de ICYP está muy aterrizada, está muy descubierta, está muy empapada de Benchmark, porque están ahí las cosas ¿No? De hecho, la estructura que ayer pudo mostrar Beto, es una estructura justamente que fue distintos niveles de. Y que nosotros en cualquier momento podemos vestirla. Pero si vemos desde el punto, la solicitud que abordan a Beto de un momento es oye, en el buscador pasa esto con zapatos y demás.
+
+ En qué punto es el punto de oye, queremos entender la navegabilidad de las categorías. Básate en el árbol y básate en las tres más vendidas. Claro. Porque igual a este punto yo también te puedo decir Número uno, tenemos ese árbol de categorías, lo tenemos muy bien ubicado, lo tenemos muy digerido, ¿no? En el sentido de lo tenemos de distintas maneras, ¿no? Lo tenemos como lo maneja Chris, lo tenemos como lo maneja Data, que se ha dicho Samara, o sea, está.
+
+ Tenemos información para vestir con Data real esas páginas y decirte, a lo mejor autos que tiene cinco niveles se tiene que comportar y así se va a ver y ACDP en distintos casos. Pero también creo que es eso y lo que te digo la importancia de tener uno ese filtro y dos a lo mejor justo ese protocolo presente desde un principio que entienda o aterriza mejor la necesidad para que nosotros desde diseño y desde las buenas prácticas de producto y desde todo el tiempo que invertimos Jorge porque esa es una realidad tenemos un tiempo en entender cómo se maneja desde los e-commerce a este paso a paso de iPhone L para poderles dar el ejemplo que necesiten.
+
+
+
+9:34 - Jorge Hashley Castillo Perez
+Entonces, a ver, un paréntesis. Respecto a lo que ayer le solicitaron y lo que hoy se evaluó, los criterios no fueron verbalizados ayer. No, no coinciden. Incluyendo la vinculación con el árbol y con las categorizaciones y los niveles de profundidad, ¿no? Justo nos faltan algunas categorías, un segundo nivel, como que pasamos directamente al tercero, y en algunos casos falta un cuarto, o los que sean necesarios, ¿No?
+
+ Sí. Son las pantallas que hay que generar entre hoy y mañana.
+
+10:07 - Unidentified Speaker
+Sí.
+
+10:07 - Jorge Hashley Castillo Perez
+Eso es lo reunión de la mañana ya lo tienen más claro de cómo, de cómo abordar.
+
+10:13 - Jessica Tavira
+Sí, o sea, ahorita ya tenemos el guía, ¿No? Porque ya se expresó la necesidad de, ah, queremos ver la navegabilidad, queremos ver 100%, ¿Qué pasa cuando yo, usuario, llego desde categoría moda hasta el último nivel y que satisfago mi necesidad de buscar, que no entre por el buscador? Ah, ok, entonces ya justo queda claro, ¿No? Es esta serie que hemos diseñado, ver cómo se comporta en los distintos niveles y pintaría con ejemplo claros, para ir dejando claridad de cómo se comporta el menú, cómo se comporta el data library de filtros, cómo se comporta lo que lo viste visualmente en contenido, antes de llegar a todo un detalle de productos.
+
+ Porque reitero, ¿no?
+
+10:53 - Jessica Tavira
+Hicimos una chamba muy cañona en entender esos niveles.
+
+10:57 - Jorge Hashley Castillo Perez
+Oye, y las propuestas que tienen trabajadas versus lo que se platicó, o sea, si veo que hay un enfoque De todas esas, no todas esas.
+
+11:07 - Jessica Tavira
+Mira, te voy a compartir la pantalla. A ver toda la pantalla. Voy a hacer este pequeño comentario.
+
+11:16 - Jose Alberto Montoya Santander
+Ayer, como se abordó la solicitud, fue como un problema de buscador. Entonces ayer estábamos haciendo el ejercicio de qué es lo que esperaban que pasara con el buscador. O sea, yo determiné que era el problema en CLP en ese momento fue que se me prendió el foco y me acordé que ya está. Había ya resuelto esa página, página que todavía que no había visto esta Anabel. Cuando la vio, se sorprendió porque ya estaba resuelto todo lo que quería resolver.
+
+ Entonces ya nada más para cerrar la sesión le dije OK, entonces qué es lo que buscamos? Que la CLP ya venga vestida con ejemplos. Me dice Sí, por favor, búscame el ejemplo de traza, el ejemplo de zapatos y de televisión. Dejé de acuerdo. Pero todo inició con el tema del buscador y terminó con niveles de categoría que jamás se mencionaron ayer.
+
+12:09 - Unidentified Speaker
+Ok, ok.
+
+12:10 - Jorge Hashley Castillo Perez
+Sí.
+
+12:11 - Jessica Tavira
+Y de hecho, mira, o sea, si tú ves ese ejemplo, literal, zapatos, todos los componentes que puede tener zapatos o un category page de zapatos. Es televisiones y todo lo que puede tener, sabes? Pero que realmente no está ahí paso a paso de cómo llegó ese nivel, porque justo la necesidad no fue, o el criterio no fue, quiero ver el paso a paso hasta llegar a televisión Samsung de 50 pulgadas.
+
+12:42 - Jorge Hashley Castillo Perez
+Me explico. Sí, y con zapatos igual. Sí. Oye, ¿y cómo está categorizado el de zapatos? Porque, o sea, me hizo ruido que creo que ahí es donde hace falta el segundo nivel, ¿no?
+
+12:56 - Jessica Tavira
+Sí. ¿Cómo llegaste a este nivel? ¿Cómo conviven los otros niveles? O sea, porque la sugerencia fue zapatos. Quiero ver zapatos, ¿no? O sea, tan es así que aquí te dejo. Ah, ok. Aquí está, si te das cuenta, entramos específicamente en un nivel de tenis. Tenis como lo clasifico. Ah, tenis para mujer, tenis para hombre, deportivos, casuales. Entran otras categorías relacionadas, sandalias, botas, botines, tras, tras, ¿no?
+
+ Y ahora mismo acá empiezan a que puedo tener en modelos participantes, encaizado meramente infantil, luego otra vez este overview. Entonces, reitero, esto se trabajó muy con lo que tenemos hoy en día de zapatos, que tampoco está, si tú lo ves en el marketplace, no hay una organización, entonces se trabajó como, ah, así podemos agruparlo y listo, ¿no?
+
+13:47 - Jorge Hashley Castillo Perez
+Y lo mismo con… Estos facets tampoco están categorizados conforme a la experiencia que el resultado podría no ser el más intuitivo, ¿No?
+
+13:57 - Jessica Tavira
+Claro. Este. Y entonces, eso que te digo. O sea, este CEP que preguntabas. Número uno, es tan responsivo. Número dos, ves muchísimos elementos porque justa la intención es que nos sirva para llegar desde un nivel dos hasta un nivel cinco de categorías. Porque hay categorías que así lo tienen. Y número tres, en que tenemos? Entonces, pues, si de instrucciones a acotarnos al árbol.
+
+14:25 - Jorge Hashley Castillo Perez
+Porque. Sí. Yo todavía no estoy familiarizado con el árbol. Sí. Este y creo que también eso me da más panorama. Este, ok, pues mira, o sea, lo que veo es que justo, ¿No? O sea, mencionábamos que falta la categoría del nivel dos. Sí. De profundización. Este tal vez ahí voy a preguntarle a Alex que tanta propuesta se existe este.
+
+14:50 - Jessica Tavira
+Y ahí te voy a hacer una pausa creativa. La categorización no está mal hecha, porque no está mal hecha. Tiene oportunidades en nomenclatura, porque hay cosas que se repiten, lo demás en el catálogo, y que está mal escrito. Pero si algo sí les podemos aplaudir, es la congruencia que tienen los niveles, ¿No? Y en efecto, en algún algunas categorías se quedan nivel 3, en otras el nivel 5. Pero esto también, viéndolo tanto en Amazon como en MercadoLibre, es algo muy común dependiendo de esa especificidad del producto y los grupos que existen alrededor.
+
+ Si me preguntas en este momento, no ya movería el árbol en el sentido, así funciona y está bien, movería mucho a lo que comentaba, hoy todos los filtros no funcionan correctamente no están expuestos todos los filtros para cada tipo de producto y además si hay un tema interesante en que yo estoy buscando zapatos y me pueden salir filtros de carácter de autos no porque no está bien hecha esa parte entonces entendiendo esto creo que podríamos y tomar yo que decía no tomar la categoría de moda, la categoría de tecnología y la categoría de herramientas y te voy a decir por qué porque son categorías con distintos niveles para ilustrar el paso a paso de la profundidad hasta dónde puede llegar y cómo se comporta ICDP y cómo se tendrá que ir refinando los filtros.
+
+
+
+16:37 - Jorge Hashley Castillo Perez
+Ok, este, o sea creo que aquí el paso perdiendo y que Dick fue donde causó fricción en la sesión de la mañana, fue que el segundo paso sigue sintiéndose perdido, ¿no? O sea, que le falta una categorización más grande y no necesariamente está alineado con los facets, sino con otras características como más dinámicas según cada categoría. En el caso de zapatos, creo que lo primordial es, y ahorita todavía estoy haciendo mi benchmarking, pero es como hombre, mujer, niños.
+
+ Este y ya sobre zapatos de hombre. Ahora sí ya te vas a tener mis zapatos.
+
+17:15 - Jessica Tavira
+Es que es importante antes de llegar a zapatos y que creo que era lo que nos decía Anabel y que sí tiene mucho sentido porque ha sido hace tanto mercado como Amazon es zapatos. Viene de una gran categoría que es moda. En moda ya entra justamente mujer, hombre, niño, zapatos, accesorios, tras, tras, tras. Entonces entiendo que lo que quiere es tomamos la categoría de moda ok el primer cdp que es de moda justamente te da este contexto de estas son las categorías más buscadas no estos hay top como por mujer hombre niños bebés que son como que yo más natural que buscas estos son los grandes descuentos que tiene estos destacados con base a las marcas.
+
+ Esta parte que tiene por acá son recomendaciones muy perfiladas de acuerdo a temporalidad. Este, por ejemplo, aparece y desaparece conforme temporalidades y necesidades. Claro, más contextual. Y luego viene, por ejemplo, ya te doy este tipo de grid de productos que puede ir desde cinco productos hasta 20 productos, dependiendo cómo lo queramos mostrar. Y en este caso, como ya hizo un cambio de temporalidad y hizo un cierre también de ofertas, en lugar de mostrarte un super grid, te muestro también otros ahorros importantes por cada subcategoría, ¿no?
+
+ Tenis, botas, bla, bla, bla. Ahora, para llegar a zapatos, ¿qué tendría que pasar? Tengo primero este gran CDP de moda. De ahí tendría que irme a calzado. Aquí hay un nivel en que me da directo el PDP, pero hay otros niveles, por ejemplo, que si yo llego de moda y entro a mujer, que son los niveles y los casos que hay que plantear. Bueno, esta no está ahorita, sí, pero déjame ver cuál sí, porque hay casos en los que sí hace esa excepción.
+
+ No, mira, ahorita están apuntando todos a PDP, pero sí hay otra como excepción que hace una muy similar a esta pero con categorías hasta llegar al detalle. ¿Qué creo que es lo que dices? Falta este gran paso de moda para después poder mostrar justamente calzado.
+
+19:40 - Jorge Hashley Castillo Perez
+Sí, y creo que eso es lo que ella esperaba ver, ¿No? O sea, como esta ruta paso a paso del fondo, este, la categoría, este, secundaria, y así cada y lo mismo con el ejemplo de la televisión.
+
+19:57 - Jessica Tavira
+Y que yo te iba a proponer es para abordar los distintos niveles, este, según yo, son las siete categorías más top que tenemos. Las siete tienen un comportamiento muy distinto en cuanto a nivel. Lo que yo te quiero proponer y así voy a proponer directamente a todos es cubrir el caso de uso de todas esas categorías para que veamos cómo se comporta esta estructura de CYP. Haciendo estas adecuaciones.
+
+
+
+20:29 - Jorge Hashley Castillo Perez
+Para las siete categorías, un ejemplo de cada categoría.
+
+20:33 - Jessica Tavira
+Sí, un ejemplo de moda, el ver a zapatos, un ejemplo de hogar, miren es que están a estas por ejemplo. Bueno, moda ya vimos que tendría que tener un comportamiento como el de mercado, que ahorita veíamos que es muy similar al de Amazon. Esas siete categorías nos las han repetido en distintas presentaciones, entonces si tomamos moda, si tomamos farmacia, hacer este reflejo de farmacia, de onda, ¿no?
+
+ Número uno tendría que estar el gran CDP de farmacia en donde hagamos como un barrido de, hay ver todo este de ver toda farmacia, pues a lo mejor ver el banner de farmacia, ver las categorías top, ver los vendedores top, ver un grid no tan amplio a lo mejor, sino con lo más recomendado o lo que más vendemos o queremos mover y mostrar ese caso de lo mejor. ¿Qué pasa si yo le doy a una tienda de farmacia que tenemos Farmapronto, ¿no?
+
+ O sea, le acciono Farmapronto porque lo estoy poniendo ahí. Ah, pues se ve IPYP de Farmapronto. O sea, como que cubrir bien un caso de uso con todas esas rutas para que vean cómo este, este CYP se comporta. Porque este CYP está ya a prueba de, de bebés, de televisión, de todo. Pero sí tenemos que ver claramente cómo se mueve.
+
+22:01 - Jorge Hashley Castillo Perez
+Estos son comportamientos distintos y además, lo que veo es que se está abordando desde la versión de escritorio, pero pensando en Mobile First, pues estos facets en el menú lateral no se ven en el teléfono de, en primera instancia, ¿No? O sea, tendrías que apachurrar el menú de hamburguesa y desglosar todo lo demás. Entonces, tal vez podrían pensarlo, este, invertido, ¿No? O sea, Mobile First, este, y luego escalarlo a escritorio, ¿Cómo les funciona?
+
+ O sea, eh, o sea, creo que puede ser más resuelto y les interesa, veo que les interesa mucho ver primero esta parte más funcional ¿No? Más práctica.
+
+22:40 - Jessica Tavira
+Sí, digo aquí lo que te decía, todo esto está documentado y sí existe este apartado para varios facets, que de hecho, como está documentado es, yo vengo de hacer cierto scroll. Una vez que rebaso cierto scroll, tiene que cambiar a este, como filtro o demás, que es donde ya veo un detalle o un grid de para poder jugar. O sea, sí está documentado. Y yo que te digo, de todos está este detalle. Y por cualquier lugar podemos empezar.
+
+ Si a mí me preguntas, creo que a todos nos encanta el Mobile First. Pero ¿Por qué empezamos a construir en web? Pues porque lo que nos dijeron. Preocúpense por cómo se está comportando la página en web, ¿No? Y por qué no se van a meter recursos ahorita a cuidar todo irresponsivo. Pero aún así, pues, hemos entregado el responsivo y de todo lo podemos hacer.
+
+23:32 - Jorge Hashley Castillo Perez
+Que a ver, también ahí está otro factor ¿No? O sea, cuando un usuario que no es telco se mete a la tienda, pues es a través de la página web ¿No? Entonces no tenemos métricas ¿Verdad? ¿Desde dónde se está accediendo principalmente en escritorio o teléfono? No.
+
+23:55 - Jessica Tavira
+No, y de hecho, mucho de la venta ni siquiera vino de este marketplace, vino de la aplicación.
+
+24:03 - Jorge Hashley Castillo Perez
+Ya. Sí. Sí, no sé. Y es que está retador porque, o sea, esta separación de usuarios telco y no telco, pues también nos da, nos podría dar falta, pero. Pues abordenlo como sea, o sea, con el flujo que les es más viable. Este, como lo han podido agilizar. Me gusta la idea de tener siete casos para explorar el comportamiento de cada una de las secciones principales y la navegabilidad, ¿No? Desde que entras a la sección, sí veo que nos está haciendo falta esta segunda pantalla de, de, de los fases principales, este, para poder entrar hasta el nivel de detalle de producto.
+
+ Este, y yo ahorita checo con Alex, este, ¿Esto cuándo podrían tenerlo listo? Porque sé que es para mañana ¿No? Prácticamente.
+
+24:55 - Jessica Tavira
+Creo que más bien ahí este y por experiencia que ya tenemos mejor que nos digan ahora este Jorge y traigan a que lo esperan y pues ahora sí que echamos ya carne de asador.
+
+25:09 - Jorge Hashley Castillo Perez
+Va.
+
+25:09 - Jessica Tavira
+Creo que nos ayudaría más que nos digas lo esperan a las diez de la mañana.
+
+25:15 - Unidentified Speaker
+Uh-huh.
+
+25:16 - Jessica Tavira
+Y ahorita vemos justo cómo juntamos esfuerzos y estrés.
+
+25:19 - Jorge Hashley Castillo Perez
+Sí, me parece bien. Entonces voy checando yo el tema de los horarios, el nivel de alcance que puedan visualizar para validación, o sea, si se queda en maqueta, qué tanto nivel de detalle de documentación puedan recibir. También está la parte de vinculación con TI para pasarlo a producción. Entonces lo voy averiguando hoy, les doy actualización. Y pues eso, no sé si tengan alguna duda o quieran repasar algún otro tema, yo ya me siento más alineado con lo que platicé con ustedes.
+
+ También, si les llega alguna petición, les pido que me busquen como ayer en el momento, pero pues yo, o sea, también saber con quién dirigirme, ¿no? Para, pues documentar más las necesidades, las fechas, etcétera, de forma más proactiva. ¿Beto?
+
+26:14 - Jose Alberto Montoya Santander
+Sí, yo tengo un tema todavía por ahí. Esta odia ya se acercó conmigo para revisar la Landings de el Führer. Por ahí quedó inconcluso cuál es la manera en la que se van a documentar. Entonces lo tengo en Standby. Ahí lo que surgió en la sesión es que quieren ver cómo los componentes. Pero quiero entender si eso es lo que necesito construir o si con lo que tenemos estamos bien. Porque lo que ayer medio platiqué con sistemas es que quieren tener por componentes cuál es el número máximo que hay dentro de ese componente.
+
+ Es decir, si tiene títulos, subtítulos, cuerpos de texto, botones, tabs. O sea, quieren eso como en un conglomerado. Porque ellos como lo desarrollan es por componentes. Entonces, entender cómo va a ser esa manera de trabajo o si con lo que tenemos está bien y nada más es documentar y pues mandárselo a ODI.
+
+27:18 - Jorge Hashley Castillo Perez
+Todavía no está nada documentado. O sea, esto del footer, que ahorita entiendo se va a quedar en pausa por lo de marketplace, ¿no? Y lo que necesitas balear con ODI es, primero, definir la fecha, ¿no? Sí. La fecha llorana. Fecha y hora. Ajá. Y lo segundo es si a partir de la propuesta de diseño están ok o necesitan definir el componente y el número máximo de elementos incluidos en el footer.
+
+27:53 - Jose Alberto Montoya Santander
+Exactamente. Bueno, por componente de páginas, pero sí.
+
+27:57 - Jorge Hashley Castillo Perez
+O sea, esto en cuanto a jerarquías, botones, etcétera, ¿no? O sea, como hasta dónde, hasta qué nivel de detalle llegar. Exactamente. Ok. De acuerdo. Este y Jeremy.
+
+28:11 - Alan Jeremy Jasso Vargas
+Yo solo quiero mencionar que así como escuchaste en la sesión, Anabel expuso que hay demasiado material de nuestra parte, demasiado desentregables que no han habido un avance. Entonces, honestamente, siendo y lo más sincero. De nada sirve que nosotros hagamos todos estos esfuerzos, implementemos esta versión Mobile First, pues optimicemos la experiencia de usuario. Si llegamos a esta barrera, a esta gran pared de desarrollo, nosotros podríamos construir.
+
+ De hecho, los materiales están ahí, Jorge. Entonces, este tipo de sesiones, y este tipo de retroalimentación que tienen mis compañeros y que yo también me he enfrentado, se me hacen algo ilógico, ¿no? Si nosotros estamos entregando y llegamos a esta parte, hay demasiados entregables, ¿no? Que, pues, en producción no existen. Entonces, nosotros estamos, pues, dándolo todo, desgastándonos mentalmente con estos bomberazos, ¿no?
+
+ Pero pues no entendemos, o sea, esta especie de retormentación un poco llena de fricción entre nosotros y los colaboradores, no la entendemos, pues si nosotros estamos entregados, pero resulta que en producción no existe nada.
+
+29:48 - Jorge Hashley Castillo Perez
+Básicamente estas recomendaciones no hay tratabilidad.
+
+29:51 - Alan Jeremy Jasso Vargas
+Entonces nosotros puedo asegurarte que vamos a entregar mañana con una buena vista. Vamos a tener esta retroalimentación de parte de hasta Nabel, que menciona que le gusta, pero pues no sabemos Ajá, entonces, pues nada más eso quisiera mencionar y pues de nuestra parte, al menos de mi parte, pues voy a seguirle, ¿no? O sea, atendiendo todo este tipo de requerimientos, de bomberazos, pero no entiendo esta retroalimentación que muchas veces tenemos de parte de otras áreas, otros compañeros de Cotra Pleja.
+
+
+
+30:35 - Jorge Hashley Castillo Perez
+No sé si ya les había tocado estar en una reunión como la de hace rato.
+
+30:44 - Jessica Tavira
+Más bien ya nos ha tocado entrar a reuniones muy heavys en el sentido que creo que no hay agenda de por medio, creo que no entendemos el objetivo de la sesión, parece que vamos a defendernos, ya hemos estado creo que en más de una, claramente pues dices soy consultor y pues a mí me pagas y te atiendo la solicitud, pero si hay un punto como dice Jeremy que a lo mejor nuestro trabajo no se vuelve tan fácil o no se vuelve tan poco relevante o es muy fácil pensar que no han tenido tenemos la solicitud de las cosas, pero no hay un lado más sensible del otro lado de cómo se levanta la solicitud, qué se espera de la solicitud, cómo vamos a llevar incluso las juntas, ¿no?
+
+ Ayer en Villaveto ya se ha tocado más de una sesión con desarrollo, donde per se no pueden hacer realmente un kick off o una chamba de explicar más, porque desarrollo no sabe ni a qué va, ¿no? Vez. Ah sí, revisamos el diseño y es como güey, no tienes dudas, o sea, te estoy hablando de oye, mi cambio impacta ABCD, te estoy diciendo que los ques así asado.
+
+32:13 - Jorge Hashley Castillo Perez
+Revisamos el diseño. Ya. Sí, se queda, se queda ahí, o sea. Sí, sí, veo que es un contexto, o sea, con una barrera supera esta, esta interacción o vinculación ¿Cómo se desarrolló?
+
+32:28 - Jessica Tavira
+Y me queda creo que a lo mejor no la vas a solucionar tú en dos días. Eso está más que claro, ¿no? Más bien, creo que el comentario viene mucho a cómo te ayudamos de un lado de, pues sí, de ownership y cómo tú nos puedes ayudar a nosotros y cómo hacemos que el trabajo de hacer ya cubre esa, esa relevancia, ¿no? Y también se entienda, ¿no? Que sí podemos trabajar bomberas. Si podemos, pero para trabajar también correctamente un bomberazo.
+
+ Necesito las reglas del juego. Y los requerimientos completos. Sí, sí, sí, sí. Porque no es lo mismo que yo te diga Jorge, quiero arreglar el tema de buscar zapatos a Jorge. Oye, hay todo un tema de navegabilidad que hoy no vemos en el sitio. Tras, tras, tras. Ayúdame a ilustrar y a desarrollo. Cómo es este paso a paso? Claro. Hay una diferencia brutal, Jorge, en esa solicitud.
+
+33:24 - Jose Alberto Montoya Santander
+Si creo que yo en ese tema de la solicitud, perdón que me meta, pero si el tema de las solicitudes están para llorar. O sea, no es posible que a seis y media de la tarde me busquen medio me con me contemplen para que hoy están a ver presente algo que quiere que le entiendan 15 minutos y que tenga a la primera el diseño. Eso no va a pasar. Y este tema de los tiempos también es algo que me gustaría abogar, porque es algo que ya veo ya he platicado anteriormente, los tiempos de diseño nos adaptamos.
+
+ O sea, ya viste que si el equipo hacia el equipo nos piden de seis y media del día pasado a las diez de la mañana, tengamos ya esto se resuelve. Pero creo que no estamos llegando a estos objetivos claros y los tiempos así de diseño creo que no nos van a llevar a nada. O sea, no hay manera que esta esta manera que estamos diseñando con estos tiempos tan cortos. Den frutos para el futuro. Entonces creo que estamos batallando con algo que pues ya vimos que no queda a nuestro lado, pero si los tiempos si es algo que pues es ridículo que nos pidan que en dos días tengamos toda una navegabilidad que también ellos no conocen.
+
+
+
+34:38 - Jorge Hashley Castillo Perez
+Sí, claro, o sea, creo que. O sea, tenemos que. Buscar una forma de generar estas minutas de levantamiento de requerimientos para dar un diagnóstico como de en lo que se acordó de esta junta es que necesitamos mejorar la navegabilidad porque hay estos problemas en la en el nivel de profundización y necesitamos un tiempo de análisis y un tiempo estimado de ejecución tal no en lugar de porque aunque sea un bomberazo si hay tiempos que no no se pueden acordar más de los que de los que ya tienen la capacidad de hacer no se están incluso expandiendo las capacidades entonces si busquenme para este pues empezar a incluirme en estas sesiones llevar esta documentación ayudarles a generar las minutas y empezar a enfocar más este tiempo no o sea como más este más acordes a la capacidad no perdón termina termina sí sí o sea generar estas minutos este incluyendo, o sea, tiempo, descubrimiento, este, bueno, no sé que ustedes están muy empapados de todo el tema del producto, pero, y eso ya es una ventaja, ¿no?
+
+ O sea, tenemos que darle visibilidad a la ventaja de lo que ustedes ya conocen. Pero, este, sí, por fa, invítenme o comuníquenme a la brevedad, porque también sobre todo entre ayer y hoy vi que se desarrolló todo muy rápido, ¿no? O sea, me comentaste como eso de las seis, entonces no sabía que esa prioridad era para hoy a las nueve de la mañana, ¿no? No, ni nosotros.
+
+36:14 - Jessica Tavira
+Literal fue de, pues, se ocupan de mañana y no sabíamos a qué nivel era la sesión. Entonces, comenzar a entender un poquito eso y creo que si de nuestro lado podemos comenzar a decir, oye, esa solicitud hay que verla con Jorge, porque Jorge es owner de la célula, ¿no? Pero también, pues, pedirle a Alex, ¿no? Ese favor bien enorme que formalmente te presente ante nuestros principales stakeholders, Y que sea ya como, oye, Jorge es el filtro de ellos, ¿no?
+
+ O sea, sí, Jessica, Beto, Jeremy, ¿te pueden ayudar? Claro que sí, ¿no? Sin tema, o pueden escuchar tu solicitud. Pero realmente el primer touch point es este Jorge, ¿no? Y creo que eso que comentas de entendimiento que tenemos, justo ese entendimiento se dio porque mucho de la estrategia de Iván en las primeras semanas fue súper empapado. Que super hiciéramos benchmark, investigación, tras, tras, tras.
+
+ Pero yo que te digo, ¿no? O sea, podemos saber nosotros bastante de mejores prácticas, podemos tener cosas muy documentadas, muy digeridas. Pero si no hay una solicitud bien aterrizada, esta cañón que nosotros llevamos ahí, que ya hay 100%, ¿sabes?
+
+37:32 - Jorge Hashley Castillo Perez
+Sí, totalmente de acuerdo. Oigan, tengo un par de dudas más. ¿Qué otros stakeholders es clave con los que me involucré en estos días? O sea, he ido conociendo a parte del equipo, pero me interesa saber desde el punto de vista, a ustedes, ¿con quién les interesa vincularnos más? Y pues yo empezar a establecer esos canales de comunicación. Yo creo que principalmente... Adrián y Odi.
+
+38:01 - Jessica Tavira
+Es que Adrián y Odi entiendo que son más como de tu rubro en el sentido son producto. Odi según yo es Product Owner. Adrián es como su PMO, si no me equivoco. Más bien con ellos es alinearnos en cuestión de si vamos a apoyar con necesidades de Marketplace, porque no estamos 100% en app. Pero creo que de otro lado del negocio sí sería muy mucho, mucho, mucho que te acerque este Alex más justo ¿No? Con Rafa, con Cris, con Annabel y que sepan que tú eres ese punto de contacto primero ¿No?
+
+ Que sea lo mejor nos pueden mandar un Whats porque pues ya tienen el Whats de todos nosotros claramente y nacimos sin un Product Owner, pero que tú seas ese primer punto de contacto ¿Sabes?
+
+38:51 - Jorge Hashley Castillo Perez
+Claro, sí.
+
+38:51 - Jessica Tavira
+Porque justo mucho de estas solicitudes vienen de Rafa, de Cris o por ejemplo esto que surge como requisito de Annabelle, literalmente Rafa es, oigan es que Annabelle está buscando esto, y creo que yo prudente sería pues en lugar de acercarse a Beto o a Jessica o a Jeremy es con Jorge, oye estamos buscando esto, acto seguido si tú ves que hay algo en cuestión diseño que dices, oye no te estoy entendiendo al 100%, nos dices a alguno de nosotros, sabes, para que tú también tengas pues ese contexto, puedas darle seguimiento con nosotros, como ahorita puedas sentarte y evaluar cómo lo vamos a abordar, qué te vamos a entregar, ¿no?
+
+ Y demás. Claro, sí.
+
+39:38 - Jorge Hashley Castillo Perez
+Sí, súper de acuerdo. Oigan, y una última duda es sobre la validación de login. También sé que ya está hecha la propuesta y solo falta la autorización de Anabel para pasarlo a producción, ¿correcto? ¿De eso qué está apurado? Digo, aparte de acordar la sesión con la nave.
+
+40:01 - Alan Jeremy Jasso Vargas
+La idea es que nos compartan por qué vía nos vamos. Si implementamos el UI Kit de Beto o nada más hacemos ajustes de la navegación que está actualmente en producción. Pero básicamente las dos vías ya están resueltas y están en Figma.
+
+40:24 - Jorge Hashley Castillo Perez
+¿Cuál es la primera?
+
+40:26 - Jorge Hashley Castillo Perez
+Disculpame.
+
+40:27 - Alan Jeremy Jasso Vargas
+El que, para que tenga menor impacto, nuestra recomendación sería basarnos en lo que actualmente está en producción solamente hacer ajustes, ¿No? Incorporando los componentes que actualmente existen en producción. La segunda, la segunda vía o la segunda solución es implementar el UI Kit, el Design System que el equipo ha estado diseñando a este flujo de login y registro.
+
+41:00 - Alan Jeremy Jasso Vargas
+Ah, ok.
+
+41:01 - Jorge Hashley Castillo Perez
+O sea, este UI Kit implica la experiencia, ¿No? Y por lo tanto va a tener impactos, este, en la lógica, y demás. Entonces, tenemos que definir cuál de estas barras va a tomar. Este, y de las dos ya hay propuesta. Sí. Va. Va, OK. De acuerdo, entonces, este, con esto, pues, lo lo voy abordando y busco la sesión, este, con Anabel. Este, bloqueo este espacio para que nos ayuden con lo de las por categorización y a ver si el jueves retomamos esto de la avaliación del Login.
+
+
+
+41:42 - Alan Jeremy Jasso Vargas
+Ok, estaría super que pudiéramos tener una sesión el día de mañana para agilizar el visto bueno del Login. Estamos hablando del Login, registro de Marketplace, no de Sellers ni nada de eso.
+
+42:01 - Jorge Hashley Castillo Perez
+Bueno, bien ¿Cuál es el que está en proceso? ¿Cuál es el que está autorado? Me quedé en que es un login que estábamos por aprobar.
+
+42:11 - Alan Jeremy Jasso Vargas
+¿Puede ser el de, el de Sellers? Si, si la idea es que todo lo de Sellers está en stand by.
+
+42:19 - Jorge Hashley Castillo Perez
+Entonces estamos hablando del Marketplace. Ah ok, ok.
+
+42:22 - Unidentified Speaker
+Ajá.
+
+42:23 - Jessica Tavira
+Sí, aquí hay dos cosas justo Jorge. Lo del Marketplace, lo de como tal la tienda. Son esas dos opciones que ya tiene Jeremy muy trabajadas y muy digeridas. No.
+
+42:35 - Unidentified Speaker
+Ok.
+
+42:35 - Jessica Tavira
+Y de Sellers hemos estado trabajando este formulario con las mejoras que ha propuesto Jeremy, que implican cambio de look and feel, pero todavía no está 100% terminado.
+
+42:48 - Jorge Hashley Castillo Perez
+Si no, es el que no ha ido a go live.
+
+42:54 - Unidentified Speaker
+Entonces entender si es Ay, si está sabiéndote, nos caíste, Jorge.
+
+43:05 - Jessica Tavira
+Que ya no vemos producto 1. Ya volví, se me apagó la computadora.
+
+43:17 - Jorge Hashley Castillo Perez
+Si fue así de, ya no tenemos producto 1.
+
+43:26 - Unidentified Speaker
+otra vez. No, por favor. Exacto.
+
+43:28 - Jorge Hashley Castillo Perez
+Sí, no, pero ya no por aquí. Bueno.
+
+43:31 - Jessica Tavira
+Hola, hola. Creo que ¿Me escuchan?
+
+43:33 - Unidentified Speaker
+Sí, sí.
+
+43:34 - Unidentified Speaker
+Ah, ya.
+
+43:35 - Jorge Hashley Castillo Perez
+Ya que se desvincularon los audífonos y luego se volvieron a vincular. Este sí, pues bueno, me llevo todo esto, le doy seguimiento, voy a buscar bloquear este espacio de tiempo para que puedan enfocarse en lo de las vistas y voy resolviendo lo de la reunión de validación del login en si el login que estamos validando es el de Marketplace o el de Sellers ¿No? Entiendo que el de Sellers todavía tiene varias cosas como que no han ido a producción.
+
+ Este y pues eso, también voy avanzando con Alex sobre el canal de comunicación con producción. Pues ahí tenemos varias cosas que resolver, pero bueno, mientras tanto, para estos dos días que vienen, creo que ya ya estamos más claros con las actividades y cómo seguirnos vinculando. Si les llega alguna solicitud nueva, canalícenla conmigo para empezar a priorizar, recopilar requerimientos y poder organizar mejor el tiempo de ustedes.
+
+
+
+44:36 - Jessica Tavira
+Y justo en eso de solicitudes nuevas, ayer te comentábamos que nos había hecho una crisis. Estamos por ahí bajando un poco la estrategia o para que más querida de qué va. Y también tener a nosotros claro para cómo le atacamos, para darte un poquito de contexto. No sé si te has quedado en Marketplace, pero en Marketplace de pues de TotalPlay tiene algo que otros Marketplace no tienen y es ofrecer toda esta categoría de servicios.
+
+ Servicios lo que tiene es una amplia gama de pases o de bolletos para servicios auto, de belleza, de entretenimiento, etc. El gran concern o el gran warning que tienen ahorita es que hay algunas sellers de subcategorías específicas como los viajes que no han vendido más que dos en el portal. Por ahí tenemos varias cuestiones o varias teorías de por qué no se mueve tanto servicios y por qué pasa esto.
+
+ Número uno, pues a lo mejor no sabemos si servicios es el naming adecuado para toda esta oferta. Número dos, no hay mucha transparencia de cómo es el proceso, de cómo funcionan estos servicios. Y número tres, pues ya viste, no, no tenemos como que Category Pages o Store Pages que sean como muy este flexibles. Que nos permitan tener incluso sellers con un solo producto y que el usuario entiende el contexto.
+
+ Entonces, con todo esto, justo ayer empezamos a discutir un poquito la necesidad en sí de crisis. Oye, quiero que estos sellers no se enojen de que están vendiendo nada más dos, no? Y creo que también, pues sí, ayudemos a entender mejor al usuario de oferta. Por ahí estuvimos ayer viendo varias cositas que estoy bajando Yo voy a pasar a segundo plano, pero básicamente a solicitudes ¿Cómo hacemos que esta parte de servicio sea más conocida?
+
+ Enseñamos al usuario cómo funciona y paso a paso de este tipo de producto y también tengamos la suficiente flexibilidad en estas páginas de tienda o en estos category pages para que no se queden pues así como están ¿No? Y no se vea como si yo veo esto, pues es como esto es un book, ¿Qué onda?
+
+47:13 - Jessica Tavira
+No, no, yo sé.
+
+47:15 - Jorge Hashley Castillo Perez
+Esto viene desde Cris. Es correcto.
+
+47:17 - Jorge Hashley Castillo Perez
+Y es mejorar, mejorar esta sección de experiencias.
+
+47:21 - Jorge Hashley Castillo Perez
+Mejorar y aparte de servicios, ese es experiencia, sí. Sí, sí, que justo veo que tiene, o sea, por un lado tiene mucho potencial, pero creo que las necesidades son súper diferentes. O sea, me viene a la mente ahorita, Fiverr, por ejemplo, que tiene como estos carruseles, más ilustrativo, si tiene una descripción de cuál es la experiencia, etcétera. Pero digamos esto ahorita no entraría como algo urgente.
+
+ Lo podemos encasillar ahorita como algo más de Discovery y Benchmarking.
+
+47:52 - Jessica Tavira
+Sí, te digo, por ahí tenemos una idea de cómo abordarlo, pero sí te comento que está esa solicitud para que en todo caso, yo coloqué Ceney Tintero, ¿no? Y cuando nos pregunten o veamos justo cuando comenzamos a trabajar en pues ya tengamos ahí presente, ¿No? Y en todo caso, este, pues sí, que nos ayudes a ir documentando correctamente como la solicitud y nosotros también compartirte como lo estamos viendo ya más o menos un poquito de estrategia para abordarla y pues yo cuando toque, pues desembolbarla y trabajarla, ¿Va?
+
+ Pero esta es esa solicitud adicional que te comentábamos. Va buenísimo.
+
+48:31 - Jorge Hashley Castillo Perez
+Este, pues yo me encargo también de buscar Cris, todavía no le conozco, pero pues lo pongo ya sobre, pues lo voy mapeando.
+
+48:41 - Jessica Tavira
+Sí, igual te compartí por ahí sus números de WAX. Yo sé que a muchos no nos encanta porque se vuelve un poco invasivo, pero pues Beto y yo nos dimos cuenta que todo el mundo este, encanta WAX ¿No? Aquí. Entonces si te quieres ir presentando por ahí, escribirías y demás. De todas formas, yo yo ya puse tanto a Rafa como a Cris y les dije, oigan, este, pues Jorge ya está con nosotros, es nuestro product owner, va a ser nuestro punto de contacto.
+
+
+
+49:17 - Jorge Hashley Castillo Perez
+Y ya. Ah, buenísimo.
+
+49:19 - Jorge Hashley Castillo Perez
+De acuerdo.
+
+49:20 - Unidentified Speaker
+Gracias. Seguimos en contacto, entonces.
+
+49:22 - Unidentified Speaker
+Hasta pronto.
+
+49:23 - Unidentified Speaker
+Vale.
+
+49:24 - Jose Alberto Montoya Santander
+Gracias, Jorge.

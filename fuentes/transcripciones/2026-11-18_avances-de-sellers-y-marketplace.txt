@@ -1,0 +1,126 @@
+Avances de Sellers y Marketplace
+Wed, Nov 18, 2026
+
+0:00 - Jose Alberto Montoya Santander
+voy a hacer con la IA como un resumen de qué es lo que hemos estado avanzando. Te lo comparto para que lo agreguemos a la presentación. Y pues nada, estaría en esas dos cosas. Tanto los legales para Total Play Shop, que también igual ya revisé con Jeremy con cuál lo voy a aventar yo. Y el UI para Portal de Sellers. Y el mini resumen para la presentación.
+
+0:30 - Jessica Tavira
+Bueno, hay un poquito de la presentación de que es comentado que hay acción en un punto, quería saber como que en donde estábamos, que si te dependía la gente, este, un poquito de porcentajes sobre el avance que tenemos. Entonces ustedes llévenos incluso por ahí a iterar un poco con una presentación y que deberíamos mostrarle, ¿no? Por ahí, yo voy a tomar la información que tengo de tu chamba, pues, en cuestión de los tickets, en cuestión de todo lo que tengo de sellers o demás, pero en su momento, así como ya he dicho una historia positiva que te comentaba, ¿no?
+
+ Que lleva a ser un video así en este momento, ¿sí? Te voy a estar pidiendo como más información, porque es de hecho que para mí es importante revisar esto con años de tiempo, ni peor que hace mañana o el viernes, pero que sí estén muy sensibilizados para que nos puedan llevar hacia donde vamos.
+
+1:43 - Alan Jeremy Jasso Vargas
+¿Vale? Ok. Si te entendí bien, Entonces va a haber una sesión donde vamos a exponer qué tarea, en qué estamos con Alex, qué tareas hemos ejecutado y en qué estamos. Ok.
+
+2:00 - Jessica Tavira
+Y adicionalmente yo estoy construyendo ya la presentación, tanto con un template que se trae Beto, como con algo que tengo disponible. Para traducir en avances, pero una vez que esté listo, también les voy a compartir la presentación. Busca para qué hecho mejor de lo que falta o de números y demás y dicen que no, no me hace sentido, es menos que lo complemente, ¿vale?
+
+2:40 - Alan Jeremy Jasso Vargas
+Ok, ya, entendí.
+
+2:42 - Jessica Tavira
+Porque si no se acordó de eso. Perdón, yo que te comentaba ayer de este, que es ir a su visibilidad, ¿Qué onda con el video?
+
+2:53 - Alan Jeremy Jasso Vargas
+Sí, ya hice la, ya hice un slide. No se los puedo compartir por aquí. Se los voy a compartir por Slack que me dan retro. Eso es lo que estuve. Lo que estuve trabajando ayer. Ahí mencionó. De todas las herramientas que ocupamos. Pues ¿Qué es lo que está pagando Multiplica? Que es Cloud. Las licencias que ocupé para la creación de la imagen de la pantallita, que es Chat GPT, todo lo que tiene que ver con la suite de Google, que fue el video y la música.
+
+ Lo que no nos está costando es lo de las voces, porque el nivel gratuito, pues, pues entró. Vamos a solucionar eso. También mencioné que las pantallas de Figma, pues entran también en lo que está pagando Multiplica y creo que a la vez Total Play. Entonces pues está dividido en tres el slide. Entonces yo se los compartí por Slack. También el día de ayer, como platicaba Beto, pues ahí nos dividimos lo del footer.
+
+ Le proponía que pues podría apoyarme o apoyarnos en lo de los legales, que lo veo muy parecido. Y pues yo me estoy llevando lo de métodos de pago. Ayer estuve trabajando incluyendo el UIKit y también la estructura de tanto lo de términos y condiciones, me parece, y lo de la landing de sellers. Entonces, pues eso estuve avanzando el día de ayer. El día de hoy me parece que voy a continuar con esto, la sección de métodos de pago.
+
+ Y pues es que hoy por la tarde tener lista esa sección de métodos de pago y se los comparto por Slack para que pues me den, me den retro ¿Vale?
+
+5:38 - Jose Alberto Montoya Santander
+Sí, de acuerdo. Oye Jeremy, ¿Dónde estás trabajando lo de métodos de pago? Porque ahí podría también agregar, ¿No?
+
+5:47 - Alan Jeremy Jasso Vargas
+Los legales en los que voy a estar trabajando. Sí, estoy en Marketplace. Refinment. Está aquí, un momento. Ahí fue el único Figma que pude, que tengo entrada. ¿Ya ven que no podía entrar? Ajá. Por la distancia de las licencias.
+
+6:12 - Alan Jeremy Jasso Vargas
+Entonces ahí.
+
+6:13 - Jessica Tavira
+¿Cómo vamos a poder entrar a esto?
+
+6:17 - Alan Jeremy Jasso Vargas
+Pues aquí, aquí Aquí sí estoy entrando.
+
+6:21 - Unidentified Speaker
+Entonces.
+
+6:22 - Alan Jeremy Jasso Vargas
+Vamos a poder entrar a los que hicimos su cero.
+
+6:27 - Jessica Tavira
+Además, si quisiéramos hacer un manual o algo, ya no hay manera.
+
+6:34 - Alan Jeremy Jasso Vargas
+Si eso que están viendo, pues es a mi parecer, necesito un poquito de refinamiento. Quisiera agregar algunas imágenes, logotipos de las tarjetas. Por ahí en el PDF se menciona el préstamo. Pues voy a tratar de conseguir el logo y pues nada, eso es lo que estuve trabajando ayer. Me estoy guiando mucho el contenido del PDF.
+
+7:10 - Jose Alberto Montoya Santander
+Ah, buenísimo.
+
+7:15 - Alan Jeremy Jasso Vargas
+Y bueno, como les digo, pues el día de hoy continúo con esto y pues bajando las tareas para tenerlas preparadas. Y en el radar, para que cuando nos comparta ya la presentación, pues ya tenga el contexto. Creo que sí tendría que revisar si se están respetando el UIKit de Beto. Para que no estemos, no esté inventando componentes. Pero el día de hoy pues continúe con eso.
+
+8:12 - Jessica Tavira
+Y yo creo que ahí, digo, a mí, por ejemplo, los que me saltan un poco son los clins, esos sí estoy segura que se los estoy inventando un poco. Ajá. También estoy casi cien por ciento segura con los ventos, eh, y los gradientes que tenemos. Normalmente el gradiente más oscuro es quinientos, el más oscuro es trescientos. Y acá va en el cien. Sí, creo que más bien falta como el ajuste de pino, ¿no Jeremy?
+
+
+
+8:45 - Jose Alberto Montoya Santander
+Sí, sí, justo. Sí, porque la base ya está construida, pero sí, como dice Jessica, están, por ejemplo, están invertidos. El degradado va de izquierda a derecha. Izquierda es el tono más oscuro y derecha es el más ligero. En 45 los bordes redondeados, pero creo que lo vas a seguir trabajando. Entonces yo lo veo bien. Pero entiendo que todavía siguen en Work in Progress.
+
+9:13 - Unidentified Speaker
+Sí, justo.
+
+9:14 - Unidentified Speaker
+Ok.
+
+9:14 - Jessica Tavira
+Contrario a lo que era, yo estoy llegando al punto que dije, Iván, quiero que estudiéis esto cuando estoy yo ahí. Ocupamos esa capacitación, miren, para eso dedicamos a hacer residencias.
+
+9:36 - Alan Jeremy Jasso Vargas
+pues igual y el viernes esperemos vernos para hablar sobre. Sí, estaría chido.
+
+9:51 - Jose Alberto Montoya Santander
+chido. Sí, a venir este viernes?
+
+9:55 - Jessica Tavira
+Ah, podría avisarles mañana, pero sí. Sí, no, no, no me estoy poniendo a por pero el viernes que puedas, ¿no?
+
+10:11 - Unidentified Speaker
+Sí.
+
+10:12 - Jessica Tavira
+Pues creo que en el momento no hay ningún otro tema. ¿O hay alguno de ustedes que no hay ningún otro tema?
+
+10:24 - Alan Jeremy Jasso Vargas
+No de mi lado. Tampoco. Bueno, ayer nos platicabas que nos ibas a compartir un plan.
+
+10:33 - Jessica Tavira
+Ah, ¿eso que nos compartirían? Presentación, pero si les voy a compartir en tantos días como falta de brevedad. Perdón, me dices, sí, muchas con esa presentación, por eso sí me siento que que no se van a dar cuenta de que los mismos sistemas, pero sí, mis comportes tienen la brevedad. Orelé. Un poco de para que no nos en la torre nos tropeos.
+
+11:03 - Jose Alberto Montoya Santander
+¿Todavía no?
+
+11:04 - Jessica Tavira
+Vamos a ver si ya existe. Se supone que ya la vieron y que ayer estuvieron en un borde. Sí, entonces se debería de andar hoy por aquí. Entonces ya te contaremos si ya conocimos o no.
+
+11:23 - Unidentified Speaker
+¿Vamos?
+
+11:23 - Unidentified Speaker
+¿Vamos?
+
+11:24 - Jessica Tavira
+Ay, qué bonita presa. Por cierto. Pero bueno. Seguimos en contacto entonces, ¿sabes? Vale, nos compartes la presentación. Hoy me voy con la misión de la presentación, muy bien, abrazo, ¿no? Va. Va. Bien, que bonito día.
+
+11:44 - Unidentified Speaker
+Vale.
+
+11:44 - Alan Jeremy Jasso Vargas
+Gracias. Buen día. Nos vemos.
+
+11:47 - Alan Jeremy Jasso Vargas
+Buen día.

@@ -1,0 +1,585 @@
+Landing de Sellers y Sistema Visual
+Wed, Oct 21, 2026
+
+0:00 - Iván López
+que pidieron ayer o hoy para esa sesión. No sé cómo estemos en ese sentido y si tengan toda la información.
+
+0:07 - Jessica Tavira
+No, llora todavía, pero sí nos dijo Rafa que nos va a tocar subir a decirle, oye, Curi, ahí sí, aquí está, y justificar decisiones incluso desde por qué estamos cambiando el header, por qué estamos quitando los pins, por qué, o sea, entender varias de esas decisiones y de ser racional y, pues, explicárselas.
+
+0:26 - Iván López
+Muy bien, pues con toda la actitud, ahí con el director de Total Play.
+
+0:32 - Iván López
+Muy bien.
+
+0:33 - Jessica Tavira
+Hay un chiquito, de hecho, sí me dijo Rafael en la mañana, dice, ¿no les dije ayer para que pudieran dormir y no tuvieran pensamientos intrusivos? Dice, entonces, ah, pero, pues, creo que, mira, ayudó mucho. Y creo que ayer se lo decía Beto, que a veces pienses que estás hablando con alguien más. Que justamente no sabe o no tiene todo el conocimiento que tú tienes de diseño de producto y de interfaces, ¿no?
+
+ Y ayer se lo dije. O sea, ayer el equipitor no sabía ni quién le estaba preguntando o qué estaba preguntando cosas a la vez. Su nivel de contestar puede, guey, yo soy el capo, yo sé lo que estoy haciendo, yo sé por qué parte de la propuesta. Y creo que eso, pues, ha ayudado, ha ayudado mucho. Y la verdad es que, sí, dije ayer, a ver, O sea, ahora, de ahora en adelante, pues, ve con ese mindset de, en esta sala, yo soy el que sabe de este punto, punto final.
+
+
+
+1:33 - Unidentified Speaker
+Amén.
+
+1:34 - Jose Alberto Montoya Santander
+Es una gran coach de vida, eh. La verdad, la verdad. Por si gustan, después de mi horario de ahora.
+
+1:42 - Jessica Tavira
+Qué bien, qué bien.
+
+1:44 - Unidentified Speaker
+Oye, pues, me alegro mucho.
+
+1:46 - Iván López
+Nada, suerte hoy en la sesión. Ya les tengo un par de comentarios del header, del footer y de la phone para terminar de afinar algunos puntos, que yo creo que son los menos. Hay algunas decisiones, Beto, que no entiendo todavía, pero ya me irás contando por qué. Pero yo creo que está todo listo. Lo único que me preocupa es que también Selma aporte a ese mismo nivel desde el criterio gráfico de las campañas, porque al final son las que visten gran parte de la interfaz.
+
+ Por eso estoy tan insistente en ese punto. Así que cierre ese tema. Hoy a Curi le tenemos que preguntar también la parte de login registro o esta parte no.
+
+2:30 - Unidentified Speaker
+Pues lo están entiendo.
+
+2:31 - Jessica Tavira
+Es nada más una cuestión justamente visual que ya se definió con estos cambios que nos daba Anabel y creería yo que con esto homologado ya de los botones así que ya hemos cerrado para que ya no todo tenga como armonía tanto con lo que estamos reflejando en el home, que incluye header, footer, y pues justo, ¿no? El login que ya venga con esos cambios que creo que ya los hizo Jeremy de las imágenes y todo, que ya reflejan lo que nos hacían a ver.
+
+ Entonces, eso es como que la expectativa. Y yo creo que sobre todo lo que me decía Rafa, ¿no? O sea, Uri quiere entender por qué estamos quitando cosas tan sencillas como opciones de ahorra de navegación, ¿no? ¿Por qué estamos quitando las 20 pastillas de categoría? Entonces, nos toca mucho esa chamba.
+
+3:16 - Iván López
+Vale, perfecto. Pues nada, suerte, Tim.
+
+3:19 - Jessica Tavira
+Que Dios os bendiga, David.
+
+3:21 - Iván López
+Bendecido sea. OK, entonces, yo creo que su foco va a ser eso. En cuanto terminen esas entregas y tengan esa presentación, continuemos con el resto de cosas. Antes de entrar con Jeremy, yo quiero saber si Beto y Jessica, ¿qué les queda para cerrar los requerimientos o la parte que tienen asignada, porque ya tenemos que empezar a hacer trabajo, por ejemplo, de la landing de sellers. Y quiero contárselo y pasarles un poco el brief de alguna forma.
+
+
+
+3:55 - Iván López
+Pero no sé dónde están.
+
+3:57 - Jessica Tavira
+¿Cuál les falta? Pues sí, Terán, creo que ahorita tenemos muy identificados o pulidos los componentes. Yo tengo muy identificado que, debeto, voy a estar usando los cambios que he hecho, Yo ya tengo documentación de mis páginas y demás, pero lo que te decía, ¿no? El hecho de estar en el rush de las juntas, esto, aquello, no hemos terminado de cerrar, ¿no? Entonces, realmente creo que veamos ya dos.
+
+ Uno, documentar y dos componentes. Y justo, digo, tanto Beto como yo tenemos ahorita separados la cuestión de las variantes que hicimos de cada cual. Pero es como que uniría todo para decir, ah, esto va aquí, esto va allá. Y, pues, básicamente sería, creo que, eso, ¿no? Y creo que Beto también ahorita con el home hay una chamba bien interesante. Es causado como mucha curiosidad de qué pasa con el usuario logueado versus un usuario deslogueado.
+
+ Y creo que también por ahí tiene pues todavía eso antes de entrar per se a todos sus componentes, ¿no?
+
+4:57 - Iván López
+Vale, creo que, creo que ese es un buen punto que no tenemos diseñado en el, en el header. Y es lo que revisé ayer. No sé si sería bueno hacer una versión del header de usuario logueado para que también puedan tener las dos versiones de la Home.
+
+5:14 - Jessica Tavira
+Sí, digo, creo que ahorita ya con que me des el Go, ya hice los cambios que me pediste. La cuestión, por ejemplo, del botón, le comentaba a Jeremy que con Beto estamos estandarizando que esos call to actions primarios vayan con ese gradiente que tenemos de azul y morado, porque creo que de pop y como que conecta demasiado con la parte de tiendas. Si veíamos la importancia de dejar hoy en día los bordes redondeados, aunque no sea lo que tenemos en app, porque al final de cuentas así está todo en marketplace.
+
+ Y también haciendo experimentos hay unas pantallas de Applanet que no causa tanto, tanto tema. O sea, no se ven mal si nos vamos por ese lado. Entonces, pues ya, literal, ya están los cambios para que me digas, go o no go. Y ya con eso armó tanto ya para de usuario ya logueado y pues ya para que lo pueda consumir Beto también en el home porque es algo que sí le falta y que queremos llevar armado pues ya todo para que no sea por partecitas.
+
+
+
+6:17 - Iván López
+Yo creo que está bien esa decisión del mantener redondeados como esa versión adaptativa hacia el nuevo design system, pero yo creo que Beto ahí sí, la realidad es que estamos habiendo abriendo como una especie de branch o como una versión intermedia. Si estamos hablando del design system que tenemos del app, que de hecho creo que tenemos que pensarle un nombre para hablarle ya con una identidad propia.
+
+ Imaginemos que ese design system es el 3.0, o ponerle un nombre. Y ahora mismo el que tenemos en el app es el 1.0. Estamos realmente creando una versión 2.0, que es ese punto intermedio, ese salto del 1 al 3 justo que estamos viendo por la web. Pero tenemos que sistematizarlo. Creo que nos está faltando sistematizarlo, porque de repente ayer el documento de Jessica también está trabajando un poco con el rush, como ya dice, con los elementos de la marcha.
+
+ Pero yo creo que sí deberíamos empezar a identificar ya algunos componentes que ya forman parte de ese 2.0. Entonces ahí, Beto, Te pido que empieces, ya que se acaba esta velocidad de presentar a Kuri, que así pasa siempre, el siguiente paso va a ser, hay que poner gobierno a esos sistemas de diseño. Porque de verdad que hace falta empezar a estructurar esto. Lo necesita Jessica, lo necesita Jeremy, y creo que también definir esas pautas, como las que acaba de decir Jessica, son claves para que podamos...
+
+ Con coherencia, ¿vale?
+
+7:53 - Jose Alberto Montoya Santander
+Pero sí, ese espacio entre presentar rápido y avanzar sí se ha estado complicando un poco. Entonces, no hay un sistema claro porque ni siquiera sé dónde poner los componentes. Entonces, eso ya lo iré definiendo en el día y te comparto.
+
+8:08 - Jose Alberto Montoya Santander
+Sí, porfa.
+
+8:08 - Iván López
+Yo creo que eso va a ser una de las misiones de esta semana, ¿vale? Para empezar ya a poner todo esto en estructura y que ya esto pueda acabar. Y yo les Yo diría, como están los dos con esos componentes comunes, creo que también sería bueno que ustedes dos diseñaran, yo creo que más Jessica, lo que Beto normaliza, todos los componentes y todo este tema responsivitario que es importante de lo que están haciendo los dos.
+
+ Jessica, a mí me gustaría que trabajaras la landing de sellers, ¿vale? Entonces, no sé si te han contado ya, que seguramente te han contado, si no te cuento yo. Básicamente es este espacio donde presentamos la propuesta de valor de ser un seller de la plataforma y qué ganas y tal. Existe seguramente alguna página de referencia. Podemos hacer una pequeña investigación. Y la idea es presentarles con el look and feel de Total Play Short, pues como les contamos un poquito lo guay y lo divertido y chido que es estar como vendedor en Total Play.
+
+ De momento solamente sería esa landing que conecta con otro proyecto que va a estar armando Jeremy y le tengo que todavía contar. Pero eso yo creo que es lo más urgente de la parte de sales.
+
+9:41 - Jessica Tavira
+Sí, sin temas vivos creo que ya demasiados componentes definidos, hay ya como un terreno más bonito que pisar, ¿No? Y por ejemplo, lo que te decía, ¿No? De esa IP, y IP, demás, IP la verdad es que tampoco me preocupa ya armarlos, porque ya están también los componentes, ¿No?
+
+9:59 - Iván López
+O sea, ya están también los WaveRams a nivel responsive, literal, es tomar todo y armarlo, porque ya tenemos Hay un poco el objetivo es puro storytelling, o sea es visual storytelling, creo que es más ver cómo contamos a nivel de comunicación, es una página muy de comunicación, este tema y cómo estructuramos la información y eso cómo lo validamos con Cristina. Yo creo que ahí de nuevo podemos empezar con la parte prototipo, validar un poco los mensajes claves y la información que hace falta en ese prototipo.
+
+ Y ya que tengamos ese prototipo, ya sí lo pasamos a UI con el nuevo sistema de diseño que ya está en marcha, el 2.0. Y ahí, Jeremy, todavía te tengo pendiente de contar el brief de lo que viene detrás de todo desde Excel Landing. O sea, ahora mismo lo más urgente que me está pidiendo Alejandro es Excel Landing para que podamos ya meterla en el sitio. Independiente de que ahora vaya un formulario o que inicie un proceso de onboarding mucho más automatizado y autónomo por parte de él.
+
+ Esa es la parte que me gustaría contarte, ¿vale? Pero va a conectar contigo. Yo creo que de tu lado, no sé si ayer, que es lo que quiero entender, hubo insights con respecto al registro para que Jeremy pueda avanzar o sigue bloqueado ese tema. ¿Qué me cuentan de ese tema del registro y en lo que No, realmente no tuvimos algo sobre el flujo.
+
+11:33 - Jessica Tavira
+¿Por qué no? También hizo por ahí Iris Gamer, Alex, que todavía no la teníamos amarrado realmente por esa dependencia que traemos. Entonces, los comentarios fueron más sobre la cuestión visual. Y that's it. Vale.
+
+11:48 - Iván López
+¿Pero todos positivos? ¿Alguna cosa que tengamos en cuenta?
+
+11:52 - Jessica Tavira
+No, realmente te digo, se sintieron satisfechos con el uso de layout. Imágenes y a neta les gustaron, ¿No? Algunas cositas, oye, ahora veo más o pon esto. Pero bueno, fue de ah ok, nos hace sentido.
+
+12:08 - Iván López
+O sea, si va bien, si lo vemos full. Perfecto. Vale. Yo creo que ahí, ¿Sabes lo que me gustaría que avances Jeremy? Ajá. Yo creo que hay una parte clave que me gustaría contar a nivel estratégico, que es esta parte de lo que hablábamos el martes, creo que fue, o el lunes creo que fue, de la separación del espacio de cuentas. Es decir, esta problemática de estamos metiendo dentro de TotalPlayShop todo un ecosistema que tiene que ver más con tu cuenta de servicio o con tu cuenta de usuario y creo que esa parte hay que definirla a nivel estratégico.
+
+ Entonces yo creo que puedes hacer esto tú ahora, que ya tienes mucho conocimiento de la parte de las cuentas y ver cómo sería ese espacio. ¿Cómo nos imaginamos ese espacio? ¿Qué debería tener? ¿Qué deberíamos sacar de TotalPlay y meter en account.totalplay.com? ¿O cómo debería ser? Ahí es algo que me gustaría pensar. Y digo, ahora mismo estoy ideando en alto, pero probablemente lo que ahora mismo se llama mi TotalPlay debiera ser ese espacio cuenta personal.
+
+ Entonces, más bien, sería entender cómo reposicionamos estas cosas. Tenemos ahora dos dominios, ¿no? Totalplayshop.mx, que es la tienda, y mitotalplay.com, que es, a lo mejor, mi espacio de cuenta. ¿Y cómo nos imaginamos esos espacios? ¿Qué debería haber en cada uno? Porque para mí todo lo que estás diseñando tú sería la parte de mi Totalplay, a la que accedemos como una especie de single sign-on para otro ecosistemas.
+
+ Y dentro de ese espacio de mi account, pues probablemente tenga que mantener el Design System 2.0, qué elementos van ahí, qué cosas se quitan de Marketplace y se meten directamente en cuenta. Por ejemplo, si yo entro a mi cuenta y mis pedidos, quizá debería entrar a este espacio, no verlos en mi Total Play Shop. Entonces, ese análisis, esa definición estratégica, creo que es algo que podemos trabajar ahora.
+
+ No tenemos ningún bloqueo porque es más en transmitirles cómo nosotros desde UX tenemos esa experiencia dividida y que también podamos aprobar y que nos puedan confirmar para empezar a diseñarla y empezar a sacar los elementos y hacer la solicitud de esos sistemas.
+
+14:34 - Alan Jeremy Jasso Vargas
+Sí, sí. Es una especie de, como dice Jessica, en mis antiguas vidas existía esa problemática sobre, no existía una especie de holding o de centralización. Y en las antiguas vidas retomaban mucho el ejemplo o la inspiración de Adobe ¿No? Adobe tiene Creative Cloud que está fuera de los programas, de los sistemas y todo está centralizado ahí. Entonces, ahorita que mencionas todo eso, tal vez no tienen el mismo modelo ni la misma lógica, pero sí está centralizado ¿No?
+
+ Es un producto aparte y está ahí todo. Es como la cajita que está ahí y aparte pues todos los productos de Adobe. Entonces sí, sí logro entender la lógica de la idea.
+
+15:17 - Iván López
+Para mí es un poco, ahora mismo lo veo mucho más reflejado en Google. Tú tienes tu Gmail, tú tienes tu Meet, o sea, cualquiera de las herramientas de Google que tiene su espacio propio, su gestión propia. Pero cuando tú quieres y ves algunas cosas relativas a tu cuenta o a tu perfil en ese espacio, pero la realidad es que cuando tú necesitas gestionar tu cuenta de Google, sales completamente a un ecosistema de tu cuenta de Google y administras tu cuenta de Google.
+
+ Entonces, yo creo que por ahí va, y el ejemplo de Adobe es exactamente lo mismo, ¿no? Es efectivamente, tienes un espacio de Creative Cloud, que es tu cuenta, tu espacio, tu drive, etcétera, ahí puesto, y luego ya diferentes sistemas que se conectan. Creo que esa visión hay que hacer un poquito de research y hay que argumentarla, explicarla y hacer un... Yo todavía no la veo a nivel visual, o sea, no creo haga falta entrar ahí, pero sí a nivel estructural, arquitectura e información de cómo deberíamos empezar a seccionar quirúrgicamente TotalPlay MX, TotalPlay Shop y empezar a quitarle de ahí cosas que no le corresponden a ese ecosistema y llevarlos a ese otro ecosistema central.
+
+ Entonces creo que ese análisis creo que sería muy importante presentarlo para quizá el jueves puede ser bastante relevante también para continuar con las ideas que traemos de mejora porque afectaría a todo este tema de gestión de direcciones, gestión de cuentas, gestión de pedidos, toda esta gestión, pero ya pensada, Jeremy, ahí sí es importante más como tu identidad digital. Es decir, sí se va a parecer también mucho a lo que se ha diseñado en el app.
+
+ Tú tienes tu identidad digital y dentro de tu identidad ya tienes varios servicios conectados. Entonces, creo que ya es también un 2.0 del app. Así que yo creo que adicional a este tema de seguir revisando la web y mejoras en la web, empieza por ahí. Creo que eso nos va a ayudar mucho en lo que yo termino el brief de la parte más interna de los salos.
+
+17:20 - Alan Jeremy Jasso Vargas
+Otra cosa.
+
+17:21 - Iván López
+Mañana, Jeremy, sí me gustaría que tengamos sesión presencial porque va a ser un resumen de muchas cosas. Yo voy a estar por allá entonces para que te puedas organizar un poquito el día de mañana.
+
+17:35 - Alan Jeremy Jasso Vargas
+De hecho, era un comentario que tenía por ahí.
+
+17:39 - Iván López
+Vale, pues ahí mañana nos vemos y nos tomamos un café. Y otro tema es que escojamos juegos de colapso mental.
+
+17:47 - Jessica Tavira
+Eso me agrada.
+
+17:49 - Iván López
+Claro, para que tengamos a papás o colectivos.
+
+17:52 - Jessica Tavira
+Sí, para sentirme querida, amada.
+
+17:54 - Iván López
+Eso ya te tienes que sentir así. Lo bien que les fue la punta. Yo creo que es un éxito total.
+
+18:03 - Unidentified Speaker
+Vale, pues...
+
+18:04 - Iván López
+Oiga, y otra cosa.
+
+18:05 - Iván López
+También me lleva el tema de... Dos temas más. El tema del APO del Product Owner. Ya estoy comentándolo con Alex para que nos asigne a alguien del equipo para que pueda darles seguimiento, pueda hacer roadmaps y también pueda ayudarles a destrabar requerimientos que no tenemos claros. Eso ya está en marcha. Espero que me conteste. Y de cara a la sesión de hoy, yo no les voy a poder acompañar. Ya tengo otra sesión agendada, otro tema.
+
+ No voy a poder estar. Pero bueno, después de la sesión de ayer, yo honestamente no creo que haga falta una sesión hoy, porque efectivamente tenemos que aterrizar un montón de cosas y entregarlas, y lo que estoy proponiendo es que tengamos una sesión un poco más profunda o más larga el día de mañana, para que estando presenciales revisemos todos los temas pendientes. Así que si les comenta algo Alejandro, o sea, si lo pueden oír internamente, yo ya sé lo que comentaba el equipo vía WhatsApp.
+
+ Pero yo creo que si les preguntan algo, yo creo que sería lo mejor hacerla mañana. Para que hoy puedan cerrar lo que les está pidiendo Curi y Anabel, que es lo más prioritario. Y que también puedan cerrar el tema de la landing lo antes posible. Yo creo que sí deberíamos tener al menos un primer boceto esta semana. ¿Vale? Digo, a nivel conceptual, a lo mejor no lo tenemos final, pero está bien.
+
+19:21 - Jessica Tavira
+O sea, como te decía, ya neta es que tengo o me dio mucha info tanto Julio como de comerciales, de cómo es el proceso de los diferenciales y demás. Entonces, ya ahorita, como fuiste diciendo, como que el propósito de base, tengo como suficiente información para poder construir. Entonces, me avienta ahorita el Y-Frame, como tal, y pues ya, o sea, revisamos para lograr avanzar. Y creo que también ya tengo, por ejemplo, el tipo de imágenes, ¿no?
+
+ Que soy Jeremy, para ver cómo las metemos. O sea, ya hay como cosa para varia jugar con eso, entonces.
+
+19:53 - Jessica Tavira
+Sí, yo creo que realmente no me preocupa.
+
+19:55 - Iván López
+Yo creo que de verdad lo podemos sacar bastante rápido, aunque no este final final esta semana, pero sí creo que podemos cerrar bastante bien el concepto, el copy, el tipo de visuales que vamos a utilizar. Y yo creo que es algo que de verdad creo que puede quedar bastante rápido.
+
+20:14 - Jessica Tavira
+Va, hecho.
+
+20:15 - Iván López
+Va, listo Tim. ¿Algún bloqueo? ¿Algo que tengan en mente que no hayamos tocado y que sea importante?
+
+20:22 - Jessica Tavira
+Creo que nos cierres los comentarios de Heather y de Fodor y también que nos cierres la cuestión, por ejemplo, ahí con Beto. Yo traigo varios en contra o varios por qué no cambiar a Carrito y de dejar en más. Y ahorita justo, pues, ya le preguntamos a Rafa, ya le pregunté, por ejemplo, a Selma, ¿no? Y le pregunté a Aldo que han comprado y demás. Y dice, a ver, ¿qué te hace más sentido realmente, no?
+
+ Entonces, pues, por ahí que nos ayudes a resolver ese tema para planchar todos nuestros pendientes que se derivan de él. Pero, o si quieres, Dale, método, o si tenemos chance, para que tengamos este método.
+
+21:00 - Jose Alberto Montoya Santander
+Yo igual creo que ese tema de cómo estamos ocupando el sistema de diseño ahorita empieza ya a sacar varios problemas. Y relacionado a eso, yo ayer bajé esta primer propuesta del Home con algunas especificaciones, tratando de acercarme lo más que se pueda a los componentes de App sin que se vea como dicen el plumero. Entonces traté de bajar estas primeras ideas, pero todavía por ahí tengo comentarios de tu lado, Iván, que todavía ya los trabajé, ya están resueltos, pero me gustaría rebotarlos.
+
+ Entonces, ¿quieres que los revisemos de una vez, te comparto la imagen. ¿Cómo la hacemos tú? Dime, porque ese, pues, por la premura y la presentación, que no sé en qué momento se va a dar.
+
+21:46 - Iván López
+Vale, pues vamos a, si quieren, nos podemos quedar Jessica y Beto para revisar header footer y componentes de home, para que eso lo puedan tener listo ya de primera mano y activarlo. Pero antes, Jeremy, ¿quieres comentar algo?
+
+22:03 - Unidentified Speaker
+Sí.
+
+22:03 - Alan Jeremy Jasso Vargas
+Tengo tres cosas. Tal vez. Jessica menciona sobre el botón primario. El botón primario, pues a mí me hace lógica porque va dentro de la vertical de e-commerce ¿No? De los murados. Pero si ese botón lo implementamos en el proceso de login y registro, pues no hace match con toda esta idea de neutro. Ahí ¿Qué hacemos? Se va a presentar. Implemento ese ese botón con esa paleta de color, porque ese es otro que tenemos pendiente, ¿no?
+
+ Aterrizar la identidad neutra.
+
+22:39 - Unidentified Speaker
+Sí.
+
+22:40 - Alan Jeremy Jasso Vargas
+Entonces, en esta primer presentación agrego esa variante, la solucionamos así de rápido con esa paleta de color y a lo mejor en otro momento dialogamos y aterrizamos en neutro. Porque también hay otros comentarios tuyos, Iván, los inputs, ¿No? Los inputs se logran entender o comunicar como si estuvieran desactivados. Pero pues eso por la versión Lite. Entonces, ¿Qué hacemos ahí? En esta primera presentación lo dejamos así.
+
+ Lo solucionamos rápido. Buen punto. Mira, yo te diría, yo iría por dos caminos.
+
+23:19 - Iván López
+El primero, me parece bien la idea de como el ecosistema de Total Play Shop forma parte del futuro espacio de compras que adquiera ese color de que ya teníamos definido para el ecosistema y que ya empecemos con esa activación, pero manteniendo, como bien dicen, los botones redondeados, no cuadrados con esquinas redondeadas. Eso para Total Play Shop. Para la parte neutra, Jeremy, yo creo que tenemos que seguir explorando porque yo intentaría sí mantener una parte neutra para que, aunque tengamos Total Play en azules, violetas, en la parte neutra tenemos que decidir cómo va a ser y todavía no se ha decidido.
+
+ Creo que es parte del ejercicio que tenemos que hacer. Yo sí, por el momento, no me llevaría a los mismos principios. Seguiría manteniendo esa diferenciación de componentes neutros, componentes ya adaptados al ecosistema. Y creo que lo podemos lograr, pero efectivamente a lo mejor hace falta todavía un poquito de pruebas, errores y ejercicios que tenemos que validar entre todos. Entonces, no me preocupa porque tampoco te lo están pidiendo ahora.
+
+ Como está bloqueado el tema ese, creo que prefiero validarlo a nivel conceptual y luego ya ver a nivel diseño cómo baja.
+
+24:37 - Alan Jeremy Jasso Vargas
+Ok, entonces ahí no le muevo nada y se queda de esa manera. Ah, y bueno, con la presentación con Curie, ¿necesitan que yo entre o se la llevan?
+
+24:48 - Iván López
+Por lo general con Curie normalmente entra poca gente en remoto. No te preocupes. Entendiendo la estrategia de Annabelle, lo que está pasando es, quiere tener el apoyo de Curie para que cualquier cambio que le pidamos a nivel diseño en el Marketplace, lo haga el equipo de sistemas sin decir nada. Creo que va por ahí la estrategia y me suena correcto, porque si no, nos van a estar bloqueando cambios por una diseñadora que no está metida en el ecosistema de TotalPlay, que es básicamente eso.
+
+ ¿Verdad Jessica?
+
+25:24 - Jessica Tavira
+Yo creo que va por ahí. Mira, deja tu ecosistema que yo me preguntaría ¿Qué bootcamp hiciste para decir que diseñas productos chava?
+
+25:34 - Alan Jeremy Jasso Vargas
+Y ya la última, mi última. Dale. Este, ya el día de ayer se mandó el correo sobre las preguntas ¿No? Ah perfecto. Se mandó también la liga del prototipo que se presentó. El flujo base de la super app y el documento está dividido en dos. El primero preguntas que tienen que ver con el marketplace y luego preguntas que tienen que ver con la super app. Y si agregué dos preguntas que creo que son fundamentales, que van en cambio de lo que tú decías Iván, en relación con Alex, que nos determinan hasta dónde entramos ¿No?
+
+ Si nada más con aspecto visual o si ya, ya tocar backend y esa reestructuración. Y pues ya está como en su cancha que nos respondan esas preguntas. Y pues ya al día de hoy.
+
+26:22 - Iván López
+¿Eso te lo mandaste a Alex y a Odilia y a mí o a alguien más?
+
+26:27 - Alan Jeremy Jasso Vargas
+A ti, a Alex, a Odilia y a Cristian.
+
+26:29 - Iván López
+Súper, genial. Vale, pues ahí a ver si nos confirma algo. Yo creo que con ese tipo de correos también Alex va a entender un poquito por qué necesitamos un pego en el equipo para que nos ayude a resolver.
+
+26:42 - Alan Jeremy Jasso Vargas
+Ok, super, gracias. Pues gracias y nos vemos bien mañana.
+
+26:46 - Iván López
+Gracias, Jeremy. Nos vemos. Bye.
+
+26:48 - Jessica Tavira
+Gracias. Cuídate, Jeremy. Bye, Jeremy.
+
+26:50 - Alan Jeremy Jasso Vargas
+Ah, muchos éxito en la asociación. Sí, suerte.
+
+26:53 - Iván López
+Gracias. Bye. Sí, llamamos el mejor del equipo.
+
+26:56 - Jessica Tavira
+Entonces, ya nos hubieran visto al inicio con todas las dudas que teníamos ahí, se dirían, híjole, chau. Pero ahí ahorita digo, no, ya no sé, van con qué trabajar. Y después de la asociación, que hemos tenido de retro en la tarde? Ya sabes qué esperan y a qué nivel van a ser ellos. Chicharrasos, diría mi tiktoker favorito.
+
+27:18 - Iván López
+A ver hoy cómo les va porque las reuniones con Curi pueden salir muy bien o pueden salir muy mal, pero la realidad es que lo importante, como bien les habrá dicho Nabel, es tener claridad de por qué se están tomando estas decisiones y por qué es mejor lo que estamos presentando y con qué intención y con qué objetivos está rediseñando. Entonces, ya está. No se metan a muchos tecnicismos. Yo no les recomiendo tampoco que...
+
+ Creo que la plática seguramente no vaya ni siquiera por sistemas de diseño o por temas de la app nueva. Simplemente es defender un poco las decisiones de diseño que traemos, básicamente. Pues nada, vamos a revisar si quieren esos dos temas. Yo tengo todavía 20 minutos antes de mi próxima llamada. Así que, adelante, vamos con ¿qué prefieren? ¿Home o Footer Header?
+
+28:09 - Jessica Tavira
+Si quieres, yo primero esto, porque, bueno, para aprovechar. Yo mismo creo que ya está muy conciso y difícil.
+
+28:17 - Jose Alberto Montoya Santander
+Sí, a ver, vamos por partes. El primer comentario que me dejaste fue este comentario del banner. Aquí ya le pedí a Selma que incrustara el texto. Lo puso en la parte de abajo. También eso desmarca un poco estos títulos. Arriba, entonces se siente un poco más como un banner, no como un componente dentro del bento box.
+
+28:41 - Iván López
+Yo te diría, Beto, que ahí le hace falta un poquito de diseño, es decir, pero bueno, no veo mucha diferencia entre poner el texto así o poniéndolo arriba en HTML. Sí, la verdad. Yo esperaba un poquito más de...
+
+28:57 - Jessica Tavira
+¿Quieres que veamos si se nos puede sumar?
+
+29:00 - Iván López
+Está aquí. Es que no sé los requerimientos que han dado Selma. Entonces, ahí... Yo creo que déjenme hablar primero con Rafa. Si quieres, te lo doy con Rafa, pero digo, por si preguntan... Yo les estoy dando indicaciones no para Selma, sino por si preguntan arriba, ¿vale? Ah, va. O sea, la idea es que eso sea una imagen. Ese texto ahí, bueno, es lo que nos ha pasado, pero la realidad es que ahí podemos jugar libremente con el texto, la composición, los elementos.
+
+ O sea, no es un ballet. La diferencia del otro es una imagen con un contenido que es 100% actualizable. Entonces aquí a mí me gustaría más, por ejemplo, una imagen de publicitaria, por ejemplo, de Samsung, no sé, de una campaña de Samsung. O sea, yo lo veo más así, más que lo mismo, o sea, a lo que voy es. Para mí tiene que haber un diferencial claro entre el banner de los perfumes árabes, en el cual se está destacando un producto y los textos están editables para el equipo comercial, de un espacio público.
+
+ Ya sea interno o externo, en el que la campaña manda. Vale, eso es lo que es en el punto crítico. Todavía Selma no lo ha logrado, pero está en esa dirección y debería estar en esa dirección.
+
+30:22 - Jose Alberto Montoya Santander
+De acuerdo. Y para este otro también habías dejado un comentario con respecto a este gráfico. Igual también ya le solicité a Selma que me compartiera que podemos compartir en en esta posición. Y ahora sí viene lo importante con respecto a los cards. Aquí hay un tema porque el carrito ayer que presentamos la propuesta a Anabel, lo único que sí dijo que de plano no le gustaba es este carrito.
+
+30:53 - Iván López
+Entonces el carrito o el hecho de tener un carrito ahí.
+
+30:59 - Jose Alberto Montoya Santander
+No, el carrito. Y nosotros tenemos comentario respecto a tener un carrito en esta posición. Pero bueno, mira, te presento. Este es el carrito que a Anabel no le gustó, pero que viene dentro de mi sistema. Este es el carrito de Material Design con un ajuste al borde que ahorita, por lo que estamos platicando, todo va a ir redondo para esta versión.
+
+31:24 - Iván López
+Perdón, ahí solamente déjame entender y validar algo. Yo recuerdo, déjame ver si están Pero me suena que el carrito dentro del producto tenía un más.
+
+31:36 - Jose Alberto Montoya Santander
+En nuestra app, no. En la app viene el carrito.
+
+31:41 - Iván López
+¿No viene el más? ¿De dónde viene mi cabeza el más?
+
+31:47 - Jessica Tavira
+Yo creo que de Marketplace actual.
+
+31:50 - Iván López
+No me engañen. No me engañen.
+
+31:53 - Jose Alberto Montoya Santander
+Ahí está, Mero. Pero sigue siendo un carrito. Que me hace sentido este icono. Entonces, el tema está en que el icono no le está gustando a Anabel. O sea, sí fue lo único que dijo, no, está horroroso. Es decir, de plano, por favor, preséntenme otra cosa. Entonces, estamos también platicando, Jessica y yo, acerca de ocupar iconografía de material design, que es muy robusta. Tiene mucho de dónde agarrar, ¿sabes?
+
+ Pero el carrito también no es algo que sea tan agradable, ¿sabes? Me gusta más este, pero el tema de los bordes y que sea tan delgado sí es, creo, complicado para poder entenderse. Vale.
+
+32:36 - Iván López
+Entonces, yo no me iría por material. En todo caso, si quieren, prueben con la imagen del carrito con el más y a lo mejor subirle un poquito el grosor al que tenemos ahora mismo en los botones del app como alternativa. Y si no, nos vamos a la versión fácil, que es el más, simplemente.
+
+32:55 - Jose Alberto Montoya Santander
+OK. Ahora, creo que eso podemos sentarnos a platicar un poquito más profundo, Iván, porque sí este tema de cómo se va a hacer la migración de los componentes que existen actualmente en App y esta versión que estamos construyendo. Pero, por ejemplo, el tema de los bordes en la App, en lo nuevo, sí es claro. O sea, no hay componentes redondos con estos bordes redondos, pero para esta versión creo que sí corresponde hacer y tener bordes redondos.
+
+
+
+33:24 - Iván López
+No presentes la versión cuadrada, presenta todas las versiones redondas y las alternativas que proponemos serían el carrito con el más que tenemos ahora si quieres ajustado o grosor. Ahí revisa muy bien la librería porque entiendo que puedes ajustarle desde la librería del componente el grosor y vamos también con el más como segunda opción. Lo que sí no entiendo muy bien es por qué se cambia de color el más.
+
+ ¿A qué viene este cambio de color? Que no entendí muy bien.
+
+33:59 - Jose Alberto Montoya Santander
+Aquí la variante es una variante que nos solicitó Anabel y Rafa para presentar los productos de Super Promo. La idea es que podamos destacar los productos que van a tener un precio así, como nos relató esta Anabel, que es un precio espectacular, que en ningún otro lado lo van a ver. De hecho, ella sugería que el card en la parte de atrás tuviera un otro contenedor que fuera una imagen. Entonces, ese sí ya no lo vi tan alcanzable porque sí rompe mucho la estética de los cards.
+
+ Entonces, la sugerencia que yo estoy planteando es darle este stroke alrededor en degradado y un shadow en color del degradado, ¿sabes?
+
+34:46 - Iván López
+Yo creo que vamos a Yo te propondría otra cosa, Beto. Haz un zoom out. Porque ya lo tienes aplicado, ya lo has metido en el sistema. Para mí, esto que has creado del carrusel de eventos, de lo más vendido en deportes, apertas MB, etc., puede ser algo que repliquemos. O, de repente, le puedes sacar por encima del cart como esa pestañita adicional y le pones ahí como superpromo con un pequeño borde.
+
+ O sea, como que ya tienes ahí un elemento que podemos llevar ahora a nivel chiquito la card es así mostramos las super promos y te va a conectar un poquito más con este nuevo modelo de componentes.
+
+35:26 - Jose Alberto Montoya Santander
+Me encanta, no lo había pensado.
+
+35:28 - Iván López
+Ahora mismo ese grosor tan fuerte de línea, es como que no sé si está activo, no sé, está raro, está raro. Sí me preocupó un poquito y creo que también el dónde está el super promo yo No entiendo muy bien. A ver, pregunta. Ahora ya estoy empezando a entender por qué tienes la etiqueta de Indio Gratis y la etiqueta de Superpromo en lugares diferentes. Entiendo que las etiquetas de Indio Gratis son generalistas, pero la de Superpromo es algo adicional superimportante.
+
+ O sea, es el más importante en el jerárquico, ¿verdad? Exactamente.
+
+36:03 - Jose Alberto Montoya Santander
+Vale, entonces lo vamos a...
+
+36:05 - Iván López
+Esta parte de Superpromo es lo que sustituiría al recibo en 45 minutos. Es decir, en la parte de arriba meteríamos el Superpromo con el icono y lo que quieras. Obviamente mucho más pequeño, pero en el mismo modelo de esos bento box. Creo que te va a funcionar bien, aunque hay un sistema y le va a gustar a Anabel, que destaca alineado un poquito la idea que ya te ha transmitido. Lo que si no cambiaba es el botón de más.
+
+
+
+36:32 - Jose Alberto Montoya Santander
+No le cambies de color.
+
+36:34 - Iván López
+Lo dejamos igual así. Sí, yo creo que sí, porque esa Super Promo ya tiene su contexto y su el botón siempre es el mismo.
+
+36:43 - Jose Alberto Montoya Santander
+Ok, entonces alineo todos estos comentarios y levanto la variante para la Super Promo.
+
+36:48 - Iván López
+Lo que no sé, Beto, y eso no sé muy bien a nivel cómo te afecta al componente, sacar ese espacio por arriba va a obligarte a que tengamos más espacio en el carrusel con respecto al título. Entonces, bueno, ve cómo te funciona bien o cómo hacemos que esto no te rompa demasiado la estructura.
+
+37:10 - Jose Alberto Montoya Santander
+Ok, supongo que se va a romper un poco.
+
+37:14 - Iván López
+A lo mejor lo que tienes que conseguir es mantener el alto y entonces los de Super Pombo tienen una etiqueta por encima, no sé, ahí juega, hace ejercicio, vemos que como como jalo.
+
+37:27 - Jose Alberto Montoya Santander
+Ok, levanto estos ejercicios rápido y te comparto el carrusel completo para que veas cómo está funcionando junto con los demás karts.
+
+37:36 - Unidentified Speaker
+Super.
+
+37:36 - Jose Alberto Montoya Santander
+Y a ver, luego tengo este otro comentario de alineación inferior con la flechita. Aquí ya están todos los componentes alineados. La flecha está alineado a la línea base del texto.
+
+37:49 - Iván López
+Yo te diría que la línea es a la línea central de la tipo, para que no esté de baile. Y eso te va a permitir comprimir un poquito más ese bloque, porque tienes demasiado espacio abajo. Algo así. Probablemente en este caso tu línea base sea la línea media de la E, pero pruébalo para que funcione visualmente. Y aquí le puedes reducir tantito el espacio entre el texto y el vento. Te está quedando más espacio en la parte de abajo del texto que en la parte de arriba.
+
+ Si te fijas en lo más vendido en deportes, por debajo de deportes hay más margen que arriba con el texto. No sé si hace falta bajarlo, pero revisa que los margens sean los mismos.
+
+38:57 - Jose Alberto Montoya Santander
+También había otro comentario relacionado a el precio tachado. Ese sí dejé como está constituido en app. Está en color blis. Aquí la diferencia que tú me hacías era en color rojo. Creo que el rojo en texto no debería de ser.
+
+39:17 - Iván López
+Lo dejé así, pero quería también platicarlo contigo. Sí, perfecto. Yo no sé por qué me quedé con eso del app. Lo único que sí me genera un poquito Ahí yo creo que sí deberíamos editarlo, equipo, y ahí sí me adoptaría un poco los estándares del app. Las etiquetas de envío gratis no pueden parecer botones. Si adoptamos este tipo de botón, entonces significa que probablemente el tag ya no tenga que tener esos bordes redondeados.
+
+ Tenemos que llevarlo a otro tipo de tag, probablemente podamos tomar el mismo que tenemos en el app. En este sistema de diseño intermedio mantenemos la regla de bordes circulares redondeados 100%, pero todos los demás elementos ya no podemos adoptar esa regla. Porque entonces ya estamos compitiendo con los botones. En ese caso, aquí está pasando. Envío gratis tendría que ser un tag. Ya veremos cómo sería, si con rectángulo con bordes rondeados o rectángulo en una esquina.
+
+ Eso ya lo definen ustedes. Pero sí no puede ser el mismo, porque parecería un botón y está compitiendo mucho.
+
+40:28 - Jose Alberto Montoya Santander
+Coincido con ese comentario. Entonces también ajusto este y vemos cómo funciona. Porque también el tema de envío gratis en los cards de la app vienen en color gris. No mal recuerdo. Mira, por ejemplo, aquí sí tenemos estos tags. Exacto. Estos son los que nos llevamos.
+
+40:46 - Iván López
+OK. Va. Y creo que en esa misma línea, Beto, las variantes. O sea, ya vamos adoptando, o sea, ya hemos decidido que lo que sí no va a pasar son los botones, pero las variantes y los tags sí podrían ser exactamente iguales que el resto.
+
+41:04 - Unidentified Speaker
+¿O qué?
+
+41:05 - Unidentified Speaker
+¿Vale?
+
+41:05 - Iván López
+Muy bien. ¿Qué otra cosa tenía que decir?
+
+41:08 - Jose Alberto Montoya Santander
+Te ve muy bien, cada vez me gusta más la Home.
+
+41:11 - Iván López
+Como que siento que...
+
+41:12 - Jose Alberto Montoya Santander
+Sí, tiene más sentido, tiene más coherencia y quiero entender que esto se está acercando más a lo que hay en App y va a ser más sencillo para todos en la migración.
+
+41:23 - Iván López
+Sí, yo también.
+
+41:24 - Unidentified Speaker
+Esto también ya lo ajusté, el gap que comentabas ya está ajustado.
+
+41:27 - Iván López
+¿Por qué le estás dando tanto espacio entre los dos botones? No entiendo por qué lo estás... ¿No tendría que haber más espacio entre el ver todo y los botones, que entre los dos botones, que son para mí un solo componente? ¿Cuál es...? ¿Por qué...?
+
+41:42 - Iván López
+¿Te estás chocando o no te está...?
+
+41:45 - Jose Alberto Montoya Santander
+No sé ese tema de tener los botones tan pequeños. Aquí tengo muy presente la ley de Fit, que entre más cerca están los controles del usuario, es más fácil que tenga errores, tanto para dar clic hacia la derecha, en este caso, o a la izquierda. Yo siempre he tratado de mantener gaps considerables para que el click siempre sea seguro. Ok.
+
+42:06 - Iván López
+Yo creo que teniendo en cuenta que tienen un espacio de marco, o sea, si fueran solo flechas, lo entendería y no te diría nada, pero teniendo ese espacio de marco, para mí el ver todo está correctamente separado, pero para mí es un solo componente de las dos flechas, por eso yo sí les reduciría a la mitad de ese espacio.
+
+42:29 - Jose Alberto Montoya Santander
+Porque para mí son un solo componente, esas dos. Entonces este podría quedar hasta en ocho despaciado.
+
+42:41 - Iván López
+Es que sí entiendo tu punto, pero es que tienen un botón suficientemente grande.
+
+42:52 - Jose Alberto Montoya Santander
+De 34, 100, eso sí.
+
+42:54 - Iván López
+Para mí ahí está...
+
+42:56 - Jose Alberto Montoya Santander
+Si me apuras, dale 6.
+
+42:58 - Iván López
+Si te sientes más cómodo. Pero yo creo que no menos de 6. O sea, no más de 6.
+
+43:07 - Jose Alberto Montoya Santander
+Sí, prefiero en 6.
+
+43:09 - Unidentified Speaker
+Dale.
+
+43:09 - Jose Alberto Montoya Santander
+Y este es nuestro comentario.
+
+43:12 - Jose Alberto Montoya Santander
+Ahorita justo el resto. Este no tengo componente. Estos logos también está... Selma me los va a pasar. Pasar aquí con los logos, no va a ser blanco y negro, va a ser fondo blanco y Samsung, por ejemplo, la palabra Samsung en azul y aplicaría lo mismo con Spring Gauge.
+
+43:32 - Iván López
+Fondo blanco, el logo azul. Vale, perfecto, me parece mejor.
+
+43:36 - Jose Alberto Montoya Santander
+Y este, este es un nivel de jerarquía que también me habías hecho el comentario, en App funciona tener nivel de jerarquía, es mucho más pequeño el caso, Aquí yo lo dejaría así. Este tema de las jerarquías a mí me gusta mucho. Le da como mucho ritmo a los elementos. No se siente todo tan repetitivo. Entonces tener variantes de tamaño ayuda también al usuario también a identificar más rápido los elementos.
+
+ Pero si lo que quieres es que hagamos este mismo tamaño y lo estandaricemos para este marketplace, ajusto y cambio ese carrusel por este otro.
+
+44:16 - Iván López
+No, más bien, mi comentario va justo al revés. Más bien es, ¿por qué...? O sea, a mí me gusta este tamaño, creo que ese es el adecuado. El otro entiendo que están destacados, pero ya tiene el cover, digamos. Y lo que me está faltando es ver más producto. O sea, a mí me gustaría que este Garosel se vieran más productos. Pero si te lo han aprobado así, vámonos así, si quieres. No le movamos más.
+
+44:40 - Jose Alberto Montoya Santander
+No me lo han aprobado, pero ya tengo varios cambios, entonces prefiero esto así para mejor centrarme en el ajuste de este de Super Promo.
+
+44:50 - Unidentified Speaker
+Ok, perfecto.
+
+44:51 - Unidentified Speaker
+Vámonos.
+
+44:52 - Jose Alberto Montoya Santander
+¿Qué otro tenía por acá registrado? Todavía falta que me pasen artes estas Selma y Morlova Tamaño. Ok, este ya te hice el comentario. Todavía falta, lo que quiere esta Annabelle es que ya presentemos pues una propuesta mucho más cerrada. Entonces, esto todavía tengo que revisarlo con Chris para que me diga qué categorías poner aquí y que me compartan todos los assets de acá abajo y los nombres.
+
+45:25 - Iván López
+Pero ese está bloqueado de momento. Vale, ahí te diría que en el de arriba, te falta el degradado en el vento box principal.
+
+45:35 - Unidentified Speaker
+Ah, sí, ya terminé.
+
+45:37 - Jose Alberto Montoya Santander
+Hice el ajuste del degradado que me decías, me hace sentido, te refieres a este y este, ¿no?
+
+45:46 - Iván López
+Sí, correcto. Y ahí lo único que vamos a ver es, pregunta a nivel técnica, vamos a tener siempre el degradado en la misma dirección, puede cambiarlo a nivel del equipo, ¿qué vamos a permitir hacer ahí?
+
+46:03 - Jose Alberto Montoya Santander
+Aquí yo sí le daría libertad creativa al equipo, por ejemplo, Este degradado es de abajo hacia arriba. Funciona también bastante bien, a mi consideración. Y en estos componentes, el degradado es en 45 grados. Yo aplicaría... Yo ahí soy mucho más...
+
+46:21 - Iván López
+Restrictivo. Yo sí sería más restrictivo. Porque creo que eso es un tema que puede ser una locura. A mí, el que me gusta es el que tienes de 45 grados. Y eso lo aplicaría a todo, ese nivel de sutileza que tienes de 45 grados. O sea, el de abajo siento que se te está yendo un poquito a demasiado contraste. Y creo que da demasiado volumen. La sutileza que encontraste con el modelo central, a mí me parece súper buena para mantener la identidad de los componentes.
+
+
+
+46:55 - Iván López
+Creo que...
+
+46:56 - Unidentified Speaker
+Me encanta, entonces.
+
+46:57 - Iván López
+...replícala a todos.
+
+46:58 - Jose Alberto Montoya Santander
+Esta se arregla. Sí.
+
+47:00 - Iván López
+Y de hecho, fíjate que ni siquiera es desde abajo arriba. Probablemente sea... Le da un punto de iluminación a la esquina superior derecha. Es la gran diferencia de lo que estás planteando.
+
+47:12 - Jose Alberto Montoya Santander
+Así me lo queda.
+
+47:13 - Unidentified Speaker
+Va.
+
+47:13 - Unidentified Speaker
+Va.
+
+47:14 - Jose Alberto Montoya Santander
+Entonces, este lo hago regla y igual ajusto los degrados para estas secciones. Y de mi lado ya sería todo. Ya no tengo que instalar también el header y el footer de lo que ahorita te va a presentar esta Yes. Y listo.
+
+47:29 - Iván López
+Ya me llevo todo esto ahorita para empezar a hacer Vale, yo creo que les tengo que dejar, porque tengo que conectarme a otra llamada. Pero, yes, los cambios yo creo que son muy básicos. Los reviso en el Sigma y te paso comentarios rapidísimo. Creo que está hablando con alguien. Ay, perdón.
+
+47:51 - Jessica Tavira
+Es que me había muteado para que no grabé audio. Pero sí, sin tema. Ya, en realidad, es que no tengo que presentarte personalmente.
+
+48:00 - Iván López
+Sí, yo creo que estaba bien.
+
+48:03 - Iván López
+Ya son muy puntuales.
+
+48:04 - Iván López
+Te paso ahora mismo comentarios por el Figma y ya queda cerrado eso también.
+
+48:10 - Jessica Tavira
+Ya, en cuanto cierres, ya también me arranco con la versión del usuario logueado y that's it. Gracias.
+
+48:18 - Iván López
+Gracias a los dos.
+
+48:20 - Iván López
+Buen trabajo. Suerte.
+
+48:21 - Jose Alberto Montoya Santander
+Que vaya todo bien. Gracias.
+
+48:23 - Unidentified Speaker
+Nos vemos.
+
+48:24 - Unidentified Speaker
+Bye.

@@ -1,0 +1,984 @@
+Revisión Avance Portal Web Público
+Wed, Oct 21, 2026
+
+0:06 - Jeremy
+Bueno, eso es.
+
+0:09 - Conference Room (p3a3) - Speaker 2
+Hola, buenas tardes Jeremy.
+
+0:10 - Conference Room (p3a3) - Speaker 1
+Subtítulos realizados por la comunidad de Amara.org ¿Quién se llama?
+
+1:04 - Conference Room (p3a3) - Speaker 2
+Subtítulos realizados por la comunidad de Amara.org Y empezamos a entrar en pánico, pero sí, ya después aparecieron. Pero bueno, ya parece, el plan es el mismo.
+
+2:18 - Unidentified Speaker
+¿Las últimas cuestiones, Manuel?
+
+2:38 - Unidentified Speaker
+Sí. Bueno, gracias a ustedes.
+
+3:07 - Jeremy
+Podría ir por error, no les di acceso al documento ni a los Figma, pero ya hoy por la mañana ya pueden entrar a consultar el documento donde vienen las preguntas y todos los Figma.
+
+3:31 - Conference Room (p3a3) - Speaker 2
+Gracias, ya lo tengo.
+
+3:34 - Unidentified Speaker
+Vale, gracias.
+
+3:42 - Conference Room (p3a3) - Speaker 4
+para que el cinco y para la última vez.
+
+3:56 - Conference Room (p3a3) - Speaker 2
+Ok, listo, vamos a escuchar para las piezas.
+
+4:08 - Conference Room (p3a3) - Speaker 2
+No, ya depende de lo que nos conteste.
+
+4:23 - Unidentified Speaker
+En teoría, ya tuvo que...
+
+4:32 - Unidentified Speaker
+Sí, espero.
+
+4:35 - Unidentified Speaker
+Subtítulos realizados por la comunidad de Amara.org Gracias por ver el video ¿Puedes escucharme, voz?
+
+5:14 - Conference Room (p3a3) - Speaker 2
+¿Puedes escucharme?
+
+5:16 - Unidentified Speaker
+¿Puedes escucharme?
+
+5:18 - Unidentified Speaker
+¿Puedes escucharme?
+
+5:19 - Unidentified Speaker
+¿Por qué dije que me estaba escuchando?
+
+5:44 - Unidentified Speaker
+¿Puedo escuchar?
+
+5:55 - Unidentified Speaker
+¿Puedo?
+
+6:02 - Conference Room (p3a3) - Speaker 3
+Sí, la verdad. Y luego. Así.
+
+6:28 - Conference Room (p3a3) - Speaker 2
+ya te contesté todo lo de lo que les dije, estoy viendo que te van a presentar el documento, ya tú lo no me ha llegado notificación, supongo que sí.
+
+7:09 - Conference Room (p3a3) - Speaker 1
+Igual que el consejo de correos. No, yo creo que es para ellos.
+
+7:28 - Conference Room (p3a3) - Speaker 2
+La pura posibilidad de instalarse un buen diseño de los dos bloques que pidió Nobel, ¿verdad? Y el producto. ¿Qué producto, qué promoción pongan para que no nos atoren? En nadar, véanlo con Lesslie. ¿Quién es Lesslie?
+
+7:54 - Conference Room (p3a3) - Speaker 1
+Con la que viste nada en las ofertas.
+
+7:57 - Conference Room (p3a3) - Speaker 2
+Cualquier tipo que, o sea, para sus ejemplos, que necesiten, para que no se atoren, porque si... Sí, porque si se están esperando a que Onaye o yo les contestemos, más porque Onaye no ve tanto lo de las ofertas, de oraciones, sí. Dale directo con Lesslie. Ahorita yo le voy a escribir por WhatsApp para que me ayude a pasarles rápido una promo. Verán que si ustedes se acercan que ya mismo con imágenes, todo lo que necesiten que sea ejemplos de productos, producciones, copies, todo eso con ella, para que así no se vayan a dorar en la calle.
+
+ Y yo no Si lo desconectas, tu maquina se apaga. Yo sí, pero te la presto bien. ¿Por qué? Porque traigo el 7% de matriz. ¿Pero es la mitad? Sí, son 6. ¿Necesitan uno o dos plumos para los birokes?
+
+9:48 - Conference Room (p3a3) - Speaker 4
+¿Tienes la de perfume?
+
+9:51 - Conference Room (p3a3) - Speaker 4
+¿No necesitas nada más? Porque son varias cosas que necesito. Como productos... No me falta.
+
+10:05 - Conference Room (p3a3) - Speaker 2
+Justo vestirle...
+
+10:06 - Conference Room (p3a3) - Speaker 4
+Ya nada más. Más opciones para lo que buscas, que es como este. Estos dos bloques van a ser productos. Yo ahorita puse este primer bloque de productos, de lo que tenían. Estos también deberían ser productos, y esto sí va a ser parte de eso.
+
+10:29 - Conference Room (p3a3) - Speaker 2
+Y doble, vamos a poner productos ahí y revisar esto.
+
+10:33 - Conference Room (p3a3) - Speaker 4
+Y yo a ella.
+
+10:35 - Conference Room (p3a3) - Speaker 2
+Así que, bueno, vamos a ver. Yo iba a pasar a mí. Yo creo que me daré el Muchas gracias. ¿Ya comenzamos? Ah, eso sí, el tema de avances. Jeremy ayer nos mostró lo del login.
+
+12:46 - Conference Room (p3a3) - Speaker 5
+Digo en las pantallas ayer, ¿eh? Jeremy, lo único es que hubo unas situaciones que no se te pasaron retro en cuanto a las imágenes.
+
+13:02 - Jeremy
+Sí, justo ya se refinó. Si quieren les comparto pantalla y me platican. Ahí pueden ver mi pantalla. Por ahí ya es muy me platicaba que se iban sobre esta línea visual entonces se hizo la corrección en esta imagen se integró la interfaz de Total Play de ésta se generan dos propuestas o dos visuales ésta en una televisión una pantalla y otra dentro de un iPad o una tablet. Tomando en cuenta esto que me platicaban, integrar la interfaz de TotalPlay.
+
+ También se corrigió esta imagen que comunica la parte de envíos. Se integró el logotipo de TotalPlay. De TotalPlayShop y por ahí también Jess bajó este comentario que tenía que ver con delivery de comida, que es otro tipo de servicios dentro de TotalPlayShop. Integré esta otra imagen que intenta comunicar la parte de buen fin. Estas son las mejoras. Todas estas imágenes se encuentran repartidas en el prototipo, en el prototipo que ya les preparamos sobre login y registro.
+
+
+
+15:03 - Conference Room (p3a3) - Speaker 5
+Todos estos cambios que hicieron y creo que se adaptaron a los colores de TotalFlip, salvo estas que se ven pastelosas. La primerita sobre todo.
+
+15:17 - Conference Room (p3a3) - Speaker 2
+Sobre todo la primera. Sobre todo el fondo, porque obviamente el modern va a ser de colores, ¿no?
+
+15:26 - Unidentified Speaker
+No, no.
+
+15:27 - Conference Room (p3a3) - Speaker 2
+Realmente es negro. Bueno. De hecho, es blanco. ¿Es blanco?
+
+15:31 - Conference Room (p3a3) - Speaker 2
+Ah, ok.
+
+15:32 - Conference Room (p3a3) - Speaker 5
+Es blanco.
+
+15:33 - Conference Room (p3a3) - Speaker 2
+Bueno, pero bueno, sí. Es negro. Aquí los tons pasteles no son mucho del agrado en general. Entonces, de preferencia tus fondos de las dos primeras imágenes si los modificamos un poquito.
+
+15:48 - Unidentified Speaker
+Ok, va.
+
+15:49 - Conference Room (p3a3) - Speaker 5
+Pero sí, sí, yo lo adeclaro con lo demás. Ok, va.
+
+15:55 - Jeremy
+¿Es necesario agregar también el logotipo de TotalPlay en el modem?
+
+16:00 - Conference Room (p3a3) - Speaker 2
+No. No? Va. Sí. El de TotalPlay, en la parte de arriba, que lo agregué. Ah, sí. Bueno, está bien.
+
+16:09 - Jeremy
+No, no arriba, sino dentro del modem. Porque creo que el modem sí tiene.
+
+16:15 - Conference Room (p3a3) - Speaker 2
+Normalmente el loguito lo traen en la parte de arriba.
+
+16:19 - Conference Room (p3a3) - Speaker 1
+Ah, pero... Pero donde tenemos que ver también hay ese dedito como de los controladores.
+
+16:25 - Conference Room (p3a3) - Speaker 2
+Donde lo veas mejor. Sí.
+
+16:27 - Conference Room (p3a3) - Speaker 2
+Donde se vea bien.
+
+16:28 - Conference Room (p3a3) - Speaker 1
+Sí, de bonito los modems.
+
+16:30 - Conference Room (p3a3) - Speaker 2
+Sí.
+
+16:31 - Conference Room (p3a3) - Speaker 5
+No, es que sí está bien bonito.
+
+16:33 - Conference Room (p3a3) - Speaker 2
+No, pero ahí se parece, para ver si el repetidor le da poder.
+
+16:38 - Conference Room (p3a3) - Speaker 5
+Si te enfrentas y la línea...
+
+16:41 - Conference Room (p3a3) - Speaker 1
+¿Creen que hace falta alguna otra imagen que comunique alguna otra vertical?
+
+16:56 - Jeremy
+No, creo que está bien.
+
+17:03 - Conference Room (p3a3) - Speaker 2
+Tienes la pantalla logística. ¿Estaba pensando algo sobre el crédito?
+
+17:34 - Conference Room (p3a3) - Speaker 5
+de la pública.
+
+17:35 - Unidentified Speaker
+Ok.
+
+17:35 - Conference Room (p3a3) - Speaker 3
+¿No les haría falta ahí alguna?
+
+17:38 - Conference Room (p3a3) - Speaker 2
+Y no es que sea otra, sino que te hagan la idea de la página, de la compra en línea, porque esa tienes la tele, literal la tele.
+
+17:52 - Conference Room (p3a3) - Speaker 5
+Por eso están las cajas de paquete.
+
+17:58 - Jeremy
+Yo tengo una duda para Odi, pero para cerrar esto, solamente hago la corrección de la paleta de color, evitar los pasteles y inclinarnos más a estos visuales. ¿Hay alguna otra sugerencia?
+
+18:35 - Unidentified Speaker
+¿Pregunta?
+
+18:36 - Unidentified Speaker
+No.
+
+18:37 - Conference Room (p3a3) - Speaker 5
+¿Qué conclusión hubo sobre el orden de la contraseña?
+
+18:47 - Jeremy
+Sí, ya estoy leyendo la respuesta. Lo que entiendo sobre la primera pregunta, que tiene que ver justo con lo que platica Rafa, es el orden donde se le facilita la contraseña. Entonces entiendo por la respuesta que nosotros podríamos proponerlo y después tocar base con sistemas Ah, sí, DSI, ¿verdad?
+
+19:19 - Unidentified Speaker
+Perdón, ¿cómo?
+
+19:21 - Jeremy
+Por la respuesta que me diste en el orden del acceso. Actualmente solicitamos, bueno, el usuario captura su teléfono, el sistema le envía el OTP, después registra, selecciona la cuenta o el contrato y después captura la contraseña. La respuesta la entiendo como nosotros podríamos proponer el reacomodo y después tocar base con sistemas ODSI, ¿verdad?
+
+19:57 - Conference Room (p3a3) - Speaker 3
+Sí, porque platicando hoy con Mariana de eso, ellos lo que nos dijeron es hicieron esto para adaptarlo al flujo actual que tenemos. El flujo actual en la app, así es como funciona. Obviamente, pues, no tenemos abierto al público. Entonces, no es como que seleccione una cuenta en la app, pero sí primero te pide lo que has pedido, luego la contraseña. Entonces, dice que para que no haya problemas, porque se supone que del lado de beta ya se iba a abrir también la app sin la nueva super app.
+
+ Entonces, con esto, Lo que hicieron es adaptarlo para que no haya problemas para los que ingresan al app. Pero están trabajando un nuevo método de login, un nuevo flujo, por así decirlo. Y entonces le preguntaba si había una dependencia técnica o una limitante del por qué está así. Me dijeron que no, más bien lo dejaron así porque ese flujo lo revisaron con DCI, DCI es el que les dijo. Pero le dije, si nosotros que estamos viendo todo el flujo, la experiencia de login, lo cambiamos.
+
+ Si pasaba algo, me dijo que no, que lo propusiéramos y que en conjunto revisáramos y le dijéramos a DCI por qué así y que nos dieran las recomendaciones para poder solicitar la mejor. Y aparte, considerar que ellos están trabajando, no sé si Rafa y Cris sepan, pero algo de lo tercero. Todo el tema del login. Yo, la verdad, no sé de qué se trata. Lo poco que pude investigar es que puedas registrarte o iniciar sesión con cuentas como Facebook, Gmail y así.
+
+ Entonces, eso la verdad es algo que apenas voy a validar. Si es así, no sé nada de Auth0, pero me dijo que ellos están pensando en meter todo eso, no sé qué es.
+
+22:05 - Conference Room (p3a3) - Speaker 5
+Otro es la maqueta que quisieron hacer el otro día con esa madre de DCI. La verdad es que la experiencia se veía terrible. Mezclan como que biométrico con web, o sea, algo muy raro.
+
+22:24 - Conference Room (p3a3) - Speaker 3
+Entonces la idea es que pues Lo que platicé con ellos es que podamos hacer nosotros el flujo, la experiencia. Obviamente, esa experiencia tiene que estar homologada con la super app, porque lo que dijeron es, así como quede web, va a quedar super app.
+
+22:43 - Jeremy
+No van a hacer todo un flujo para super app. OK. Vale. ¿Cuándo podríamos tener esta sesión para presentarles el flujo y estar en línea?
+
+22:55 - Conference Room (p3a3) - Speaker 2
+Nos escucha muy bien. ¿Nosotros podemos definir el día?
+
+22:56 - Jeremy
+O sea, si el flujo ya es definido de web, ya con la experiencia, podemos revisar el día. Sí, vamos a revisar el día.
+
+23:01 - Jeremy
+Sí, vamos a revisar el día.
+
+23:02 - Conference Room (p3a3) - Speaker 2
+Sí, vamos a revisar el día.
+
+23:03 - Conference Room (p3a3) - Speaker 1
+Sí, vamos a revisar el día.
+
+23:04 - Conference Room (p3a3) - Speaker 1
+Sí, vamos a revisar el día.
+
+23:12 - Conference Room (p3a3) - Speaker 3
+Sí, vamos a revisar el día.
+
+23:13 - Conference Room (p3a3) - Speaker 2
+Sí, vamos a revisar el día.
+
+23:21 - Jeremy
+Sí, vamos a revisar el día.
+
+23:22 - Conference Room (p3a3) - Speaker 3
+Sí, o sea, si ya tienes el flujo y la experiencia como la queremos, ya lo podemos revisar con ellos y decirle por qué lo queremos de esa manera. O sea, yo creo que primero lo tenemos que revisar nosotros, el flujo que vayan a proponer ellos de todo el login, y si ya nos hace sentido, revisamos con DCI y con Mariano.
+
+23:49 - Conference Room (p3a3) - Speaker 5
+Ah, ok. Es el flujo, el flujo de login, sí. Eso estaba bastante revisado en el app. OK.
+
+23:56 - Conference Room (p3a3) - Speaker 1
+¿Y tenemos como mapeados esos flujos que sí, bueno, que tendríamos que estar retomando de esa? ¿O sí?
+
+24:02 - Conference Room (p3a3) - Speaker 5
+Sí, no.
+
+24:03 - Conference Room (p3a3) - Speaker 4
+El flujo del app es el que oficialmente se había revisado.
+
+24:07 - Conference Room (p3a3) - Speaker 3
+Pero. Y adaptamos lo de web para eso. Tratamos de no hacerle tanta modificación con la finalidad de que esa ya estaba revisada y no causar daño. Por eso digo que lo bueno, Ustedes revisen los dos flujos, los dos diseños que se tienen, las propuestas, y nos dicen cuál va a ser la experiencia, porque al final ellos lo van a cologar.
+
+24:31 - Jeremy
+Pero nosotros tendríamos que priorizar el rediseño, lo de la super app, ¿verdad?
+
+24:37 - Conference Room (p3a3) - Speaker 3
+Entendí, perdón, Jeremy. Que se van a priorizar el diseño que tienen de la super app. Más bien eso.
+
+24:45 - Unidentified Speaker
+Ojo.
+
+24:45 - Conference Room (p3a3) - Speaker 5
+A ver. Lo que Anabel está buscando es que salgamos lo más rápido posible sin impactar tanto el diseño visual. Exactamente. En el tema de experiencia, el app es lo que ha tenido como que el tema de flujo lleva muchas revisiones previas.
+
+25:07 - Conference Room (p3a3) - Speaker 1
+Entonces, lo que se hizo de login en el app creemos que es la mejor experiencia sobre todo el tema de flujo pero no con el diseño visual de la y por eso digo que algo que se moló de que sea la mejor experiencia en el juego que para mí o sea yo quiero es tomamos el flujo tal y cual está tal y cual que los pasos estos cambios no que si hacen como y visualmente dejemos o buscamos que se homologue a lo que hoy en día salió para la web.
+
+ Y listo.
+
+25:50 - Unidentified Speaker
+OK.
+
+25:51 - Jeremy
+Ese flujo del rediseño ya está listo. ¿Les parece que mañana lo revisemos en conjunto y dialoguemos si es lo que queremos? Y después ya tocamos base con DCI y sistemas.
+
+26:04 - Unidentified Speaker
+De acuerdo.
+
+26:05 - Unidentified Speaker
+Va.
+
+26:06 - Jeremy
+Mañana voy a estar por allá, entonces los busco. Y lo dialogamos. ¿Puedes ir en el de las 5?
+
+26:14 - Conference Room (p3a3) - Speaker 3
+No, dale, te permanece antes. Jeremy viene un día a la semana.
+
+26:19 - Conference Room (p3a3) - Speaker 5
+Bueno, ha estado viniendo un día a la semana, yo creo que sacarle provecho.
+
+26:24 - Jeremy
+Sí, desde la mañana los busco y nos juntamos para justo tener espacio y refinar con base a sus comentarios y ya tener listo eso y tocar base ya con sistemas IDC. Vale, entonces me llevo todas estas respuestas de ODI y pues mañana les presento lo que ya se tiene las operadas.
+
+26:52 - Conference Room (p3a3) - Speaker 3
+Sí, si tienes dudas, igual las saco.
+
+26:57 - Jeremy
+Sí. Bueno, otra cosa sobre la auditoría que estamos haciendo, En días pasados hicimos un flujo de compra y nos dimos cuenta de que en el checkout todavía no está integrada la pasarela de pagos. Solo es duda mía personal si actualmente ya está activada la pasarela de pagos o a lo mejor algo está ocurriendo en este registro, en este flujo. Que no pude concretar la compra.
+
+27:37 - Conference Room (p3a3) - Speaker 5
+Pero la pasarela, la tarjeta, si te permite agregar tarjetas.
+
+27:45 - Conference Room (p3a3) - Speaker 3
+Pero no hacen la retención.
+
+27:50 - Conference Room (p3a3) - Speaker 1
+¿No hace la transacción?
+
+27:53 - Conference Room (p3a3) - Speaker 3
+¿Entonces qué hace?
+
+27:56 - Conference Room (p3a3) - Speaker 5
+Ah, ok.
+
+27:58 - Conference Room (p3a3) - Speaker 2
+¿Qué es lo que no te está permitiendo hacer? ¿Dónde te estás frenando? Aquí estábamos haciendo la prueba. A nosotros nos dijeron que hiciéramos una prueba.
+
+28:20 - Jeremy
+Y nos dijeron que hiciéramos una prueba. Y nos dijeron que hiciéramos una prueba.
+
+28:25 - Jeremy
+en un catálogo de productos que llaman TPGO San Jerónimo.
+
+28:33 - Jeremy
+Perfecto. Seleccioné pues este producto. Todo este flujo lo hice en un escenario de un cliente nuevo. Ok. Un cliente telco. Pues aquí hay varias fricciones que Estamos documentando, pero creo que lo que nos entra es la parte del checkout. Cuando capturé mis datos de tarjeta, pues quise borrar la tarjeta. En varios intentos me arrojaba este mensaje. No pudimos confirmar el registro con el servicio.
+
+ Revisa tus tarjetas antes de reinstalar. Y pues no concretaba la compra. Muy bien.
+
+29:23 - Conference Room (p3a3) - Speaker 2
+Si es el mismo que me pasó Leslie, porque justo hoy me lo reportaron que cuando ella trataba de guardar la tarjeta, le salió un error, pero no sé si es el mismo que tú. ¿Quién sabe qué se pasó? No, Cris, porque yo ahorita ya pasó esto.
+
+29:41 - Conference Room (p3a3) - Speaker 1
+Yo lo vi, a mí me interesa, si te dejo guardar la tarjeta, pero no te voy a procesar la compra.
+
+29:49 - Conference Room (p3a3) - Speaker 2
+No pudimos confirmar el acta, consulta tus tarjetas. ¿Cómo venía todo esto? ¿Es la misma?
+
+30:10 - Conference Room (p3a3) - Speaker 3
+No.
+
+30:10 - Jeremy
+No podemos confirmar el registro con el servicio, revisa tus tarjetas antes de reintentar.
+
+30:17 - Conference Room (p3a3) - Speaker 2
+Por eso mismo, no podemos confirmar el acta, consulta tus tarjetas antes de reintentar.
+
+30:25 - Conference Room (p3a3) - Speaker 5
+¿Tiene que ver con la retención o no tiene que ver?
+
+30:31 - Conference Room (p3a3) - Speaker 2
+No, no tiene que ver. Y ya nos intentar hacer la compra?
+
+30:37 - Jeremy
+No, no, no.
+
+30:38 - Conference Room (p3a3) - Speaker 2
+Por ejemplo, cuando pase ese tipo, esa es una incidencia crítica, entonces sé que están ustedes mapeando todo el flujo, pero si por ejemplo en esa que de plano no te deja ni siquiera avanzar, esa hay que reportarla de inmediato para que la levanten, porque una cosa es la aparición y que no está muy bonito el truco y otra cosa es que el plano no puedas comprar. Entonces, ¿podemos mandar a Cristian?
+
+
+
+31:13 - Conference Room (p3a3) - Speaker 5
+Sí, sí, ya la mando a reportar con Cristian.
+
+31:16 - Conference Room (p3a3) - Speaker 3
+Ah, ¿con Cristian directo?
+
+31:18 - Conference Room (p3a3) - Speaker 3
+Sí, pero aparte dijeron que le iban a subir a Notion.
+
+31:22 - Conference Room (p3a3) - Speaker 2
+Sí, Notion le vamos a hacer. Sí, pero no, pero es que más criticamos a Notion. Ver ya que esa tiene que estar guía con noche sí o sea porque si no se va a perder en el ejercicio que es donde habíamos como crítico o alto en serio cristiano tiene que tomarse porque porque está con todo lo de las pruebas de traje este el noche en ustedes su verlo y allí lo va a tomar porque si no se va a perder y crítica, porque una cosa es lo que ustedes reportan de la experiencia, que no esté bonita, que no esté buena, pero si te impide la compra es hiper crítica.
+
+
+
+32:10 - Jeremy
+Ok, entonces esto ya está en Notion, entonces para agilizarlo le mando un correo a Christian, le paso el enlace del ticket de Notion y que le dé seguimiento, vale?
+
+32:23 - Conference Room (p3a3) - Speaker 3
+Yo le digo nada más este, o sea, ya le pusiste como listo desarrollo?
+
+32:30 - Unidentified Speaker
+En Ocean?
+
+32:31 - Unidentified Speaker
+No, toda.
+
+32:32 - Conference Room (p3a3) - Speaker 1
+Ya toma este Cristian.
+
+32:34 - Conference Room (p3a3) - Speaker 1
+Hay una etiqueta que es la que nosotros contemplamos para poder subirla.
+
+32:40 - Conference Room (p3a3) - Speaker 3
+No, la cambio y se las comparto entonces.
+
+32:44 - Conference Room (p3a3) - Speaker 1
+Si, en prioridad pone el más alto que tenemos, creo que si tenemos uno de crítico.
+
+32:52 - Jeremy
+Hay otro, hay otro fricción que creo que sí es crítica, porque el sistema no lo comunica. Justo en este flujo de la compra de un cliente nuevo, hay un pasito donde el sistema vuelve a solicitar la dirección. El usuario tiene que capturar forzosamente el teléfono de contacto y el alias de esa dirección. Cuando da clic en guardar, solamente la pantalla, el portal comunica esto, completa este campo, pero no le está diciendo que es necesario capturar teléfono y el alias de esa dirección.
+
+ ¿Dónde está el alias? Es el nombre de la dirección, alias. ¿Deja avanzar o no entendí?
+
+33:49 - Conference Room (p3a3) - Speaker 5
+Sí, no te deja avanzar.
+
+33:52 - Jeremy
+Si no capturas nombre de la dirección alias y el teléfono de contacto, no te deja avanzar. Pero tampoco te lo comunica. La única manera que te lo comunica es esto. O sea, te sale este Tooltip, completa este campo, pero te está diciendo esto, te está apuntando aquí. Pero no, lo que sucede es que el sistema te está pidiendo capturar el teléfono, y el alias, o sea, si aparecen los asteriscos rojo, pero tampoco le sugieren, no cambia ni siquiera el estatus del input, ¿no?
+
+ Entonces creo que ese también es otro bloqueo.
+
+34:32 - Conference Room (p3a3) - Speaker 2
+¿No te lo destaca con el rojo, de que eso no lo hace nada?
+
+34:37 - Jeremy
+No, no, mira, esto es lo que sucede.
+
+34:39 - Conference Room (p3a3) - Speaker 3
+Ya no aplica, por ejemplo, para que no lo tenemos ahorita en el flujo.
+
+34:44 - Conference Room (p3a3) - Speaker 2
+No, sí. El contacto, ¿no? Sí, cuando metes tu dirección a la fuerza que poner el teléfono de contacto.
+
+34:51 - Conference Room (p3a3) - Speaker 1
+Ah, fuerza.
+
+34:52 - Conference Room (p3a3) - Speaker 2
+La, a mí, el que yo no veo como obligatorio, es en alias. No, pero sí está obligatorio.
+
+34:59 - Unidentified Speaker
+¿Sí?
+
+35:00 - Unidentified Speaker
+Sí, aquí está.
+
+35:01 - Conference Room (p3a3) - Speaker 1
+No, ya está.
+
+35:02 - Conference Room (p3a3) - Speaker 2
+No tiene su obligatorio.
+
+35:04 - Conference Room (p3a3) - Speaker 3
+No, pero en la app también. No, pero. Pérate que ya traes preguntas a trabajo, no sé qué. Sí, yo sí obligué para.
+
+35:13 - Conference Room (p3a3) - Speaker 2
+Y los cables no son Entonces esto también se lo pasamos a Cristian y que le de seguimiento.
+
+35:23 - Conference Room (p3a3) - Speaker 3
+Bueno, ya lo tiene en todo lo de dirección, pero sí sube el nombre.
+
+35:29 - Unidentified Speaker
+Ok, va.
+
+35:30 - Conference Room (p3a3) - Speaker 2
+De mi parte es eso.
+
+35:33 - Jeremy
+Solo quería mostrarles eso y en unos momentos les comparto el enlace de Notion de Este es el que dice autorizada.
+
+35:53 - Conference Room (p3a3) - Speaker 3
+Creo que nada más hay uno que no hemos levantado. ¿Qué?
+
+36:16 - Conference Room (p3a3) - Speaker 1
+Ay, perdón, perdón, perdón. ¿Algún otro tema?
+
+36:41 - Conference Room (p3a3) - Speaker 2
+Sí, los ajustes de la hoja.
+
+36:45 - Conference Room (p3a3) - Speaker 1
+Y nada más, Rafa, queda pendiente que nos ayudes a hacer los actions, porque Augusto está basándose en todo como tickets.
+
+37:00 - Conference Room (p3a3) - Speaker 5
+A ver, de una vez practiquemos en crisis. Lo que está ocurriendo es que los botones están usando de corto acción ahorita, son así. No pasa en el estándar de accesibilidad.
+
+37:29 - Conference Room (p3a3) - Speaker 4
+No, aparte está muy claro.
+
+37:34 - Conference Room (p3a3) - Speaker 1
+Y el cambio que estamos proponiendo justo, Chris, aunque yo lo mando por ahí, Rafa, es superior a las otras oscuras. Y eso sí pasa completamente a accesibilidad, pero sí queremos hablar con ustedes. Yo les diría algo.
+
+37:50 - Conference Room (p3a3) - Speaker 2
+No es tanto el tono. Es el degradado.
+
+37:54 - Conference Room (p3a3) - Speaker 1
+Es el degradado.
+
+37:55 - Conference Room (p3a3) - Speaker 2
+Entonces, o sea, si ustedes manejan el otro tono, el azul más oscuro, lo único que no quiere es el degradado.
+
+38:02 - Conference Room (p3a3) - Speaker 3
+Lo único que no quiere es el degradado.
+
+38:03 - Conference Room (p3a3) - Speaker 2
+Lo único que no quiere es el degradado.
+
+38:10 - Conference Room (p3a3) - Speaker 1
+Lo único que no quiere es el degradado.
+
+38:11 - Conference Room (p3a3) - Speaker 1
+Lo único que no quiere es el degradado.
+
+38:12 - Conference Room (p3a3) - Speaker 2
+Lo único que no quiere es el degradado. Lo único que no quiere es el degradado.
+
+38:15 - Conference Room (p3a3) - Speaker 3
+Lo único que no quiere es el degradado.
+
+38:16 - Conference Room (p3a3) - Speaker 2
+Lo único que no quiere es el degradado.
+
+38:17 - Conference Room (p3a3) - Speaker 2
+Lo único que no quiere es el degradado.
+
+38:18 - Conference Room (p3a3) - Speaker 1
+Lo único que no quiere es el degradado. Lo único que no quiere es el degradado. Lo único que no quiere es el degradado.
+
+38:22 - Unidentified Speaker
+Lo único que no quiere es el degradado.
+
+38:29 - Conference Room (p3a3) - Speaker 4
+Lo único Sí, este comentario que también nos ha hecho Sandra respecto a la coreografía, ya recuperé, ¿vale? Ya nada más por ahí le pediste a Sema que me ayude con el degradado, porque sí sé mucho qué tal existe el componente en datos. Sí. Es de conocimiento. Es de conocimiento.
+
+38:47 - Conference Room (p3a3) - Speaker 4
+Sí, porque es una táctica.
+
+38:49 - Conference Room (p3a3) - Speaker 2
+Sí. ¿Dónde? ¿Dónde se hizo el degradado?
+
+38:51 - Conference Room (p3a3) - Speaker 2
+¿En el sitio?
+
+38:52 - Conference Room (p3a3) - Speaker 4
+¿En el sitio? No, o sea, en tu maqueta. En tu maqueta. Necesito que me comparta la imagen con el degradado para que no se nos vean acá.
+
+39:03 - Conference Room (p3a3) - Speaker 2
+Sí, tal vez.
+
+39:04 - Unidentified Speaker
+OK.
+
+39:04 - Conference Room (p3a3) - Speaker 4
+Y con respecto a lo que nos mencionaba Anabel, hice más pequeño este event box. Cerré estos componentes y los dividí en dos. El interés que se le va a pasar a sistemas es que pueden ocupar cualquiera de estos dos banners o pedir o solicitar que les activen el banner completo. OK. Que pretende libertad creativa, no para daño.
+
+39:28 - Conference Room (p3a3) - Speaker 2
+Las letras, yo las dejaría en imagen, porque si las, como, con mis amigos de sistemas, como puede ser uno extendido o dos, muy segura que no van a modificar el tamaño de la letra. Lo que va a pasar es que van a tener la letrota de allá, que no es una identidad, está chiquita, porque los conozco.
+
+39:54 - Conference Room (p3a3) - Speaker 1
+Bueno, pero hay también este, o sea, si está bien, Cris, que lo consideras imágen, esta pero creo que aparte de lo que nosotros estamos llegando a documentar cada componente y que por eso queremos cerrar, es ser bien específicos de, a ver, El evento o esta parte de eventos se considera como imagen. Después de la imagen viene la capa de texto. La capa de texto tiene que cumplir esto y esto y esto. Para que obtengamos esa referencia y al momento en que Cris se levante y que se revise, cumple con eso, ¿no?
+
+
+
+40:27 - Conference Room (p3a3) - Speaker 2
+Porque es justo parte de los criterios de aceptación que estamos colocando. Yo lo que quería decirles hoy es, sé que... Luego tenemos que gastar el 95% en el petrodomésticos. Como es muy larga la palabra, no es que truene, se va a dos líneas, ya saben.
+
+40:52 - Conference Room (p3a3) - Speaker 4
+Sí, a lo mejor evitemos eso y quedarse la imagen de haber impulsado el petrodoméstico.
+
+41:02 - Conference Room (p3a3) - Speaker 2
+Me acostumbró un poquito, pero creo que vale la pena que en sus ejemplos está bueno, por ejemplo, sobre los ajustos en el lenguaje, textos más largos, textos más cortos, para que ustedes les puedan definitar de si el texto es muy largo, una o un máximo de caracteres, para que de nuestro lado comercial, que hacemos los copies, no nos pasemos de ese número de caracteres, o cómo debería de componer. Si sobrepasas, o sea, el azulito del medio, que ves que está muy largo.
+
+ Si, por ejemplo, lo pusieras un poco más largo, se van tres líneas, te marcan puntitos, o es una límita en la que no podamos meter más de ciertos caracteres.
+
+41:48 - Conference Room (p3a3) - Speaker 4
+Nosotros debemos de definir eso. Tenemos las reglas completas para que ustedes tengan claro hasta qué límites No sé si va a estar más restrictivo, pero que no se descomponen.
+
+42:03 - Conference Room (p3a3) - Speaker 2
+Y aparte si no hay mucho evento, que por ejemplo, si es que dice son los eventos y luego puntitos, todo eso se va a terminar viendo puntitos.
+
+42:18 - Conference Room (p3a3) - Speaker 4
+Exacto, y eso es lo que menos queremos. Nada, esto ahorita voy a acercarme con Leslie, vas a solicitarle imágenes. Aquí la petición por parte de Anabel fue que estos dos fueran productos. Ajá. Y estos dos van a ser categorías.
+
+42:39 - Conference Room (p3a3) - Speaker 2
+Que yo lo que les diría es no limiten, en las reglas que pongan, no limiten a que este espacio en específico son productos, sino más bien dicho, que en este carrusel puedan ser o productos o categorías. Categorías, el orden de si el primero ahorita decimos poner productos o si decimos poner categorías, que no sea regla para sistemas.
+
+43:03 - Conference Room (p3a3) - Speaker 1
+Ok.
+
+43:03 - Conference Room (p3a3) - Speaker 2
+Porque lo van a harcodear.
+
+43:06 - Conference Room (p3a3) - Speaker 1
+Más bien eso que tomemos como regla, y a ver, el ventobox puede recibir o categorías, o productos, y que el comercio dicta el orden de qué cajita del ventobox tiene que.
+
+43:19 - Conference Room (p3a3) - Speaker 4
+Nosotros tenemos que solicitar que el ventobox tenga la posibilidad de incursar en la categoría o producto. Sí, correcto. Y ya el orden ustedes lo... Lo dependen, sí.
+
+43:29 - Conference Room (p3a3) - Speaker 2
+Porque si no, lo que va a pasar es que lo van a jackear en los dos primeros ciclos.
+
+43:35 - Conference Room (p3a3) - Speaker 1
+Sí, para fines ilustrativos de fósicos. Bueno, si van a haber de los dos primeros ciclos. Y a nivel regla pongamos eso e incluso vamos a combinarlos para que se vea que es un adicto a comer.
+
+43:47 - Conference Room (p3a3) - Speaker 4
+Sí, sí, pero detenemos esas reglas. Y este igual se ajustó. Los caps ahí estaban un tanto grandes. Ahora los caps ya lucen más. Con 5 caps y medio es lo que traía en el carrusel. Igual, adapté lo que existe productivo. El botón lo dejamos similar a lo que hay. Y nada más aquí el tema de las etiquetas es para que lo que vamos a evaluar. La idea es que podamos tener cintas más grandes.
+
+44:18 - Conference Room (p3a3) - Speaker 5
+Sí, o sea, ese color azul del más en el botón, con tu acción arriba, pasa también accesibilidad.
+
+44:26 - Conference Room (p3a3) - Speaker 1
+Sí, ya pasó accesibilidad. O sea, no llegamos como a IAAA, pero ya pasó accesibilidad.
+
+44:33 - Conference Room (p3a3) - Speaker 2
+Me gusta más cuando se edita.
+
+44:35 - Conference Room (p3a3) - Speaker 4
+Sí. Se sigue viendo.
+
+44:37 - Conference Room (p3a3) - Speaker 2
+Es muy limpio. Es muy limpio, se lee. O sea, está fácil de verlo, pero no es molesto como la etiqueta. Vamos a decirlo así. Me gusta. Bueno, va a ser una técnica para cambiar esos productos, ¿verdad? Sí. Y nada más, trata de ponerle el ejemplo en sus carouseles de los diferentes empeños que tenemos abajo, los préstamos, el no sé qué, para que...
+
+45:07 - Conference Room (p3a3) - Speaker 1
+¿Alguien tiene un papel o todo eso?
+
+45:10 - Conference Room (p3a3) - Speaker 2
+Odi, ¿ustedes tienen ¿Han matado las diferentes etiquetas que pueden salir en la tarde pronto?
+
+45:21 - Conference Room (p3a3) - Speaker 1
+No sé, voy a compartir primero una historia digitita porque esa pues no se ha actualizado.
+
+45:32 - Conference Room (p3a3) - Speaker 1
+Las etiquetas que pueden existir para nosotros está bien y y que hablamos por colores o a ver de qué lugar. Pero si queramos shopping de ahí.
+
+45:47 - Conference Room (p3a3) - Speaker 3
+Esa carta completita.
+
+45:48 - Unidentified Speaker
+Ajá.
+
+45:49 - Conference Room (p3a3) - Speaker 1
+Lo más real que se puede.
+
+45:52 - Conference Room (p3a3) - Speaker 3
+Sí, lo único que van a contemplar es el cambio de cuando es un usuario explorador o un usuario registrado que no tiene crédito.
+
+46:03 - Conference Room (p3a3) - Speaker 3
+Sí, eso no va.
+
+46:05 - Conference Room (p3a3) - Speaker 2
+No va al préstamo.
+
+46:06 - Conference Room (p3a3) - Speaker 1
+Sí, está bien. En el caso Max, primero de alguna forma esto.
+
+46:11 - Conference Room (p3a3) - Speaker 3
+¿De qué es todo lo que debe tener la información? Las etiquetas. ¿Y no les sirve que a nivel diseño les pase lo que tenemos en app?
+
+46:19 - Conference Room (p3a3) - Speaker 4
+Si trae toda la información que es super app, puede ser app normal.
+
+46:22 - Conference Room (p3a3) - Speaker 1
+Normal. Ah, está bien. Si gente de YouTube o que tenemos, está bien. Aunque a usted creo que tenga unos colores, pero es que no están operadas todas ni el uso de todas.
+
+46:32 - Conference Room (p3a3) - Speaker 4
+¿Se van a seguirles respetando los mismos colores?
+
+46:35 - Conference Room (p3a3) - Speaker 2
+Sí.
+
+46:35 - Conference Room (p3a3) - Speaker 1
+Sí, nos vamos a regresar por ahí.
+
+46:39 - Conference Room (p3a3) - Speaker 2
+Por eso queremos que nos deseen por allá pintar. Y solo eso te dejo, solamente tenía registrados los cambios.
+
+46:50 - Conference Room (p3a3) - Speaker 4
+Que los cambios más importantes fueron en el gas. La posición de los colores también estaba sobre la imagen. Solicitaron que quedara como tenemos actualmente, ya se ajustó y ya nada más es la presión, es cómo había quedado el ajuste y ya nada más vestir ahora sí los productos del carrusel, cómo se van a ver. Eso ahorita me llevó la tarea con Leslie de Equipo de Lleis.
+
+47:24 - Conference Room (p3a3) - Speaker 1
+Y con eso pues terminamos de levantar nuestro piquero y descompartir que ya está cerrado y poder pasar nosotros a los sponsors. Y por ahí adicional, digo, hemos estado trabajando yo un poco en la landing de Sellers.
+
+47:51 - Conference Room (p3a3) - Speaker 4
+¿Quieres compartir?
+
+47:53 - Conference Room (p3a3) - Speaker 1
+Sí, sí.
+
+47:55 - Conference Room (p3a3) - Speaker 2
+¿Me puedes pasar la pantalla de rol que tienes en la tumba?
+
+48:00 - Conference Room (p3a3) - Speaker 3
+Si lo otro se parece a nosotros, ya sabemos a qué se parece este.
+
+48:06 - Conference Room (p3a3) - Speaker 5
+Ah, este es Wayframe, meramente.
+
+48:09 - Conference Room (p3a3) - Speaker 1
+Todavía no está vestido con cuestiones. No, o sea, yo quería decir UV. A ver, pues ahí va. Esto es meramente Wayframe y la introducción también es UV. Que tengamos idea de qué es lo que vamos a narrar, un poquito de storytelling y demás, está claro que vamos a tener que vestir y trasladar a todo lo que terminemos de definir el marketplace para que haga sentido y convivan correctamente y demás, ¿no?
+
+
+
+48:48 - Conference Room (p3a3) - Speaker 4
+No, no creas que se va a dejar así.
+
+48:50 - Conference Room (p3a3) - Speaker 1
+Te voy a decir, no pusiste el mismo al final. Pues, pues, pues, pues Sí, perdón.
+
+49:18 - Conference Room (p3a3) - Speaker 2
+Te paso el ticket, va.
+
+49:40 - Conference Room (p3a3) - Speaker 3
+un poquito lo que nos pusiste en el ticket, porque te lo pone ahí abajo de tu ubicación, porque el campo se queda ahí. Si tú recorres el campo hacia abajo, ya ese error sí te lo muestran en el campo. Entonces nada más vamos a ir a modificar para que siempre te lleve al campo del que tiene el error, por el campo vacío. Y creo que nada más le pusiste ticket de desarrollo, le tienes que poner en desarrollo o algo así, porque el ticket de desarrollo es cuando esté Cristian y ya agregó el ticket de Gira.
+
+ Y el otro error me lo pasas, Jorge.
+
+50:32 - Conference Room (p3a3) - Speaker 2
+Este va a mostrar ya el.
+
+50:35 - Unidentified Speaker
+¿Dónde está el tiquete?
+
+50:40 - Conference Room (p3a3) - Speaker 2
+El ande con cara de portal.
+
+50:48 - Conference Room (p3a3) - Speaker 5
+El de Jeremy.
+
+50:52 - Conference Room (p3a3) - Speaker 3
+Ahí le puso a Mico junto al campo ¿Qué datos faltan al guardar dirección? El error no, de que no puedo apagar.
+
+51:43 - Conference Room (p3a3) - Speaker 1
+¿Ese ya está registrado ya ahora mismo?
+
+51:47 - Jeremy
+No, lo estoy registrando.
+
+51:48 - Conference Room (p3a3) - Speaker 1
+Dame un momento y ahorita lo registro. Bueno, nada más que se vaya con estas estas allá y prioridad que tiene mostrar el código. ¿Vale? Sí, sí. Oye Luis, antes de que te asustes, ya sabemos que esto que aquí se parece a la opción verde pero no es que aquí todo es cuestión de cómo configuré ahorita y buey frente nada más es buey frente completamente pero ya con algo de copy que este copy viene muy curado muy bien ideado con esas conversaciones que se tuvieron tanto con julio como las y todo lo que hacen de cara a los sellers, ¿vale?
+
+ Entonces, un poquito de cómo estaríamos estructurando, pues sí o sí tendría que tener un header muy homologado a lo que tenemos en el Marketplace. Aquí sí vemos a lo mejor que haga esa diferencia entre los accesos ya para el seller, sí conservar el logo que te regresa la experiencia de compra del Marketplace, pero tener como un menú específico por llamarlo de alguna manera.
+
+53:04 - Conference Room (p3a3) - Speaker 2
+¿Y en tu logo? ¿Hay logos? Bueno, no lo sé.
+
+53:07 - Conference Room (p3a3) - Speaker 1
+Ah, vamos a vestir de Total Depression. Ah, sí, sí, sí. O sea, todo esto, Chris, lo vamos a vestir como en Marketplace. Ah, OK. Total Depression. ¿Vale? Esto es meramente wayframe y coca. OK. Aquí, lo primero que estamos haciendo después de ese header es presentar ahí con el hero un poquito de nuestra oferta de valor, ¿no? Que básicamente somos esa oportunidad comercial, sinetritas chiquitas, que motivamos a que conozca el proceso o a que revise nuestras condiciones comerciales.
+
+ De ahí le veamos un poquito de qué onda con nosotros en cuanto a requisitos y en cuanto a las condiciones comerciales. Aquí importante, a lo mejor no vamos a listar todo, pero sí vamos a decir que si entra aquí, por ejemplo, ya va a poder cuestiones más enfocadas a condiciones, pagos y aprobamos. O cuestiones de ese tipo, mientras que requisitos, le damos un poquito de spoiler de, oye, para registrarte vamos a necesitar toda tu información comercial, fiscal, operativa y cuestión visual para poder comenzar este proceso, ¿no?
+
+ Y que lo vaya, pues, preparando o lo vaya teniendo en vista. Después tenemos esto para ver de qué modelo correcto que corresponde según a lo que quieras vender, ya sea un vende tus productos o llevar tu restaurante a tu Italian Shop, que básicamente son como grandes alcances que tenemos, ¿no? Ahí pues es un poquito de ayudar al usuario a entender de qué va cada uno de los dos giros o de las dos vertientes que puede tomar.
+
+ Y pues ya aquí estaríamos mandando como a un, este, algo más interno, a una, pudiéramos armar una adding más interna, donde sea bien específico de la modalidad para productos versus la modalidad para restaurantes, que hoy en día, pues, operan distinto desde el simple hecho que a restaurantes pues se dota de aplicativos muy particulares para que pueda operar. Algo que no pasa mejor con productos sino es, hacemos tu carga en Miracle, te ayudamos a gestionar, entonces por esa diferencia.
+
+ Y después ya veamos un poquito de qué onda con cómo lo incorporamos. Número uno, pues tenemos un poquito esa conversación o ese acercamiento es toda la cuestión de tus datos comerciales. Número dos, también ayudamos de todas las condiciones que hay de por medio, o todo lo que a nivel Total Place Shop te vamos a pedir para entrar aquí, que lo conozcas, que sea muy quiero. Número tres, te ayudamos a configurar tu oferta, ya sea dentro de la parte de restaurantes o del Market Place, para que puedas comenzar a vender.
+
+ Y pues el último paso, que básicamente es esta validación y el poder comenzar o arrancar Esos pasos los saqué como a grosso modo de lo que me comentó tanto Julio como las chicas de Comercial, qué es lo que ocurre y qué estaremos como estandarizando. Después tenemos toda una sección de preguntas frecuentes, por ahí justo con lo que platicábamos con las chicas y con Julio, de ahí surgieron estas preguntas que nos hacían, pues que eran como dudas recurrentes o que ellos terminaban adquiriendo ya sea por WhatsApp con ellos, contacto directo con ICERA, de ahí viene esta propuesta.
+
+ Claro que se pueden cambiar y demás, pero pues ahí es lo que estamos viendo. Y finalmente cerramos este apartado con, oye, ya te expliqué un poco de qué va el modelo, ya te expliqué mi diferencia, ya te expliqué los pasos, ya recibí un poco de preguntas frecuentes. Nuevamente te dejo aquí el call to action, ya para mandarte a la parte del primer formulario o ese primer toque de registro para que tengas para mandarte yo como negocio mi información y que yo todo de pie shop o restaurantes me puedo poner en contacto contigo.
+
+
+
+56:56 - Conference Room (p3a3) - Speaker 2
+Aquí está donde yo mandaría el portátil.
+
+56:58 - Conference Room (p3a3) - Speaker 1
+Vale, y pues ya hay cuestiones como fooder y header, justo vamos a brindar con lo que tenemos ya para el marketplace y demás, y también la cuestión que vean ustedes de imágenes y cosas así, e iconografía, también se va a linear, ¿no? ¿Cuál es tu opción para justificar qué tal más de impuestos dar toda tu información. ¿Sólo estás trabajando o tienes algo? No, también está desde arriba, ya podemos mandar incluso aquí en estas condiciones o en esta diferencia de este click, lo podemos mandar directamente a esa parte.
+
+
+
+57:33 - Conference Room (p3a3) - Speaker 2
+La verdad es que me gusta cómo lo vas llevando, pues se entiende bastante bien.
+
+57:40 - Conference Room (p3a3) - Speaker 3
+Pero falta como... ¿Te acuerdas que en su momento con... Habíamos dicho que siempre dejar flotante para que en todo lo que como va recorriendo siempre tener dejar flotante que vaya y se registre ya el proceso y la filiación.
+
+57:55 - Conference Room (p3a3) - Speaker 2
+Lo que va haciendo aquí, lo tienes al principio, te va acompañando como en el proceso. Pero por ejemplo, si es alguien a quien tú le dijiste, ah, ¿sabes qué?
+
+58:06 - Conference Room (p3a3) - Speaker 3
+Regístrate ahí, no sé qué, no sé qué, te va a decir que no encuentro ningún registro.
+
+58:12 - Conference Room (p3a3) - Speaker 1
+Aquí lo que podemos hacer, Ludi, para sellar este header, como ya les decíamos, se va a personalizar de acuerdo a la necesidad. Aquí puedo tener un botón específico ya de registro para mandarlo sin que se chuque toda la oferta y que este header justo se quede como ese botón o ese pijo y lo tengas ahí siempre.
+
+58:32 - Conference Room (p3a3) - Speaker 1
+Para que diga, ya, ya, ya.
+
+58:34 - Conference Room (p3a3) - Speaker 3
+Sí, ya, ya, porque tienes un botón.
+
+58:36 - Conference Room (p3a3) - Speaker 1
+Hay gente que se lo diste y se puso ahí, que al final este pedazo es tu carácter y desde ahí ya tienes para registrarte, ¿no?
+
+58:46 - Conference Room (p3a3) - Speaker 2
+Sí. Ahora desde ahí ya te puedes. Ya.
+
+58:50 - Conference Room (p3a3) - Speaker 1
+Digo, ahorita ya estamos con un conoce el proceso versus revisar las condiciones, pero sí podemos hacer un conoce el proceso y regístrate, ¿no? Ajá.
+
+59:01 - Conference Room (p3a3) - Speaker 1
+O primero, el primero que sea, regístrate, y luego conoce el proceso.
+
+59:06 - Conference Room (p3a3) - Speaker 2
+Ajá. O puede ser, por decirlo así, nada más que diferente peso. Sí. El conocer proceso, hablarlo en verde y darlos abajo, el de registrarte ya directo.
+
+59:17 - Conference Room (p3a3) - Speaker 1
+Como el punto de acción primeramente.
+
+59:19 - Conference Room (p3a3) - Speaker 2
+Ajá. Sí, tenga los dos. Uno te lleva a conocer todo. La verdad es que me gustan las imágenes, las veo bastante bien. A ver, nada más. O sea, dénme pantalla. Y lo estás pensando en el, vas a ver la primera Una vez que le das conoce el proceso te lleva aquí, no lo ves todo en una, ¿verdad?
+
+59:44 - Conference Room (p3a3) - Speaker 1
+O sea, como que le vas dando clic y te va avanzando. Puedes hacer scroll o justo nos vamos por ejemplo acá a conocer el proceso. Literalmente el conoce el proceso es este proceso que tenemos hoy en día.
+
+1:00:03 - Conference Room (p3a3) - Speaker 2
+Ok, si no le das click y dijiste, ok, ya vi, bajo.
+
+1:00:07 - Conference Room (p3a3) - Speaker 1
+Sí, me quiero chutar el scroll, me lo voy chutando.
+
+1:00:10 - Conference Room (p3a3) - Speaker 2
+Ah, y va para abajo, tal cual, es una sola página.
+
+1:00:14 - Conference Room (p3a3) - Speaker 1
+Es que como viste de allá, dije, ¿cómo voy a hacer? Ah, es que estás viendo así por el corte que tengo ahí en por presentación, pero básicamente es así. O sea, es a full la página, como hoy en día tienes el marketplace y demás, es ir haciendo el scroll. Y justo, ¿no? Los distintos links que tenemos te van llevando a distintas páginas específicas dentro, más bien a distintas dentro del mismo landing, para que o no te chutes todo el scroll, o que eso mismo te vaya a llevar, ¿vale?
+
+
+
+1:00:43 - Conference Room (p3a3) - Speaker 3
+Y lo único que me gustaría decirles que necesitan, o sea, los documentos vistas, si no tengan, ¿dónde es? Arriba, arriba, arriba, al lado.
+
+1:00:52 - Conference Room (p3a3) - Speaker 2
+Lo que pasa es que se ve bien una sola, lo que conviene es tener listo.
+
+1:00:58 - Conference Room (p3a3) - Speaker 3
+Que tal vez ahí, o sea, pero una cosa es como una lista. Sí, no, sí, por favor. Pero por ejemplo pides uno para personas listas, otro para murales.
+
+1:01:09 - Conference Room (p3a3) - Speaker 2
+Lo que entiendo es que ahí te pone conocer lo necesario y te abriría el listado. Puedes abrir una ventana moda y podemos abrir otra sección.
+
+1:01:19 - Conference Room (p3a3) - Speaker 1
+O sea, mientras estás meditando, esto es como el primer one shot, justo falta definir y decirte a ti también, Cris, me falta esto de copia, esto de detalle, demás, porque como te digo, esto se bajó a grosso modo con lo que superficialmente no ha sido tu equipo de restaurantes.
+
+1:01:41 - Conference Room (p3a3) - Speaker 2
+Sí, porque al final a mí lo que conviene tener listo es justo todo el listado de documentos que debes de tener listo para poderte registrar.
+
+1:01:52 - Conference Room (p3a3) - Speaker 3
+Y no sé si en algún punto valga la pena poner, o si eres restaurante es tanto de comisión. ¿Vende tus productos? Ahí lo podrías meter.
+
+1:02:03 - Conference Room (p3a3) - Speaker 2
+Si vendes tus productos, podemos meter ahí la parte de la comisión en la panela de restaurantes que estamos cobrando. O sea, vende tus productos, esta es la comisión de productos y esta es la comisión de restaurantes.
+
+1:02:18 - Conference Room (p3a3) - Speaker 3
+Sí, y a lo mejor en algún, o sea, ahí mismo donde viene lo de los documentos que podrías mostrarle, decirle, solo acepto tales regímenes. O uso, o no sé, porque no aceptas todo. Porque hay gente que va a decir, ah, yo sí necesito, pero ya cuando vea, pues no tiene que hacer un trámite para tener ese régimen.
+
+1:02:43 - Conference Room (p3a3) - Speaker 1
+O sea, si te gusta la estructura, amigo, podemos ir traduciendo, ¿no? Todo lo que hemos definido de cuestión visual, de imágenes, por ejemplo, de Young, de cositas que ya tenemos y también puntualmente voy tomando nota para decirte, Cris, este contenido no lo tengo, ayúdame. Ajá, lo que necesitas. Sí, sí. Ya tendría que ir a trabajar, la verdad es que me gustó.
+
+1:03:08 - Conference Room (p3a3) - Speaker 2
+Se ve, creo que se ve bonito, ¿no? Y creo que se entiende el flujo bastante más. Sí. Por mí, que ya subió el ticket.
+
+1:03:17 - Conference Room (p3a3) - Speaker 1
+Ya he hecho eso del, del, de, de, Checkout, ese ya lo tenemos levantado.
+
+1:03:27 - Conference Room (p3a3) - Speaker 3
+Porque justo como esa de Lesslie, ya es un ticket levantado.
+
+1:03:30 - Conference Room (p3a3) - Speaker 2
+Pues, Dani, yo tengo unos comentarios con los fans que me están compartiendo. Creo que hay una confusión entre lo que va a haber en desarrollo, o sea, lo que está en desarrollo todavía, y entre lo que me va a compartir Selma. Por ejemplo, me mandaba algunos con las medidas, creo que ya, o sea, que ustedes iban a pedir para desarrollo. Ok, pero al final yo mis medidas ahorita son las mismas. Ahora, si cambia, porque al cambiar la estructura de los banners de arriba, pues le va a cambiar, o sea, la medida que ellos están proponiendo.
+
+
+
+1:04:07 - Conference Room (p3a3) - Speaker 5
+Ah, pero a ver Selma, ¿le está empezando a hacer banners ya con este susto?
+
+1:04:12 - Conference Room (p3a3) - Speaker 1
+Es que lo que está, a ver, Selma nos está ayudando a trabajar todo para que quede bien vestida. Esta versión de iHome tiene ajustes en cuanto a las medidas que hoy en día tiene el Marketplace y no son las mismas. Entonces, por ahí, nada más. A este punto, cuando se me vaya a decir, oye, de momento... La cosa es que haya vestir y otra cosa es la productiva.
+
+1:04:38 - Conference Room (p3a3) - Speaker 5
+Ajá.
+
+1:04:38 - Conference Room (p3a3) - Speaker 2
+Y es que está haciendo esas imágenes y esas son las que le está compartiendo a nadie, pero no. Por eso es que, por ejemplo, inicialmente le mando la ropa de perfumes sin letras, porque ellos lo estaban proponiendo para que las letras las pusieras en el sistema, pero ahorita pues es una imagen. Ahora en el desarrollo piensa en las tiendas. Y que tome el logo desde lo original. Se van a quedar con esa versión, eso ya lo vi con ella, ya no lo van a inventar él, entonces estas ya no me las tienen que contar, porque no tiene el logo.
+
+ Este tipo de cosas, afirmar que una cosa es lo que les va a mandar a ustedes y otra cosa es lo que va a presentar la víctima.
+
+1:05:24 - Conference Room (p3a3) - Speaker 1
+Sí. Y también revisar bien, Rafa, porque si hay un tema de, como que de algunas medidas que a lo mejor le dicen a la gente que son las medidas y no son las que...
+
+1:05:33 - Conference Room (p3a3) - Speaker 2
+Yo ahorita a Selma ya le pasé, que no sé si ya te pasó otra vez el bañón de bicicletas, porque lo que hice, porque hay que quedar, no queda, Lo que Selma tomó, la medida que ellos le compartieron, pero es que es una maqueta aparte. Yo lo que hice fue que me metí para inspeccionar cuál es el tamaño de la caja y le dije házmela de esta medida, tal cual. Pero eso mejor ahorita lo vamos con Selma a ver.
+
+ No, eso no existe.
+
+1:06:11 - Conference Room (p3a3) - Speaker 2
+No, eso no existe.
+
+1:06:13 - Conference Room (p3a3) - Speaker 1
+Nada más para que salgamos en versión de IJON, Rafael, que podamos compartir. Compartimos el último firma para que nos en AGO y de hoy documentamos para levantar tickets.
+
+1:06:29 - Conference Room (p3a3) - Speaker 5
+Pues no tickets, más bien, este, bueno, giras, ¿no?
+
+1:06:33 - Conference Room (p3a3) - Speaker 1
+Sí, levantar nuestro notion y el domain, ¿sí? Entonces, te mandamos, tú nos ayudas a obsequiar con ese Go, ya nosotros documentamos para que Cristian pueda llevarlo.
+
+1:06:46 - Conference Room (p3a3) - Speaker 2
+¿Cuándo crees que lo tenga?
+
+1:06:49 - Unidentified Speaker
+¿Ahorita?
+
+1:06:49 - Conference Room (p3a3) - Speaker 4
+Ah, ok.
+
+1:06:50 - Conference Room (p3a3) - Speaker 1
+Sí, yo se empujo entonces.
+
+1:06:52 - Conference Room (p3a3) - Speaker 2
+Sí, sí.
+
+1:06:53 - Conference Room (p3a3) - Speaker 5
+Sí, perdón, de ahorita, a ver si mañana en la mañana ya me da el Go.
+
+1:07:01 - Unidentified Speaker
+Entonces, con eso...
+
+1:07:02 - Conference Room (p3a3) - Speaker 1
+Es todo. Muchas gracias.
+
+1:07:06 - Conference Room (p3a3) - Speaker 4
+y no recuerdo ahora sí me estoy ¿No hubiera breadcrumbs?
+
+1:07:35 - Conference Room (p3a3) - Speaker 1
+Ah, por ahí estamos viendo esa tendencia, pero no nos tenemos que botar allá, digamos, ahí.
+
+1:07:40 - Conference Room (p3a3) - Speaker 5
+O sea, también tú platicabas acerca de Tecresillo y también ella dice no. Sí, hemos visto esa tendencia. Ah, justo.
+
+1:07:46 - Conference Room (p3a3) - Speaker 1
+Porque también lo platiqué con Adrián y con todo el mundo de Tuarte.
+
+1:07:50 - Conference Room (p3a3) - Speaker 3
+Y lo que sí, o sea, la facilidad del usuario de regresarse a un lugar. Claro, claro.
+
+1:07:56 - Conference Room (p3a3) - Speaker 2
+Bueno, aquí ya todo es hotel.
+
+1:07:58 - Conference Room (p3a3) - Speaker 1
+Sí, tu mensaje muy correcto es, hoy en día los breadcrumbs desaparecen como esa micro sección ahí arriba de todo, para aprovechar el espacio, lo han metido mucho del lado de filtros, de hecho, y es lo principal de todos los filtros y te proporciona ese regreso, pero sí, estoy de acuerdo con ustedes, que es un patrón más que estudiado, más que pues todo, entonces no se preocupen.
+
+1:08:24 - Conference Room (p3a3) - Speaker 2
+Y si se oculta, regresa, sí, hasta que se nos parezca.
+
+1:08:28 - Conference Room (p3a3) - Speaker 1
+seguimos así, ¿no? No, no somos arrojadas y que se caguen, ¿sabes? Vaya. Vaya.
+
+1:08:40 - Conference Room (p3a3) - Speaker 1
+Seguimos entonces.

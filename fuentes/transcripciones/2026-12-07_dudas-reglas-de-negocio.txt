@@ -1,0 +1,638 @@
+Dudas | Reglas de nogocio
+Mon, Dec 7, 2026
+
+0:00 - Unidentified Speaker
+Gracias.
+
+0:02 - Jessica Tavira
+Gracias.
+
+8:28 - Jessica Tavira
+Oigan, dice Cristina que está bien en sesión, pero bueno, ya veo.
+
+8:34 - Jose Alberto Montoya Santander
+No, no, no, pero si vendrá otro mito, quizás sea eso.
+
+8:39 - Jessica Tavira
+Oye, ya he compartido y que mandaste ahí en el grupo y que se una es. A ver qué pasa.
+
+8:55 - Conference Room (Cristina Taboada) - Speaker 2
+Hola, hola, Cristina.
+
+8:58 - Unidentified Speaker
+Buenas tardes.
+
+9:00 - Unidentified Speaker
+Buenas tardes.
+
+9:02 - Conference Room (Cristina Taboada) - Speaker 1
+Hola, Cristina.
+
+9:04 - Unidentified Speaker
+Hola, hola.
+
+9:06 - Conference Room (Cristina Taboada) - Speaker 1
+Muy bien, tú. Bien, también. Cuéntenmelo todo. Pues por ahí hay varias dudas y puntuales, Cristina.
+
+9:24 - Jessica Tavira
+Creo que número 1 queremos entender bien la diferencia entre tiendas oficiales y marcas y qué es lo que esperas como a niveles de marketplace que se demuestre al usuario. Queremos saber para por ahí decidir en dónde mostramos dentro de los edps o cosas así. Entonces si nos ayudas a entender a darnos un poquito más de contexto sobre eso creo que es el primer punto que traemos.
+
+9:59 - Conference Room (Cristina Taboada) - Cristina Taboada
+OK. Miren, a ver, la marca es, me debe de traer todos los productos, no importa quién los venda de esa marca. O sea, por ejemplo, si yo pongo Samsung, no importa que no sea la tienda, o sea, no importa que Samsung seller no venda esos productos. Pueden ser distribuidores, pueden ser no se le da. O sea, todo lo que exista con marca Samsung se debe de ver al momento en que yo oprimo la marca. Ahora, hay otra cosa con la tienda oficial.
+
+ Es el distribuidor que vende, o sea, cuando es la marca oficialmente. Y les pongo Samsung porque es el mejor ejemplo. Samsung tenemos a la marca como tal que vende directo y tiene su catálogo en una tienda 100% oficial. Y todos los productos que venden esa tienda los vende directamente Samsung y nadie más. Ahora, si yo le doy click a la marca, tenemos un distribuidor que se como tu mejor opción, Vega Audio, Endomex, el mismo Samsung, fábrica directo que vende un producto Samsung.
+
+ Entonces, esa es la diferencia entre uno y otro. La tienda oficial es quien la marca directo vende los productos, o sea, Tramontina, DBB, Samsung, LG. Y la otra es todos los productos que vendemos en todo el marketplace de esa marca, sin importar quién nos Vale.
+
+11:31 - Jessica Tavira
+Y bajo ese razonamiento, Cristina, ves que hoy día pues están los carroceros, por ejemplo, en el hijo, no? Y demás ciudades que aparecen como muy pegados o muy seguido. Entonces un poquito ahí. Quién tiene mayor peso por llamar o de alguna manera de cara al negocio? O qué es lo que a ti te da como más este? No sé, mayor posicionamiento. ¿Qué tiene más relevancia para ti como negocio?
+
+12:05 - Conference Room (Cristina Taboada) - Cristina Taboada
+¿Qué es ahí? Es dependiendo. Son dos perspectivas diferentes. O sea, a ver. La tienda oficial, en teoría, es porque vas a encontrar un mejor precio si te lo vende directo Samsung, que si lo trae un distribuidor. Pero puede que por alguna razón Samsung, por ejemplo, o no te vendan modelos muy antiguos, que un distribuidor si trae. O nos ha pasado, por ejemplo, con Maxo, que es una tienda, pero un seller, un distribuidor sister, nos ofrece un mejor precio en la marca.
+
+ Entonces, dependiendo la categoría, lo que puede llegar a pesar más. En tecnología te pesa más. La marca como, o sea, como, como tienda oficial, porque te da más confianza, aunque tal vez te salga tres pesitos más caro, diré, comprarlo directo a Max Store, que comprarlo a un seller que se llama Chuchito Pérez, porque no sabes si ese producto es 100% original, aunque sí lo sea. Pero como cliente, pues tú sabes que si dice que lo vende Samsung, pues tienes la confianza de que Samsung directo me lo está entregando, entonces seguro el producto va a estar buenas condiciones original bla bla pero en moda por ejemplo si te va a pesar la marca mucho te va a pesar que lo venda directamente adidas en un distribuidor pero es muy complicado que tengas todas las marcas vendidas 100% por un distribuidor entonces te da una idea más robusta de todos los tipos de proyectos que puedes conseguir.
+
+ Entonces, ahí va a depender de si es una marca, es un producto de tecnología o es un producto de, no sé, o sea, deportes, por ejemplo.
+
+14:03 - Unidentified Speaker
+Vale.
+
+14:04 - Jessica Tavira
+Y bajo este entendimiento, Cristina, por ejemplo, ¿qué tan abiertos estamos? Y te lo pregunto porque hoy en día, digo, me hace un poco de sentido que marcas, va como un carrusel dentro de IJOM porque te da como mucha visibilidad. Pero ya de un CEP, por ejemplo, no sé si has visto que pues pareciera repetir muy repetida información en el sentido en que puede aparecer como un facet y también va a estar como carrusel.
+
+ Entonces por ahí explorar como un híbrido en donde a lo mejor visualmente si lo hemos visto de los segotipos de las marcas, pero que se integren completamente dentro de los facets para quitar como que tanto carrusel dentro de las EDPs. ¿Es viable o definitivamente para ustedes es muy necesario tener siempre este tipo de contenido en carrusel?
+
+15:04 - Conference Room (Cristina Taboada) - Cristina Taboada
+A ver, no necesariamente tiene que ser forzoso. El tema es que, de hecho, no lo habíamos puesto en sentido forzoso. El tema es que nos empezó, o sea, lo empezamos a meter porque decían que nuestra, o sea, digo, es mucho depende de cómo navegues y nuestra navegación está un poco diferente a cómo navega ciertas personas. Entonces, cuando subimos, cuando Eduardo nos dice, oigan, es que no encuentro nada y demás y miren cómo, por ejemplo, lo tiene a que ya nos pasó.
+
+ Si tú entras a Amazon, te están poniendo también los logos de las marcas, pero aparte en los filtros tienen las marcas. Nosotros, honestamente, nuestra intención no era poner las marcas dentro de tecnología. Por ejemplo, las tiendas oficiales sí, las marcas pues las tienes alrededor en filtros, tienes todas las marcas que vendemos. Pero, se volvió relevante por justo por lo que dijo, es que, o sea, como que no puedes navegar bien.
+
+ A mí yo navego con el buscador, pero él cuando Ana también vio cómo navegaba, pues no, él sí navega dándole clic a los botoncitos. Si le das clic a los botones y no tanto a los filtros o al buscador, pues sí tendrías que ser un poco más evidente las marcas. Es por eso que existe. De marcas dentro de las categorías, no necesariamente es por socio.
+
+16:44 - Jessica Tavira
+Vale, te pregunto por qué, o hablando como de este híbrido, por ejemplo, MercadoLibre tiene un recurso en donde tanto tiendas oficiales o marcas, justo, ¿no? No deja de mostrarlo en el lugar de los facets, pero lo pone en minimosaicos, ¿no? No en carruseles para en efecto pues seguir posicionando tanto la marca o la tienda y aquí tampoco esa carga como cognitiva de usuario de tener tantos este carruseles no y orientas un poquito lo vas enseñando a que deseado filtras y demás no y de hecho para seguir dando relevancia tanto a marca o tienda es de los primeros este facets que que muestra pero con este uso de imágenes, yo no les puedo compartir pantalla, no sé por qué, pero te muestro este o te dejo mi URL para que veas el ejemplo y pues quisiéramos este probar o ver si están ustedes dispuestos o enviarle incluso que probemos algo de ese tipo para comenzar a reducir pues todos esos este carruseles y demás y que nos ayuden a lo mejor de de otra manera a conseguir estos resultados este filtrados que a fin de cuentas hay usuario.
+
+ Vaya, pero creo que con esto ya nos hace mucho racional y en cómo podemos este reordenarlos un poquito. Y el otro punto es como parte de todo lo que hicimos ahorita para levantar el CEP hicimos una matriz de componentes para entender todo lo que puede integrar un CDP y demás. Lo que quisiéramos este un poquito es que es que no puedo compartir pantalla.
+
+18:44 - Jessica Tavira
+Déjame ver si puedo editar ya.
+
+18:47 - Jessica Tavira
+O alguna de ustedes puede compartir este Jeremy Beto la matriz.
+
+18:54 - Jose Alberto Montoya Santander
+Si es la la comparto, es la de LP. Especificación funcional, no?
+
+19:00 - Jessica Tavira
+Sí, sí, sí, por favor.
+
+19:02 - Jose Alberto Montoya Santander
+A ver si no puedo ser un poquito más grande.
+
+19:07 - Jessica Tavira
+Ah, o si quieres directo el URL de Fijian Beto para que se vea más grande y no hagamos edición, pero en el documento si tienes el ingot a Tú dime, me paso, lo dejamos así. Más bien si se distingue correctamente o no. Está un poco pequeño, pero.
+
+19:25 - Conference Room (Cristina Taboada) - Speaker 2
+Sí, sí, sí, sí para que igual ya puedas ver y revisar ambas detalles y se hacen en el chat.
+
+20:02 - Jessica Tavira
+Y ahorita nos ayuda a ver.
+
+20:06 - Jose Alberto Montoya Santander
+Ahí si quieres te puedo seguir.
+
+20:09 - Jessica Tavira
+Sí, sí, sí, este page designer realmente son para ustedes este personalizables en cuanto a reacomodo en cuanto a que ustedes elijan como vestir o demás o no para también nosotros ahí ver qué onda o cómo levantamos con desarrollo este pues incidencia en todo caso no nosotros en nuestro lado pues justo armamos esta matriz para ubicar un poquito en donde aparece cada componente de acuerdo a nivel de profundidad y demás.
+
+ Pero queremos entender si ustedes en efecto, pues hoy en día los pueden mover, personalizar. Digo de Hero Banner me queda claro que ustedes se visten de estos. Este de los cartas también vienen las categorías, tanto los grandecillos como los más pequeños. También nos visten, pero queremos saber Si, por ejemplo, los botoncitos o o el vento o los carruseles. Ustedes completamente tienen ese honor o poder poblar los de contenido.
+
+
+
+21:51 - Conference Room (Cristina Taboada) - Cristina Taboada
+Pero, pero a ver, espera, pero ya me generaste dudas, o sea, Estos componentes, ¿de dónde los sacaste?
+
+22:04 - Conference Room (Cristina Taboada) - Speaker 1
+Así estamos nombrando.
+
+22:05 - Jessica Tavira
+Yo creo que va a ser más fácil si vemos la tecnología. Y de ahí paso a pasito. Tú nos vas diciendo si ustedes los pueden personalizar o no, porque creo que con los nombres es un poquito abrupto. Déjame, ya paso el encabeto y a ver si nos ayuda a presentarlo.
+
+22:28 - Conference Room (Cristina Taboada) - Speaker 2
+Ya te dejé. Gracias. Listo, yo ya estoy por ahí.
+
+22:39 - Jose Alberto Montoya Santander
+Más bien me vas diciendo y voy a escrolleando si necesito.
+
+22:53 - Unidentified Speaker
+O sea, no es.
+
+22:56 - Unidentified Speaker
+Estás muteada?
+
+22:58 - Unidentified Speaker
+Perdón, ya regresé a llamar.
+
+23:03 - Jessica Tavira
+Por ejemplo, este evento, este giro me quedo. Quiero que ustedes personalizan y ustedes deciden qué imagen poner.
+
+23:18 - Unidentified Speaker
+Cierto?
+
+23:19 - Conference Room (Cristina Taboada) - Speaker 1
+Sí. Vale. Vámonos al siguiente tamaño que está mal, pero bueno, sí, vale.
+
+23:27 - Jessica Tavira
+Vámonos al siguiente entonces. Todas estas todas estas cartas, icones, categorías y demás. Cristina, me quedo. Quiero que ustedes visten a nivel imágenes, pero aquí ustedes eligen cuántas pueden poner. O está automatizado para decir tienen.
+
+23:47 - Conference Room (Cristina Taboada) - Cristina Taboada
+Pues es que como es un arte, tú lo puedes poner, no tiene un límite. Más bien, deberían de venir todas las categorías, pero no tiene un límite.
+
+24:04 - Jessica Tavira
+Vale, entonces, si tú deseas poner ahí nada más, este, telefonía, pantallas, cómputo y videojuegos, hoy lo puedes hacer, ¿cierto?
+
+24:15 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, correcto.
+
+24:17 - Jessica Tavira
+Vale. El siguiente, Beto, por favor. Ahí, por ejemplo, ustedes en este carrusel, que entiendo que es un carrusel tipo Einstein, ustedes también deciden o taggean los productos que van o no.
+
+24:36 - Conference Room (Cristina Taboada) - Cristina Taboada
+Tú pones los Einstein, tú pones las reglas, no los productos. Tú vas a cuenta. Por ejemplo, justo tal cual, así es su regla, los más vendidos y te los acomoda en orden de lo más vendido, si lo que más vendemos son celulares, entonces por eso es que te aparecen chorros de celulares al principio y luego ya te aparecería pantalla seguro, obviamente relacionados a la categoría, por ejemplo, este de lo más vendido, está raro, pero bueno, de lo más más vendido en tecnología, deberían de salir teléfonos y pantallas.
+
+ Solo están saliendo teléfonos. Eso nada más hay que ver las reglas. Pero tú no dictas qué productos. Tú solo pones las reglas. Ya sean los más vendidos, los más buscados. Y lo puedes hacer a un detalle de toda tecnología. Los más vendidos de celulares, los más vendidos de pantallas, los más vendidos de este o los más buscados y lo trae el sistema también los más populares esas reglas nosotros o sea las reglas del del contenido nosotros las ponemos el ordenamiento de los productos lo hace de acuerdo a lo que es la venta, clics, vistas, ese tipo de cosas.
+
+ Vaya y ahí un poquito Cristina mencionaste que ustedes ponen reglas, ya ponen reglas en cuanto número de productos o de cartas de producto que deben de venir o si nosotros nosotros no nosotros si le ponemos poner un tope de sólo quiero que muestre quiero que muestre 7 o quiero que muestre 10 el tema es que si le pones ahorita creo que está 10 si le pones muy pocos parece vacío parece que no tienes productos allá pero es algo que definitivamente ustedes se configuran dentro de medidas de Einstein, cierto?
+
+ Ajá, correcto. Cuántos productos quieres que muestre el carrocer?
+
+26:42 - Jessica Tavira
+En cuanto a tiendas oficiales, Cristina, que es el siguiente componente carrusel. Ahí tú eliges el ordenamiento de las tiendas o cuántas tiendas poner o demás? O cómo se popula ese dato?
+
+26:57 - Conference Room (Cristina Taboada) - Cristina Taboada
+Si nosotros ponemos el orden en que las tiendas van a parecer cuántas cuáles tiendas si nosotros lo ponemos y también los gráficos no eso yo administra nuestras sí y el siguiente que es de marcas destacadas este crisis también le va a ser así si nosotros a diferencia del otro nosotros en las marcas también definimos el orden cuántas marcas queremos y la única cosa Es que ese, tú lo mandas al brand name.
+
+ O sea, le pones, por ejemplo, Lenovo. Y todo aquel que traiga la marca Lenovo lo jala. Tú no decides qué. En el caso de las tiendas, tienes tiendas creadas. Entonces, lo mandas a la página de la tienda.
+
+27:53 - Jessica Tavira
+Esa es la diferencia. Vale.
+
+27:55 - Jessica Tavira
+¿Y podemos ir con el siguiente, Beto? Para no obviar, Cristina, este, por ejemplo, este instein de productos destacados funciona bajo la misma lógica o parámetros del otro, solo que justo con otras reglas.
+
+28:11 - Conference Room (Cristina Taboada) - Cristina Taboada
+Todos los todos los carruseles de instein funcionan igual, solo por carrusel le cambias las reglas.
+
+28:18 - Jessica Tavira
+Ok, vale, pero entendemos que ustedes justo no pueden cambiar esas reglas de este que debe aparecer ahí de categoría hasta Y en el siguiente componente, por favor. Justo no es el mismo Einstein, entonces quiero creer. Es correcto. Y ahí nada más es para entender la diferencia de estos dos en el que dice que está justo esta imagen de media de top de ventas y en el otro no. Tú eliges si quieres o no poner este cartriz o como lo manda a llamar.
+
+
+
+29:08 - Conference Room (Cristina Taboada) - Cristina Taboada
+Es correcto. En teoría, esos espacios son como para utilizar a la imagen, pero tú decides.
+
+29:16 - Jessica Tavira
+Aunque parece algo que ustedes libremente desde Pesci Sanger, independiente de Einstein, ustedes pueden Es decir, en este si va el Rap Media o no va. ¿Cierto? Correcto. Correcto.
+
+29:32 - Unidentified Speaker
+Vale.
+
+29:33 - Jessica Tavira
+Y podemos seguir, Beto.
+
+29:35 - Conference Room (Cristina Taboada) - Cristina Taboada
+Y en este, Cristina, ya cuando muestra todo este listado de productos este cómo funciona lo cual es el ganamiento es todo el catálogo de vendiendo la categoría donde estés ahí puedes jugar con muchísimas cosas puedes jugar con un ordenamiento de acuerdo a sellers o sea Pero es como un top. Se me fue la palabra en español, pero arranqueas a los sellers. Para que salgan más los productos de uno que de otro, le puedes hacer boost a un tipo de productos, ya sea porque tienen buena promoción o demás.
+
+ Entonces, esos se van a ir hasta arriba. Puedes que se acomoden por popularidad. Por precio de descuento. Ahí son muchas reglas, pero es general y aplica todos los productos que están dentro de esa categoría. Si es tecnología, pues todos los productos que están dentro del Departamento de Tecnología. Pantallas y así te vas.
+
+30:49 - Jessica Tavira
+Y todo eso, por ejemplo, ustedes lo deciden, Cristina, o lo mueven a nivel negocio, o cómo funcionan, o cómo se van.
+
+30:58 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, nosotros, o sea, eso es una decisión de negocio, 100%. Porque al final eso te influye en la venta. Entonces, el negocio es el que decide de, ah, mira, me interesa que salgan estos productos primero, porque ya sea porque negociaron promociones superespeciales, porque son productos nuevos que están de moda, porque lo que quieras. Pero es un tema 100% comercial, porque es lo que te va a definir qué es lo primero que va a ver el cliente para que venda.
+
+
+
+31:31 - Jessica Tavira
+Vale, Cristina. Pues siendo así, creo que respecto a esa matriz de componentes y cómo se comportan, realmente no traigo yo más dudas y creo que el siguiente tema, este veto ya es para abordar yo contigo.
+
+31:48 - Jose Alberto Montoya Santander
+Y yo de mi lado nada más necesito que me ayudes a validar un par de cosas en lo del fútbol con respecto al contenido.
+
+31:59 - Jose Alberto Montoya Santander
+Es que no pasa nada, no pasa nada.
+
+32:02 - Jose Alberto Montoya Santander
+Traté de ser lo más sencillo para explicarme con las validaciones, porque entiendo que todo esto se va a poder configurar desde el pecho designer, es decir, el contenido. Todo lo que veamos en contenido de estas páginas lo pueden administrar, cambiar, etcétera. Más bien lo que necesito que me ayudes a validar son los componentes que estés de acuerdo con cómo están distribuidos y si funciona o no. Y ya si.
+
+ Y comentarios para hacer iteraciones, ajusto el diseño, ajusto la documentación y compartimos para que nos ayude el equipo de TI a desarrollar. Entonces, el primer punto que es muy sencillo. Esta primera página que tengo aquí es una mega página construida con todos los elementos que puedes ocupar para los diferentes espacios legales. Entonces, la idea es que, por ejemplo, en esta sección puedas administrar de este componente, el título, el A Brow, el A Brow es este pequeño subtítulo que va en la parte de arriba, el título como te decía, una descripción breve, un cuerpo de texto y en caso de que el contenido de la página se administre en dos frentes, es decir, restaurantes, productos y servicios, etcétera, puedas tú desde aquí configurar esa información que muestra en este primer tab o en este segundo Entonces, este componente necesito que me ayudes a validar si lo ves como correcto.
+
+ Y el segundo, me voy a hacer rápido la descripción, rápido, de todos los componentes para darte un poquito de preámbulo y contexto de cómo se ocupan. Este segundo componente es un ancla. La ancla, cuando tú le das click aquí en el drop-down, despliega las secciones de la página y tú si le das en, por ejemplo, Envío Express, en automático esta ancla te manda a esta sección. En Vuexpress y queda el componente en la parte de arriba fijo para que pueda estar navegando el usuario de forma más rápida, ¿sabes?
+
+ Entonces, este componente sirve para esto y también lo pueden administrar desde el Page Designer. Estoy solicitando que sea de esa forma para que ustedes decidan y determinen si el contenido es muy largo, puedan activar el ancla y puedan seleccionar a qué parte del contenido necesita navegar esa ancla. Luego, este restante de la página son las secciones. Las secciones también están habilitadas con ciertos componentes que puedes prender o apagar, que es la solicitud para el equipo de TI.
+
+ Y, por ejemplo, dentro de los componentes que pudieses prender o apagar es este como componente de cartas, donde está el tema del 15% para productos. En Vioxpress, con estos componentes para resaltar información, resaltar, con diferentes capacidades y algunos elementos secundarios, también como lo es para las tarjetas de crédito y débito. Este componente que viene con una iconografía, título y el cuerpo de texto igual.
+
+ Lo mismo, esta sección y al final estos cards. Todos estos componentes, la idea es que tú puedas estarlos administrando. Ah, y también la de preguntas frecuentes. Esto también podrían estarlo administrando desde el Page Designer. Entonces esta megaestructura es la que está, la que forma el resto de las estructuras de acá. Métodos de pago, preguntas frecuentes, envíos, envíos, propuesta. Te lo estoy presentando también como una variante general para que tú sepas que puedes agregar en el futuro si necesitas agregar más información, administrar el contenido de diferente forma, lo puedas entender desde este punto.
+
+ Entonces todos estos componentes que estamos levantando son los que necesito que me digas ¿Los ves bien o te hace falta componentes extra?
+
+35:46 - Unidentified Speaker
+OK, OK.
+
+35:47 - Conference Room (Cristina Taboada) - Cristina Taboada
+Si quieres, a ver, vuélveme a poner aquí la liga del Sigma para que ya lo pueda revisar. Solo hay una cosa. A ver, justo lo que te veía de lo del método de pago y, por ejemplo, ahorita lo que traemos, más bien dicho, más que el método, lo de las promociones. Bancarias o lo que sea. Sí puede llegar a ser un tema un poco más largo. ¿Por qué? Porque si tienes que ser muy específico, por ejemplo, en todas las promociones bancarias, desde los plazos hasta si participas en alguna promoción de meses sin interés.
+
+ Tiende a ser un poco amplio para meterlo, no tanto por este, porque este es método de pago, en el anterior que mostrabas lo del porcentaje, para meterlo como una sección. No sé si ahí valdría la pena hacer dentro de tu índice o lo que sea, de todo lo que tienes, como la sección de ver promociones. Y entonces te abre como una segunda página o un segundo apartado donde vas a ver todas las promociones que hay.
+
+ No sé.
+
+37:01 - Jose Alberto Montoya Santander
+Por ejemplo, ahí yo lo que te sugeriría sería lo siguiente. Eso llena el radar y necesitas que las promociones tengan un apartado aparte, que no vivan dentro del mismo contenido, lo que podemos hacer es activar estas tabs en donde vas a tener el contenido general y en el segundo tab vas a tener todas las promociones. Entonces estás filtrando, ayudándole a filtrar al usuario las cosas que tú necesitas que voltee a ver.
+
+ Entonces este tipo de componentes funciona para eso, para cambiarle la información que tienen listada en la parte de abajo y ya si se ha largado larga o corta, ya podríamos ocupar esta ancla para movernos hacia la sección que quiera leer el usuario.
+
+37:41 - Unidentified Speaker
+OK.
+
+37:41 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, porque al final tú vas a tener promociones para shop y promociones para restaurantes, por decirlo así, pero ya te caché. Exactamente.
+
+37:51 - Jose Alberto Montoya Santander
+Y podemos activar promociones, restaurantes, promociones, productos, promociones, servicios. Y ya en cada uno de estos tabs tú administras el contenido que va a vivir ahí adentro y puedes ocupar todos estos componentes, todos estos componentes que estoy enlistando en esta página, los puedes estar organizando para que puedas tú construir esas secciones, subsecciones.
+
+38:17 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ok, ya lo tengo aquí abierto, ese dato de hoy mismo, ahorita, en un ratito, ponerte los comentarios.
+
+38:27 - Jose Alberto Montoya Santander
+Mira, te dejé esta sección aquí, validación para el Google de producción, son cuatro preguntas, cuatro decisiones que necesito que me ayudes a tomar. Si hay alguna que no te quede claro, me echas un mensajito y bajo.
+
+38:42 - Conference Room (Cristina Taboada) - Cristina Taboada
+¿Te late? Validación, Cristina. A esa te refieres, ¿verdad? Cuatro decisiones. Ya la encontré. Ya te vi. Ya te vi. Va. Va. Hecho. Ya está. Gracias, Cristina.
+
+38:52 - Jose Alberto Montoya Santander
+Y de mi lado nada más será eso. Yo nada más espero a que me avises y si necesitas bajo.
+
+39:00 - Conference Room (Cristina Taboada) - Cristina Taboada
+Va hecho ese a más. O sea, a final del día más tardar ya lo tienes y lo termino antes. Te escribo. Gracias, Cristina.
+
+39:14 - Alan Jeremy Jasso Vargas
+Igual yo solo tengo una pregunta, Cristina.
+
+39:17 - Cristina Taboada
+Dime.
+
+39:18 - Alan Jeremy Jasso Vargas
+Estamos retomando la parte de login y registro.
+
+39:22 - Unidentified Speaker
+Así.
+
+39:23 - Alan Jeremy Jasso Vargas
+algunos ajustes. Desde tu perspectiva, ¿Tú qué nos recomendarías? Pues mejorar en todo el flujo. Por ahí, en un inicio, pues hablábamos sobre centrarnos solo en el número telefónico y no solicitar la contraseña, sino nada más el número telefónico, el número telefónico a través del OTP y eso abre la puerta a un usuario ya registrado. Eso es lo que estábamos hablando pues hace unos meses, ¿no? Y ¿Qué estábamos nos abordándolo.
+
+ Dirías? ¿Qué Pero, otra ¿tú cosa, qué otra funcionalidad o característica tendríamos que tomar en cuenta en ese rediseño que que estemos abordando de nuevo.
+
+40:09 - Cristina Taboada
+Híjole.
+
+40:09 - Conference Room (Cristina Taboada) - Cristina Taboada
+Yo creo que sí lo dejaríamos ahí. O sea, como lo estábamos planteando al principio. Porque, a ver, solo es duda. Cuando tú haces tu login la primera vez con Amazon, ¿te piden ambos?
+
+40:31 - Conference Room (Cristina Taboada) - Speaker 2
+Te pide un.
+
+40:33 - Conference Room (Cristina Taboada) - Cristina Taboada
+Que no tienes cuenta, me refiero. No tanto allá, una vez que tienes cuenta, ya tienes cuenta.
+
+40:43 - Alan Jeremy Jasso Vargas
+Según yo, si te solicita hasta un correo más del.
+
+40:50 - Conference Room (Cristina Taboada) - Cristina Taboada
+Según yo, te pide ambos, no?
+
+40:53 - Unidentified Speaker
+Si te pidemos.
+
+40:55 - Conference Room (Cristina Taboada) - Cristina Taboada
+Es que ahí sí. Más bien dicho, ahí sí yo lo que te diría es, o sea, ustedes propongan cuál sería la mejor solución tomando en cuenta algo. Hay cosas que ahorita a mí, por ejemplo, no me parecía nada que si yo no estoy registrado y agrego un producto al carrito, me pide el registro. Es como, espérate, primero estoy viendo, lo estoy agregando al carrito y tú ya quieres que me registre. Déjame primero, aunque sea llegar al carrito, tener la intención real de compra y no solo porque al final ahorita mucho e-commerce se vuelve como el window shopping.
+
+ Nada más agrego agregó, pero no compro. A mí eso por ejemplo me causa mucho conflicto, pero no estoy segura si pedir a ambos qué tanto conflicto le causa al cliente pedir el teléfono y el mail, por decirle a ambos. O sea, yo no sabría decirlo, o sea, me acuerdo perfecto que decíamos antes que el teléfono Pero no lo sé.
+
+42:21 - Alan Jeremy Jasso Vargas
+Ok. Vale.
+
+42:22 - Alan Jeremy Jasso Vargas
+Sí, pues eso es lo que estamos tratando de aterrizar y sustentando con varias decisiones. Y por otra parte, lo del crédito total play. Ah, sí. Sí. ¿Podrías platicarnos un poquito acerca de qué es lo que tú conoces sobre el crédito?
+
+42:43 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí. Ah, mire. El crédito diferente. Por ejemplo, el de Letra o el de muchos lados. Aquí tú no solicitas un crédito. El crédito no hay forma que tú lo solicites. Si quieres un crédito, aquí yo no te lo doy. Yo es un crédito por invitación. Nosotros Total Play, cuando ya te conocimos para empezar, tuviste que haber tenido seis meses con tu cuenta Telco, para empezar, yo te lo voy a ofrecer a ti. Y cuando yo te lo ofrezca, ya tiene un límite de crédito preaprobado.
+
+ O sea, nuestro límite de crédito va desde los 2,000 hasta los 40,000 con excepciones. O sea, hay excepciones que pueden llegar a tener casi 500,000 pesos de crédito, ¿no? Pero el groso de nuestros clientes está de 2,000 a 40,000. Una invitación de, oye, tienes un crédito preaprobado, yo ya sé qué monto te voy a dar. Te voy a dar 25, 15. ¿Cómo lo sé? Porque después de que tuviste 6 meses la cuenta de Telco, el área de crédito hace unas validaciones consultando buro, consultando círculo de crédito y no sé qué otras cosas más, para definir de acuerdo también a tu plan de Telco, queriendo con nosotros, cómo ha sido tu historial de pago en cuanto a Telco y ese, definen ahora sí cuál es el crédito que te podríamos ofrecer.
+
+ Entonces la primera fase es hacemos todo ese back, yo que ya lo tengo ya sé a Jeremy le voy a dar 20, a Jessica le voy a dar 15 y a Beto le voy a dar 40. Ya que lo tengo entonces si te mando una comunicación que hace el equipo de crédito por medio de campañas de WhatsApp. De nuestro lado, también hacemos por medio de push notification, de mailing. El decir, oye, Jeremy, tienes un crédito preaprobado, activalo.
+
+ Entonces, cuando te llegues a esa comunicación, tú le das clic, te va a mandar al onboarding de crédito. Es, pues, tienes que seguir ciertos pasos, que es, tienes que dar tu INE, o sea, dar tu INE para que puedas ver, digo, puedan ellos verificar que la persona que está haciendo el onboarding es la misma que nosotros le dimos el crédito, te piden tus biométricos, o sea, tu facial, de hecho, para que hagan la validación en un programa que llama Karalundi, donde Karalundi lo que hace es, ve el rostro que tú subiste versus tu INE y tiene que machear.
+
+ Tienes que tú aceptar ciertos términos y condiciones. Dentro de esos términos y condiciones que aceptas viene el contrato, porque firmas con una palomita, pero firmas un contrato con tu crédito. Ciertos pasitos que la verdad es que yo de memoria no me lo sé, pero estoy segura que tal vez parte del equipo de productos se los podría pasar. Porque esta parte de estos pasos, este flujo del onboarding, es súper importante que al cliente le quede muy claro cómo lo activas.
+
+ Porque para que puedas hacer uso de ese crédito que yo ya te probé, primero lo activas. Ya que lo activaste, ya que hiciste ese onboarding de crédito, ahora sí ya, Tuya una te va a aparecer en el app, te va a aparecer como el botoncito para que tú puedas ver tu crédito, qué saldo tienes. Y también, pues, en la web podrías ver cuánto crédito tienes. A partir de ahí, entonces, ya lo puedes utilizar.
+
+ Para utilizarlo, hacemos muchas campañas porque hay clientes, extrañamente, que se toman el tiempo de activarlo, pero nunca lo ocupan. Entonces, luego ya hacemos campañas de usa tu crédito, de compra. El crédito solamente lo puedes utilizar, vamos a decirlo así, para comprar dentro de TotalCredit. Y creo que también puedes pagar tu servicio con el crédito.
+
+47:15 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ahora, el crédito es muy importante.
+
+47:18 - Conference Room (Cristina Taboada) - Cristina Taboada
+Tiene dos variantes súper importantes. La primera es el crédito revolvente. Eso quiere decir, tú compras algo y lo compras a un plazo. Un plazo es, tienes hasta 30 días, o sea, literal un día antes de los 30, para pagarlo. Si tú pagas tu crédito antes de esos 30 días, yo no te voy a cobrar 0 intereses, solo te di justo como una prórroga de 30 días. Yo compré algo y me tardé 30 días en pagarlo, no me cobras absolutamente nada.
+
+ Y luego tienes el crédito con plazos. Fijos, que son 3, 5 y 7 los que tenemos ahorita habilitados. Esos plazos, al tú aceptar, dices, ¿sabes qué? Quiero comprar esto a 3 plazos. Yo te voy a cobrar un interés, un interés fijo, cada mes durante esos 3 meses. Y ese plazo lo pago no junto con mi recibo, pero sí al mismo tiempo que me recibo. Lo que hicieron acá es unificaron el corte. Entonces, cuando corta tu cuenta de telco, también corta tu cuenta de crédito.
+
+ Puedes hacer un pago de tu cuenta de crédito y tu cuenta de telco al mismo tiempo, pero realmente tienes 2 recibos diferentes. No vienen el mismo recibo. Entonces, ¿te puedes equivocar y solo pagar telco? Sí. ¿Y no pagar el crédito? Sí. Sí puedes. Entonces, ¿qué pasa? Que si tú no pagas y te pasas un día, sí, literal, un día de tu fecha de corte del crédito, en ese instante te cobro los intereses.
+
+ Los intereses son altos. Entonces, en ese momento, pues, es cuando ya entran los intereses. Y además de que entran los intereses, bloqueo tu cuenta. No te permito hacer más compras hasta que tu saldo del crédito no quede al día. Entonces, así es como funciona. Tú ya decides, digo, 3, 5, 7. No puedes pagar más, puedes pagarlo antes. Pero decir, oye, yo en vez de, no sé, lo compré a tres plazos y a la mera hora tengo dinero antes.
+
+ Lo quiero pagar antes. No puedes adelantar tus plazos. Si compraste a 3, pagas a 3. Si compraste a 7, pagas a 7. No se vale aquí la adelantada. ¿Por qué? Porque como un negocio, como empresa, nos conviene. Porque obviamente, ¿de qué vives? Pues de lo que la gente se retrasa para pagar. Entonces, es como, lo dices al cliente, ¿no? Pero como para nosotros nos conviene, obviamente, que se retrasen porque cobras intereses.
+
+ Pero para el cliente, que sí es muy importante, cuando ellos van a comprar, tiene que saber cuánto van a pagar sin interés, digo, sin plazo. O sea, cuánto les quedaría el producto sin plazo y cuánto estarían pagando por cada plazo. Y así tú haces la multiplicación, sabes cuánto te están aumentando. Pero si tú pagas, este producto te va a costar 1,000 pesos. Si tú lo compras a 3 plazos, cada parcialidad, cada plazo, te va a costar, por decirles algo, 400 pesos.
+
+ Digo, 500 pesos. Entonces, al final, tú en vez de pagar 1,000, vas a pagar 1,500 ya que acabes los 3 plazos. Pero eso te tiene que quedar claro. Para que el cliente no crea que lo estamos engañando. Tiene que ser muy transparente. Y obviamente, esos plazos solamente se le van a mostrar a los clientes que sí tienen el crédito activo. Si no tienes un crédito activo, no debería demostrarte los plazos ni el método de pago de crédito.
+
+ De préstamo que es como le llamamos acá préstamo total. Muy a grandes rasgos así es como funciona.
+
+51:37 - Alan Jeremy Jasso Vargas
+No sé si tengan dudas. Sí. Oye y todo esto que nos compartes ya está implementado en la aplicación, ¿cierto?
+
+51:48 - Conference Room (Cristina Taboada) - Cristina Taboada
+Todo, todo. Y también incluso en web. Si yo ahorita por ejemplo Déjenme ver si yo puedo proyectar.
+
+52:01 - Conference Room (Cristina Taboada) - Cristina Taboada
+¿Me dicen si lo ven, eh?
+
+52:08 - Conference Room (Cristina Taboada) - Cristina Taboada
+No sé si pueden ver mi pantalla.
+
+52:16 - Conference Room (Cristina Taboada) - Speaker 1
+No, no.
+
+52:18 - Conference Room (Cristina Taboada) - Cristina Taboada
+Compartir ventana.
+
+52:23 - Conference Room (Cristina Taboada) - Cristina Taboada
+A ver si ya se puede o todavía no.
+
+52:33 - Conference Room (Cristina Taboada) - Cristina Taboada
+¿Ya lo ven? No. No.
+
+52:38 - Alan Jeremy Jasso Vargas
+¿Está ocurriendo lo mismo que ayer? Yo creo.
+
+52:48 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, es que me dice. No, es que me dice que esta versión no es compatible, entonces yo creo que es por la versión.
+
+52:57 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, porque no, no me deja y hasta creo que es el pasmo. Me siguen escuchando? Sí, sí. Ah, bueno, no, no me deja, pero bueno, en web funciona igual. O sea, mientras yo no está registrada, yo no veo nada del préstamo. Yo, por ejemplo, tal cual yo tengo un préstamo activo. Entonces, en el momento en que me logueo con mi teléfono, con mi cuenta de teléfono, el sistema va y revisa si esa cuenta tiene o no una cuenta de Total Play y a su vez si tiene un crédito activo.
+
+ Bueno, un crédito. Sí, activo. En el mío, por ejemplo, que yo ya lo tengo activo, ya lo utilicé. En ese momento se aparece en gigantesco, que es una de las cosas que está pidiendo Naval que quitemos. ¿Cuánto tengo de saldo de crédito? Y ya ahora sí en todos los productos aparece la opción de pagar a préstamo.
+
+54:01 - Conference Room (Cristina Taboada) - Cristina Taboada
+Una cosa muy importante.
+
+54:03 - Conference Room (Cristina Taboada) - Cristina Taboada
+Los plazos se liberan. El plazo menor es de 50 pesos. O sea, quiere decir que para que tú puedas pagar a 3 plazos, lo mínimo que debe de costar un producto son 150 pesos para que cada plazo te quede en 50. Y así sucesivamente, el de 5 debe de costarte 300 pesos y el de 7 te debe de costar 350 pesos, ¿no? Para que justo se disperse a 50 pesos cada plazo. Eso es súper importante. Si un producto vale 100 pesos y lo compras solito, nunca te va a aparecer la opción de plazos porque no cumple el mínimo que son los 150 pesos.
+
+ Entonces, todas estas reglas ya existen, ya es como funciona actualmente. ¿Qué es lo que nos hace falta sobre todo? Te digo, que a la gente le quede muy claro cómo activar su préstamo. ¿Cómo?
+
+55:10 - Unidentified Speaker
+Adiós.
+
+55:11 - Jose Alberto Montoya Santander
+A ver si se da cuenta porque como que se traba la computadora. Ya lo viví con este Jorge.
+
+55:23 - Alan Jeremy Jasso Vargas
+¿Es por internet?
+
+55:25 - Jose Alberto Montoya Santander
+No sé, bro.
+
+55:32 - Unidentified Speaker
+Sí, sí.
+
+55:33 - Alan Jeremy Jasso Vargas
+Y. Jorge tiene que aceptar.
+
+56:03 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ay, perdón, ya regresé. Se trabó tanto que hasta me botó.
+
+56:07 - Alan Jeremy Jasso Vargas
+Bueno, pero les decía, o sea, prácticamente todo está arriba.
+
+56:12 - Conference Room (Cristina Taboada) - Cristina Taboada
+El mayor problema es que yo creo que hay mucha desinformación de cómo hacer el onboarding de crédito, o sea, cómo, cómo activarlo y después ya va más un poquito el cómo lo pagas, ese tipo de cosas.
+
+56:32 - Unidentified Speaker
+Ok.
+
+56:32 - Alan Jeremy Jasso Vargas
+Pero a ver, es que no podemos entrar al flujo ¿Verdad? Si el sistema detecta que eres cliente telco y que actualmente ¿No? En Marketing, en Total Play Shop. Resulta que pues haces todo el proceso de, de registro en Total Play Shop ¿No? Y haces una compra. Quieres comprar este es un Nintendo Switch y llegas a la etapa de pago.
+
+57:06 - Alan Jeremy Jasso Vargas
+Te lanza ¿No?
+
+57:08 - Alan Jeremy Jasso Vargas
+La hay una etiqueta de crédito Total Play y seleccionas esa opción.
+
+57:14 - Conference Room (Cristina Taboada) - Alan Jeremy Jasso Vargas
+El sistema o el flujo actual en producción es.
+
+57:18 - Alan Jeremy Jasso Vargas
+Tienes que solicitar el crédito, tienes que ir a un proceso o ya viene por default, el sistema identifica que tú ya cumples con todo para darte OK.
+
+57:32 - Conference Room (Cristina Taboada) - Cristina Taboada
+O sea, hasta tienes que haber terminado el onboarding para que funcione. Lo primero que tienes que hacer es el onboarding. Sin el onboarding no te deja hacer nada. O sea, te va a aparecer al principio, déjame ver. Yo ya tengo. Bueno, ahorita ni siquiera está segmentado. Pero cuando tú abres la app de Total Play, te aparece un Un mensaje donde dice, utiliza tu préstamo TotalPay. En el caso, utilízalo.
+
+ Ese cambia por activar. Ah, bueno, no.
+
+58:07 - Alan Jeremy Jasso Vargas
+De hecho, sí dice activar.
+
+58:10 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ajá. O sea, no sé si tengan por ahí la app. Y si no, mire, espérame. Déjame ver. Ah, sí, tengo tú. Mira. Que veas cómo te sale.
+
+58:24 - Conference Room (Cristina Taboada) - Cristina Taboada
+Actualmente, medio borrosa, pero ahí está.
+
+58:27 - Conference Room (Cristina Taboada) - Cristina Taboada
+Entonces, o sea, ahorita tristemente no está segmentado, lo cual está mal, debería de estar segmentado, pero no está segmentado. Entonces aquí yo al darle el botón de activar, me manda al onboarding. Ok. Que era lo que te decía de, bueno, en mi caso, porque ya está activo, pues ya me va a mandar al crédito, pero era lo que te decía del onboarding. Ahí te va a mandar a los diferentes pasos del onboarding de crédito.
+
+ En mi caso, por ejemplo, que yo ya lo tengo activo, cuando entro yo en web o en app, ese letrerito me sigue saliendo, pero la diferencia es que si yo le doy ahorita activar, lo que va a hacer es que me va a mandar como a mi estado de cuenta del préstamo. Me va a decir, cuánto tengo de saldo, cuándo se ha utilizado y la fecha límite de pago. En web te aparece así, que eso es lo que a Anabel no le encanta, porque te aparece en gigante este lado.
+
+ Te acabo de mandar una foto. ¿Cuánto tengo de préstamo? Para que todo mundo lo pueda ver. O sea, pues, lo cual no está tan correcto. Como yo ya lo tengo activo, si te fijas, que están abajo en la imagen que te acabo de mandar, viene el precio y abajo te dice 7 meses de 897 préstamo Total Play. Yo ya lo puedo utilizar. Yo si le doy click a ese producto, por ejemplo a este, déjame enseñarte que veas.
+
+ Aquí me va a decir ir a pagar, entrega estimada, no pasa nada, Yo lo agrego al carrito. Como PDP de ese producto, te sale algo así, para que vayas viendo el flujo.
+
+1:00:21 - Conference Room (Cristina Taboada) - Cristina Taboada
+Te sale eso, ¿no?
+
+1:00:24 - Conference Room (Cristina Taboada) - Cristina Taboada
+Que es los plazos desde 745 a 7 meses, que es el más grande. Normalmente, siempre mostramos el plazo. Más grande porque pues obviamente es el más atractivo, sale más chiquito el pago. Cuando yo me meto a ese en particular, al ir al carrito, al ir al carrito, hasta el plazo, aquí estoy, digo, hasta el paso, ahí.
+
+1:01:05 - Unidentified Speaker
+llamaba.
+
+1:01:05 - Conference Room (Cristina Taboada) - Cristina Taboada
+Espera que esto está requete lento.
+
+1:01:08 - Conference Room (Cristina Taboada) - Speaker 1
+Lo lento es poco.
+
+1:01:10 - Conference Room (Cristina Taboada) - Cristina Taboada
+En el paso 2, según yo, es lo de la dirección. Ah, sí. Miren, paso 2 es dirección. Bueno, esto es porque es de uno. Esperen, eh. Porque me agarré a uno de internacional. Me pide lo del RG6.
+
+1:01:31 - Conference Room (Cristina Taboada) - Speaker 2
+Oye Cristina, de todas estas cosas, ¿nos puedes regalar screenshots?
+
+1:01:38 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, le estoy mandando ahorita los pantallazos en el WhatsApp a Jeremy. Ah, va con eso. Que por alguna razón no me deja compartir. Ah, mira, por ejemplo. Ya, yo ya entré en el paso 1 del carrito. No te enseña nada, pues, en el paso 2 del carrito. En el paso 2 del carrito, ya bien, ¿dónde lo están enviando? Y abajo, lo primero que siempre va a salir con nosotros, porque eso es una regla de negocio, siempre tiene que ser el préstamo.
+
+ Luego, pagar con el préstamo de Banco Azteca y luego ya las tarjetas que tengamos, empezando siempre la de Azteca. Si tiene el cliente una tarjeta de Azteca, siempre va a ir hasta arriba y ya luego todas las demás. Pero, bueno, lo primerito que van a mostrar es el préstamo. Y en el préstamo ya te dice ahí cuánto es tu saldo disponible y los montos a pagos. Tienes al de un solo pago, que es que este producto me saldría en 5, 3 plazos cuánto me sale, 5, plazos o 7 plazos.
+
+ Y yo ya elijo este, por ejemplo, digo, ay, lo quiero pagar a 7 plazos. Entonces, digo, no, yo lo quiero a 7 plazos. Hay una cosa muy importante. Cuando tú pagas el préstamo, si el monto que vas a pagar es arriba de 2,000 pesos, sí o sí te va a pedir que lo apruebes con tu cara. O sea, tienes que, o tu biométrico local. No, facial. A la fuerza es al facial. Tienes que aprobarlo con eso cuando pagas con préstamo.
+
+ No puedes simplemente comprarlo. Entonces, por ejemplo, aquí, la vez que nos, el web, y si no, ahorita mismo lo canceló.
+
+1:03:50 - Conference Room (Cristina Taboada) - Cristina Taboada
+Este es.
+
+1:03:51 - Conference Room (Cristina Taboada) - Cristina Taboada
+El segundo, el último paso.
+
+1:03:53 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ahí ya te pone que vas a comprar un combo.
+
+1:03:57 - Conference Room (Cristina Taboada) - Cristina Taboada
+Le das que aceptas términos y condiciones. Y, ah, no estoy segura y no sé si lo quiero hacer en web, porque no sé. Creo que en web traían un tema que no te estaba pidiendo los biométricos.
+
+1:04:12 - Alan Jeremy Jasso Vargas
+No, no te estaba pidiendo los biométricos.
+
+1:04:14 - Conference Room (Cristina Taboada) - Cristina Taboada
+Entonces, sí es un problema.
+
+1:04:16 - Conference Room (Cristina Taboada) - Cristina Taboada
+Porque si no pide los biométricos, cualquier persona podría comprar.
+
+1:04:22 - Conference Room (Cristina Taboada) - Cristina Taboada
+Pero mírate, lo hago. Del carrito es lo mismo. Que así es como debería de funcionar. En teoría, en web, como debería de funcionar es cuando tú le das confirmar pago, debería de mandarte a la app para Tú nada más apruebes el pago con tu biométrica y con eso ya termines tu compra.
+
+1:04:58 - Conference Room (Cristina Taboada) - Cristina Taboada
+Entonces, mira, desde Apple funciona igual. Pones esta. Entonces, yo le doy que si quiero pagar con el préstamo que va a ser esto.
+
+1:05:17 - Conference Room (Cristina Taboada) - Cristina Taboada
+Te muestra este.
+
+1:05:20 - Conference Room (Cristina Taboada) - Cristina Taboada
+Te va a decir aquí total a pagar.
+
+1:05:26 - Conference Room (Cristina Taboada) - Cristina Taboada
+Te va a decir que estás total a pagar pago mensual siete meses.
+
+1:05:37 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ahí te lo indica.
+
+1:05:41 - Conference Room (Cristina Taboada) - Cristina Taboada
+cuando le das que si lo quieres pagar, te va a aparecer esto.
+
+1:05:52 - Conference Room (Cristina Taboada) - Cristina Taboada
+Eso que ves como un hueco es para que hagas el reconocimiento facial. Una vez que lo hagas, si machea, ya con eso te dice este muchas gracias por tu compra, ya tu pedido quedó confirmado y listo.
+
+1:06:18 - Unidentified Speaker
+Ok.
+
+1:06:19 - Alan Jeremy Jasso Vargas
+Ahorita el ejemplo que nos ayudaste a hacer, ¿Te mandó a la aplicación, a la web? No, no.
+
+1:06:27 - Conference Room (Cristina Taboada) - Cristina Taboada
+La verdad es que yo voy a ser bien honesta, no lo quise hacer en web porque Ajá, porque por lo que entendía, no estaba funcionando. O sea, no lo tenían machismo. O sea, no te estaba dejando comprar sin que autorizaras el crédito desde tu aplicación. Sí o sí debe de pasar. No puedes autorizar un crédito sin poner tu cara o por lo menos un biométrico local, porque si no sería un megafraude. Creo yo ahorita no sé si lo está haciendo y la verdad es que tengo mis dudas y tengo mis dudas prefiero no hacerlo porque si no me va a realizar la compra que la puedo cancelar no pasa nada pero a ver déjame vamos a intentar mira procesando tu resumen revisando los últimos detalles sólo tomará un momento no me está pidiendo nada O sea, eso está mal.
+
+ Sí o sí. Ya. O sea, ya me dejó. Ya me dejó. Ya me dejó hacer la compra.
+
+1:07:46 - Alan Jeremy Jasso Vargas
+Y eso está mal.
+
+1:07:48 - Conference Room (Cristina Taboada) - Cristina Taboada
+Eso es un error. Sí.
+
+1:07:51 - Conference Room (Cristina Taboada) - Cristina Taboada
+OK. Eso sí es un error. Entonces, ahorita déjenme ir a pedir que me cancelen mi bonito pedido, porque Porque ya se hizo. Pero eso sí es un error. Si alguien no te pide ningún biométrico, eso está mal.
+
+1:08:09 - Alan Jeremy Jasso Vargas
+Ok. A ver, solo otra pregunta, porque hay un punto que no me queda muy, muy, muy claro. Entonces, en un escenario donde yo pues soy cliente telco y comienzo a utilizar todo el Play Shop y quiero comprar un Nintendo Switch. Nunca me he registrado en un he iniciado este onboarding de solicitud de crédito Total Play, nunca. Entonces, entro a la tienda, selecciono mi Nintendo Switch, veo que la página me ofrece el crédito Total Play, selecciono esa opción y como no he hecho ningún paso de onboarding de crédito, ¿qué sucedería ahí en ese escenario?
+
+
+
+1:08:53 - Alan Jeremy Jasso Vargas
+Nada, no te va a aparecer nada.
+
+1:08:56 - Conference Room (Cristina Taboada) - Cristina Taboada
+O sea, no te va a aparecer. Ajá. O sea, no te va a aparecer. Este no, no te va a aparecer. La opción de que puedas pagar con crédito. Con crédito. Hasta que no esté activo.
+
+1:09:12 - Alan Jeremy Jasso Vargas
+Ok. Ok.
+
+1:09:13 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, para que te lo habilite tienes que haber activado tu crédito.
+
+1:09:18 - Alan Jeremy Jasso Vargas
+Sí o sí. Ok. Ok. Y hay iniciativas por ahí. Has escuchado si hay iniciativas en donde no se haga este onboarding fuera dentro, o sea, o el onboarding se haga de manera sencilla dentro del Play Shop.
+
+1:09:34 - Conference Room (Cristina Taboada) - Cristina Taboada
+Es que si lo haces en la app, porque la fuerza tienes que pedir dos cosas, la cara y el INE, porque es lo que te piden los sistemas de crédito para poder validar que la persona a la que le estás otorgando el crédito es la misma. Literal, esas son las validaciones que hace. Tu cara con la cara del INE. Y aparte ya guarda ciertos datos como dirección y ese tipo de cosas que trae el mismo INE, codiguito, el QR que trae el INE.
+
+ Pero sí o sí necesitas esos para asegurarte la misma persona y no te vayan a hacer un fraude. Eso y también la aceptación del crédito. A ver, antes estaba muy complejo y tenías que aceptar cuatro checks, cuatro boxes, porque una era que consultaban tu historial crediticio, que iban a obtener tus documentos. Que, este, aparte firmabas el contrato. Ahorita, según yo no me acuerdo, creo que solo haces dos, aprietas dos casillas, y con eso por atrás ya estás haciendo las cuatro aceptaciones automáticas, vamos a decirlo así.
+
+
+
+1:10:57 - Unidentified Speaker
+OK.
+
+1:10:58 - Unidentified Speaker
+OK.
+
+1:10:58 - Alan Jeremy Jasso Vargas
+Vale, pues, yo me quedo en todas las preguntas. No te preocupes. Yo creo que voy a hacer una prueba.
+
+1:11:09 - Alan Jeremy Jasso Vargas
+Bueno, ¿Sabes?
+
+1:11:10 - Alan Jeremy Jasso Vargas
+¿Crees que exista la opción de que nos den algunas credenciales de prueba de algunos usuarios?
+
+1:11:17 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ahí dile a este Alex, díganle al mismo Alex, porque el equipo de pruebas tiene. Ok. Al equipo de Alex está Nat y todos ellos tienen. Entonces díganles a ellos para que ellos mismos les den. Y te digo, ellos también conocen el proceso. Entonces, para que si tienes más dudas, más puntuales, ellos te puedan dar. Porque hay cositas que yo no las tengo al 100%.
+
+1:11:45 - Alan Jeremy Jasso Vargas
+Sí. OK. Vale. Pues, muchas gracias, Cristina. No, por nada.
+
+1:11:49 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sobre todo, ¿tú tienes alguna pregunta?
+
+1:11:51 - Jose Alberto Montoya Santander
+Solamente me gustaría saber si hay documentación, que creo que ya también va relacionado con lo que podemos llevar con Alex, pero documentación de reglas, todos de esto, estaría bueno también para cerrarla.
+
+1:12:04 - Conference Room (Cristina Taboada) - Cristina Taboada
+Sí, sí tienen, eh. Tienen. Ahí creo que valdría la pena nada más que te digan bien ellos.
+
+1:12:14 - Alan Jeremy Jasso Vargas
+Este, pero si tienen las reglas. Va súper. Vale. Pues gracias, Cristina. Cualquiera. No estamos ahí un ratito.
+
+1:12:23 - Conference Room (Cristina Taboada) - Cristina Taboada
+Ah, sin problema.
+
+1:12:25 - Alan Jeremy Jasso Vargas
+Me avisan.
+
+1:12:26 - Unidentified Speaker
+Vale.
+
+1:12:26 - Conference Room (Cristina Taboada) - Speaker 1
+Gracias, Cristina. A ustedes que estén bien. Bye.

@@ -1,0 +1,1084 @@
+Revisión Avance Portal Web Público
+Tue, Nov 3, 2026
+
+0:06 - Unidentified Speaker
+¡Buen trabajo!
+
+1:05 - Unidentified Speaker
+PoliPep.
+
+1:09 - Jess Tavira
+Hola Alex, buenas tardes.
+
+1:11 - Jess Tavira
+Cómo estás?
+
+1:13 - Beto Santander
+Hola Audi.
+
+1:14 - Beto Santander
+Hola Alex.
+
+1:15 - Unidentified Speaker
+Buenas tardes.
+
+1:16 - Jess Tavira
+Muy bien. Ustedes?
+
+1:18 - Unidentified Speaker
+También.
+
+1:18 - Beto Santander
+Bien, gracias. Bien, igual.
+
+1:21 - Conference Room (p3a3) - Speaker 2
+Muchas gracias. Menos un par de minutos.
+
+1:25 - Conference Room (p3a3) - Speaker 2
+A ver si se sube Rafael, este Chris, nadie.
+
+1:30 - Conference Room (p3a3) - Speaker 1
+Los que faltan no por.
+
+1:33 - Unidentified Speaker
+Sí, sin tema.
+
+1:35 - Unidentified Speaker
+No.
+
+1:35 - Unidentified Speaker
+Dice.
+
+1:36 - Conference Room (p3a3) - Speaker 1
+¿Te hice gesto porque me dio el sol en la cara?
+
+2:09 - Jeremy
+¿Qué han escuchado chicos de Iván, aparte de nada?
+
+2:25 - Jess Tavira
+Pues literal, lo único que nos comentó que por temas administrativos nos iba a tener un rato como en pausa, de alguna manera. Y pues ya, nadie nos ha hecho más nada, ni así. Literalmente nos quedamos en espera de noticias y pues ya.
+
+2:57 - Conference Room (p3a3) - Speaker 2
+Estamos viendo algunas cosas administrativas que están pendientes con él, en el mismo sentido.
+
+3:07 - Jess Tavira
+Vale, pues. Pero todo noticias buenas, no?
+
+3:10 - Beto Santander
+Porque si hace falta también de este lado.
+
+3:13 - Conference Room (p3a3) - Speaker 2
+Y bueno, lo que les puedo decir es que si no es Iván, de todas maneras ya estamos retomando la búsqueda de otro producto.
+
+3:24 - Beto Santander
+Sí, por favor.
+
+3:25 - Conference Room (p3a3) - Speaker 2
+Muchas gracias por ser un vínculo más dinámico.
+
+3:31 - Jess Tavira
+Bueno, ¿qué tenían planeado para hoy?
+
+3:34 - Conference Room (p3a3) - Speaker 2
+Si quieres vamos empezando en honor al respeto del tiempo. Pues por ahí tenemos varias semillas pendientes.
+
+3:42 - Jess Tavira
+Número uno, con Beto estuvimos revisando en la mañana que nos faltan algunas cosas para cerrar el landing de Cellars. Ahorita si quieres que puntualmente nos ayude a listarlas. Igual, aunque no hemos tenido con información como tal de todos los correos que se ocupan para todo esto de inscripción de sellers y demás. Ya empezamos a trabajar por ahí algunas opciones de Y-Frames que acompañan el fijo que propuso Jeremy, así como los Y-Frames como tal de la plataforma.
+
+ Entonces, creo que para poder dar fluidez a este Beto y considerando el tiempo, si quieres comienza tú con Yo creo que muestra tu pantalla para que ya podamos ver todos y tengamos esa sensibilidad todos, va.
+
+4:34 - Jess Tavira
+A ver, justo estoy compartiendo.
+
+4:36 - Beto Santander
+Ya tenemos una primera versión aprobada, ya se le presentó a Cristina, a Odilia, nos dieron el Go, por ahí ya nada más tenemos un par de bloque de bloqueantes y pendientes para poder cerrar de este lado. Con respecto, voy a ser muy puntual con los bloqueantes, nos falta confirmar la receta. Y precarga de la de la modalidad seleccionada para este componente. Este en esta sección, lo que hace o lo que pretendemos que haga es que desde aquí el usuario primero conozca la modalidad de productos, es decir, aquí nosotros le estamos diciendo que va.
+
+ Vamos a nosotros. Total Play vamos a quedarnos con el 15% por la convención de productos físicos o digitales y para la parte de restauración. En 25%, lo mismo que servicios y experiencias. Lo que queremos aquí es que esta selección precargue en el enrolamiento del seller en el siguiente paso. Entonces, la idea es entender si del lado de TI podemos llevarnos esta información o va a ser independiente.
+
+ El flujo se puede o no disparar desde aquí. Esa es una dependencia para poder avanzar. Es una dependencia de definición técnica. No bloquea la construcción visual y el avance. Entonces esto lo catalogamos de esa forma. Ya nada más sería entender si esta información que nosotros estamos proporcionando sí se puede llevar al portal. Ese sería el primer punto. El segundo es de testimonios. Por aquí ya cargamos el tema de los testimonios que podemos dejar de registro en la Lightning, pero como ven, es de texto simulado.
+
+ Todavía no tenemos testimonios reales validados que podamos empezar a incorporar por ahí. Eso lo tenemos como pendiente con Chris para que pueda pasarnos toda esta información.
+
+6:40 - Unidentified Speaker
+Escuchas?
+
+6:40 - Jess Tavira
+Sí, sí, sí, te escuchamos.
+
+6:43 - Conference Room (p3a3) - Speaker 2
+Nada más quería saber de la anterior. En qué parte va? Este. ¿O es del flujo o es parte nada más de contenido de landing?
+
+6:54 - Jess Tavira
+Justo es parte del contenido de landing, Alex, pero la intención es desde aquí como que ayudaría un poco a usarlo con la carga o si alguien ya está interesado, alguien que vende productos o que vende restaurantes o que vende experiencias, si ya desde aquí selecciona esta parte ayudaría un poco llegue a la otra parte en el formulario y llevarnos esta información, o sea, literal es eso, ¿no? Si a nivel técnico no se puede, pues, este, de todas formas, lo que podemos hacer es nada más llevarlo a esta página de registro o a estos pasos y que ahí vuelva a seleccionar opción, pero es solamente eso, Alex.
+
+
+
+7:38 - Conference Room (p3a3) - Speaker 2
+Me suena a una liga común y corriente, pero no sé si yo no la estoy entendiendo, ¿O la estoy minimizando?
+
+7:46 - Beto Santander
+No, creo que aquí va a ser ahorita importante, Jeremy, también ahorita, cuando nos presente este avance de los wireframes, podría dejar un poco más claro este, el sentido de lo que estamos tratando de comunicar.
+
+7:59 - Jeremy
+Sí, justo lo que voy a presentar inicia desde la landing, Alex, para que quede bien entendido. Y a lo mejor ahí tú nos ayudas a descubrir si tiene mucho que ver con esta liga.
+
+8:12 - Conference Room (p3a3) - Speaker 2
+Buenísimo, gracias.
+
+8:13 - Beto Santander
+En otro de los pendientes fuera de los testimonios, tengo también el tema de los legales términos y condiciones y aviso de privacidad. Deberíamos de tenerlos ya antes de tener la liberación de esta de esta página.
+
+8:33 - Conference Room (p3a3) - Speaker 1
+Otro de los.
+
+8:34 - Beto Santander
+Perdón, perdón, se cortó los testimonios. Quien te los debe?
+
+8:39 - Beto Santander
+Está Cristina.
+
+8:41 - Jess Tavira
+Sí, eso siempre se lo comentamos con Chris este, Alex, y realmente también es una sección que colocamos para este primer approach como opcional, no lo vamos como algo crítico, si también por cuestiones de tiempo, por cuestiones de decir, oye, no tenemos esa información disponible en este momento, sería una sección que pudiéramos considerar simplemente oculta, porque no la vamos persecrítica, si suma a lo mejor un poquito a esta cuestión daría más confianza a las personas allá afuera no de también hacer como esta cercanía y que no sea nada más te vendo todas mis bondades sino ve también lo que han podido lograr otros otros negocios pero pues vamos es una sección meramente opcional no que si no tenemos la info ocultamos y listo si es desde que empezamos con esto si fuimos muy puntuales que si no había oportunidad de tener testimonios reales lo mejor sería ocultarla.
+
+
+
+9:38 - Beto Santander
+Digo, lo último que podríamos hacer es nosotros generarlos, pero es lo que no queremos. Queremos tener como un testimonio real para poder incorporarlo acá. Y como dice Jess, no se puede. Lo mejor sería para evitar que un bloqueante más para salir mejor quitarlo.
+
+9:54 - Conference Room (p3a3) - Speaker 2
+Perdón si les hago preguntas que ya habían contestado hoy, pero a lo mejor yo no las oí en su momento porque no estuve un una semana, pero.
+
+10:04 - Beto Santander
+No, si está bien, prefiero para que también nosotros tengamos fresco Entonces, las que necesites, las podemos ir resolviendo.
+
+10:13 - Unidentified Speaker
+Gracias.
+
+10:13 - Jeremy
+Yo quisiera mencionar, Alex, lo que ayer platicabas sobre, pues, esta landing, ¿no? La visión que tú traes es poder convencer a nuevos sellers a entrar al modelo de Total Play Shop. Entonces, esta sección, a nuestro parecer, pues, sí podría influir, ¿no?, a que los sellers pudieran estar colaborando con Total Play Shop. Entonces, pues, en un primer momento yo creo que, a mi parecer, sí es importante.
+
+ Tomando en cuenta la visión que tú nos compartiste el día de ayer, ¿no? Lo importante que es esta landing, esta primer aparición con los sellers.
+
+10:55 - Conference Room (p3a3) - Speaker 2
+Sí, y la intención en términos de funcionalidad de esta parte es que se puede estar actualizando Así es.
+
+11:05 - Jess Tavira
+Y creo que son esas secciones vivas, este éxito en el momento también no si dices Oye, tengo más de tres testimonios, no me gustaría seis, me gustaría siete, pues también este el componente tiene como esa flexibilidad, digo de manera como primer approach, pues decimos creo que tres son un son un mínimo viable y pues vamos de ahí irracional, no? Y creo que se vuelve como esa parte que en su momento nos dijeron, de la cifra cruda que colocamos hasta arriba, ¿no?
+
+ Que era de, oye, es que no queremos poner una cifra cruda, pero al final de cuentas, cuando hablas de data, cuando hablas de, y esa data, ¿no? Ya sean números o ya sea este de boca en boca que te puede contar alguien más, pues siempre sí contribuyen a, ¿no? Entonces, aunque esté esa flexibilidad de decir, esta sección se puede ir, la realidad es que lo que dice Jeremy, ¿no? Nos ayuda a crear un vínculo, ayuda a ser más humano, más cercano y que puede ser una cuestión muy decisiva para otra persona, que se vea muy reflejado en, ah, yo también tengo algo así, quiero ser parte de, entonces por ahí va.
+
+
+
+12:15 - Beto Santander
+Y de nuestro lado igual hacen falta, Alex, esto ya también ya lo comuniqué a esta Selma, el tema de las imágenes. Estas imágenes que color por ejemplo, aquí en el Hero, son imágenes que yo generé con Ea, solamente para no dejar el campo vacío. Aquí sí vale la pena que esta Selma, que lleva la dirección creativa, le he hecho un ojo y nos comparta tanto esta imagen como las que viven en estas secciones.
+
+ Ese es otro pendiente que tenemos con la landing para poder cerrar. Y esos son todos los bloqueantes que tenemos para la landing.
+
+12:58 - Jess Tavira
+Y ahí adicional, Ajax, perdón que te interrumpa, ya les compartió Beto tanto de Alligafigma como la documentación que ya tienen Notion, por si ya quisieran que esto se comience a mover un poquito hacia desarrollo, ya es algo que se puede ir como platicando, estimando y demás, porque pues estos pendientes que tenemos, al final de cuentas, o es cuestión de confirmar la sección y colocar copy, o es cambiar los gráficos, ¿no?
+
+ Pero con esto que traigamos, pues ya pudiéramos comenzar a moverlo para formar en la fila de desarrollo. Igual, por ahí, este Beto, no sé si quieres regresarte ahí, Figma, también está, y ya está documentada también, la versión responsiva de esta página, entendiendo que estamos trabajando bajo el mismo marco de Marketplace, la versión tablet y la versión móvil, vale, para que no haya después temas con lo adaptativo y que desde aquí quede como que bien cimentado, que es lo que esperamos de este lado de experiencia, va.
+
+
+
+14:08 - Conference Room (p3a3) - Speaker 2
+No tengo el correo todavía del Sigma.
+
+14:11 - Beto Santander
+¿Cuándo lo enviarán? Lo compartí un poquito antes de mediodía, por ahí también enlisté estos pendientes que estoy mencionando y ahí mismo coloqué que los links tanto para el Figma como para el Notion y su documentación.
+
+14:25 - Conference Room (p3a3) - Speaker 2
+Ah, muy bien, sí. Sí.
+
+14:27 - Jess Tavira
+Y si vienes ahí copiado, Alex. De hecho, con lo que abre el correo de Beto, viene con el link a Figma y a Notion.
+
+14:36 - Conference Room (p3a3) - Speaker 2
+Estaba buscando un subject distinto, discúlpenme.
+
+14:38 - Jess Tavira
+Sí, sí, lo tengo.
+
+14:39 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No, no te apures. Solo, Jess, Beto, lo que, por ejemplo, faltarían los call to action de adónde nos debe llevar, por ejemplo, Quiero vender en Total Play Shop, que entiendo que ya nos debería de mandar a todo el proceso de afiliaciones, o nada más son de vista. O sea, según yo, si son call to action, ¿no? Que dice, quiero vender en Total Play Shop. ¿Conoce cómo funciona ese? ¿Conoce cómo funciona?
+
+ ¿Si le pico a dónde me tiene que llevar? ¿O si me tienen que mostrar un poco? ¿O qué debía hacer?
+
+15:14 - Conference Room (p3a3) - Speaker 1
+Todo lo ha estado, perdón, Nody.
+
+15:16 - Beto Santander
+Todo ya está documentado en la historia de Notion. Estos botones ya todos los contemple para poder de poderte dar el lugar o la ancla a la que se tienen que dirigir en la landing.
+
+15:29 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ok, aquí entonces no es pop up ni nada. Simplemente me recorre todo en la pantalla.
+
+15:35 - Unidentified Speaker
+Exactamente.
+
+15:36 - Beto Santander
+Por ejemplo, quiero vender en Total Play Shop. Esa te manda a la sección de a la medida de tu negocio, es un ancla dentro de la landing. El botón de conoce cómo funciona, te manda a el proceso de tu negocio a Total Play Shop. Esos son los únicos botones internos que mandan dentro de la landing, el resto de la botonería por lo regular. Por ejemplo, el del header que mencionabas también, ese te manda ya al flujo del registro del seller.
+
+
+
+16:06 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, y el de donde dice a medida de tu negocio bajo total, que dice quiero vender productos?
+
+16:12 - Beto Santander
+Ese botón es el que platicábamos al inicio. Ese la idea, lo ideal es que podamos precargar de dónde está saliendo, sabes? Es decir, si estamos en la sección de productos y le pican quiero vender productos, entonces ya estamos recibiendo información por parte del usuario que tendríamos que respetar en la en la LAN, en el flujo del seller. Esto es algo que ahorita va a platicarles un poquito más. Pero si es la idea poder precargar esta información.
+
+ Si no se puede, como menciona Jess, la idea es que si lo mandemos al al inicio del registro del seller.
+
+16:50 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ok, nada más es porque ese ese tengo ahí unos comentarios y luego el de quiero comenzar. Este te manda al inicio del flujo de sellers y luego lo que necesitas.
+
+17:02 - Beto Santander
+Inicia tu registro.
+
+17:03 - Jess Tavira
+Lo mismo también al flujo.
+
+17:05 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ok. Y luego las historias y luego todas las preguntas. ¿Te despliega ahí mismo o te abre un pop-up?
+
+17:12 - Beto Santander
+No, te las despliega ahí mismo y la regla ahí es que se mantengan abiertas las que el usuario seleccione. Es decir, si la primera y la tercera las tiene abiertas, se queden abiertas. Hay otras reglas un poco más restrictivas, que si abres una pregunta, solamente se puede abrir una pregunta por sección. La idea es que el toda la información que necesita.
+
+17:36 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Igual el último que dice quiero meter en su pecho.
+
+17:40 - Beto Santander
+Me manda el flujo de afiliación.
+
+17:42 - Jess Tavira
+Así es justo.
+
+17:44 - Beto Santander
+Y abajo en el fútbol, si le doy en compra, ese te manda a total play shop punto MX.
+
+17:51 - Conference Room (p3a3) - Odilia Gomez Vasquez
+A literal a comprar el logo de Total Play Shop. Tiene algún con tu acción?
+
+17:58 - Jess Tavira
+También tendría que ir allá.
+
+18:00 - Jess Tavira
+marqués y luego mi cuenta al portal del seller donde puedo hacer el inicio de sesión a mí es el portal del selfie es correcto ayuda a preguntas frecuentes regresa a esta sección ok y luego total play a la página oficial de TotalPlay.com.
+
+18:28 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y nada más lo que dicen términos y condiciones y aviso de privacidad, ahí nada más habría que ver, Alex, si va a ser el mismo que ya tenemos en TotalPlay Shop, porque ahí ya tenemos aviso de privacidad y términos y condiciones.
+
+18:43 - Conference Room (p3a3) - Speaker 2
+Pero si le picamos ahí, ¿no tenemos esas pantallas todavía hechas? La idea es que lleguen alguna que ya tenemos.
+
+18:50 - Beto Santander
+Podría ser, hay dos caminos aquí para esto, que nosotros levantemos, estas páginas y que nosotros construyamos el UI de las mismas o si ya hay existentes y tenemos que mandarlas para allá, nos adecuamos.
+
+19:05 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ah, porque Total Play Shop ya tiene, ya tiene una que ahorita funciona.
+
+19:11 - Conference Room (p3a3) - Speaker 2
+Pero esa regla las veo, las de Total Play Shop, más como para cliente, para seller.
+
+19:18 - Beto Santander
+Sí, nada más echarle un ojo a qué es le vamos a presentar al seller que entró a esta lani. Como dice Alex, no es lo mismo. Entonces ya nada más revisar que en términos legales le estemos respondiendo la información que está buscando desde esta página.
+
+19:37 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, porque a lo mejor tendría que verlo de las comisiones, pero son varias cosas.
+
+19:44 - Conference Room (p3a3) - Speaker 2
+Bueno, en el antin actual no tenemos eso.
+
+19:47 - Conference Room (p3a3) - Speaker 1
+Tenemos, pero sí, como y dices, esas cosas.
+
+19:50 - Conference Room (p3a3) - Speaker 1
+Pero en el landing me refiero de sellers, de afiliación de sellers.
+
+19:55 - Conference Room (p3a3) - Speaker 2
+Hay un landing. Sí, en el link que tenemos. No tenemos nada de términos Chicos, la expectativa es que no cambiemos el diseño y lo mandemos a otra página.
+
+20:14 - Beto Santander
+Para no bloquear y avanzar.
+
+20:16 - Conference Room (p3a3) - Speaker 2
+Les pasamos el contenido y ustedes nos ayudan a homologarlo en el mismo diseño.
+
+20:23 - Beto Santander
+Así es. Ese es el mejor camino. O sea, la idea es que nosotros podamos hacer que la experiencia de la landing se sienta homologada.
+
+20:34 - Conference Room (p3a3) - Odilia Gomez Vasquez
+condiciones del servicio, pero está mal porque manda términos y condiciones de servicio del delivery nada más.
+
+20:42 - Jess Tavira
+Miren, lo que podemos hacer en lo que nos confirman esa información es habilitar como que esa landing muy similar a la que tiene el marketplace, que tiene espacio para términos y condiciones, aviso de privacidad, etcétera. Podemos construir como y que nos confirman el copy para mandarse este completo, vale?
+
+21:08 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Les voy a mandar la lija de donde tenemos ya lo que actualmente tenemos, como dice Alex, y te manda una pantalla. Que este viene allí por el minuto donde tú quieres entrar, por ejemplo, dice inicio, consentimiento, definiciones, uso de los servicios, vigencia, servicios, pagos y comisiones, financieros.
+
+21:35 - Conference Room (p3a3) - Speaker 2
+Bueno, pues sin tema nos anotamos ese pendiente adicional.
+
+21:40 - Jess Tavira
+Sí, ahorita nada más les muestro.
+
+21:43 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Lo que sí quería comentar es que si le pueden subir un poquito antes de que comparta yo. Ahí donde tienen los botones de los servicios o productos que se tienen. Aquí, donde dicen que si le damos click en productos o quiero registrar mi restaurante y así. Aquí, Alex, sí hay un cambio por detrás. Porque si lo que ahorita TI tiene construido a nivel de por detrás es que tú inicias afiliándote, dando tu correo primero y no traigo ninguna información.
+
+ Aquí ellos tendrían que cachar desde esa landing esos datos sin un usuario asociado, por IP o por alguien, tú entras, yo entro, nadie entra, yo no sé quién eres, y tengo que guardar de alguna manera esa información en dónde, ni en un cerro elemental lo puedo guardar, porque al final yo todavía no estoy registrada, entonces eso sí cambia.
+
+22:46 - Conference Room (p3a3) - Speaker 2
+Eso es importante, porque en el flujo que tenemos ahorita con ellos, sí se puede ir guardando el proceso, pero al menos hay que iniciarlo desde la primer pantalla del flujo del formulario, ellos. No sé si estoy siendo claro. No tenemos algo desarrollado como para ir prellenando antes e ir guardando. Lo podemos pedir por supuesto. Esas son el tipo de cosas que yo les decía ayer. Están perfectas, no las quiero desaprovechar, pero hay que revisar en qué momento las aplicamos.
+
+
+
+23:18 - Jess Tavira
+Sí, pues yo creo que aprendiendo eso, Alex, nos vamos con el hecho de, ¿sabes qué? Ahorita no vamos a hacer como ese o no podemos cachar ese dato simplemente si dejamos esos botones para que el número uno no de las distintas personas que entren vean los distintos negocios que puedan entrar aquí dentro de total play conozcan un poquito perdón conozcan un poquito de las comisiones y demás y que ese botón de momento sea pues iniciar el fijo tal cual vale muy bien de compartirles la página que tenemos actualmente si de una vez les damos información de términos y condiciones.
+
+ Vale, sin tema. Ahí lo comparten ustedes o quieren que abra Beto? Ah, creo que ya está compartiendo Ori.
+
+24:14 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Estoy tratando porque mi compulenta, a ver si ya se ve. Este es el que te manda actualmente, y ya se cuenta que tú entras a términos y condiciones, te manda, ahorita es solo de servicios de delivery, pero viene todo lo del consentimiento, definiciones, uso de los servicios, ¿no? Viene...
+
+24:38 - Conference Room (p3a3) - Speaker 2
+Esto ya está publicado, el tema es saber que está actualizado esto y si le tenemos que hacer cambios.
+
+24:46 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Claro, porque este es solo para delivery, solo para restaurante. Lo amplien para shop, entonces si funciona bien incluso lo de pago de comisiones, las comisiones son diferentes para la shop y para restaurantes, entonces si esta de momento se pudiera redireccionar esto, solo que esto si tendría que.
+
+25:07 - Conference Room (p3a3) - Speaker 2
+Pero más que redireccionarlo es tomar este y dejarlo en el otro.
+
+25:12 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Si, si, si, porque si estas dentro del, es como un supermercado.
+
+25:18 - Conference Room (p3a3) - Speaker 2
+Solo que esto cubre como el 50% de los términos y condiciones, chicos, porque no tiene más que lo de restaurantes.
+
+25:25 - Jess Tavira
+Sí, yo creo que un primer paso inicial, este Alex, para nosotros sería considerar cómo le decimos al usuario que viven tanto los restaurantes, los productos, los servicios y experiencias, y yo que puedo ir buscando su información. Pero creo que con esta base que nos comparten, ya nosotros podemos contemplar un poco el grosor de información. Información que esperamos y más o menos el tipo de información.
+
+ Y ya cuando tengamos confirmado el dato como por cada tipo de deseo, pues ahora sí que vamos quitando y poniendo. Pero sin tema, creo que con esto avanzamos.
+
+25:59 - Conference Room (p3a3) - Speaker 2
+Va a completarlo después en el mismo formato en el que ustedes ya pongan. Pero aquí hay que disparar una tarea. Lo que no sé. Tú sabes, Nadia, quién debería de ser del equipo de crisis? Perdón, si eres tú, no lo sé. ¿Pero quién nos puede ayudar a actualizar tanto lo que ya está en los restaurantes? Porque incluso dice delivery, que eso a lo mejor no lo entiende casi nadie.
+
+26:28 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Seguramente sí nosotros, junto con el barrio de comercio.
+
+26:33 - Unidentified Speaker
+Ojalá.
+
+26:34 - Unidentified Speaker
+De comisiones.
+
+26:35 - Conference Room (p3a3) - Speaker 2
+Pero sí nosotros. Entonces necesitaríamos, en esta conversación que estamos teniendo, la parte del marketplace.
+
+26:42 - Jess Tavira
+la de restaurante es revisar esto que ya está actualizarlo y de de experiencias ese yo no lo conozco a todo lo de servicios de servicios y experiencias digitales ok sí que creo que todo esto de términos y condiciones hay ex va amarrado de lo que nos comentaban tanto cricio de y no de hoy tengo tres tipos de contrato porque son como mis tres tipos de sellas y son estas tres modalidades que estamos pues hacemos este diseño, aunque a base de ahorita este copy que todavía no sabemos si está actualizado o no, a nosotros como te digo, nos sirve para darnos una idea de qué ocupamos a nivel de estructura y poder habilitar, ir habilitando y ya manera que vayan consiguiendo información o se tenga actualizada, pues igual nosotros podemos actualizar esa parte.
+
+ Llamada a la liga ya se le pusiste ya no se dejó igual aquí ya tomamos este notita ya ahorita ya compartimos en nuestra timba que interno lo tenemos pero pero ya nada más me ayudan a actualizar Sí.
+
+28:07 - Conference Room (p3a3) - Speaker 1
+Lo que estamos esperando es que tenemos que pedir que tanto preguntas frecuentes como los testimonios sean configurables por negocio y que se cambien en algún punto, ¿verdad?
+
+28:22 - Conference Room (p3a3) - Speaker 1
+Pues yo creería más bien que todo el sitio debería ser configurable a nivel copy-ody.
+
+28:30 - Jess Tavira
+A nivel copy, a nivel gráficos, todas esas deberían de poder cambiar ellos en negocio?
+
+28:38 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Es complicado porque esto es un área que no precisamente tiene dónde administrar todos. No es como un page que tú agregas. Alguien lo hace y lo permite. No podemos estar cambiando. Yo creo que la parte de lo recopile con los sellers, tendríamos que ocultarlo de mientras y en un segundo momento pedimos una mejora.
+
+29:10 - Conference Room (p3a3) - Speaker 2
+Sí, en el fondo creo que lo que les deberíamos de pedir como funcionalidad es el content administrator de todo esto, para que el día que queramos actualizar algo nosotros no dependamos de ellos.
+
+29:22 - Conference Room (p3a3) - Odilia Gomez Vasquez
+A mí me había dicho, no sé, tú Rafael sabes porque a mí me había dicho este Arturo que y eso lo administra otra área, que es la página de Total Pledge, como tal.
+
+29:35 - Conference Room (p3a3) - Speaker 2
+Yo hablaba del portal de afiliación completo.
+
+29:38 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ah, el portal de afiliación, sí, pero la landing va dentro del Total Pledge.
+
+29:43 - Conference Room (p3a3) - Speaker 2
+Bueno, más bien yo creo que ahí iría una liga, que los debe de redirigir ya a este portal, y esta debe ser la cara de entrada del portal de afiliación.
+
+29:55 - Conference Room (p3a3) - Speaker 1
+Y ya no vivirá.
+
+29:58 - Conference Room (p3a3) - Speaker 2
+hay que debilgar más bien una línea porque recuerda que lo que nos hizo mariana fue la la filiación en pasos Entonces, lo que le pedimos a Mariana fue, el primer paso entrando a ese portal, debe de ser todo esto que acabamos de revisar con ellos.
+
+30:21 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y cuando le den, quiero comenzar...
+
+30:23 - Conference Room (p3a3) - Speaker 2
+O sea, literal, que nos saque de totapen.com.me, que sea un... Sí, y ocupamos ahorita el otro dominio que tenemos de restaurantes.
+
+30:33 - Unidentified Speaker
+Sí, bueno.
+
+30:34 - Conference Room (p3a3) - Speaker 1
+Aprendílo así porque... Y lo ponen dentro de cómo está ahorita.
+
+30:38 - Conference Room (p3a3) - Speaker 2
+Si, no.
+
+30:39 - Conference Room (p3a3) - Speaker 2
+No, la idea más bien es sacar ese porque incluso está incompleto, nada más está la parte de restaurantes. Entonces, para actualizarlo completo y que ya lo podamos gestionar nosotros, es lo sacamos de ahí, lo que se vaya con una liga y nosotros pedir que todo el contenido de lo que nos están pasando los chicos aquí lo podamos administrar nosotros. ¿Y a qué herramienta? No sé, pero deberíamos de poder ser libres de poderlo cambiar cuando queramos.
+
+
+
+31:09 - Conference Room (p3a3) - Speaker 1
+Que no sea una parte que administre un par que tiene a nosotros. Sí, nadie de ellos más que nosotros. Listo.
+
+31:18 - Jess Tavira
+Vale, pues entendiendo esto y con los comentarios que nos han compartido, nos llevamos entonces a tarea actualizar a Inotion y hacer este diseño de aporte de términos y condiciones que nos comentan. Que ya nos compartiste. Y pues nada, eventualmente les compartimos el diseño y quedamos pendientes de copia actualizada. Vale, sin otra cosa más de este punto en específico. Ahora sí, Jeremy, si quieres, nos vamos a revisar el flujo y ahí pues vas intercalando lo que hemos visto de Y-Frames para los correos y todo.
+
+ Va, todo tuyo.
+
+31:59 - Jeremy
+¿Les voy a convertir en pantalla?
+
+32:02 - Jess Tavira
+Listo, ya se ve tu pantalla.
+
+32:06 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Quiero un poquito más, déjame ver si Chris se va a poder unir, porque es el rediseño de Chris.
+
+32:16 - Unidentified Speaker
+Ok.
+
+32:17 - Jess Tavira
+Aquí esperamos entonces.
+
+32:18 - Jeremy
+Sí, nada más recapitulando la sesión de ayer, pues la idea era llegar con Wi-Fi, para nosotros comunicarles esta reestructuración del diagrama y que fuéramos más claros sobre los ajustes que nosotros estamos proponiendo para que la experiencia del seller sea óptima. Entonces es lo que vamos a presentar con estos YFrames unidos con la con la landing y también vamos a proyectar estos correos que visualizamos en la experiencia del que se estarían detonando.
+
+
+
+33:25 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Subtítulos realizados por la comunidad de Amara.org Estamos viendo si contesta, si no. Oye, si no, y tendrá que llevárselas.
+
+34:19 - Jeremy
+Final.
+
+34:22 - Conference Room (p3a3) - Speaker 1
+Ok. Ustedes nos platican. Sí. Si quieren, yo lo voy viendo mientras.
+
+34:46 - Unidentified Speaker
+No sé cuál es.
+
+34:52 - Conference Room (p3a3) - Speaker 1
+No lo he visto. Ya está aquí.
+
+35:04 - Unidentified Speaker
+Hola, Cristina.
+
+35:06 - Jeremy
+Buenas tardes. Hola, ¿cómo están?
+
+35:09 - Cristina Taboada Acevedo
+Perdónenme que no me sumé, pero estoy sacando cosas para una junta urgente. Entonces, por eso no me había sumado. Pero, ¿qué pasó?
+
+35:25 - Cristina Taboada Acevedo
+Cuéntenme.
+
+35:26 - Jeremy
+OK. Estábamos por proyectarles el flujo de frames del proceso de registro del seller. Les platicaba que haciendo una breve recapitulación del día de ayer, pues ayer les proyectábamos este diagrama, pero pues ustedes nos platicaban que lo mejor sería plasmarlo ya en YFrames para nosotros comunicarlo de manera correcta, esta estrategia de un poquito el rediseño del proceso de registro del seller. Entonces pues eso estuvimos trabajando y estamos por proyectarles ese proceso.
+
+ Todo se detonaría a partir de la landing. Como lo platicaba Beto, nuestra estrategia es que a partir de esta sección, el seller comience el registro. Ya nos platicaron que posiblemente por la arquitectura del flujo que está actualmente, no podríamos lanzar este primer acercamiento, pero bueno, el proceso de registro, nuestra propuesta, iniciaría de esta manera. El usuario navegaría por estas tres opciones, en alguna que lo convenza y vaya de acuerdo a sus necesidades, podría seleccionarla.
+
+ Pensemos que el usuario seleccionaría productos, este sería el inicio, tendría que crear Como ven, en la parte superior, el sistema está comunicando que seleccionó productos. Si selecciona restaurantes y alimentos, el sistema comunica que el usuario... Esa fue la segunda selección, restaurantes y OnlyMan. Y, bueno, si el usuario selecciona servicios y experiencias, también este componente comunica que acaba de seleccionar eso.
+
+ Entonces, es por eso que nosotros proponíamos eso, desde la landing, comenzar a perfilar al posible seller para ahorrar algunos pasos en el proceso. Y bueno, pues así iniciaría, tendría que capturar su correo, su contraseña. El sistema detonaría un código ¿Cómo se vería? ¿Cómo es que le caería este código al usuario o al posible seller a través de un correo?
+
+38:01 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Cómo es lo que es? ¿Sí? El cambio ahorita lo tenemos a 4 dígitos, a 6 dígitos.
+
+38:10 - Jeremy
+¿Hay algún impacto en 4 o 6?
+
+38:14 - Unidentified Speaker
+No.
+
+38:14 - Jeremy
+Nos alineamos a esos dígitos y hacemos esa corrección.
+
+38:19 - Unidentified Speaker
+los cuatro dígitos.
+
+38:23 - Jeremy
+Como lo platicaba ayer, ya en este flujo de wireframes estamos integrando los mailings, la comunicación cómo es que el sistema detonaría todos estos correos y en qué punto. Este sería el correo donde el sistema le otorga el código. A través de ese correo, da clic en ese botón, regresa al proceso, capturaría ese código. Vamos a hacer la corrección de cuatro dígitos. Y los siguientes datos es el nombre completo, y el teléfono.
+
+ Como ven, la estrategia en todos estos ajustes del flujo es entablar una plática entre el sistema y el posible seller. Estamos siendo transparentes, estamos siendo claros en todo el proceso para dotar de confianza el proceso. En este punto, el posible seller podría cambiar de opinión y registrar algún otro momento a los productos, tal vez restaurantes, o quedarse con la selección que en el primer momento se hizo.
+
+
+
+39:53 - Conference Room (p3a3) - Speaker 2
+No tenemos un seller, pregunta. ¿No tenemos un seller que sea tanto productos como servicios, por ejemplo?
+
+40:02 - Jeremy
+En la sesión pasada, Chris nos platicaba que podíamos hacer estas tres opciones. Bueno, aterrizar el flujo en estas tres divisiones, Productos, Restaurantes y On Demand y Servicios y Experiencias. Servicios y Experiencias lo estamos aterrizando a toda esta parte del ticket, por ahí el socio de negocio que ustedes tienen de Cines, lo estamos encasillando en esta parte y algunos otros catálogos, algunos otros posibles clientes o posibles sellers que entren en esta categoría, por eso agregamos ¿Qué servicios y experiencias?
+
+
+
+40:40 - Cristina Taboada Acevedo
+Sí puedes tener, ahí nada más respondiendo, sí puedes tener una mezcla. Ahorita tenemos, por ejemplo, un spa. Su principal es el servicio, el spa, pero también te vende productos. Nada más que el principal realmente son las sesiones que puedes compartir. Pero sí tenemos sellers que pueden llegar a ser una mezcla. La verdad es que, a ver, si hablamos de categorías y demás, tenemos muchos que son, por ejemplo, multicategoría.
+
+ Entonces, lo que nosotros les pedimos es, ¿dónde está tu principal venta? Sabemos que vas a tener más de un tipo de producto, pero ¿dónde está tu principal venta? Para nosotros saber dónde encasillar, y ya a partir de ahí pueden ellos ir cambiando productos y subiendo más categorías y meter servicios si quisieran y demás pero siempre debe de haber como el core del negocio entonces por eso es que eran estas como grandes verticales que es productos pero sé servicios y restaurantes si si tú si tú tienes productos pero también tienes servicio, seguro vas a tener más productos que servicio, entonces te vas por producto.
+
+ Y sí, o al revés. Pero sí necesitamos que nos digan cuál es su, qué es lo que predomina en su catálogo.
+
+42:16 - Conference Room (p3a3) - Speaker 2
+Y justo para eso, ¿no valdría la pena agregarles alguna leyenda en la que, digamos, selecciona la que sea la actividad preponderante en tu negocio? Digo, algo más bonito. Que lo que dicen, ¿verdad?
+
+42:30 - Jeremy
+Sí, justo. Se me ocurre para ser más claros en la selección y el usuario, pues, justo eso, seleccione la que más le funcione.
+
+42:40 - Unidentified Speaker
+Sí, eso está perfecto.
+
+42:42 - Cristina Taboada Acevedo
+Y justo dentro de lo que hizo, bueno, de lo de sistemas, ya que entras al portal como tal, ellos despliegan todas las categorías y lo que les pedí es que fuera muy selección, o sea, tú puedes elegir más de una categoría, pero ya dentro, ya una vez que ahora sí empiezas a crear como tu negocio, vamos a decirlo así, ya puedes tener una multiselección porque también eso nos va a ayudar a ver cómo sería la plantilla para el catálogo para subir sus productos, por ejemplo.
+
+
+
+43:17 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y nada más hay que ver, Jeremy, cómo ahorita que vayamos avanzando, cómo se va con eso que comenta Chris. La otra es ese nombre completo sería el nombre del contacto, porque nosotros específicamente en las afiliaciones tenemos nombre de contacto y creo que hasta nombre del representante elegante.
+
+43:43 - Jeremy
+Sí, en el otro pasito se le menciona ese dato extra.
+
+43:52 - Conference Room (p3a3) - Odilia Gomez Vasquez
+es importante el que como vienen como nombre completo en uno solo para los que tengan dos nombres si en algún lado debe viajar por separado entonces de repente tienen que hacer como esta extracción de aposteses el apellido materno paterno bla bla. A mí me gusta más en uno solo pero yo no sé si en Miracle o en algún lado este dato sea importante. ¿Quién eres? ¿Qué dato para mí es? O sea, ¿es lo que Dios me refiere?
+
+
+
+44:23 - Conference Room (p3a3) - Speaker 2
+Si no tienes ningún...
+
+44:25 - Conference Room (p3a3) - Speaker 1
+¿Puede ser el de contacto? Ajá. Pero, por ejemplo, si son sucursales, ¿no creo que pongan el de cada sucursal? No, es el uno para todos. ¿Y necesitas uno por sucursal? Ah, bueno, se supone que aquí, conforme vas avanzando, pues se supone que es una... Vas agregando las sucursales agregando el de cada persona. Aquí nada más es quién va a ingresar como a nivel general. Pero al final, si creas una cuenta, ese va a llegar.
+
+ Y después, creas tu cuenta. ¿Y de quién lo edita ese?
+
+45:01 - Conference Room (p3a3) - Speaker 2
+Ellos mismos.
+
+45:01 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Qué tal dicen su número de contacto? En afiliaciones, ahorita lo que dicen es, si tú agregas una nueva sucursal, agregas toda la información a través del nombre del contacto, nombre del representante, la dirección en la sucursal y demás. Pero aquí por eso tengo duda cómo lo vamos a guardar. Porque al final, si es el dueño, puede que no sea el número de contacto de su primera.
+
+45:29 - Jeremy
+En otro paso, estamos solicitando esos dos datos, tanto el representante como el de contacto. Y si quieren, en ese paso nos hacen esa ese comentario y si no se ajusta a las necesidades. Este primer nombre tendremos que seccionarlo entre primero, segundo nombre, apellido paterno y materno para que a ustedes les funcione.
+
+46:03 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Si es el nombre del contacto, sí. Para tener el...
+
+46:10 - Conference Room (p3a3) - Speaker 1
+¿Cómo se dice?
+
+46:11 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Para que viera correctamente... Es que justo estas revisiones ya las tuvimos en el portal de nosotros, en los formularios.
+
+46:22 - Conference Room (p3a3) - Speaker 2
+Entonces a lo mejor diera la pena que jugaran un poco con él para que se homologaran a la división de los datos. ¿Y qué tipo de información es la que estamos pidiendo en cada paso?
+
+46:41 - Unidentified Speaker
+OK.
+
+46:41 - Conference Room (p3a3) - Speaker 2
+Justo toda esa respuesta la hizo Cristina y Nayel. OK.
+
+46:46 - Jeremy
+De hecho, toda la información que solicitan actualmente está en el flujo, nada más que está seccionada, ¿no? Y estratégicamente la proponemos así para que se retenga la información. Y la estamos seccionando en puntos para la detonación de correos y la retención de estos posibles seres y se pueda completar el registro. Entonces, sí se tienen todos esos datos que están actualmente, pero me gustaría que continuáramos y nos llevamos esas recomendaciones que nos dan.
+
+ Una vez que el usuario termina de completar esta información, le llega el correo de bienvenida al portal. Por medio de este correo comenzaría a completar la demás información. Aquí tal cual ya está dentro del portal, con el simple dato del correo, el nombre completo, el teléfono y la selección del tipo de productos que vaya a estar vendiendo productos o servicios o restaurantes. Se le abre el portal, el portal de usuario, y a partir de aquí comienza a capturar toda la información.
+
+ Aquí estamos viendo que se selecciona restaurantes y On Demand.
+
+48:15 - Unidentified Speaker
+Oye, duda, Jeremy.
+
+48:16 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿En algún punto se capturó la contraseña o siempre va a ser el acceso con OTP?
+
+48:22 - Jeremy
+No, yo no me acuerdo. No, no estamos proponiendo. Y cada que inicie sesión, ¿cómo sería?
+
+48:32 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Correo IOTP? ¿Correo IOTP?
+
+48:36 - Jeremy
+No sé si... Tal vez a ustedes les peguen por los costos, por la petición del código. Entonces, vamos a integrar la parte de la contraseña en el proceso. Porque tal cual sería un portal de usuario. Entonces, dentro del proceso vamos a integrar esa opción de la contraseña.
+
+49:08 - Conference Room (p3a3) - Speaker 2
+Una pregunta, Jeremy. ¿Ustedes ya tuvieron la oportunidad de revisar el portal de Sellers que estamos revisando en desarrollo con sistemas o todavía no?
+
+49:20 - Jeremy
+Sí. Hicimos una... Navegación rápida y captura de pantallas.
+
+49:26 - Conference Room (p3a3) - Speaker 2
+No complementamos todo el proceso.
+
+49:30 - Jeremy
+ODI nos platicó que todavía no estaba todo el flujo en la URL que nos compartieron. Pero sí hicimos la navegación. Lo que nos dimos cuenta es que no existía toda esta estrategia de comunicación. Mencionarles que Nada más venían los inputs. En ningún momento se le comunicaba al usuario por medio de la interfaz la cantidad de pasos, cuánto tiempo tardábamos en responderles. Entonces, esta propuesta caminada a tener esta comunicación transparente en el registro de los sellers, de los posibles sellers.
+
+ Vale, Jax.
+
+50:18 - Jess Tavira1
+Sí, y aquí nada más como extra, Jax, no solo fue la revisión como de la plataforma hasta donde pudimos, ahí Jeremy estuvo haciendo un trabajo muy muy fuerte en revisar como, justo no, mejores prácticas, este, un poco de capacidades de Miracle, cosas de ese tipo. Entonces, este, no fue nada más como, como que en blanco, ¿no? Se hizo todo un research atrás para poder llegar a esta estrategia que está planteando Jeremy, en donde justo fue, no nada más vamos a ordenar mejor el UI, ¿no?
+
+ Sino también vamos a incorporar toda esta cuestión de comunicación, que al fin y al fin de cuentas es algo que, pues, el portador ya ni aparte de UI, ni aparte de experiencia, y tampoco esta parte de comunicación ayuda y que a fin de cuentas hace que el usuario tenga, pues de cierta manera, autonomía para realizar su proceso. Entonces son como que las grandes verticales en las que estuvo ahí Jeremy investigando y llenando de mejores prácticas este flujo que les presenta, ¿vale?
+
+ Y está muy bien, ¿eh?
+
+51:28 - Conference Room (p3a3) - Speaker 2
+O sea, el tema y nada más por el que mencionas y ya tuvieron oportunidad de revisarlo es porque de nuestro lado quisiera que aprovechemos todas las revisiones que ya hemos hecho a lo largo de dos o tres semanas con el equipo de TI, en donde ya les hemos pedido ciertos cambios que ya nos han ayudado a homologar. Lo que quisiera es que ustedes ya aprovecharan y tomaran esas pantallas, si por ejemplo ven el nombre en tres campos, que lo tomen ya como algo final.
+
+ Y que estamos pidiendo logueo con contraseña, que ya también lo tomen como final, porque esos son esos son pasos y revisiones que ya hicimos. Entiendo que después, si hay algo que puede provocar más fricción, solicitar la contraseña en lugar de un OTP. Eso consideren que lo podemos pedir como un poco posterior, porque si no, no vamos a ver una salida pronta de esto si lo volvemos a volver complejo y regresamos a discutir cosas de revisión que ya discutimos con ellos.
+
+
+
+52:40 - Jeremy
+Ese es mi punto.
+
+52:43 - Jeremy
+Ok. Pues nos llevamos a eso que nos platica Alex. Si les parece, continúo con la presentación. En este punto estamos haciendo el flujo donde el usuario seleccionó restaurantes, nos estamos adecuando a la solicitud de información que proviene de los diagramas que nos compartió Odilia y toda la información que también actualmente se solicita en el portal web. Estamos integrando esta pregunta en donde por medio de la de este tipo de aplicaciones, pues ustedes podrían saber qué tanta experiencia tiene el futuro Celer en cuanto a restaurantes.
+
+
+
+53:36 - Conference Room (p3a3) - Speaker 2
+Justo creo que esa pregunta se la hicimos más bien en nuestra revisión con qué plataformas te encuentras hoy, pero no de estas, sino con los integradores que son Deliberate, Hostel.
+
+53:52 - Unidentified Speaker
+Ajá.
+
+53:53 - Jeremy
+Lo que nos dimos cuenta en el flujo que está en desarrollo es solamente están integrando tal cual... Bueno, perdón. Tal cual el concepto integrador tecnológico. Pensamos que posiblemente los futuros sellers no están relacionados con este concepto y estamos sustentándolo o reforzándolo, ¿no? Como mencionando este tipo de plataformas. Y, aparte, en la parte de abajo mencionamos Mucho más sobre de qué sirve agregar este o seleccionar el integrador tecnológico con este copy.
+
+ Les estamos dando una breve descripción de a lo que nos referimos con integrador tecnológico para que el usuario esté más seguro de qué seleccionar.
+
+54:42 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Oye, tiene mi duda. En tipo de cocina, ¿cuántas opciones estás permitiendo seleccionar?
+
+54:49 - Jeremy
+No agregue tal cual el catálogo, pero tendríamos que agregar las mismas. Que está actualmente, me parece que cuando seleccionan restaurantes, se agrega la categoría. Tendríamos que agregar todas esas, ese input.
+
+55:12 - Conference Room (p3a3) - Speaker 2
+Es que si está de restaurante, Jeremy, es lo que te dice Odilia.
+
+55:20 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ajá, o sea necesitamos que puedan seleccionar uno o varios y cómo se va a ver cuándo, o sea, qué selección, no, no. Para que no sea una selección única, sino multiselección.
+
+55:34 - Jess Tavira
+Perdón, perdón que te interrumpa Jeremy, creo que hay mucho de lo que estamos apagando es todas esas definiciones que ya se tienen en cuanto número de cocinas, número de categorías, además, que ya están como muy, muy definidas, más bien es de este lado que nos ayudan a conocer bien ese dato, ¿no? Para poder integrar la capa visual de, oye, ¿cómo se ve cuando selecciono dos o más cocinas? ¿No? O sea, ¿cómo se ve cuando a lo mejor falta que seleccione ese dato?
+
+ Como cuestiones así. Pero esa parte de completamente como de catalogación, llamémosle y que ustedes, y que esté más bien, ya está muy planchado a nivel negocio. Esa es una capa ya que no estamos entrando como tal, más bien, vamos a seguir permitiendo al usuario, pues, hacer, ¿no?, lo que hoy puede hacer y que, a final de cuentas, funciona del lado de negocio. Esto simplemente que estamos haciendo es rediseñar y experiencia de carácter, cómo están estructurados los pasos a nivel visual y también con esta ayuda de comunicación, ¿no?
+
+ Entonces, si ahorita ustedes nos dicen, ¿saben qué? En tipo de cocina permitimos hasta cinco opciones de cocina, ¿no? Ah, OK. Ya nosotros nos llevamos que pueden ser hasta esos cinco tipos de cocina y cómo hacemos que el usuario sea consciente de que lo está seleccionando, ¿va? Pero toda esa parte no la estamos, o sea, no la estamos cambiando. Pues nos estamos apegando meramente a lo que hoy se trae por definición.
+
+
+
+57:06 - Unidentified Speaker
+Así está.
+
+57:07 - Conference Room (p3a3) - Odilia Gomez Vasquez
+O sea, eso, ¿qué fue lo que? Decía, de todo lo que ustedes ya vieron, esas ya son definiciones que ya se implementaron, incluso para que aquí, o sea, pareciera que aquí entonces hay que ajustar todo eso. Y eso es lo que quisiéramos ver cómo se va a ver y todo, ¿no? Para que ya vaya siendo como lo final, no tener que regresar a revisar otra vez, que todo ya esté incluido. Y la otra parte es estoy segura que querramos poner la competencia de Uber Eats Rap y en qué plataformas ya estás.
+
+ Eso, no sé, Chris, pero según yo no.
+
+57:48 - Conference Room (p3a3) - Speaker 2
+Ahí más bien ayúdenos, Chris, para saber si eso les hace, les da valor a ustedes o no.
+
+57:57 - Cristina Taboada Acevedo
+No, no, no, no.
+
+57:59 - Cristina Taboada Acevedo
+No, eso no nos sirve, realmente. De hecho, no me enseñarían. Mencionaría nada de otras plataformas.
+
+58:06 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Lo de usas un integrador tecnológico sería el mismo punto, o sea, pues ya mostrar los que ya están ahí en catálogo, que en teoría, pues, si necesitamos saber con quiénes ya están, porque así es más fácil para nosotros. Este ya lo tenemos, es integración rápida. Y algunos cuando se dan otro, que no puedan registrar y pues obviamente es algo que lleva tiempo, ¿no? Para poder integrarlos a nuestra plataforma.
+
+ Entonces, considerarlos y como la negociación de se suben primero así o si quieren esperar a la integración y demás. Entonces, eso también es importante porque ahí lo que veo es que solo estamos poniendo es si lo usas o no y ahí se queda.
+
+58:54 - Jeremy
+Sí, justo. Aquí lo que nos faltó fue este catálogo. No existe.
+
+58:59 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Si le das click, ¿estás en un restaurante?
+
+59:03 - Jeremy
+No, me refiero al integrador. Tú te refieres al integrado, ¿no? Que existe este catálogo ya de opciones de integrador tecnológico.
+
+59:13 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, es lo que ya está ahí en el que te pasé. Para restaurantes ya están registrados varios y para show también.
+
+59:24 - Jeremy
+Agregamos esa opción. Ese input o ese drop down se nos pasó a agregarlo, pero fin tema lo agregamos.
+
+59:32 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí, sobre todo el tema de, ah, bueno, si es un integrador, ¿quién es el nombre del contacto? Porque cada integrador tiene su nombre de contacto también por regiones y demás, entonces de repente sí es importante para contactarlos el teléfono de contacto y el correo, porque ellos ya muchas veces conocen quién es su TAM, creo que le dieron.
+
+59:56 - Conference Room (p3a3) - Speaker 2
+Por qué no haberlos sugiero lo siguiente, para no continuar, porque seguro vamos a ir en el mismo sentido, tomen un poco de tiempo en darle una revisada en ese que les pedimos de tomar ya como definición esos catálogos y la información que estamos desplegando para que la moloren en su propuesta.
+
+1:00:22 - Jeremy
+Ok, pero ayer quedamos en el entendido, Alex, que estos ajustes, este como rediseño de experiencia para el recabado de información de manera, digámoslo, por partes, si la ustedes la iban a escuchar y la podían ir a presentar o a lo mejor manejarla como en futuros releases de esto. Por eso es que les presentamos esta como reestructuración, rediseño del proceso. Pero lo que estoy entendiendo es que nos tenemos que basar mucho más en cómo está actualmente esta liga, lo que está en desarrollo.
+
+
+
+1:01:05 - Conference Room (p3a3) - Speaker 2
+Cuestión de diseño, hay que basarse más bien en el set de datos que ya definimos y que ya revisamos, porque a eso sí ya le hemos invertido muchísimo tiempo. No tiene la mejor cara, a lo mejor los pasos no están homologados con los de ustedes, pero sí debería de ser, digamos, como la guía de lo que ustedes ya deberían de pedir. A menos de que nos digan, híjole, en este sí vale la pena que, no sé, te voy a decir una tontería, que si forzas a que pidas el apellido materno del contacto, eso nos lo hagan saber.
+
+ No estoy demeritando para nada todos los esfuerzos que hicieron. Sí nos sirve. De hecho, mi idea, y ahorita que lo platiqué más o menos con TI, estoy buscando otra sesión con ellos. Tal vez valdría la pena que ustedes nos acompañaran para mostrarle más valor a este tipo de separación. Y ver si la podemos implementar desde una, o a ver qué comentario nos dan. Lo más probable, y por eso les decía yo, para setear un poco de expectativas de lo que sí teníamos negociado, es toda la parte del onboarding en el landing, ya están esperando que les pasemos el diseño justamente para que ellos empiecen a ponerlo.
+
+ Pero si podemos abrir de una vez la puerta y pedirles que hagan este tipo de separación y que así sea la forma de captura, pues lo vemos, ¿no? Y si no, nos quedamos nada más con la primera parte. Pero sí tomen un poco más en cuenta el set de datos que ya está definido en todos los formularios que nosotros ya le estuvimos echando un ojo. Y no solamente desde el punto de vista del producto, esa revisión ya también la hizo el equipo de Chris y todo el área comercial.
+
+
+
+1:02:56 - Jeremy
+OK. OK. ¿Les parece que? Aprovechemos el tiempo, me gustaría que rápidamente mostrara todo el flujo y a lo mejor si vale la pena que nos llevemos todo eso de escucharlos y refinar mucho más con base a sus comentarios y a lo mejor mañana integramos todo el set de datos de lo que está actualmente en Dev y ya presentamos ya refinado el proceso.
+
+1:03:24 - Conference Room (p3a3) - Speaker 2
+Entonces, que veamos que ya hicimos una observación con el portal con TI, ya no te lo comentamos. Para ya no detenerte, ya no te hacemos los comentarios de lo que ya vas a revisar todo lo que está en el set de datos del portal de TI.
+
+1:03:48 - Jeremy
+Sí, exacto. En este punto, el usuario, a registrar el nombre de la marca de productos y el RFC. En este punto también ya se le está haciendo mención qué documentación le va a solicitar el sistema. Esto en cuanto a una persona física. El sistema tendría que ser, digámoslo así, inteligente y al capturar el RFC el sistema relacionería, si el RFC está hacia una persona física o moral, si es una persona moral, les estamos solicitando la documentación que Total Pleasure le solicita a este tipo de personas morales o registro de RFC de persona moral.
+
+
+
+1:04:36 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Perdón, si de verdad dijimos que fue una persona moral por sólo el RFC, pero más bien es para saber qué está metiendo el RFC correcto, que veamos si es físico o moral.
+
+1:04:53 - Conference Room (p3a3) - Speaker 2
+Es que justo en el formulario nosotros ya pusimos que él capturó explícitamente qué tipo de persona es.
+
+1:05:00 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sí. Porque así nosotros validamos y permitimos que meta un RFC a 13 dígitos o a 12.
+
+1:05:07 - Jeremy
+OK. Entonces no podríamos agilizar más el proceso o automatizarlo con el RFC, sino tendríamos que sumar ese input de físico y moral.
+
+1:05:17 - Cristina Taboada Acevedo
+Sí, la lógica es al revés Jeremy, o sea al revés, tú pones primero si es físico y con eso lo que hace es meter una regla para que tú no vayas a meter una persona física son, creo que si no me equivoco, creo que son 14 dígitos y una moral son 13 o algo así, entonces lo que hace al tú poner el tipo te delimita cuántos dígitos puedes meter del RFC.
+
+1:05:52 - Jeremy
+Bien. En el siguiente paso, el usuario tendría que cargar su constancia de situación fiscal Aquí nuestra propuesta es que, por medio de la carga de la constancia de situación fiscal, se le autocompletarán estos datos desde la razón social, el régimen fiscal, domicilio fiscal, uso de CFDI, y bueno, el correo administrativo tendría que capturarlo. Cuando nosotros hicimos la prueba en desarrollo, no llegamos hasta este punto.
+
+ Entonces, ¿es viable? ¿El backend podría jalar toda esta información? No.
+
+1:06:50 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Nosotros pedimos lo mismo, sobre todo para que cuando carguen la información, más allá de que lo prellene automáticamente, que se valide, que lo que está llenando manualmente y con lo que cargó, No es posible.
+
+1:07:08 - Conference Room (p3a3) - Speaker 2
+Sí, sí se debería de poder, pero entiendo que nos lo negaron porque es algo que se requiere una herramienta y se requiere tiempo para poner.
+
+1:07:24 - Conference Room (p3a3) - Speaker 1
+Los que lo leen, creo que cobran.
+
+1:07:29 - Conference Room (p3a3) - Speaker 1
+Nos quieren cobrar.
+
+1:07:32 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Exacto, entonces por eso no es posible y ahí nada más considera en la parte de datos fiscales el uso de CFI-TI y el de régimen fiscal el correo que te mande, no todos se aceptan, entonces el catálogo va a mostrar dependiendo si eres persona fiscal o no.
+
+1:07:54 - Jeremy
+Se relaciona. Y aquí es donde el proceso le solicita la información que tiene que ver con el negocio, el contacto, lo que estábamos platicando anteriormente. Aquí el formulario puede tomar la información que previamente capturé en cuanto a representante legal o el usuario podría capturar la información sobre su representante legal si no es el mismo del contacto. Entonces aquí es lo que estábamos platicando al inicio.
+
+ En este punto tiene que ver mucho sobre el negocio. Entonces estamos integrando la información en este punto. En un primer momento es como la información, el nombre del usuario que va a estar dentro del portal. En este punto ya es información sobre el negocio tal cual. Después estamos solicitando En este paso, el usuario podría corregir la información que previamente capturó si lo necesita. En cuanto a restaurantes, en este punto, el usuario podría agregar sucursales y poder corregir la información que tiene que ver también con su sucursal.
+
+ Después viene la parte de la subida de documentos. Sabemos que para las personas morales se les solicitan otro tipo de documento. Dos más me parece y se tendría que mandar a revisión todos estos documentos aquí se detona otro correo por medio de esta notificación, pues el sistema hace mención que los documentos han sido recibidos. Hay algunos copies en donde tratamos de comunicarle al usuario cuánto es lo que TotalPlayShop va a tardar en revisar esa documentación.
+
+ Y bueno, pues el usuario estaría entrando, saliendo del portal, viendo el estatus por medio también de notificaciones. Si todo va hacia el HappyPad, por medio de este correo se le notifica al usuario que sus documentos han sido aprobados. Y bueno, ya estaría en la parte de revisar el contrato. Estamos integrando la parte que ustedes diagramaban de la plataforma doc to sign, donde el usuario firma el contrato.
+
+ Y la otra documentación que nos compartió Odilia, que tiene que ver con los contratos. Aquí existe otro correo, en donde por medio de este correo le estamos haciendo saber al usuario cómo va la parte de la firma de contratos. Porque sabemos que tanto el seller, posible seller, como Total Pay Shop, firman ahí los contratos.
+
+1:11:54 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No me acuerdo si existía funcionalidad de eso. Ya está, nada más que no firmas como hotel, nada más es firmar y así decimos lo que firmas. Pero nada más es un contrato, o sea, uno es para restaurantes y otro es para shop, por eso tienes dos. Dos correos. No, solamente tres.
+
+1:12:15 - Cristina Taboada Acevedo
+Próximamente. Ajá, en la digital ya lo están haciendo.
+
+1:12:18 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ok, pero nada más es, tú Celer firmarías un contrato, no dos. O sea, si eres restaurante.
+
+1:12:25 - Cristina Taboada Acevedo
+No, tú solo, exacto, tú solo firmas uno. Si tienes servicios, firmas los servicios.
+
+1:12:31 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Si tienes restaurantes, el de restaurantes. Y para todo lo demás. Ok. Y sí, sí, está todo el flujo de firma.
+
+1:12:40 - Jeremy
+Lo de firma, ¿no por eso integra? La plataforma esta de firma digital para que el usuario pueda afirmar tal cual digitalmente con su firma autógrafa el documento?
+
+1:12:55 - Conference Room (p3a3) - Speaker 2
+Sí, lo que no sé es si lleva un tracking de cuántas firmas faltan.
+
+1:13:03 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Esa es la duda que tengo ahorita. Al final solo dice si ya se completó.
+
+1:13:11 - Unidentified Speaker
+Ok.
+
+1:13:12 - Jeremy
+Y bueno pues con ayuda de este correo le hacemos mención al usuario que ya es seller de TotalPlayShop y puede entrar a la tienda. Aquí estamos integrando con este wireframe la parte de Miracle como una imagen de referencia. Aquí va la parte de Miracle ¿La integración con Miracle?
+
+1:13:42 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Pero, a ver, ¿es contrato? Perdón, no te escuché.
+
+1:13:49 - Unidentified Speaker
+Es que no entendí. A ver, ¿te regresas?
+
+1:13:55 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Creamos tu tienda y esa es cuando ya esté la tienda en Miracle, ¿no? ¿Tú creas la tienda y luego? ¿Tus accesos, esos? Si, es que estamos viendo que, por ejemplo, le pones tus accesos, entra con tu correo, tu celular, pero ya es a Miracle. Y aquí lo que dices es, pongamos que le diga para redireccionarlos a Miracle?
+
+1:14:53 - Conference Room (p3a3) - Speaker 1
+Si, así es.
+
+1:14:54 - Unidentified Speaker
+Ok.
+
+1:14:54 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Esa será mi duda. Para la contraseña, en vivo siempre tienes que formar una contraseña. Nueva, independientemente que ya le hayan asignado. Pero aquí, ¿cómo le asignan la contraseña? Desde que te registras, ellos tienen un usuario y contraseña. Por eso le preguntaba de la contraseña. Porque desde que te registras, ya se supone que te están creando un usuario en Miracol. Y cuando te... Lo que queremos son los de contraseña.
+
+ Tú tienes que registrar aquí. Y ese es el que va a vivir en Miracol. Que tengas un solo usuario y contraseña para las diferentes plataformas y que no tengas uno para Miracore, uno para portal de servicio. Entonces, por eso, cuando te crees.
+
+1:15:38 - Conference Room (p3a3) - Speaker 2
+¿Tengo que libremente crear con un single sign-on?
+
+1:15:41 - Unidentified Speaker
+Ajá.
+
+1:15:41 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Entonces, aquí, en el momento que tú te creas tu usuario, te afilias, ya te está creando el usuario en Miracore, por eso necesitas crear las contraseñas para que con ese mismo entres a Miracore. Entonces, si aquí te ponen el link de Miracore, ya lo redireccionas a Miracore, Y podría iniciar su sesión ya directamente con lo que ella creó. Exacto. Con ese usuario.
+
+1:16:02 - Conference Room (p3a3) - Speaker 2
+¿Tú ya no te tendrías que meter a llenar el?
+
+1:16:06 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Al menos. Si no, ya nada, no directamente. A menos que ellos quieran crear nuevos usuarios, ya traerían a su cuenta y generaron un Miracle. Y aquí, más bien, aprende a usar tu tienda en la parte que dice capacitación. Ahí se pudiera agregar el video de cómo crear nuevos usuarios en Miracle, por ejemplo.
+
+1:16:26 - Jeremy
+Nada más si entendí bien, creo que podríamos reforzar ese dato, que cuando dé clic en entrar a mi tienda tendría que acceder con su mismo usuario y su misma contraseña que desde un principio creó en este portal. ¿Cierto? ¿Podemos hacer esa clase?
+
+1:16:53 - Conference Room (p3a3) - Speaker 2
+Sí, eso valdría la pena y reforzarlo para que sepa que ese va a ser su acceso. Y no tiene que esperar otras credenciales. Y no sé si deberías de ponerle un botón ya al final, en donde ponías la parte final de aquí vive tu negocio. Aquí vive tu tienda. Si ya le ponemos un botón para redirigirlo a Miracle.
+
+1:17:23 - Conference Room (p3a3) - Speaker 1
+No, de hecho... Ah, ok, ok.
+
+1:17:25 - Jeremy
+Sí, de hecho, esta es, digamos, la vista de Miracle, nada más que no agregamos aquí tal cual. Aquí el entendimiento es que ya es Miracle aquí, y vamos a agregar esa información. Tendría que capturar sus mismas credenciales, que desde un principio ya registró en el portal.
+
+1:17:47 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y es solo con celular, no?
+
+1:17:50 - Jeremy
+No, no, vamos a quitar eso del celular, solo sería el correo y la contraseña. Bueno, en este panel...
+
+1:17:58 - Jess Tavira
+Y creo que ahí Jeremy, perdón que te interrumpa, para seguir reforzando toda esta parte que has comentado de comunicación y además, desde que pidas la contraseña, recordar que eso se ha van a ser ya sus accesos a lo largo de, digo, aunque aquí hay financieros recuerdos, pero desde el principio que lo cree para que lo tenga en cuenta.
+
+1:18:28 - Jeremy
+Bueno, este panel, esta sección, aquí estarían corriendo la parte de las capacitaciones sobre cómo usar y cómo configurar Miracle.
+
+1:18:38 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y allí podríamos pensar en varios, o sea, porque sería una capacitación y podrían allí poner, bueno, en algún momento generarle una capacitación para crear nuevos usuarios, otros para crear catálogos, ¿no? Salir su catálogo.
+
+1:18:58 - Jeremy
+Sí, podríamos hacer esa vista como galería de videos, de tutoriales. Para configurar de 0 a 100 Miracle. Y pues sí, implementar esos tutoriales.
+
+1:19:12 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Y cómo hay los pasitos? ¿Paso 1, paso 2? ¿Algo así?
+
+1:19:19 - Jess Tavira
+Ahí pregunta Odilia, ¿todos esos videos ya los tienen, verdad?
+
+1:19:24 - Odilia Gomez Vasquez
+No.
+
+1:19:25 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Vamos a crear, Jill.
+
+1:19:27 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Hay algunos videos que Miracle da, pero son... Ah, OK.
+
+1:19:33 - Jess Tavira
+de repente no entonces si necesitamos transformarlos a tener que grabar niños exacto explicando explicando la cómo funciona mirar bienvenido a tu negocio gracias y consistente virtual se me ocurre que a si estar van en algún punto esta vista de vídeos o de ayuda, ver cómo en el footer de Alending tenemos ese acceso, aunque les pido justo hacer ese inicio de sesión para ver Pero sí considerarlo a lo mejor nosotros en iFooter y luego ver cómo redireccionar a que, pues, llegue a su inicio de sesión y pueda tener acceso a mi material.
+
+
+
+1:20:21 - Jeremy
+Pero nos llevamos ahí para ver. ¿Va? Listo. Y, bueno, pues, esta última opción tiene que ver con la carga de productos por medio de una plantilla o por medio de el La verdad es que la segunda opción sobre el integrador, me parece que tendríamos que nosotros tener mayor contexto de cómo funciona, de cómo es que, pues tal cual, se integra la tecnología para nosotros maquetar esos Y-Frames y adecuárnoslos a cómo es que ustedes piensan integrar esas tecnologías.
+
+
+
+1:20:54 - Conference Room (p3a3) - Odilia Gomez Vasquez
+No sé si sea muy necesario, Jeremy, porque, pues, una, ya ves que desde tu negocio tú le estás pidiendo, preguntando, si usan integrador si lo usa que ya lo vas a tener predeterminado que lo usen no necesita cargar ningún catálogo aquí ahí se acaba porque ya lo el siguiente paso es que nosotros hagamos este ya con el integrador de cómo nos va a mandar el catálogo y todo ya no es aquí no porque aquí se acaba pero eso como así mira aquí más bien sería un vídeo, sería una capacitación de si eres integrador entonces debe haber un vídeo que diga cómo genera su API key para pasárselo al integrador y con eso ellos se conectan.
+
+ Entonces aquí más bien es cómo vas a cargar tu catálogo si tú ya desde inicio lo traes que es un integrador visualiza el vídeo de capacitación, algo así. Y si no, pues contactar a TotalPay. Siempre tener la opción de poder contactarse con su...
+
+1:22:15 - Unidentified Speaker
+¿Cómo le llamas, Chris?
+
+1:22:18 - Unidentified Speaker
+¿Lid?
+
+1:22:18 - Jeremy
+No sé.
+
+1:22:20 - Conference Room (p3a3) - Odilia Gomez Vasquez
+El account manager, ¿no? Y si puso que no es integrador, aquí solo hay que determinar es restaurantes carga su menú en pdf en qué excel y si es show y que diga productos y que otro tenías y entretenimiento entonces esos tienen que descargar un layout llenarlo y subirlo Entonces ese es otro video que tendrían que echarse.
+
+1:23:01 - Conference Room (p3a3) - Odilia Gomez Vasquez
+¿Me enganchaste?
+
+1:23:02 - Jeremy
+Sí, sí. La plantilla. Productos si descarga esta plantilla para subir sus productos. Para ambos tendremos que agregar la parte de tutoriales. Exacto.
+
+1:23:20 - Unidentified Speaker
+para ambos.
+
+1:23:33 - Jeremy
+Bueno, pues Aquí estamos agregando la parte de layout.
+
+1:23:50 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ese es el layout solo cuando va a cargar sus productos aquí y ese producto de entretenimiento lo descarga y lo carga.
+
+1:24:00 - Jeremy
+Así es, exacto. Pero nos faltaría esta parte de los tutoriales y hacer esa división. En este punto el sistema, bueno, Total Play Shop, ya sea el Hunter o el y acá un manager está revisando los productos.
+
+1:24:16 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sería en catálogo y ahí lo único que tendría que hacer es validar, subiendo el layout correcto y o que suba el PDF con el menú y no sea nada más una imagen X o un Excel X, solo con eso para que se pueda cargar. Pero la validación de que si el producto se cargó bien o no, tiene que hacerse ya en miércoles, porque aquí lo detona, lo mandaría a Miracle para la carta. Y donde se aprueban los productos ya es en miércoles.
+
+ Entonces nuestro equipo no revisa aquí tus productos. Eso creo que hay que comunicar que aquí se revisan los productos. Más bien se revisa el archivo que está cargando, que sea el formato aceptar, por así decirlo.
+
+1:25:08 - Jeremy
+A ver, ahí nada más para entender bien, entonces el usuario cargaría sus productos, la plantilla, el layout, y alguien interno, TotalPlayShop, revisa, lo sube a Miracle?
+
+1:25:25 - Odilia Gomez Vasquez
+No.
+
+1:25:26 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Sería, yo soy restaurante, subo mi PDF, mi imagen, lo que catálogo que es nadie entra y revisa si subió una imagen correcto con el menú o subió un solo a formato ahí en blanco si es en blanco lo rechaza y pues no se carga nada y este y y si sí es un formato que tiene el menú por así decirlo le da a continuar y ya automáticamente de aquí detonaría para cargar todos los productos a Miracle y cuando ya esté en el Miracle ya de ahí ya que y se acabó el tema y nadie en Miracle ya aceptó el seguimiento de aprobación y revisión de productos.
+
+ Ahora sí, lo mismo. Ese restaurante es lo mismo. Sí, echó y descargó la plantilla y la cargó nuevamente. Lo único que en este momento Catálogo hace es validar que sí sea la plantilla correcta la que está subiendo, que no haya subido un Excel o este Words allí vacío. Y ya, sí, sí, lo pasa y también todo el proceso ya se hace la conexión de aquí a Miracle para que se cargue toda la información y la aprobación ya la harían en Miracle.
+
+ Aquí lo único que revisamos es que sí subas tu archivo, vaya, que no subas ahí una imagen X o un archivo vacío.
+
+1:26:53 - Jeremy
+Y haciendo todo este análisis, entonces, este como filtro, ¿no?, para llevar datos limpio a Miracle si no sirve o es como un doble check, un paso extra para el seller haciendo un análisis rápido o abrirle totalmente las puertas a Miracle y que ahí capture todos sus productos para no hacer doble paso.
+
+1:27:16 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Para los que son de Shop si podría ser un doble, no es un doble paso porque al final si lo... ¿Por qué no está subiendo directamente en el portal? De todas maneras, la validación de productos de ellos mismos la tienen que hacer en Miracle. Exacto. O sea, yo los apruebo, pero al final ellos tienen que entrar a ver sus productos ahí. Sí, o sea, por eso te decía, aquí lo que teníamos era para shop, sí pueden hacerlo directo en Miracle, no hay datos.
+
+ Pero para restaurantes, como se tiene un desarrollo específico, que se pueda leer una imagen o un PDF en el menú. Entonces eso sí se manda directamente a Miracle y solo funciona aquí porque Miracle por default no tiene ese desarrollo. Es que el tema ahí es que para Shop Miracle sí está desarrollado para que suban productos de Marketplace, pero para restaurantes no está diseñado. Entonces por eso hicieron como que este desarrollo para directamente desde aquí, ya lo haga por medio de una imagen.
+
+ Actualmente, un restaurante no sube su menú en Miracon. Lo hacemos nosotros directamente. Y aquí sí le quitamos una carga del lado del catálogo. Porque ellos tendrían que subirlo manualmente. Para Shop, sí, sí me hace sentido y si pudiera hacer. Si quitamos ese paso aquí, yo no veo tema. Tampoco. Algo de, yo, o sea, yo lo mismo. Como que, el que los suban aquí y después que tengan que ir a consultar, vaya.
+
+ No sé si los puedo hacer por eso.
+
+1:29:02 - Jeremy
+Porque no los subí directamente ahí en aire. OK. Entonces, prácticamente para restaurantes solo habría esta opción, cargar tu catálogo. Y si no, lo omites.
+
+1:29:10 - Unidentified Speaker
+Ajá.
+
+1:29:10 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Tal vez lo que sí vale la pena son los videos, porque no tenemos ahorita ningún espacio para poner los videos de cómo se hace. Sí, los videos sí. Los videos sí los dejamos de capacitación, Jeremy, aunque no cambien la plantilla.
+
+1:29:26 - Unidentified Speaker
+Ok, vale.
+
+1:29:27 - Jeremy
+Pero para restaurantes sí o sí tienen que subir su catálogo, ¿cierto?
+
+1:29:32 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Y la plantilla y el layout.
+
+1:29:34 - Jeremy
+Sí. Ok, bien. Bueno, pues eso es lo que queríamos presentarles para tener toda esta retroalimentación, refinar, hacer otra inspección profunda de lo que está actualmente en desarrollo. Y con base a eso hacer la mejora en los inputs, en el set de datos que ya está actualmente. Entonces, si les parece, el día de mañana regresamos con ustedes, les proyectamos todo este refinamiento para nosotros aplicar la interfaz de usuario homologada a lo que tiene la landing page que ya construyeron mis compañeros.
+
+
+
+1:30:12 - Jeremy
+¿Les parece?
+
+1:30:13 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Lo único que me faltó bien, Jeremy, es lo de los documentos. Porque esa parte, cuando un mesa de control rechaza un documento, es por documento. Entonces, ahí, a nivel documento, si tú rechazas, es cómo voy a visualizar qué documento sí me aprobaste, cuál me rechazaste y cuáles son los comentarios de ese rechazo. Ok. Me falta cómo voy a ver el estatus cuando tengo un documento rechazado. Ok. Ok, entonces también Mesa de Control.
+
+
+
+1:30:44 - Jeremy
+Bueno, esos comentarios tendrán que verse aquí, ¿verdad?
+
+1:30:48 - Jeremy
+Vamos a ver. Sí, sí. Yo como negocio me afilio y divido mis documentos.
+
+1:30:54 - Conference Room (p3a3) - Odilia Gomez Vasquez
+Ya se lo mandé a Mesa de Control. Mesa de Control empieza a validar un documento por documento. Entonces, ahí necesitamos que haya un catálogo de motivos, que también ya te marqué aquí. Cuando yo rechazo, como me saqué, digo, este documento no coincide con los datos que me pusiste. Ah, ¿qué voy a poner? O sea, porque ahí le pusiste corregir, ¿no? En ese corregir, ya tengo, debo tener un espacio para ponerle, este, se rechaza por tal favor de corregir.
+
+ ¿Cómo le digo al CELE? ¿Cuáles son los documentos que aprobé, cuáles no aprobé y cuáles son los comentarios para que lo vuelva a subir, me lo vuelva a mandar y todo ese procesito. Es uno y el otro en la parte de constancia de situación fiscal. Como ellos capturan manualmente su RFC, cuando MS Control valide esa constancia de situación fiscal, sí le tienen que decir que tienen que capturar El RFC está viendo en la constancia de situación fiscal.
+
+ Entonces, por detrás del sistema lo que hace es hacer match entre lo que capturé manualmente y lo que me he encontrado está capturando. Si no hace match, te dice que no es lo mismo para que lo puedan corregir y no se pueda aprobar. Entonces, tienes que poner y la aprobación es por documento. O sea, entra a constancia de situación fiscal. Aprobado o corregir. Entro al comprobante de domicilio no mayor en tres meses y lo apruebo o lo rechazo, entonces por eso tengo que cada uno tiene su...
+
+ Y va y viene, va y viene. Lo mismo aplica para el gobierno de proveedores al momento del alta, porque tiene que poder de proveedor es válida, que tiene un estado de cuenta diferente de que ha dado de alta previamente y aquí está mandando otro, igual le tiene que decir que aclaren cuál es el que realmente va a utilizar.
+
+1:33:12 - Jeremy
+Ok, entonces en cada documento se pueden, se debería agregar comentario del rechazo. ¿Por qué el rechazo? Con base también al catálogo que ya nos Compartíselo por correo, ¿cierto?
+
+1:33:27 - Unidentified Speaker
+Sí.
+
+1:33:29 - Unidentified Speaker
+Sí.
+
+1:33:31 - Unidentified Speaker
+OK.
+
+1:33:32 - Unidentified Speaker
+¿Algo más por hoy, chicos?
+
+1:33:39 - Jeremy
+De nuestra parte, me parece que es todo, Rayes.
+
+1:33:51 - Jess Tavira
+Sí, nada más hay, Alex, que nos ayuden con los bioquentes que les comentábamos al inicio de la sesión. Los pendientes que quedan del lado de comercio y demás. De nosotros nos llevamos estos ajustes al flujo. Nos llevamos el landing de términos y condiciones y aviso de privacidad. Nos llevamos también cómo van a vivir justamente estos tutoriales que comentan.
+
+1:34:16 - Conference Room (p3a3) - Speaker 2
+Y pues por ahí también estamos empezando normal la matriz de copia de los correos y para que nos vayan ayudando a revisar yo creo que se las compartimos mañana para que vayan bien nada más un minuto más para poderles dar un poco de visión en donde estamos con todo tenemos que seguir trabajando en este entregable de celeste el portal de afiliación de celeste para poderlo terminar y después nos vamos a volver a meter en la parte de web.
+
+ Ahí les comentamos un poco que estamos trabajando fuertemente con el equipo de TI para solucionar los temas más bloqueantes que hemos visto en las incidencias. Sin embargo, hoy hubo una sesión importante con Dirección General porque se quiere ir a mostrar a Presidencia el portal tal cual como está. Entonces, es probable que tengamos cambios observaciones respecto al diseño en los próximos días. Esta sesión la vamos a tener el jueves y probablemente nos vayan a pedir cambios.
+
+ Algunos, ojalá que sean, le atinemos a lo que ya habíamos pedido que revisaran ustedes, que es todo el proceso completo de login, varias cosas del rediseño del home, ¿no? Pero si no, si hay alguna cosa adicional de eso que resulte de esa sesión que tengamos el jueves, la podemos platicar durante el transcurso de la mañana del viernes, ¿sale? Pero ahí les dejamos saber cuál es el resultado de esas sesiones que tengamos.
+
+
+
+1:35:55 - Unidentified Speaker
+Vale.
+
+1:35:56 - Jess Tavira
+Sí, sí, te mangas.
+
+1:35:58 - Unidentified Speaker
+Ahí quedamos pendientes.
+
+1:36:00 - Unidentified Speaker
+Bien.
+
+1:36:00 - Conference Room (p3a3) - Speaker 2
+Mejores, Jess. Estamos en contacto, nos vemos mañana.
+
+1:36:04 - Jeremy
+Nos vemos, cuídense, tengan bonita noche. Bye.
+
+1:36:08 - Unidentified Speaker
+Bye.
+
+1:36:08 - Unidentified Speaker
+CC por Antarctica Films Argentina ¡Gracias!

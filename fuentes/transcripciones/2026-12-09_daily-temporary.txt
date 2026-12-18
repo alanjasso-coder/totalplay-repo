@@ -1,0 +1,276 @@
+Daily temporary
+Wed, Dec 9, 2026
+
+0:01 - Jorge Hashley Castillo Perez
+Hola, ¿qué tal Jeremy?
+
+0:03 - Unidentified Speaker
+¿Cómo estás?
+
+0:04 - Alan Jeremy Jasso Vargas
+Hola, Jorge. Bien. ¿Y tú? ¿O ustedes?
+
+0:08 - Alan Jeremy Jasso Vargas
+También bien.
+
+0:09 - Unidentified Speaker
+Estoy comiendo fruta.
+
+0:10 - Jorge Hashley Castillo Perez
+Oye, gracias por el resumen de la sesión de ayer donde tomaste notas. Justo me sirve como guía porque quiero repasar varias cosas que sucedieron en torno a esto. ¿Le puedes avisar a Jessica? Bueno, me voy un poquito rápido. Sí. Porque este tenemos muchas cosas por ver y no quiero más allá de de los más que tengo mapeado. Primero me gustaría tener actualizaciones del cachito de sesión de Nayeli en que me salí, de lo que veo en la reunión con Chris y de lo que veo en la reunión de Salesforce.
+
+ O sea, tiene que ser así rapidísimo, pero los puntos más importantes, ¿cuáles serían?
+
+1:17 - Alan Jeremy Jasso Vargas
+De Nayeli, pues podría decir que Adrián, ¿cómo se llama? El Dev que entró. Por lo que entendí, el dev que nos platicó acerca de Salesforce, pues es un dev que anteriormente estaba cachando todos esos requerimientos de cambios del page designer. Entonces, pues nos platicó un poquito acerca de cómo es que en su experiencia anterior hacía los cambios. Pero después localizamos con ayuda de Adri, que actualmente esos cambios los hace directamente un desarrollador que tiene contacto directo con Anacesi.
+
+ Entonces, lo que te platicaba es que creo que podríamos ponernos en contacto con este desarrollador, ¿no? Eso fue lo que entendí con Adri, que tiene tal cual un equipo de desarrolladores, Anacesi, y podamos tocar base con este Dev y nos platique más cómo hace esos ajustes. A grandes rasgos, este Dev que entró a la sesión, Adrián, no recuerdo exactamente cómo se llama, nos platicó que los tamaños de las imágenes son dinámicos.
+
+ Hasta donde él tiene entendido, no hay un, no hay una altura fija. Pero pues podríamos asegurarnos con este otro Dev de Anastasia.
+
+2:42 - Jorge Hashley Castillo Perez
+Sobre lo de... Ok, hay un paréntesis. Este dato tienes es clave, porque siguen subiendo banners que están muy altos y sigue siendo un problema cada vez que lo vean. Aparte de que no es la medida recomendada cada vez que lo vean, pues siempre es como un reclamo hacia este lado. Entonces tenemos que ver cómo, justo, vincularnos con esta persona y darle un rango de parámetros de altura. O sea, en teoría, cuando un banner sea demasiado alto, ya debería estar restringido.
+
+ No sé si poner reglas del código creo que sea lo más práctico. Pero esto implica también involucrar a diseño para que estén al tanto de estos parámetros y no diseñen doble. Y ya, cierro el paréntesis.
+
+3:32 - Alan Jeremy Jasso Vargas
+A mí me ocurre abordarlo en estas sesiones de lunes o martes que quedaron, pero no sé si sea largo el día. Todo para que van a estar el equipo de Ana Ceci. Entonces a lo mejor désela a Ana Ceci que incluye a este Dev para acordar esos cambios. Si le interesa, es que también ella se entere de todo.
+
+3:56 - Jorge Hashley Castillo Perez
+Mela, ¿Te puedes coordinar sobre todo con ella cuando confirmes la ciencia estacional?
+
+4:01 - Jose Alberto Montoya Santander
+Sí, sí. También estaría bueno con el equipo de Dev revisar el tema del sistema de diseño.
+
+4:07 - Alan Jeremy Jasso Vargas
+Sí, justo. También eso nos centramos, ¿No? Que hay el chico Adrián, creo. Adahil. Adahil.
+
+4:15 - Unidentified Speaker
+Ajá.
+
+4:16 - Alan Jeremy Jasso Vargas
+También tiene esta, esta pues perspectiva, ¿no?
+
+4:20 - Jose Alberto Montoya Santander
+De estandarizar los componentes, ¿no?
+
+4:22 - Alan Jeremy Jasso Vargas
+Creo que veo con buenos ojos lo que le compartió Beto sobre el sistema de diseño y todas las reglas. Entonces, tal vez si podamos escalar esto con el equipo directo de la así los desarrolladores, pues también tengan esta misma visión de que está padre, que están para hacer los componentes.
+
+4:48 - Jorge Hashley Castillo Perez
+Está buenísimo.
+
+4:49 - Alan Jeremy Jasso Vargas
+Sobre el siguiente punto, lo de Chris, pues ahí nos platicó del tema que yo me llevé, que fue con lo del crédito, crédito Total Play. Nos platicó que podíamos tocar base con, con alguien de, el equipo de nuestro equipo, tal vez nos dijo Roberto, me parece, nos puede ayudar a esta parte de las cuentas de prueba para hacer los flujos de solicitud de crédito, crédito Total Play. También nos dijo que el equipo de QA de nosotros, pues también podría tener esta, este insumo de cuentas de prueba para hacer el flujo.
+
+ Entonces, pues yo me puedo llevar esa tarea, la remase. Si alguien tiene un contacto con DQA, pues me lo comparte para darle seguimiento.
+
+5:51 - Jorge Hashley Castillo Perez
+Para Cuba podemos verlo con Adrián, pero justo me gusta la idea de que lo eches a andar para que tengamos este usuarios si podemos parar los flujos, pero usémoslo como moneda de cambio con el equipo de Core. No sé si me explico, pero a ellos les interesa también. No han tenido ese acceso. Y de nuestro lado también tenemos que coordinar varias cosas con QA. Entonces, ahorita guardemos ese dato. No hay que mencionarlo, pero cuando sea el momento de ponerlo sobre la mesa, pues ya tenemos como estos puntos a nuestro favor.
+
+
+
+6:29 - Alan Jeremy Jasso Vargas
+Ok. Entonces, por el momento no tocó base con Cuba.
+
+6:34 - Jorge Hashley Castillo Perez
+Para solitarios. Sí, todavía no. Eso lo vamos a ver con Adrián en otra, o sea, bueno, con Adrián podemos mencionar el tema, pero cuando nos confirme la sesión que nos pidió ya.
+
+6:50 - Unidentified Speaker
+Sí.
+
+6:51 - Alan Jeremy Jasso Vargas
+Lo del CLP de hoy, pues ahí como que se fragmentó la sesión y a mi parecer, la idea de Adrián sobre estandarizar una especie de colaboración, como una especie de DevOps. No, no, yo lo entendí así como estandarizar o bajar un proceso de desarrollo de producto. Más allá del proceso de diseño, colaboración de la creación de un sistema. Porque ahí mencionó algo como tenemos que tener una conexión, entre nosotros, entre lo que diseñamos y QA, que va a probar, pero también creo que IPO, bueno, la documentación.
+
+ Pero ahí lo que veo que le faltó es el enlace con desarrollo. Él no habló nada de desarrollo. Entonces, de nada sirve que estemos como bien organizados si eso todavía sigue fragmentado. O sea, podemos nosotros analizar, pero si llegamos allá, ¿qué va a probar QA? Eso, ¿no? Entonces creo que ese intercambio de diálogo en aquella sesión. Yo no quise adentrarme más ni compartir esta idea porque creo que nos íbamos a extender demasiado, ¿no?
+
+ Y estaba fragmentado ya la sesión. Sí. Ajá.
+
+8:07 - Jorge Hashley Castillo Perez
+Sí, o sea, esa es una ventaja que está de nuestro lado y sí veo que la podemos usar a nuestro favor. Ellos no tienen contacto con desarrollo y por eso no lo están considerando. Sí. Este, pero la verdad sí lo veo como una ventaja que está más hacia nuestro lado y pues estaría bueno aprovecharlo, la verdad. O sea, hay varias cosas que tenemos que enlazar bien con Cuba, pero lo podemos ver como una bolsita de ventajas que están hacia nuestro lado.
+
+ Antes de seguir con lo de CLP, algo más que se nos esté pasando de Salesforce y de la reunión con Cristina, a estas dos no pude venirme.
+
+8:50 - Jose Alberto Montoya Santander
+a CLP, perdón. Es más bien relacionado de nuevo con el tema del footer. Sigo sin su validación. Ya le escribí. Si no me contesta, voy a tener que bajar solamente para agregar esto.
+
+9:03 - Jorge Hashley Castillo Perez
+Si no, lo llevamos a la sesión. Sí, por favor. Este. Búsqueda, Cristina, si no te contesta, pero tengo que había tenido una sesión con ella, no? Por aquí no tengo en el calendario. Nada, fue el lunes.
+
+9:19 - Jose Alberto Montoya Santander
+Sí, justo fue que le presenté que era lo que necesitaba que me validara.
+
+9:25 - Jorge Hashley Castillo Perez
+Ahí fue donde me cachó que es lo que necesitaba. Pero no, no validó. Y de las reglas del negocio fue que derivaron que también tenían que hacer punto de contacto con Salesforce, ¿no? Justo. ¿Y ahí qué hallazgos o qué conclusiones ¿Quiénes hubo? Con Salesforce.
+
+9:44 - Jose Alberto Montoya Santander
+Pues de Salesforce, lo que surgió fue la sesión que tuvimos con Adair y el equipo de Adri. Ya. Sí.
+
+9:56 - Jorge Hashley Castillo Perez
+Ah, papá. Ya tengo claro cómo fue, quiénes participaron. Ajá. Sí.
+
+10:02 - Alan Jeremy Jasso Vargas
+Por un lado fue la sesión con Esa fue la ayuda que nos ofreció Naye, conseguir la conexión entre Adair, que es Dev, Adri, que no sé qué sea. Perdón. PMO. Ok, PMO. Y este, pues existió ese diálogo y descubrimos eso. En esa sesión descubrimos que, no sé si tiene un equipo enfocado a UX. Eso es que tenemos.
+
+10:35 - Jorge Hashley Castillo Perez
+Oye, ahí, ojo, con el perfil de Adri, tenemos que averiguar un poco más, porque, o sea, por lo que he escuchado que ha comentado en otras sesiones, ella organiza más lógica o flujos en torno al backend y las categorías de información, por ejemplo, en formularios o en el árbol de categorías, así. Pero Odi tiene otro entendido, o sea, creo que sí es importante que lo sepan, porque nos va a argumentar cosas de que Adri la va a bloquear por XYZ, pero Adri no está viendo frontera.
+
+
+
+11:12 - Unidentified Speaker
+¿Va?
+
+11:13 - Unidentified Speaker
+Ok.
+
+11:14 - Unidentified Speaker
+Ok.
+
+11:14 - Unidentified Speaker
+Súper, pues nada, sí.
+
+11:17 - Jorge Hashley Castillo Perez
+Sobre lo de SLP, gracias por el resumen, Jeremy. Este... Hola. Sí, tengo el micrófono. Es que estaba cambiando de pantalla. Me han quedado varios puntos ambiguos que son los que tienen rastreados Jeremy con base en sus notas. Como cuál va a ser el lado de referencia de diseño, si la página web o la... Esas unas hay que tenerlas rastreadas, Jeremy, para la sesión que tengamos con Adrián en el momento en el que nos confirme.
+
+ O sea, la verdad... Habrá que esperar a que salga el tema pero quiero dejar estas dudas rastreables. Luego, ¿quién va a hacer la radiografía de ambos productos de la web y de la app? ¿En qué formato y para cuándo? Luego, ¿plan de principio a fin? ¿Quién propone el plan? ¿En qué reunión? ¿Con qué fechas? ¿Categorías hermanas? A lo de la barra de navegación secundaria que nos comentó Odi. Que se tenía que modificar porque Anabel esperaba que fueran categorías hermanas del mismo nivel.
+
+ Ayer me mandó un mensaje de WhatsApp diciéndome que ya lo confirmó y que sí tiene que ser el cambio con la lógica que nos presentó ayer. Sin embargo, es que ese este caso, desde dónde vino la solicitud, dónde lo dejamos documentado que se va a hacer este cambio, porque si en una semana vuelve a cambiar esta lógica, tendríamos que dejar asentado en algún lado. ¿Qué se hizo esta solicitud ayer? Bueno, hoy miércoles, ¿no?
+
+ Probablemente tengamos que hacer una actualización en la barra de navegación secundaria en los mockups, pero vaya, o sea, son dudas que quiero traer a la sesión con Odi ahorita. Porque nuestro diseño ya estaba cerrado desde hace una semana. O sea, si le seguimos metiendo mano y sigue sin suceder el handoff, pues vamos a seguir en este bucle infinito de actualizaciones. La verdad es que todavía no lo tengo resuelto.
+
+ Como les digo, esto me lo comentó Odi como al 10 para las 7 de ayer. Ahorita a las diez y media tenemos sesión con ella. Entonces, o sea, sí necesito aclarar cómo vamos a sentar este tipo de cambios para que quede registro de en qué fechas hizo la modificación. Y qué implicaciones va a tener para nuestro diseño. La verdad es que yo preferiría que no le hagamos modificaciones en este momento, hasta que no aseguremos el handoff.
+
+ Pero bueno, es una duda en general. Y luego sobre lo que, bueno, también Beto y Jessica me comentaron ayer, Jeremy, que les, o sea, como que estaba esta inquietud sobre homologar el sistema de diseño y la experiencia respecto a lo que yo le comenté a Adrián. O sea, mi idea es sí incluirlo en donde mostremos cómo está pensado el sistema de diseño que está construyendo Beto y el mecanismo de colaboración con UX.
+
+ Esto es importante porque en UX está el core que alimenta diferentes productos. Beto está proponiendo una biblioteca de componentes específicos para el marketplace y en ciertas iteraciones lo vamos a ir agregando a la biblioteca que tienen en UX. Entonces, la idea es que nosotros, o sea, al menos que tengamos otra indicación, pero que nosotros no subamos cosas para la app, sino que a través de este mecanismo de colaboración, Adrián entienda cómo funciona y que él ya vea cómo se puede subir para retomar estos componentes, pero desde UX, no desde nosotros, porque si no va a ser, pues, muchos pasos intermedios que nos van a seguir atorando.
+
+ Ahora, en cuanto al proceso, como bien mencionaste en la en la minuta que me compartiste que de hecho se las voy a reenviar a a Beto Illes eh como bien mencionaste se reconoció que el estamos tratando el proceso sobre sobre la marcha ¿No? Y es que si realmente no os identifico que no ha habido no ha habido un proceso sobre el cual nos podamos subir y decir ah pues este es el paso uno, el dos, el tres, etcétera.
+
+ Las personas y áreas involucradas y estas retroalimentaciones nos están dando más ajustes por aplicar. O sea, la idea sería consolidar todo esto y a lo mejor que tengamos entrevistas para otras entregas, ¿no? Entrevistas con las áreas que tenemos mapeadas y documentar las variables que pueden tener impactos en el diseño para sintetizar como todo este paso, ¿no? Sin embargo, como parte de de la argumentación desde nuestro lado, es que por una parte Ori nos dice que siempre se ha hecho el proceso de la misma forma desde hace tres años se ha hecho como ella este nos ha indicado y en contraparte Adrián nos dice que aquí una semana se trabaja de una forma y luego se trabaja de otra, etcétera, ¿No?
+
+ Entonces al final pues es una contradicción que nos dice que no hay un proceso establecido y que realmente también ¿Estamos construyendo el proceso sobre la marcha para replicar?
+
+17:02 - Unidentified Speaker
+¿Yes?
+
+17:02 - Jessica Tavira
+Sí, creo que ahí más bien y a lo que yo ya entendía Adrián y que en su momento comentaba, él realmente lo que quiere es que si de manera externa, dígase, de cara desarrollo, el equipo de IBEX ahí arriba y demás, no hay un proceso, al menos con él y con producto, ¿no? Y justo creo que esta es la oportunidad para también decirle, oye, la manera en que se viene haciendo no es el correcto, ¿no? Esto no son historias usuario.
+
+ Esto es un formato para levantar incidencias, ¿no? Punto final. Esto es un formato que proponemos mejor para historias de usuario. Y sí o sí, por ejemplo, para nosotros es importante la documentación justamente para no dejar después afuera el, oye, sí se desaprobó. Anabel o no? Es que Cristi ya vino y me dijo es que bla, bla, bla y creo que hay un punto bien importante que se nos está pasando este Jorge y que hemos dado por hecho.
+
+ Una vez que tenemos una documentación, que tenemos una lógica, que ya lo presentamos con Anabel, creo que en este kikofio que te decía, no, no solo sumamos a producto, sumamos también a negocio y a ver, oye, ya tuvimos este previo Por eso está tu necesidad con esta necesidad. Esta es la propuesta que te tengo y esta propuesta que te tengo. Estas son las reglas del juego. Te hacen sentido o no? Justo para saber antes de que pase a hoy este supercandidato con negocio y que también lo diste presente y que justamente sientes esa minuta de decir aquí decidimos esto o no.
+
+ O sea, sé que no lo queremos hacer tan de proceso, pero va a ser la única manera en que por un lado no te diga es que Cris ya su vio a pedir esto a no sé quién es que Rafa ya sabes? Creo que hay que curar nuestra salud mental y hacer ese proceso interno con las áreas que tenemos cercano. Son justamente negocio, son justamente producto. Ver cómo funcionamos para como tú bien dijiste, somos ese puente hacia desarrollo y demás.
+
+ Y ya luego supongo que justo no desarrollo regresa ya con no, y demás para que hagan Cuba, pero primer bien, ¿en qué puntos va a entrar cada quien? Y no dejar como ese hueco de dedo de negocio.
+
+19:28 - Jorge Hashley Castillo Perez
+Sí, me parece una buena idea, o sea, lo difícil va a ser que coincidamos las partes involucradas en una misma sesión, o sea, sería lo ideal. Y lo podemos probar, eh, o sea, genuinamente creo que nos puede ahorrar mucho tiempo. Sin embargo, o sea, en esta primera experiencia de CLP sí estoy notando que ODI está siendo muy bloqueante. O sea, aunque identifiquemos variables que tenemos que integrar en los diseños, tenemos que, necesitamos del apoyo de ODI para subir y ir a estas solicitudes.
+
+ Y ahí es donde ya se empieza a bloquear porque estamos presentando diferentes esquemas, tanto a cómo ella ha trabajado, como... Dame un momentito. Y aquí el gran problema es que ella está usando en terminología como DIN, o sea, lo de historias de usuario. Ayer estuvo Beto conmigo. Historias de usuario lo usaba como ticket de guía, pero también como la misma historia de usuario, pero también lo refería como para de diseño.
+
+ O sea, usaba este término con diferentes significados y entre más le cuestionaba. ¿Sí estoy en audio? Sí. ¿Sí? Sí. Este, entre más le cuestionaba. Ah, super, es que se me estuvo la pantalla. Bueno, entre más le cuestionaba, o sea, me volví a dar esta vuelta en círculo, hasta que en algún punto le dije, oye, para ti una historia de usuario es el formato en el que ¿Pones yo como usuario tal, necesito tal para tener tal resultado?
+
+ No, pues que sí. O sea, incluso tuve que subir a Alex en algún punto y decirle, oye, ¿estás de acuerdo con que las fechas queden así, así, así? Lo acabamos de platicar. O sea, esto fue así sobre la marcha en el escritorio de Odi y de Alex. Pero sí me estoy encontrando esto, o sea, como que hay un bucle. Y como bien dices, o sea, necesitamos asentar estos acuerdos con Odi, pues de forma documentada, pero tampoco quiero que se sienta acorralada o...
+
+ Ajá, pues principalmente eso, ¿no? O sea, como que se sienta como un ataque o como un acorralamiento. O sea, me gustaría que esa dinámica sea más como para facilitarle las cosas. O sea, incluso ayer Beto y yo le ofrecimos nosotros redactar las historias de usuario para que ella pueda nada más hacer copy-paste y subir la información. No quiso, o sea, no quiso que seamos Me pregunté también si había alguna referencia con la cual nos pudiéramos apegar y tuviéramos esta plantilla.
+
+ Tampoco la quiso compartir porque no la hay. Entonces, son ese tipo de detalles y cabos sueltos que me estoy encontrando, pero me interesa desbloquearlos tanto en esta entrega como en las que vienen, porque sí este es el lado que estoy encontrando más de lo que antes. Ahora sí, ya sé.
+
+22:25 - Jessica Tavira
+Sí, mira, creo que de lo que te he dicho, creo que tú sabes cómo encontrar la diplomacia correcta. Eres una persona muy diplomática. Ahí creo que te va a quedar o va a quedar bien el hecho de comenzar, ¿No? O sea, si no te están habilitando completamente para ser tu el owner, ¿No?
+
+22:44 - Unidentified Speaker
+Que ya da, ahí, ahora sí te fuiste.
+
+22:50 - Jessica Tavira
+Lo esperamos. Ahí sí, está regresando la cabina por aquí.
+
+22:54 - Alan Jeremy Jasso Vargas
+No me hagan caso.
+
+22:56 - Jessica Tavira
+Así me lo pongo cuando como a veces en la mañana y como chocolate. Eso ya lo noté. Avisados están.
+
+23:04 - Jorge Hashley Castillo Perez
+Si no me están avisando y ahí se me cortó la llamada.
+
+23:09 - Jessica Tavira
+Justo. Si no te están avisando de ese poder, ¿no? De cómo puedo subir tus cosas a gira en formatos correctos. Y nos pasó con Iván, ¿no había un formato realmente para subir incidencias? Y fue, ah, ¿te resueltan estos cuatro pasos? Sí. OK. Yo mismo, ¿no? Con historias de usuario preparamos un formato, como tú sepas, que son muy buenas prácticas y demás. ¿Te funciona este formato? Sí. OK. Y llega con la propuesta de decir, o sea, más que llegar a hacer su chamba per se, llega con la propuesta de, oye, tengo estas bases para esto, ¿no?
+
+ Para incidencias, conservamos esto para historias de usuario. Conservamos esto para una nueva funcionalidad. Conservamos esto, no? Tú y yo ahorita detectaste ciertas necesidades y de ahí creo que va a ser bien, bien importante este Jorge. Justo tener esta sensibilidad con Adriana decirle a ver, yo entiendo que tienes poca gente, pero si tu gente es quien va a estar subiendo el ticket, necesito a alguien de tu gente en estas sesiones donde ya presentó el número uno.
+
+ Levantamos como que toda la toda la solicitud, no? 1, donde el número 2 presentamos como tal la solución y cerramos a segundas y cerramos regías de negocio y donde el número 3. Eh? Ya podemos hacer justamente este como Handel muy bien, porque estuvo presente en esas dos etapas cruciales y ya debería de solo tener preguntas muy, muy, muy específicas, muy puntuales de casos de uso, interacción, cuestiones de ese tipo, no?
+
+ Pero sin hacerlos más sensibles y que se en el proceso, que su labor no es, en todo caso, nada más subirnos el ticket. Si no te vetan a ti completo para cumplir tu labor, entonces ellos también tienen que estar presentes en el proceso y no librarse de eso, ¿no? Y luego echarnos toda la vuelta a nosotros. Y no por ser bloqueante, sino, pues, no me vetas.
+
+25:00 - Alan Jeremy Jasso Vargas
+Esta es mi manera de vetarte. Sí. Y creo que, bueno, sumando lo que menciona Jessica, creo que como que venderla, Yo estoy entendiendo que tú, Jorge, estás siendo muy estratégico. Y retomando eso, creo que esta idea de la documentación se puede vender hacia el equipo de Adrián, hacia QA. Si nosotros tenemos bien documentada todas las características de las funcionalidades de los componentes, ese insumo tendría que servirle a QA para validar en instancias de prueba y que sea una para la liberación.
+
+ El que tenemos todo bien documentado y bien este bajado, a todas las áreas les les funciona desarrollo, Cuba, nosotros, entonces creo que eh también podría funcionar esa visión.
+
+25:53 - Jorge Hashley Castillo Perez
+Sí y de acuerdo eh o sea de hecho esto me lleva al otro punto que nos va a dar pauta para acelerar la sesión pantallas de cómo ella valida los diseños, los flujos, o sea, literalmente quiere una pantalla y una representación de todas las variables para cada flujo. O sea, incluso esto pensando en que sean en las siete categorías que existen, o sea, para ella una validación funcionaría de esta forma, pero está bien, que justo creo que de este lado nos hace falta alinearnos con esa parte, o sea, no que sea desde el lado de que esté incompleto, sino de cómo cumplimos estas necesidades para Cuba.
+
+ Sin embargo, lo que ayer noté cuando nos presentó a Beto y a mí, la forma en la que ella valida es que tiene un proceso muy lineal y secuencial. Entonces, ahorita que estamos pensando en algo más granular y modular, le rompe totalmente ese esquema y no nos está entendiendo cómo estamos pensando. Esta propuesta. Y por otro lado, por eso hice la pregunta ayer de cómo te funciona mejor. ¿Quieres que te expliquemos cómo funciona el sistema modular?
+
+ ¿O quieres que vayamos clic por clic? Ayer no se conoció que revisamos uno por uno. La verdad es que hoy no nos va a dar tiempo. O sea, quisiera que la sesión fuera lo más corta. Y lo voy a dejar asentado desde el inicio. Tenemos media hora porque hay que preparar cosas para En realidad creo que ya no nos va a dar tiempo ahorita. El otro paso que está pendiente es lo de PLP, pero tal vez podamos tener otra sesión más tardecito.
+
+ Y bueno, la idea es presentarle de forma modular cómo está pensada nuestra propuesta, pero que justo le agarre la onda, como bien tú dices, Jeremy. Y de hecho, si no puedes apoyar con esta parte O sea, hacerle desglosar el sistema modular. Y como son transversales los componentes, estaría buenísimo. O sea, ayer Beto también ya lo intentó. También yo ya lo intenté. Entonces, ahora quiero dejarles un poco de su lado a Jeremy y a Jessica.
+
+ Bueno, ayer Jessica nos ayudó a proyectar y a explicar con mayor detalle, ¿no? Pero... Podrías arrancar tú Jeremy con la proyección y la aplicación y ya sobre la marcha vamos retroalimentando este, el proceso Beto, Jessica y yo. Ok.
+
+28:36 - Alan Jeremy Jasso Vargas
+A ver, pero para estar en la misma línea, entonces lo que estaría yo presentando es el CLP, ¿No? El áxido de navegabilidad y la documentación, los casos de uso. ¿Cierto? Exacto. Sí.
+
+28:50 - Jorge Hashley Castillo Perez
+Ahí ya les pasan los ruidos. Digo que, o sea, quieren, o más bien lo que necesitamos es hacerle ver el match entre la documentación y el flujo de navegación, o cómo se ve cada componente. O sea, todo está anidado en la carpeta de Drive. En la carpeta de Drive tenemos el CLP general y luego todos los componentes. Este, pero acá la idea, pues justo sea que ella pueda hacer el match y aprender a navegar esta, este ¿Sí?
+
+ Que yo veo ahí dos cosas, ¿eh, Jorge?
+
+29:25 - Jessica Tavira
+Yo creo que para este tipo de revisiones nos va a servir tomar nota puntual, porque así lo hizo alguna vez Iván, de lo que está pidiendo Odi de cambios y de cosas que quiere ver, y puntualmente cuando lo revisemos, a ver Odi, pediste caso A aquí está caso A pediste caso B aquí está caso B este caso C aquí está caso C y adicional. Creo que si un poco de conflicto es revisar tanto documentación y luego tratar de entender el Figma, Darío justamente el Figma y en el Figma ponerle las necesarias documentación y ya o sea como que no crece tanto su sistema.
+
+
+
+30:04 - Jorge Hashley Castillo Perez
+Revisa el escueco, no?
+
+30:06 - Jorge Hashley Castillo Perez
+O sea que se retroalimenta. Con la documentación. Ajá. Justo.
+
+30:10 - Jessica Tavira
+Y poner ahí desde esa querida T, ¿No? Se van a trabajar todas esas categorías, este documento ejemplifica, a veces de, a mí me funcionaba mucho con en otras vidas, dejarles en la misma portada como que ese índice, un poco de y que vayan y vengan y listo, o sea, sé que es chema adicional para nosotros, pero igual dice el formato que de funcionado de nos bloquee para la siguiente entrega.
+
+30:38 - Jorge Hashley Castillo Perez
+¿Beto? A ver, yo quiero dar primero mi opinión.
+
+30:41 - Jose Alberto Montoya Santander
+Yo creo que sí se me hace medio extraño que tengamos que presentarle algo que ya está documentado, cuando hemos documentado igual que lo que hemos venido haciendo para Home. No estamos haciendo nada diferente, como yo lo veo. Pero si no se puede por ese camino, lo ideal también sería, bueno, como ayer Odi lo estaba solicitando, es que le presentemos por componente. Vayamos por componente tras componente, explicándole cuáles son las necesidades que no estaban cubiertas del home y así ir planchando para ir cerrando.
+
+ Sí, de hecho, seleccionamos tres componentes.
+
+31:15 - Jorge Hashley Castillo Perez
+O sea, ya sé que todos están robustos en cuanto a documentación. O sea, solo seleccionamos tres que pueden ser representativos y que no tenemos que navegar por cada uno de ellos. O sea, la idea es que esos tres que presentamos le den esta noción de cómo navegar y saltar entre los insumos. Y como dices, o sea, si no se ha hecho diferente, en la sesión de todos me gustaría que le aclararas de qué manera es igual.
+
+ O sea, porque sí les ha sido mucho ruido porque parece diferente, pero no lo es. O sea, en realidad lo que aquí está diferente es que estamos haciendo la entrega de un CLP con todos los flujos y que es una big picture y no componentes aislados, ¿no? Entonces creo que eso es lo que también está rompiendo mucho ese esquema. Pero al final, componentes aislados empiezan a tener errores como los que ya hemos visto, que un banner aparezca en un nivel de profundidad donde no va, o que el título de la categoría se replique en un nivel de navegación que no corresponde.
+
+ Y ese tipo de cosas, pues, no estaban mapeadas, ¿no? Acá también va a ser importante la matriz de componentes. Pero creo que esa ya se la habíamos presentado ayer. Entonces, solo para referir a esa tabla. Y ya nos estamos pasando un poquito.
+
+32:39 - Jorge Hashley Castillo Perez
+¿Algo más que quieran agregar antes de cerrar?
+
+32:43 - Alan Jeremy Jasso Vargas
+Yo no tengo acceso al drive.
+
+32:46 - Unidentified Speaker
+Adjunto, Jeremy.
+
+32:47 - Jose Alberto Montoya Santander
+Y si necesitas esa parte de la documentación, yo la presento para que también ¿Estás presionado por ese lado? Yo presento, si quieres, escoge... Ya abrí tres componentes, minicard, la ficha del secondary, navbar, lo que estábamos viendo ayer, y el vento. Esos tres, si quieres nada más presentar los casos de uso en el Figma, y yo le presento la documentación.
+
+33:14 - Jorge Hashley Castillo Perez
+Ah, me late. Va, va. Súper. Oigan, ya te pasé la tarjeta de Drive. Oigan, y... No, no, no nos está pasando el link de Outlook, ¿verdad? Bueno, era de Teams. Entonces estamos sobre, nos vamos sobre el, sobre el Meet de Google. Ok. Ahorita nos vemos. Vale.
+
+33:39 - Jessica Tavira
+Gracias. Gracias. Bye.

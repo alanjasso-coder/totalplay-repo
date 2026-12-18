@@ -1,0 +1,848 @@
+Avances y Prioridades Célula
+Tue, Oct 13, 2026
+
+0:10 - Conference Room (p3a3) - Speaker 2
+Hola, ¿nos escuchan?
+
+0:12 - Unidentified Speaker
+Perfectamente.
+
+0:13 - Iván López
+¿Cómo están?
+
+0:14 - Unidentified Speaker
+Buenas tardes.
+
+0:15 - Conference Room (p3a3) - Speaker 1
+Buenas tardes. ¡Órale, qué bonita sala!
+
+0:19 - Conference Room (p3a3) - Speaker 4
+Ya ves, estoy aquí en mi microuniverso.
+
+0:24 - Iván López
+Pero se parece bastante a esa, ¿eh?
+
+0:28 - Conference Room (p3a3) - Speaker 4
+Igualita.
+
+0:29 - Conference Room (p3a3) - Speaker 2
+Seguramente tienes el clima hasta tu gusto y todo ahí.
+
+0:35 - Iván López
+No sé yo. Le bajaría tantito la lluvia últimamente.
+
+0:43 - Conference Room (p3a3) - Speaker 2
+Damos un par de minutos, viene Ana.
+
+0:48 - Conference Room (p3a3) - Speaker 4
+Tenemos aquí también ahorita...
+
+0:51 - Iván López
+¿Alguien va a proyectar algo para ponerle permisos?
+
+0:58 - Conference Room (p3a3) - Speaker 2
+Yo creo que, no sé si lo tengan tan claro o...
+
+1:07 - Conference Room (p3a3) - Speaker 4
+Yo sí hablé con Jessica, pero no sé si tú también le diste el contexto a Iván cuando convocaste.
+
+1:19 - Conference Room (p3a3) - Speaker 2
+Solamente le comenté que era avances, platicar acerca de un cambio de prioridades y cómo vamos a hacer el seguimiento. Entonces, para avances No sé si ustedes ya han tenido alguna sesión o han manejado algún tipo de reporte. Quieren mostrar los los.
+
+1:42 - Conference Room (p3a3) - Speaker 2
+Les cuento, les cuento si quieren un poquito dónde estamos.
+
+1:46 - Iván López
+Y a partir de ahí, si quieres, pues le podemos definir un modelo de reporte o una revisión semanal o algún modelo que les funcione a todos.
+
+1:56 - Conference Room (p3a3) - Speaker 4
+Sí, justo creo que lo que quería proponer de algún modelo semanal, una revisión semanal, no?
+
+2:02 - Unidentified Speaker
+Sí.
+
+2:03 - Unidentified Speaker
+Vale.
+
+2:04 - Unidentified Speaker
+No sé si...
+
+2:05 - Iván López
+Dame un segundito, porque nos falta Giovanni todavía.
+
+2:09 - Unidentified Speaker
+Y...
+
+2:10 - Iván López
+Yo creo que Giovanni ya se va a subir.
+
+2:14 - Iván López
+¿No se va a subir?
+
+2:16 - Unidentified Speaker
+No.
+
+2:17 - Unidentified Speaker
+Ok.
+
+2:17 - Conference Room (p3a3) - Speaker 2
+Hay varios temas que hemos estado platicando. Se los comunico de manera más transparente. Vale. Hay varios temas que hemos estado platicando con Multiplica. Aparentemente no fueron muy claros. Con Giovanni respecto a la contratación, horarios y varias logísticas incluidas hasta el estacionamiento de acá. Y bueno, pues la relación con ellos no va a continuar. Nos había dicho que iba a terminar la semana hace rato en la mañana, pero la verdad es que ya no tiene caso.
+
+
+
+2:57 - Iván López
+Ok. Vale, si quieres Terminando la sesión, me cuentas un poquito más en detalle. Vale, pues les cuento un poquito en qué estamos trabajando. Hay dos, tres frentes. Bueno, teníamos cuatro con Giovanni. Entonces, ahorita les cuento cómo estábamos. Con Giovanni, justamente, estábamos chalteando cómo empezar a documentar todos los requerimientos. Como saben, tenemos una plataforma bastante diseñada. Está como al 80% que es un poco lo que ya nos entregó Hybrids.
+
+ El equipo tiene como misión terminar ese 20% y refinar ese 20% de los diseños, pero a nivel documentación prácticamente no teníamos nada, teníamos muy poquito. Entonces la idea era replantear completamente el... Digamos esto, iniciar un poco de cero esa documentación, estructurarla con base a una serie de Objetivos, métricas, iniciativas de proyecto y alineación con los diferentes estadillos del MVP que tenemos que alinear.
+
+ Y con eso empezar a bajar las diferentes épicas e historias de historiario, que era un poco la misión que yo tenía con Giovanni esta semana. Ya íbamos a empezar. De hecho, teníamos un workshop previsto a esta misma hora para definir un poquito cómo conectar esas épicas e iniciativas con historias de historiario y empezar a documentar varias de las cosas que ya está trabajando el equipo. ¿Qué cosas estamos trabajando?
+
+ Tenemos dos focos principales a nivel producto. Uno de ellos es toda la estructuración de los roles y diferentes tipos de usuarios que tenemos en la plataforma, desde el explorador, el registrado, los diferentes tipos de cliente, diferentes niveles de cliente, invitados, etcétera. Todo eso es algo que ya tenemos a nivel flujos, pero estamos identificando que hay algunos elementos del flujo que todavía nos faltan.
+
+ Tenemos que documentar muy bien esas expectativas y esos requerimientos desde un punto de vista de qué quiere cada uno de los usuarios, cómo es su experiencia, cuáles son los triggers para saltar al siguiente nivel de conversión. Eso es algo que ya está trabajando Jeremy a nivel pantallas. Ya estamos unificando en un solo flujo el login, el registro, la invitación, el flujo de integración, ¿cómo se dice?, de vinculación con la cuenta de Telco y la identificación a nivel conceptual de lo que es la cuenta de usuario digital y la cuenta de cliente y el login de cliente que tenemos actualmente en los diferentes sistemas.
+
+ En ese track está Jeremy. Yo espero que esta semana ya tengamos bastantes avances para revisar. Y un poco la idea con Giovanni era documentar justamente toda esta matriz, entender muy bien los objetivos de cada usuario y los requerimientos de cada usuario. Ese track está en marcha. El segundo track que tenemos en marcha está con Jessica. Ella está trabajando todo lo que tiene que ver con el modelo de navegación y encontrabilidad de categorías, productos, servicios y los diferentes niveles de navegación.
+
+ Estamos identificando que en la aplicación se estructuraron los principales, los básicos, pero sí, en cuanto comparamos el diseño de la aplicación con lo que tenemos ahora mismo en el Marketplace, sí hay bastantes cosas a nivel arquitectura del Marketplace en cuanto a todas las categorías, digamos, cómo se clasifican los productos, los SKUs de las diferentes categorías y todos los parámetros que tenemos y atributos que tenemos de cada producto, creo que hay que darle una buena revisión y eso es un poco lo que está haciendo Jessica para presentarles un plan de trabajo y una propuesta para poder depurarlo.
+
+ Porque si no depuramos esto a nivel estructura del sistema, no vamos a poder reflejarlo en la experiencia de la nueva aplicación. Entonces estamos justo alineando esos elementos, así como los diferentes tipos de páginas, de marca, de sección, de categoría, de resultado de búsqueda, y los diferentes elementos que forman parte de ella, o los diferentes módulos que forman parte de ellas. Porque Hybris nos entregó como una visión muy general, pero la realidad es que no hay una lógica muy clara detrás de cuándo se utiliza qué tipo de página en cada uno de los niveles y en qué niveles sí tenemos una página de categoría y en qué niveles de repente no tenemos página de categoría, que eso es algo que nos estamos encontrando bastante.
+
+ Así como identificar en los productos si están correctamente, digamos, clasificados, porque lo que nos contaba también Jessica es que de repente hay, por ejemplo, en el tema de automóviles, hay productos que están en un nivel muy alto, como las llantas, y de repente cuando entramos en otros niveles y nos vamos buscamos a nivel accesorio, de repente no está como clasificado a nivel accesorio. Entonces, todo esto, todos estos insights están revisándose en una presentación para revisar con Cristina y a partir de ahí establecer cómo vamos a resolver esta estrategia, digamos, de contenidos versus la experiencia que estamos intentando diseñar en la aplicación.
+
+ Y por el lado del sistema está Beto, trabajando fuerte para intentar homologar el sistema de diseño Como sabéis, nos entregaron desde Kaibito un sistema de diseño en Figma, pero sí estamos encontrando algunas incoherencias y que algunos elementos no están del todo conectados. No hay ciertos patrones de uso de algunos colores o componentes. Entonces, Beto está con la misión de normalizar los gaps que tenemos.
+
+ Adicional, empezar a documentar un modelo de gobierno de ese sistema para que también el equipo pueda utilizarlo y si tiene que crear nuevos componentes, nuevas interacciones, que podamos documentarlo y llevarlo al sistema de una forma ordenada. Estamos en ese punto. Y con Giovanni, mi misión esta semana, quería concluir un borrador de roadmap para identificar cuál era el MVP, cuál es el MVP que queremos llegar.
+
+ No sabemos si es el marketplace y el login de cualquier tipo de usuario y vinculación de cualquier tipo de usuario, o llevarlo ya a un modelo de sustitución completa en la actual, en el futuro, y definir pasos intermedios. Justo estábamos en esa conversación para definir alcances y plan de entregas, que es lo que me gustaría haber cerrado con él. Pero ahorita resolveremos eso. Eso es cómo estamos a nivel de la aplicación.
+
+ Creo que el mayor challenge que hemos tenido como equipo es el entendimiento. Por dos elementos bastante complejos, sobre todo el de registro, porque implica muchísimos modelos de usuario y dos tipos de diferente cuenta que estamos intentando ordenar y también con Jessica la parte del entendimiento de cómo funciona el catálogo integral del Marketplace, los diferentes verticales, las búsquedas, los filtros, la accesibilidad y la encontrabilidad de los productos.
+
+ Son los dos grandes bloques que he estado ayudando al equipo a encaminar. Ese es el punto. No sé, equipo, si algo se me olvida de lo que viendo, creo que son esos tres elementos, ¿no?
+
+10:08 - Unidentified Speaker
+Sí, justo ahí, solo eso.
+
+10:10 - Jessica
+Más escocillos que han surgido por ahí de pequeñas peticiones ahí con Rafa y that's it, pero de poco ha sido eso.
+
+10:19 - Iván López
+Vale, ese es el punto equipo. No sé, Alejandro, Rafa, Cris y Odilia, si tienen alguna duda o...
+
+10:26 - Conference Room (p3a3) - Speaker 2
+Pues, respecto al avance, no. No ha llegado a nada el que haría yo que llegara para Pero bueno, el tema que queríamos platicarles es que va a haber un cambio importante en las prioridades de lo que nos están ayudando a desarrollar. Como saben, teníamos dos principales proyectos en los que estábamos trabajando. Ustedes están focalizando dentro de lo que es la aplicación, la nueva aplicación, el rediseño completo.
+
+ Y teníamos pendiente, por ahí en el tintero, sacar un portal web público que también iba a basarse en la funcionalidad que ya se había puesto con Hybrids. Puesto que la aplicación nueva que se diseñó y se discutió y se revisó en cierto nivel de historias de usuario, se planteó también con funcionalidad para el público. Sin embargo, hoy tuvimos una sesión con el equipo técnico de acá, de TotalPlay, y nos dieron la excelente noticia que ya tenemos un web nuevo que ya está incluso publicado, por eso te mandé la liga por ahí, Iván, en corto, para que le echaran un ojo.
+
+ Y la tarea justamente que vamos a tener que enfocarnos ahora es precisamente alinear en diseño y corregir varias de las cosas que nos entregaron. Desafortunadamente es un portal que ya está viendo el cliente que va a necesitar un ajuste rápido pero tendríamos que focalizar ahorita en ese producto. Por lo que entendí de las prioridades, y si no, tú me corriges, Anabel, es dejar en pausa todo el tema de la aplicación y focalizarnos con ustedes cuatro por completo en el portal web.
+
+ No les he compartido a todos la dirección, solamente se las pasé. Pero si quieren, ahorita le damos una paseada para que vean lo que ya está publicado y está para el cliente. Entonces, no sé si ahí tienen algún comentario.
+
+12:41 - Iván López
+¿El objetivo es revisión a nivel visual, Alejandro, o cuál sería el objetivo del equipo?
+
+12:48 - Iván López
+La usabilidad.
+
+12:49 - Conference Room (p3a3) - Speaker 1
+¿Con base a qué reglas de negocio?
+
+12:55 - Conference Room (p3a3) - Speaker 2
+Porque el equipo ya está implementado.
+
+12:57 - Conference Room (p3a3) - Speaker 1
+OK.
+
+12:58 - Iván López
+¿Y lo que está implementado es lo mismo que la aplicación? ¿La visión de Hybrids o es un punto intermedio?
+
+13:06 - Conference Room (p3a3) - Speaker 2
+Yo creo que no es lo mismo que Hybrids. La intención sería, yo creo que, en un primer esfuerzo, revisar todo lo que tiene el portal en fallas de diseño. Y nuestro equipo lo que va a estar haciendo es, en paralelo, Yo quisiera enfocarlo en usabilidad, porque el diseño ya está.
+
+13:28 - Conference Room (p3a3) - Speaker 1
+Más bien hay que enfocarnos en usabilidad y cambiar todo aquello que fricciona la experiencia del cliente, pero manteniendo el formato Amazon, que fue el que solicitó Eduardo.
+
+13:42 - Conference Room (p3a3) - Speaker 4
+En la práctica es que Eduardo dio una instrucción al equipo de IT que tratarán de hacer algo muy semejante a Amazon. Y Tesla lo tomó más literal y es un clon de Amazon. Entonces, la idea es que justo que no sea realmente un clon, que eso también dentro de aquí el equipo va a traer el equipo de diseño también con los masters y banners. Pero en temas de usabilidad, sí hay muchas cosas que corregir, desde login, buscador, carrito, pedidos, así.
+
+
+
+14:18 - Conference Room (p3a3) - Speaker 1
+También ir haciendo como un listado de páginas que nosotros ya tenemos identificadas que sí queremos modificar. Por ejemplo, la página de direcciones. Hoy día está muy complicado revisar qué direcciones tienes cargadas. Ahí tenemos que hacer una propuesta para pasársela al equipo y la actualicen también. Página de tienda oficial, ¿no? Ajá, la tienda oficial. La página de categorías. De categorías.
+
+
+
+14:51 - Conference Room (p3a3) - Speaker 3
+O sea, yo ahorita, que la estábamos batiendo también nosotros, traíamos obviamente el home, el de categorías, el de tiendas oficiales. Este, el pdp ahora no tiene mucho ahí. Revisar el pdp por si algo se nos está Y en teoría el footer ya tiene la información que nosotros necesitamos, pero no quiere decir que el contenido de cada liga esté correcto. Nada más tiene como, vamos a decirlo, el texto, ¿no?
+
+ De dónde debería ir. En teoría sí todos tienen link, pero no hemos visto el contenido. Lo corrigieron hacer nada. Porque no tenía link. Entonces, revisar si eso está bien o nos hace falta algo. Y también la parte de, por ejemplo, de...
+
+15:50 - Conference Room (p3a3) - Speaker 4
+Creo que login y sign up están muy mejorables.
+
+15:54 - Unidentified Speaker
+Correcto.
+
+15:55 - Conference Room (p3a3) - Speaker 3
+La parte de mi cuenta también hay que revisar. O sea, literal, ir revisando cada una de las diferentes páginas para ver qué es lo que tenemos que modificar porque si tiene bastantes pero no si entras a carrito no te jala el carretero de pedidos si te los está respetando si tú haces un pedido y te jala o sea si entras a mis pedidos si te está jalando los videos que hiciste en lab, lo que no es el carrito.
+
+
+
+16:37 - Conference Room (p3a3) - Speaker 2
+Pero debería.
+
+16:38 - Conference Room (p3a3) - Speaker 1
+Entonces es una incidencia que hay que levantar.
+
+16:40 - Conference Room (p3a3) - Speaker 3
+Y cuando el flujo, cuando quieres agregar a carrito y no te has registrado, te mandan que te registres. Habíamos dicho que le vamos a dejar.
+
+16:49 - Conference Room (p3a3) - Speaker 1
+Sí, pero ahorita no vamos a ver incidencias. O sea, ahorita hay que reponer bien de acuerdo con ellos en la estrategia de revisión de UX y la incidencia la damos después.
+
+16:59 - Iván López
+Vale. Entonces ahí, Digamos que hay diferentes capas, ¿no? O sea, por un lado, la capa de elementos visuales, que ahí, ¿cuál sería la política? O sea, ¿mantenemos lo que tiene el sistema si no intervenimos y lo dejamos con ese diseño o lo tenemos que alinear al diseño del app? Ahí en ese tema solamente visual.
+
+17:18 - Conference Room (p3a3) - Speaker 1
+No vamos a alinearlo al diseño del app, se va a mantener la línea de diseño que ya tiene. Lo que sí podemos hacer o lo sí debemos hacer es como tropicalizarla a Total Play para que no entres y pienses que estés en el sitio de Amazon. Entonces, ahorita lo que ya está haciendo el equipo de, no sé, ¿cómo se llama? ¿De diseño? De diseño. Sí, de diseño. Lo creativo es haciendo banners y cambiando, pues, todo lo de los elementos estáticos de la página para que ya tengan nuestras promociones, nuestras categorías, nuestra información.
+
+ Entonces, primer paso. Y lo que necesitamos... Eso es a nivel creativo banners, correcto?
+
+17:59 - Iván López
+O sea, los elementos que están...
+
+18:00 - Conference Room (p3a3) - Speaker 1
+Todos los banners, las brucelles, agrupación de productos, todo, todo ese contenido estático que tiene la página es lo que ahorita se está, lo van a empezar a actualizar. Entonces la idea es que, pues de aquí a mañana ya tengamos algo vestido para que ya no se vea como se ve ahorita. Y en paralelo necesitamos que ustedes nos ayuden con toda la parte de usabilidad. O sea, siguiendo ya el diseño que está, entonces, más bien haciendo correcciones de estilos.
+
+ Oye, esta letra no se alcanza a ver, esto no se entiende. Sería mucho más sencillo para el login del usuario si la dirección ya estuviera seleccionada. Porque ahorita, cuando te intentas registrar, te pone tus casas, o sea, tus cuentas de Telco. Si es que eres cliente de Telco y tienes que seleccionarla para poder entrar, pero ni siquiera se alcanza a ver dónde está como en check. Entonces, ese tipo de cosas son las que esperamos que nos ayuden una propuesta, oye, no, esto tendría que ser mejor así, mejor asado.
+
+ Obviamente, hay muchísimo amplitud para cambiar, porque de gustos podemos cambiar miles de cosas. Pero más bien ahorita enfocarnos en lo que sí nos afecta a la conversión o la adopción rápida del sitio. O sea, la idea es que cualquier persona que entre, al menos pueda hacer una compra, o sea, pueda navegar y comprar. Y ya vamos con el tiempo ya priorizando otras cosas y cambiando. Más temas de navegación, pero ahorita al menos todo lo que nos bloquea que el cliente pueda comprar.
+
+
+
+19:28 - Conference Room (p3a3) - Speaker 4
+No, cosas tráficas que realmente son muy críticas. Yo como estaba haciendo ahorita y scrolleando, se movían los botones, los carritos y ya no lo podías ver bien.
+
+19:40 - Conference Room (p3a3) - Speaker 3
+¿Sabes qué?
+
+19:41 - Conference Room (p3a3) - Speaker 1
+Ya Persistente. Pusieron lo del carrito
+
+19:41 - Conference Room (p3a3) - Speaker 1
+Están arreglando por horas.
+
+19:43 - Conference Room (p3a3) - Speaker 4
+Ya nos desvías por horas. Yo creo que ahorita sería bueno que se metieran primero a hacer un primer aterrizaje.
+
+19:50 - Conference Room (p3a3) - Speaker 2
+No lo tomen todavía como definitivo porque ya les tuvimos al equipo técnico varias cosas que nosotros descubrimos que no estaban... Pero es que ellos no van a aprobar funcionalidad.
+
+20:00 - Conference Room (p3a3) - Speaker 1
+O sea, eso también... Para que lo recorran con lo último que tienen. Que ustedes ahorita me digan, oye, no se puede... O sea, no es tan persistente el carrito. O intenta agregar carrito y me sale error. Pues sí, ya sabemos, no funciona.
+
+20:17 - Iván López
+Sino más bien que se fijen en la usabilidad.
+
+20:20 - Unidentified Speaker
+Sí, el tema es tipo análisis logurístico.
+
+20:23 - Conference Room (p3a3) - Speaker 3
+Y hasta incluso, Iván, como por ejemplo, colores de texto y eso son planita. Cuando en una de las páginas ponían unas letras en verde fluorescente que nadie le Entonces, tamaño de tipografía, ese tipo de cosas que obviamente no hacen que la usabilidad del sitio sea mala. O sea, en esos puntos. Más bien dicho, literal, que sea experiencia. La experiencia del usuario.
+
+20:53 - Iván López
+Vale. Y ahí... O sea... OK. Hasta ahí creo que tengo claro. La única duda que tendría es... A nivel proceso, al final todo el flujo de registro, entiendo que tenemos que analizar el flujo completo de registro, por ejemplo, o de agregar al carrito. Ahora, ¿este flujo está basado en el app actual? No, olvídate del app actual.
+
+21:16 - Conference Room (p3a3) - Speaker 1
+No tiene nada que ver con el app actual, nadie lo utilizó, nadie lo tomó de referencia, absolutamente nada. Ok. Y a nivel...
+
+21:24 - Iván López
+Pero a nivel flujos entiendo que tiene que estar basado en flujos ya del sistema. O sea, por ejemplo, ¿Esto está abierto ya a todos los usuarios? ¿Cómo crean su cuenta? ¿La van a vincular con Telco? ¿Esto no está en este proceso? ¿Dónde estamos a nivel de funcionalidades críticas en esta web que han creado?
+
+21:45 - Conference Room (p3a3) - Speaker 2
+Si el flujo sí lo tomaron en cuenta para desarrollar el registro de usuario, llamémosle explorador o que no tenga suscripción a TotalPay.
+
+21:55 - Iván López
+¿Y vincula la cuenta o no es necesario?
+
+21:58 - Conference Room (p3a3) - Speaker 1
+Sí, si tienes cuenta, sí te vincula. No, pero si no, o sea, si eres usuario explorador, que no eres cliente total, no, obviamente te crea un registro y ya está.
+
+22:09 - Iván López
+Y no vinculada.
+
+22:10 - Conference Room (p3a3) - Speaker 2
+Perdón, ahí empiezan justo los casos del flujo. O sea, puede ser alguien que no tiene cuenta y puede ser alguien que se firme y tenga que vincular que cuenta.
+
+22:20 - Iván López
+Esos son los casos que están en el flujo, que creo que les compartimos este hace poco yo creo que sería bueno que nos actualices por esta info vale y se la pasa al equipo para revisar con base a verlo es que no hay como documentación yo ya lo estoy viendo si ya lo tengo abierto y cómo a nivel pruebas para que el equipo pueda crear cuenta y hacer y entender todas las pantallas y fichas.
+
+23:01 - Conference Room (p3a3) - Speaker 1
+Ya lo puedes hacer, te puedes comportar como si fueras un cliente. Si se registra con un teléfono, con su teléfono.
+
+23:10 - Unidentified Speaker
+Ya lo pueden hacer.
+
+23:11 - Iván López
+Ok, de acuerdo.
+
+23:12 - Conference Room (p3a3) - Speaker 4
+Algo que estaba diciendo Iván, igual para que lo tengan como justo parte del proceso crítico, no tenemos muy claro lo que hicieron, pero pareciera que revolvieron algo de mi total play. Entonces, pareciera que tú, yo, por ejemplo, me registré como un usuario de Explorador, me registré 50 telco. Y algo está siendo como que forzando a mostrar datos como si fuera clientes de telco, aunque estén vacíos o.
+
+ O sea, yo te diría, no es que hayan mezclado nada.
+
+23:44 - Conference Room (p3a3) - Speaker 1
+Ustedes véanlo con ojos frescos y, pues, simplemente todo lo que no te haga sentido, reportes para no confundir. Y a mí me gustaría saber, entiendo que desde la semana pasada el equipo subió el viernes con la gente de sistemas a revisar el sitio, entonces ya lo vieron, ya tienen algún comentario, o sea, ¿qué avances tenemos de ese lado?
+
+24:07 - Iván López
+Creo que estaban esperando el Figma, ¿verdad, Jessica? Para que ya pudieran pasar comentarios porque era el acuerdo en la última sesión, ¿no?
+
+24:16 - Jessica
+Sí, pero digo, por ahí con Beto hemos revisado en general, hay sitio, tenemos comentarios varios ya de varias cosas que hemos visto, pero creo que el gran tema es ese, ¿no? O sea, que algunas cosas pues les estamos acotando o se están comentando desde lado a lo mejor mejores prácticas, porque en efecto lo que dices, Noiva, no tenemos el conocimiento de qué tomar realmente de referencia para saber si es un error o simplemente es así se diseñó el experimento.
+
+ O cosas así, ¿no? Y tampoco justo tenemos como muy claro el límite de hasta dónde llegar, porque en efecto, ¿no? Hay muchas cuestiones a nivel visual que sí pesan en la experiencia, ¿no? Por ejemplo, los modales, o muchos de los modales que hay a lo largo del flujo, no tienen el mejor contraste, los textos no son apropiados, parece que repite ciertas opciones, o sea, cuestiones pero entonces no sabemos bien ni hasta dónde llegar, ni qué breakpoints abordar.
+
+ Digo, yo que hemos bajado por ahí con Beto, lo tenemos a nivel, tal y cual, ¿no? Captura de pantalla y un poquito de qué vemos mal, o por qué vemos mal, o por qué salta un poco, y eso, ¿no? Pero no más.
+
+25:33 - Conference Room (p3a3) - Speaker 1
+De una vez. Porque te diría, o sea, la referencia o con qué compararlo es, queremos tener la mejor experiencia de compra de Marketplace. Por eso se creó este sitio. Con la influencia o la base de Amazon. Entonces, todo aquello que no te sirva para poder tener una buena experiencia de compra para, considerando el catálogo de un marketplace, no está mal. Y todo eso es lo que hay que corregir. Entonces, ese es el punto de partida.
+
+ Y esto es lo que deben de tener en mente al momento de la revisión. No hay más. O sea, al final somos un marketplace tradicional. Necesitamos es ofrecer una buena experiencia de compra a los clientes.
+
+26:11 - Unidentified Speaker
+Vale.
+
+26:11 - Jessica
+Sí, denme ahorita un minutito. Voy sacando las capturas de pantalla que por ahí tenemos registradas y algunas cosas. Digo, realmente no lo hemos tomado como la prioridad número uno por otras cosas, pero sí podemos ver algunas que son muy puntuales y que en efecto, como dices, no, o sea, sí pesan porque si tenemos la referencia de Amazon, pues nos estamos quedando cortitos. Denme un minutito, por favor.
+
+ OK.
+
+26:33 - Conference Room (p3a3) - Speaker 1
+Y también yo creo que qué bueno que lo comentas. De aclarar que esta es la prioridad número uno del equipo. O sea, 100% de su tiempo necesito que se enfoquen en esto para poder ir haciendo revisiones diarias de todo lo que van encontrando para que lo vayamos priorizando y pasándoselo a desarrollo. Oye, Jessica, ¿durante cuánto tiempo va a tener este tema? Semanas. Si no, pues el tiempo que nos tome.
+
+
+
+27:10 - Unidentified Speaker
+Vale.
+
+27:11 - Iván López
+Entiendo que el proceso, para validarlo, ¿no? El equipo lo analiza desde esta perspectiva de ecosistema de cero, digamos. Hace comentarios de mejora que afecten a la experiencia o al diseño de los elementos base de Total T, digamos. Y se lo pasa al equipo. Y entiendo que el equipo de pruebas es el que va a confirmar ya que los cambios se están ejecutando.
+
+27:35 - Conference Room (p3a3) - Speaker 1
+La idea es que, de entrada, la idea es que Beto, Jessica, Jeremy estén aquí para que lo puedan estar viendo de primera mano, validando los temas con Nayeli, con Cristina, con Rafa, con Alex. Yo quiero que hagamos una sesión diaria para revisar todos los hallazgos y yo los quiero priorizar. Quiero decir, este es prioridad número uno, este tres, este cuatro, este cinco, este seis. Y ya sobre eso acotamos a través de cuál va a ser el proceso para pasárselo a sistemas, y para que ellos lo vayan implementando.
+
+ Ellos mismos están probando, entonces una vez que ya lo suban, nos tendrán que confirmar para decirles a ustedes ya que han aplicado el cambio, y nada más que nos ayuden a validar si sí quedó con lo que se solicitó o no.
+
+28:23 - Conference Room (p3a3) - Speaker 4
+Hay una pregunta que iba al respecto con eso. Yo hace ratito preguntaba, Mariana, si todos estos cambios o mejoras que hagamos ¿Cuál sería el canal más apropiado para hacerlo? Si los vamos a entregar en un Figma o en un prototipo o tal cual, explicado como tipo historia de usuario, no lo sé. Pero en lo personal, para hacerlo esto de forma ágil, ¿ustedes qué sugerirían? Antes de que ellos más bien escojan, ¿qué crees que es lo más sano para hacerlo más ágil?
+
+
+
+28:54 - Iván López
+Yo creo que si realmente lo vamos a tener que hacer revisión diaria, Pantallazo y comentario, pantallazo y comentario. Y ustedes previsarán cuáles serán las más importantes, porque no podemos entrar a un nivel de análisis profundo de flujos. Más bien es... Yo lo que haría es definir por qué partes de la experiencia queremos empezar. Por ejemplo, vamos a iniciar con el login y mañana hacemos una revisión de lo que hemos visto del login, por ejemplo, ¿no?
+
+ Y a lo mejor establecer...
+
+29:23 - Conference Room (p3a3) - Speaker 1
+Yo lo que quiero es una propuesta, porque nada me sirve que me digan, No está claro. Ah, pues gracias.
+
+29:29 - Iván López
+No, no, no. Me refiero, me refiero a...
+
+29:32 - Conference Room (p3a3) - Speaker 1
+Que lo que le mandemos al sistema sea tal cual la propuesta de los cambios que necesitamos que se apliquen en cada una de las partes del proceso.
+
+29:41 - Unidentified Speaker
+De acuerdo.
+
+29:42 - Iván López
+Ahí, a lo que me refiero, es que más bien vayamos atacando la web por pedacito. Es decir, iniciamos por login y ahí documentamos todos los cambios de login que harían falta. Entonces, yo creo que podemos, tal vez, un nivel de prioridad alto. Ok, vamos a hacerlo en este orden. Este día va a ser esto, este día va a ser esto, otro. Y en cada día hacemos una revisión de los hallazgos que hayamos encontrado en esa sesión que tengamos con ustedes.
+
+ Y entregar, en el caso que, y comentarios en pantallas, comentarios en pantallas. En el caso que tenga que ser redefinir un flujo, pues hacer un prototipo del flujo a muy alto nivel para que lo replique sistemas, pero no tenemos ni siquiera los archivos de diseño. Entonces no podemos llegar a un nivel de diseño muy profundo. Más bien es... Pues aquí hay que cambiar este color, aquí hay que restructurar esto y este es el flujo que deberíamos estar siguiendo desde un punto de vista mucho más conceptual.
+
+ O sea, lo que tengamos el diseño y podamos manipularlo, va a ser muy difícil entregar algo de alto nivel.
+
+30:40 - Conference Room (p3a3) - Speaker 1
+Pero el diseño sí lo tienen sistemado. Lo que me dicen a mí es que no tienen como tal como FIGMA, porque lo hicieron directo en MIA, lo hicieron directo en la IA y en el CODER.
+
+30:55 - Conference Room (p3a3) - Speaker 3
+Lo que nos dijeron el viernes, esta Ana Cecilia, nos dijo que sí tenían un FIGMA que no está 100 % como actualizado, todos los puntos porque justo, o sea, como que lo hacen realmente en IA y de ahí luego lo pasan al Figma, pero si es una referencia.
+
+31:15 - Conference Room (p3a3) - Speaker 1
+No, pero de nada sirve.
+
+31:17 - Conference Room (p3a3) - Speaker 3
+Entonces, lo que les pedí a Jessica justo era, bueno, denos acceso y ahí mismo les vamos poniendo los comentarios de todo lo que vamos viendo. Entonces quedaron sistemas de que sí les iban a dar el acceso a Figma. Solo ahorita pasaron la liga de la página y la liga del manual, pero el Figma como tal no.
+
+31:39 - Conference Room (p3a3) - Speaker 4
+Me está dando la impresión, así como Leo Entre Líneas, que si hicieran un Figma, de ahí se agarraron a lo mejor los elementos y estilos, y luego la IA ya lo usó.
+
+31:51 - Conference Room (p3a3) - Speaker 1
+Oye, Esteban, ¿y tú no puedes de alguna forma descargar ese código, ese front y modificarlo, y se los pasemos a ellos?
+
+32:00 - Iván López
+No, pero se me ocurre que si lo están haciendo con IA, más que documentar así con pantallas, va a ser generar como contexto prompts, o sea, como describir los cambios que queremos y, en la medida de lo posible, documentarlos gráficamente o a nivel UX o flujos. O sea, yo creo que va a tener que ser así. Para que ellos, tal cual, agarren eso y le den instrucciones a la IA.
+
+32:27 - Unidentified Speaker
+Yo creo que...
+
+32:28 - Unidentified Speaker
+Sí, porque...
+
+32:29 - Conference Room (p3a3) - Speaker 3
+Justo lo que nos mandó, o sea, la imagen que imprimieron, o sea, sí viene del Figma, pero ya todos los cambios, todo lo que le van moviendo ya no está en el Figma, lo están haciendo como en vivo, justo con el día, pero como que la base la hicieron en Figma.
+
+32:52 - Conference Room (p3a3) - Speaker 1
+La base es como los estilos y el tema del diseño, ¿no?
+
+32:57 - Conference Room (p3a3) - Speaker 3
+que la base es la página inicial, vamos a decirlo así, de Amazon. Cualquier cambio que le estuvieron metiendo, ya...
+
+33:05 - Conference Room (p3a3) - Speaker 4
+Y agarraron los botones que ya tenían a Cecilia, los botones, colores, estilos, pero sí, ahí el prompt seguramente es, trato de hacer una comedia de Amazon utilizando estos botones.
+
+33:16 - Conference Room (p3a3) - Speaker 3
+No, porque nosotros somos los de Amazon. Y la tipografía es para Amazon.
+
+33:21 - Conference Room (p3a3) - Speaker 1
+O sea, la idea es dárselos lo más... ¿Cómo decirlo? Masticado. Masticado posible para que lo adopten tal igual y no se pongan ellos a inventar cosas sobre los comentarios que ustedes pasen.
+
+33:32 - Conference Room (p3a3) - Speaker 2
+Y es que si les damos el RON podría no ser el resultado final que nosotros estamos esperando.
+
+33:38 - Conference Room (p3a3) - Speaker 1
+Pues es que yo ya no sé, ya me siento obsoleta en estos nuevos modelos de desarrollo, pero o sea, yo me imagino tal cual que les des la página, cambia lo que sea que tienes y mete esto.
+
+33:49 - Iván López
+No, yo creo que más bien digo, con base a lo que hemos visto, nosotros experimentando, porque esto lo hemos vivido con el prototipado en las etapas anteriores. En realidad, lo que hay que dar es instrucciones muy claras a la IA. Es decir, oye, necesito que los botones del menú sean de esta forma y los artículos de esta otra forma y tengan este color y tal. Yo creo que lo vamos a intentar estructurar estas primeras envíos así.
+
+ Si en algún caso hace falta mostrarlo visualmente, lo trabajamos visualmente y por trocitos, por piezas y ya se se lo vamos documentando así en. Pero yo creo que más que figmas o más que pantallazos con flechitas, comentarios, ser más bien en crear instrucciones claras para que lo puedan implementar. Eso yo creo que va a ser.
+
+34:35 - Conference Room (p3a3) - Speaker 1
+Llamarle a la nace si está nada más para que existe es como puesto de acuerdo con ella y no después vayan a salir con alguna cosa. Dile oye, así te lo voy a mandar. Estás ok. Una sugerencia, dímelo ahora.
+
+34:50 - Iván López
+Sí, de acuerdo, le pido, incluso, sí, ahorita le escribo, la llamo y le pregunto cómo necesitan.
+
+34:58 - Conference Room (p3a3) - Speaker 1
+No, no le escribas, llámale directo y ya está.
+
+35:02 - Unidentified Speaker
+Vale.
+
+35:02 - Jessica
+Bueno, yo nada más de que si hay un Figma, si hay un Figma. Ese día ella estaba ahí tomando como notas y tenía ahí pantallas y demás y estaba como deconstruyendo construyendo, construyendo cosas, entonces sí hay un firma que ya tiene y que en efecto no nos dio acceso, pero sí existe ahí una base de algo, independientemente de cómo estén iterando cambios, sí hay.
+
+35:27 - Conference Room (p3a3) - Speaker 1
+No te bajes hasta que no te dé el acceso. Le digo, Mariano.
+
+35:31 - Conference Room (p3a3) - Speaker 3
+Al fin toco los correos de una vez que le dé acceso a... ¿Si me pasas los correos de los demás? Porque yo solo tengo el tuyo y el de Beto. Yo te los paso.
+
+35:44 - Unidentified Speaker
+Y ahorita subo.
+
+35:46 - Unidentified Speaker
+Vale.
+
+35:46 - Iván López
+Y a nivel estructura, por ejemplo, estoy viendo la Home y literal ha copiado Amazon, literal, literal. Sí, es un plagio. Sí, es un plagio literal. Entonces, por ejemplo, la estructura de módulos son los que se van a conservar. Lo único que vamos a cambiar en las imágenes que aparece en el módulo, pero no intervenimos ahí a nivel si los módulos funcionan o no funcionan, o si tienen sentido o no tienen sentido.
+
+
+
+36:24 - Conference Room (p3a3) - Speaker 1
+Ahorita para el arranque no. O sea, hoy por hoy es arreglémoslo más que se pueda, que parezca más TotalPlay que Amazon y ya, y que funcione. Al menos que puedas hacer un pedido. Ya que eso es esta consigna esté, pues ahora sí ya nos metemos a con, o medición con el tema de Google Analytics, que también estamos presionando un hueco para que ya lo habiliten. Entonces, sí, empezar a tomar mediciones y ver qué de los módulos que están ahí funcionan, cuáles no.
+
+ Y entonces ya los empezamos a cambiar. Pero ahorita yo creo que sería meternos en mucho rollo con algo que ni siquiera está validado. O sea, ni siquiera sabemos si funcionan, no funcionan o qué resultado tienen. Entonces, ya más bien como de forma paulatina, conforme vayamos nosotros tomando el control del sitio, vamos ya modificando todo el juego. Lo que se necesite. Pero ahorita, pues al menos, te digo, hagamos que no se vea tan Amazon y que sí funcione.
+
+
+
+37:16 - Unidentified Speaker
+Ok.
+
+37:16 - Conference Room (p3a3) - Speaker 2
+Yo les quería preguntar a todos, en cuestiones regulatorias, no sé si le ven algún riesgo de cómo está estructurado el sitio, dado que es un, podría parecer un plagio, si para ustedes en su experiencia puede llegar a haber alguna cuestión regulatoria que no Ah, yo creo que sí.
+
+37:38 - Iván López
+O sea, es un plagio tan evidente que yo creo que podemos entre el que vamos es literal exactamente lo mismo.
+
+37:48 - Conference Room (p3a3) - Speaker 3
+Porque ahí tengo una duda y no estoy segura. Según yo, tú no, o sea, no registras como tal el estilo de la. O sea, Tienes el dominio, pero el estilo del... Cuando registras tu marca, ¿registras también el estilo?
+
+38:08 - Iván López
+A nivel legal, dudo que lleguemos a un plagio. Pero a nivel social, nos pueden funar. Cañón. Es una copia, literal.
+
+38:19 - Conference Room (p3a3) - Speaker 1
+No sé qué siguen esperando, que ya pasó todo el día y no han podido actualizar ni uno.
+
+38:28 - Conference Room (p3a3) - Speaker 3
+No, ya, ya. Ahorita justo Selma y nadie se están poniendo de acuerdo.
+
+38:33 - Iván López
+Pero independientemente de los banners equipo o no, eh? O sea, es que aunque le cambien los banners, la estructura es tan igual que es muy evidente. O sea, porque está esta estructura de banners y está acá estas cajas con productos y categorías ya es un estilo propio de Amazon. Lo estamos apropiando.
+
+38:51 - Iván López
+Ojalá nos pareciéramos, no?
+
+38:52 - Conference Room (p3a3) - Speaker 1
+O sea, pues ya ahorita que lo empecemos a tropicalizar con nuestras cosas, pues ya.
+
+38:57 - Iván López
+Sí, pero igual, yo creo que ahí sí, como dices, ahorita vamos a salir así, pero yo creo que sí es importante hacer ahí un poquito de ajuste a nivel estructura, pero sí.
+
+39:10 - Conference Room (p3a3) - Speaker 1
+Yo creo que eso, claro que lo vamos a hacer, pero pues ahorita te digo, la urgencia es que funcione al menos.
+
+39:19 - Iván López
+Sí, sí, sí. Oigan, y para...
+
+39:21 - Conference Room (p3a3) - Speaker 1
+Es una copia barata y además ni siquiera va a jalar.
+
+39:26 - Iván López
+Y a ver, por iniciar, por algún punto crítico que ustedes, que ya lo conocen más, hayan identificado. ¿Qué es lo que más les preocupa? O sea, el proceso de login, el tema del check-out... Pues todos, yo diría, como que se lo repartan y obviamente el login, es el home, es el PLP.
+
+39:45 - Conference Room (p3a3) - Speaker 1
+Yo en PLP estoy viendo un relajo con toda la parte de filtros y eso. Como que sí lo habilitaron, pero lo habilitaron todo las patas. Aunque también hay mucha chamba de Nayeli aquí. O sea, Nayeli tiene que hacer un montón de configuraciones y arreglar un buen de cosas que, pues, no están. El buscador está súper raro. No es, obviamente, el buscador contextual tipo Amazon, aunque tiene la forma, por dentro no tiene nada.
+
+ Hay páginas que tienen doble buscador, que me estaban enseñando hace rato.
+
+40:19 - Conference Room (p3a3) - Speaker 3
+Las páginas, las tiendas oficiales, tienen un doble buscador. O sea, tienen un buscador adentro. No es el de hasta arriba, tienen otro buscador.
+
+40:28 - Conference Room (p3a3) - Speaker 1
+O sea, como que identificar rápido ese tipo de cosas que no pueden existir en una página. Puede tener dos buscadores en la misma página.
+
+40:37 - Conference Room (p3a3) - Speaker 4
+Todos que sí, como dicen, a ver qué nosotros vamos a corregir los de nuestro lado, por ejemplo, temas de buscador, los fases, los atributos que se están usando para los fases. También creo que eso cae más de nuestra cancha, no?
+
+40:50 - Iván López
+Eso es un poco lo que está revisando Jessica.
+
+40:53 - Conference Room (p3a3) - Speaker 1
+Entonces, bueno, yo creo que por eso justo quiero que lo vayamos revisando aquí todos los días para ir viendo qué cosas le tocan a cada quien. No todo es decir, Entonces, van a haber cosas que tendrá que llevar Nayeli, va a haber cosas que se tiene que llevar Rafa, va a haber cosas que se tiene que llevar Cris y las que le pasemos a sistemas. Pero la idea, o sea, nuestro objetivo sí es, yo te diría, de aquí a la próxima semana darle un levantón a esto.
+
+ O sea, porque, entonces, nada nos sirve también tener una página que nadie la usa ni que nadie va a entrar. Y lo que vamos a hacer es vamos a crearnos accesos directos desde la página de Total Play para que ya de Total Play te mande a de Play Shop, pero haga mucho más evidente, poner banners, poner carruseles, poner cosas. Pero para hacer eso necesitamos al menos que la página ya no se vea tan Amazon y funcione.
+
+
+
+41:43 - Iván López
+Vale. A nivel de temas, ¿cómo lo digo? A nivel de indexación, Google, etcétera. ¿Eso, Rafa, pudimos abordar? Porque estoy viendo que las rutas también son un poco desastre.
+
+41:55 - Conference Room (p3a3) - Speaker 4
+Yo pasé ya a la especificación de las friendly URLs. Pero creo que lo que hicieron es más bien ponerle la categoría de Miracolm.
+
+42:05 - Iván López
+Pero ni siquiera, ¿eh? O sea, ponen ahí SF, Total, Play, Mall, Hogar. Está rarísimo, ¿no?
+
+42:13 - Conference Room (p3a3) - Speaker 2
+Digamos que ese es un requerimiento ongoing. O sea, ya están pensando cómo sí transformarlo. Y es algo que les vamos a pedir como criterio de aceptación final.
+
+42:25 - Iván López
+Vale, de acuerdo. Oigan, y entiendo que lo que hay ahora es todo menos restaurantes, ¿verdad? Porque no estoy viendo restaurantes en ningún sitio. Es solo marketplace de productos on-demand.
+
+42:39 - Iván López
+Todo marketplace completito.
+
+42:41 - Conference Room (p3a3) - Speaker 3
+O sea, servicios, todo marketplace. On-demand. On-demand. Incluso, si colocar todo, lo único que no están son restaurantes.
+
+42:49 - Iván López
+Pero eso, tía, o sea, tenemos los dos catálogos, ¿verdad? Lo de entrega express y lo de entrega programada, ¿no, Cris? Correcto. ¿Lo único que no está en restaurantes? Sí, lo único que no está. ¿Y productos digitales también o no? Sí, también.
+
+43:10 - Conference Room (p3a3) - Speaker 3
+¿Y productos internacionales también?
+
+43:11 - Iván López
+También, todo.
+
+43:12 - Conference Room (p3a3) - Speaker 3
+Lo único que no está en restaurantes.
+
+43:16 - Iván López
+Lo único que no está. Vale. Y perdón que insista en el tema de la cuenta, Pero entonces si se está creando una cuenta. Digamos de usuario. O sea, pues si está el tema de cómo se llama el. El verdadero. Familia, familia. O sea, tenemos una cuenta que puede estar vinculada con varios usuarios o no. No hay relación. O sea, tú creas tu cuenta.
+
+43:40 - Conference Room (p3a3) - Speaker 1
+O sea, tú no. Imagínate, tú no eres cliente de Total Play. Entras por primera vez a la página y te registras. Ahí te crea un usuario. Ese usuario no lo puede relacionar con nadie más. O sea, no existe como tal hoy día ese relacionamiento de miembros de familia o de hogares, simplemente registros nuevos. Si tú ya eres cliente de Total Play, te vas a loguear igualito que te logueas en el app y te va a presentar ahí tus cuentas que tienes activas y tienes que seleccionar la que quieres e ingresas.
+
+ Igualito que funciona en el app.
+
+44:16 - Iván López
+Exploramos esas dos opciones. Oigan, y me está preguntando el equipo por tarjetas para pago. Y si queremos hacer todo el flujo de venta y entender cómo es el seguimiento al pedido, las páginas de pedido, el chequeado en sus diferentes versiones, tenemos herramientas de pago ya a nivel de equipo para poder hacer pruebas.
+
+44:36 - Conference Room (p3a3) - Speaker 1
+No, tendrían que utilizar su propia cuenta y cancelamos el pedido.
+
+44:40 - Unidentified Speaker
+Ok, de acuerdo.
+
+44:41 - Conference Room (p3a3) - Speaker 4
+Decir que tiendas no tienen aceptación automática para que no.
+
+44:45 - Conference Room (p3a3) - Speaker 1
+Decimos, ajá, pero nada más hagan, hagan como. El pedido y nosotros lo detenemos. Con la tienda de prueba, para que puedan hacer todo el traque.
+
+44:54 - Conference Room (p3a3) - Speaker 3
+O sea, que no les llegue nada.
+
+44:57 - Iván López
+Vale, ¿eso con quién lo coordinamos del equipo para que podamos levantar los pedidos y darle seguimiento?
+
+45:03 - Unidentified Speaker
+¿Con las tiendas de prueba?
+
+45:05 - Conference Room (p3a3) - Speaker 3
+Nadie sabe cuáles son las que están conjuradas. No, pero lo que me interesaría más es que para toda la parte de cancelación, o sea, si quieren que hagan pedidos pero si los pueden cancelar de forma, y seremos con Jorge.
+
+45:20 - Conference Room (p3a3) - Speaker 4
+Sí, porque no todo puede ser adecuado. Por ejemplo, van a ser seguramente también pruebas de variantes. Entonces, sin eso, empezar a probar con otro tipo de tienda. Ajá.
+
+45:29 - Conference Room (p3a3) - Speaker 3
+Más bien dicho, sería con alguien del equipo de Jorge, para que ellos les ayuden a hacer la cancelación de los pedidos. Porque, en teoría, los mismos que pueden cancelar son ellos.
+
+45:40 - Unidentified Speaker
+Perdón, te lo diría esa conversión que no sé si me acepta.
+
+45:44 - Conference Room (p3a3) - Speaker 1
+No, no, que no lo cancele.
+
+45:46 - Conference Room (p3a3) - Speaker 3
+Ah, pero el tracking es el primer paso.
+
+45:50 - Iván López
+No, pero sí vamos a tener que recibir productos. Si no, no podemos medir las notificaciones de envío o de entrega. O sea, si no, no podemos completar la experiencia. Luego podemos hacer evolución. Pero sí tenemos que cumplir con todo el flujo, si no, no podemos organizarlo.
+
+46:08 - Conference Room (p3a3) - Speaker 2
+Sí, es que hay... Eso es lo que utilicemos como dirección de entrega aquí, para que el mismo Jorge nos ayude a ver cómo regresar la mercancía. Pero, mira, si quieren, para no decirles algo incorrecto, en la primer sesión que tengamos mañana, subimos a Jorge y que nos ayude a decir qué pasos podemos hacer. ¿Por qué podríamos ahí sí ocupar las de pruebas?
+
+46:31 - Unidentified Speaker
+Vale.
+
+46:31 - Unidentified Speaker
+Sí, para hacer pedidos reales, porque ahí sí podríamos meter nosotros ficticiamente las pruebas y todo.
+
+46:37 - Conference Room (p3a3) - Speaker 3
+O sea, para pedidos reales, ocupamos las de pruebas. Para pedidos donde solamente quieran ver, por ejemplo, hasta el pago y demás, sí podemos ir a una tienda y lo cancelamos. Pero ya si quieren, entre comillas, que les llegue el producto, podemos ir a una de las pruebas. Porque ahí sí pueden completar 100% la prueba, digo, la compra, y el equipo puede brincar el pedido. A todos los estatus. A todos los status para que ustedes puedan ir viendo cómo va el cambio de status del pedido.
+
+
+
+47:06 - Iván López
+Bueno, entonces lo revisamos eso mañana, nos quedamos solamente en agregar el carrito por ahora y ya mañana resolvemos la parte del checkout.
+
+47:16 - Conference Room (p3a3) - Speaker 2
+O sin finalizar la compra nada más, ¿no?
+
+47:19 - Iván López
+Sí, lo llevamos hasta el checkout y vemos las opciones de envío, etcétera, y nos quedamos ahí en ese momento. Entiendo que a nivel analítico todavía no tenemos nada para ver un poco, entender cómo el registro de información en Google, ¿verdad, Rafa? Eso todavía no está implementado.
+
+47:41 - Conference Room (p3a3) - Speaker 4
+Es que se supone que ya deben de estar habilitando el Tag Manager. Google me está esperando nada más en cuanto me confirmen para configurarlo. Pero no sé si ya incluyeron en todas las páginas el código del Tag Manager.
+
+47:59 - Conference Room (p3a3) - Speaker 1
+Oye, pero ahorita te he dicho algo, Mariana. ¿Eso cuándo queda?
+
+48:04 - Unidentified Speaker
+Ahorita en la mañana que les pregunté, todavía me dijeron que todavía no lo confirmaban.
+
+48:13 - Unidentified Speaker
+O sea, sí les pregunté.
+
+48:16 - Unidentified Speaker
+¿Cómo están avanzando de rápido?
+
+48:19 - Unidentified Speaker
+O sea, que lo hagan muy rápido.
+
+48:23 - Unidentified Speaker
+¿Parece?
+
+48:24 - Unidentified Speaker
+OK.
+
+48:24 - Unidentified Speaker
+Es genial.
+
+48:25 - Conference Room (p3a3) - Speaker 2
+¿Puedes incluir un JavaScript en cada uno?
+
+48:31 - Unidentified Speaker
+cada página.
+
+48:32 - Unidentified Speaker
+Pero nos encantan, ¿no?
+
+48:34 - Conference Room (p3a3) - Speaker 2
+Nosotros ayudamos a que sea posible.
+
+48:36 - Unidentified Speaker
+No pasa nada.
+
+48:38 - Conference Room (p3a3) - Speaker 2
+Y después hay que empezar a ver, Urgel, lo del Google Shopping.
+
+48:43 - Conference Room (p3a3) - Speaker 1
+Pero ahí tienes que crear un feed, ¿no? Del catálogo. Se lo mandas a Google. Sí. Bueno, mientras. Se lo tienes que mandar todos los días con precio, inventario.
+
+48:55 - Unidentified Speaker
+Ahí tienen que agregar las precios.
+
+48:58 - Conference Room (p3a3) - Speaker 1
+Bueno, esto no importa. Ahorita podemos salir aunque esté ahí el chorizo. Pero... Solo me preocupa una cosa.
+
+49:05 - Conference Room (p3a3) - Speaker 4
+Y sí lo voy a decir.
+
+49:07 - Conference Room (p3a3) - Speaker 3
+No vamos a hacer nada de comunicación. Nadie se entera que tenemos esto. Pero me preocupa mucho Samsung. Porque si metemos lo de Google Shopping y de pura casualidad alguien de Samsung lo busca y le sale. O sea, la primera etapa, o sea, es un fit.
+
+49:24 - Conference Room (p3a3) - Speaker 1
+Nosotros decidimos que él iba a la Samsung.
+
+49:27 - Conference Room (p3a3) - Speaker 3
+Bueno, entonces mañana, ¿a qué hora ponemos la primera sesión para revisar?
+
+49:35 - Conference Room (p3a3) - Speaker 2
+Por la tarde, ¿no?
+
+49:37 - Conference Room (p3a3) - Speaker 1
+Si quieres, lo dejamos a estas, no sé, a las 5, todos los días, de 5 a 6. Va a incluir 8 pruebas como de funcionalidad.
+
+49:57 - Iván López
+5 o 6.
+
+49:58 - Conference Room (p3a3) - Speaker 1
+Pero las pruebas de funcionalidad las vemos más bien con sistemas, ¿no? O sea, lo que le había dicho Fabián es que si era como una especie de hueco para ir a reportarle todo lo que ustedes vayan encontrando todos los días.
+
+50:12 - Conference Room (p3a3) - Speaker 2
+Dijo que sí, pero al final lo que comentó es que lo hiciéramos a través de ella reportándole todas las cosas. Entonces, nuestra intención es hacer corridas diarias de pruebas y reportando lo que queramos, cuidando la severidad. ¿Para qué? Para que focalicemos en lo que realmente es el tope para la detección. Esa es la intención que tiene Cristian. Y tú, oye, ayúdame a estar en estas sesiones. Porque tú traes el conocimiento y puedes destrabar alguna cosa de flujo.
+
+ Ahí, Rafa, para que podamos documentarlo, llevar un control y todo esto, ¿Notion se han liberado las licencias?
+
+50:49 - Iván López
+Ya no supe si se liberaron o no.
+
+50:53 - Conference Room (p3a3) - Speaker 2
+Que las iban a renovar, ¿no?
+
+50:56 - Conference Room (p3a3) - Speaker 3
+O sea, en teoría sí, pero no estaba. Creo que estaba revisando lleno con Pablo. Pero al parecer no estaba. ¿Al parecer no estaba qué?
+
+51:07 - Unidentified Speaker
+Renovando.
+
+51:07 - Unidentified Speaker
+Renovando.
+
+51:07 - Conference Room (p3a3) - Speaker 1
+No estaba. O sea, decían que. ¿No te pueden decir a Multiplica que la renueve y que nos lo cobre? Sí. Es muy sencillo. O sea, o que les asigne, pues, las licencias y nos las cobre y ya está. Yo creo que sí.
+
+51:21 - Iván López
+Yo acabo de activar un trial de 15 días con mi tarjeta para que No tengamos la limitante, entonces de momento esto en 15 días podemos ir así, pero si hay que resolverlo para antes del cobro, pero lo hablamos con multíplicas, como dices. Sí.
+
+52:01 - Unidentified Speaker
+No sé si alguien tenga alguno.
+
+52:03 - Conference Room (p3a3) - Speaker 1
+Eso se puede hacer mensualmente de aquí a que lo hagan aquí, o sea, que se pueda multiplicar los dos meses en lo que esto lo arregla. Espero que sí.
+
+52:14 - Conference Room (p3a3) - Speaker 4
+Es que justo lo que me estás queriendo ahorita este. Mario, es que por alguna razón le está pidiendo desglose de los costos compras. No sé por qué, si ya está adjudicado.
+
+52:27 - Conference Room (p3a3) - Speaker 4
+Entonces, ahorita, saliendo de aquí, le marco.
+
+52:30 - Iván López
+Según yo, no...
+
+52:31 - Conference Room (p3a3) - Speaker 3
+Perdóname, te hacen el cobro mensual, pero como que el contrato, por decirlo así, es anual, con Notion. O sea, lo pagas...
+
+52:40 - Iván López
+Por eso es mensual, ¿eh? ¿Sí? Sí, sí. De hecho, lo que iba a decir, sí. Si se complica mucho eso y es temporal, Rafa, o sea, lo meto yo como horas, o sea, es temporal. O sea, esto va a ser dos, tres meses en lo que se resuelve el pago, no hay problema. ¿Vale? O sea, si Punto Implica no lo resuelve, no hay tema.
+
+53:07 - Jeremy
+Creo que Jeremy quiere preguntar algo. Adelante, Jeremy. Sí, hola. Solo una pregunta. Mencionaban que el equipo de TI básicamente desarrolló el portal con IA. Podríamos concluir nosotros que el equipo de TI tiene un repositorio en donde está construido todo este producto. Podríamos intentar o hacer esfuerzos de nuestra parte para que nos compartan ese repositorio y a lo mejor nosotros con alguna IA, que la IA se meta a consultar ese repositorio Y ver de qué manera lo construyeron ellos.
+
+ Mencionan que nosotros tendríamos que compartirles insumos al equipo para que agilice estas mejoras. ¿Pero no es el repositorio del código fuente, Jeremy?
+
+53:57 - Conference Room (p3a3) - Speaker 4
+Sí, así es.
+
+53:58 - Iván López
+Normalmente, y un poco lo que también intentamos con este prototipo, Rafa, es si nos dan acceso al repositorio, nosotros podemos dar directamente las instrucciones a la IA para que vaya ajustando O los diseños, en lugar de pasar por un intermediario. Pero imagino que eso está como sueño o agiro, que dices tú, ¿no?
+
+54:21 - Conference Room (p3a3) - Speaker 2
+Hoy les hicimos una petición respecto a ver qué tanto nos podíamos meter nosotros a diseñar las cosas directamente. Y quedaron darnos una respuesta mañana. Si quieren, yo me llevo el punto para platicarlo con Mariana, que es quien se lo llevó. La verdad, en el tono en el que estamos con este proyecto, estoy seguro que lo logremos pero pues el no ya lo tenemos.
+
+54:44 - Unidentified Speaker
+Vale.
+
+54:45 - Conference Room (p3a3) - Speaker 1
+Igual yo creo que valdría más la pena que tú le marques directo a Nase si está y se lo plantees y ya, que ella en teoría es la que lo está disque haciendo, no sé.
+
+54:58 - Iván López
+Sí, yo creo que es el equipo que tiene, pero sí, hablo con ella y que nos diga cómo quiere que le entreguemos.
+
+55:06 - Conference Room (p3a3) - Speaker 4
+y cómo te pasamos los cambios. Ajá, o sea, dile, oye, ¿cómo te los pasamos?
+
+55:10 - Conference Room (p3a3) - Speaker 1
+Yo te los puedo poner en directo. O sea, al final, aunque te den, digamos, que te dieran el acceso y lo hicieras ahí directo, pues no es que eso se va a ir directo a producción. O sea, ellos pueden meter un proceso para validarlo. Dile, oye, yo te lo meto, te lo dejo ahí, tú lo validas y ya lo mandas a producción.
+
+55:27 - Iván López
+Sí, es correcto. Vale, pues lo hablamos. Pero habla directamente con ella.
+
+55:30 - Conference Room (p3a3) - Speaker 1
+Porque yo creo que si tú lo hablas a través de Mariana, se va a ser súper... El tema y se lo van a ir a escalar a Aurelio y nunca se va a desamparar. Tal vez si lo hagan directo ustedes entre diseñadores y ahorita debe estar hasta el popete de cosas, igual y dice, ah, pues órale y métanle aquí y ella va dando la liberación de lo que sí y lo que no.
+
+55:51 - Unidentified Speaker
+Por ejemplo, de los diseños que le pedimos estéticos que Maldonado.
+
+55:54 - Conference Room (p3a3) - Speaker 1
+Sí, dile como que, o sea, aunque después sí se lo cambiemos, ahorita tú nada más, o sea, no le digas que vamos a cambiarle toda la estructura del sitio. Como ajustes menores, porque aprecias mucho su artístico diseño tipo Amazon. Está bien, así se lo digo.
+
+56:13 - Iván López
+Ok, de acuerdo, pues listo, nos llevamos eso, déjenme, me coordino con el equipo y mañana hacemos la revisión a las 5.
+
+56:26 - Unidentified Speaker
+Va.
+
+56:28 - Conference Room (p3a3) - Speaker 2
+Ok, yo mando cinta para esta sala mañana.
+
+56:31 - Iván López
+Hay una pregunta más, perdón, con el tema que me comentabas de de Cobani. Cómo? O sea, quién tenemos que vaya a levantar los requerimientos más de historia de usuario? Tenemos alguien del equipo que se suma a la célula para que pueda documentar.
+
+56:50 - Conference Room (p3a3) - Speaker 1
+De qué va a haber miramiento del flujo del flujo?
+
+56:55 - Iván López
+Probablemente sí. El flujo de registro, por ejemplo.
+
+56:57 - Conference Room (p3a3) - Speaker 2
+Para web, dices. Sí, para la web.
+
+57:00 - Iván López
+O sea, ten en cuenta que en el momento en que empecemos a tocar temas del flujo de registro, por ejemplo, hay que hacer el requerimiento un poquito más técnico. O sea, no es tanto un tema de diseño o de usabilidad, es un tema de... Pues necesito que los usuarios, cuando se registren, pasen por este proceso y que, ¿sabes? Como que quizás es un poco más de negocio, digamos.
+
+57:22 - Conference Room (p3a3) - Speaker 2
+Sí, estoy de acuerdo. Sin embargo, eso va... Un poco las cosas. Más bien era el esquema directo con ellos. Digo, de cualquier manera, para que tú estés enterado, me van a mandar más candidatos de Multiplica para volver a hacer el proceso a través de reclutamiento. No te he avisado, pero hace media hora ya tronó el que preví que iba a tronar desde el lunes y ya no se va a quedar. Entonces, yo voy avanzando en eso en paralelo.
+
+ A futuro, para lo que vamos a revisar para la app, lo que es la app, pues, de todas maneras, recuerda que vamos a aterrizar las historias de usuario con el equipo de producto. Con lo que platicamos con Adrián, que es revisar, más bien no revisar, sino rehacer todas las historias de usuario completas. Es más rápido que revisarlas y volverlas a certificar.
+
+58:17 - Conference Room (p3a3) - Speaker 3
+¿Y las de web pudiera ser como levantar como una incidencia atrás de lleno.
+
+58:22 - Conference Room (p3a3) - Speaker 2
+Ahorita, ahorita todo lo que cambiemos, que no sea un cambio de lo que está, o sea, algo que esté funcionando y que lo queramos cambiar, seguramente nos van a pedir manejarlo distinto, pero ahí lo vamos viendo detrás de todo lo que son temas de algo que no está funcionando, pues son incidentes.
+
+58:45 - Iván López
+Ok, de acuerdo. Muy bien, listo, pues. Nos vemos mañana. Hablo con el equipo y ponemos en orden, nos sincronizamos para hacer esta revisión.
+
+59:00 - Conference Room (p3a3) - Speaker 1
+De acuerdo.
+
+59:01 - Unidentified Speaker
+Muchas gracias.
+
+59:03 - Unidentified Speaker
+Gracias. Gracias.

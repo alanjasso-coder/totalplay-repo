@@ -1,0 +1,205 @@
+Sistema de diseño y Sellers
+Tue, Oct 27, 2026
+
+0:00 - Jose Alberto Montoya Santander
+Y pues nada, ayer estuve también trabajando con Jessica con el tema de la página de Sellers. Ahí yo también le hacía el comentario de los colores. Eso, pues la idea era que me lo llevara hoy, pero si no puedo yo apoyarla, pues del menos saco los colores del home y los dejo como publicados en local para que pueda consumirlos. Y otra cosa, tenía algo importante también que comentarte, pero se me está Borrando el cassette.
+
+ ¿Formatos públicos? Sí, con Selma.
+
+0:31 - Iván López
+Ayer después de la sesión me acerqué. Me pidió que nos juntáramos hoy.
+
+0:38 - Jose Alberto Montoya Santander
+Voy a buscar un espacio con ella para platicar acerca de los espacios. Ahí yo no creo que ella me pueda dar bien un tamaño ideal. Ahí yo más bien voy a tratar de ir y si hay algunos ajustes pues los hago en el momento para que queden registrados y le paso un placeholder de todo el home, tanto desktop, tablet y mobile, para que tenga ya registrados los tamaños de todos los tres breakpoints y ya ella pueda mejor tener a la mano las medidas para estar tercerizando información y también igual que tenga a la mano todo eso.
+
+ Y pues listo de mi lado. En lo que andaría, estaría también apoyando a Jessica con el tema de Sellers.
+
+1:30 - Iván López
+Entonces, sí, yo creo que ayuda a Selma y entre los dos establezcan los estándares de formato, ¿vale? Para web y para app. Supongo que en app ya existen. Desde ahí ve si funcionan los mismos para la versión web mobile y de ahí cómo serían las escaleras. De los diferentes formatos, eso creo que es importante que se haya cerrado hoy. Sobre todo de cara a ajustar cualquier cosa en la home y en otros espacios.
+
+ Creo que también merecería la pena se definieran los formatos en cuanto a los componentes que está preparando Yes, porque también es como que están demasiado abiertos todavía, ¿no? El banner de marcas, pues qué tamaño recomendamos y cómo baja a formato O sea, yo creo que todo ese tema de las medidas lo estamos pasando muy por encima y tenemos que, de verdad, establecer un criterio, resolución, tamaño, proporciones, para que al final las adaptaciones de...
+
+ Perdón que te interrumpa.
+
+2:35 - Jessica Tavira
+Y que al menos, por ejemplo, lo que veíamos importante, ¿no? Que tanto la foto de proyecto como la de categoría sí o sí tienen que estar en una... En una resolución 1 a 1 y buscar una medida alta, pero que no nos pegue en el performance, porque al final de cuentas, si usamos estos espacios muy chiquititos, estos espacios mucho, mucho más grandes, ¿no? Y ahí ya se estabiliza una. De los banners, literal, yo estoy buscando reutilizar todo lo que hizo Beto para que no nos rompa ni le pongamos más cosas equipo, como decías, ¿no?
+
+ Entonces, ahí estamos teniendo como esa salvedad y Beto sí se ha sentado conmigo a revisar esa parte de decir, a ver, esto sí viene de acá o no, te estás inventando, ¿no? Para que ya saquemos igual. Entonces, como que ahí sí ha habido mucha, mucha, mucha comunicación, Esteban. Y literal, lo que me he traído de las páginas, este, Beto ya me dio, ya me dijo uno, ayer de ADCellers, creo que fue como la excepción, Otra cosa, se nos hizo fácil en el sentido de un poquito más como de algo que viste del marketplace, porque era lo que veíamos, por ejemplo, no sé, de esa diferencia que tiene Amazon.
+
+ Aunque hay colores de Amazon, la página de Sellers es otra onda. Hasta cómo juega con los colores, no es todo sobre blanco ni cosas así. Pero pues, pero si hemos tenido esa salvedad, no te preocupes. No, no, no. Ya pensamos de que no sería igual. No, no, no, no me preocupo, pero me ocupo.
+
+4:15 - Iván López
+Y si es importante que sigamos en Salinas, que establezcamos. Yo creo que ahí Beto ya si es a la hora de consolidar ese sistema de diseño intermedio que estamos creando. Estos componentes deberían ser el inicio. No, no, no, tipografía, todo eso yo creo que lo puedes ir estandarizando. Que el equipo, que de hecho Jessica pueda ya trabajar con esos elementos, los colores incluso para que en la landing que está preparando ya jale el sistema.
+
+ Pero eso hay que orquestarlo y hay que detenirlo y también lo de los tamaños es crítico para que podamos avanzar. Entonces sigue trabajando en esa línea. Yo creo que cierren hoy, yo creo que sí, es conveniente que ustedes hoy sigan trabajando en tándem porque hay muchos temas que están conectados en cuanto a que Jessica está trabajando elementos que tienen que estar normalizados y tienen que tener medidas concretas.
+
+ Para que el día de hoy, yo creo que el objetivo de los dos, un poco el día de hoy, es que tengamos en la sesión de las cinco ya estos componentes de PLP, Category Page y pages ya estructurados con lo que vimos ayer, con los comentarios que le pasé ayer y normalizados también a nivel disposición, tamaños, cómo tienen que ser las recomendaciones de tamaño y la landing de los sellers, siguiendo también los mismos patrones.
+
+ Va todo súper conectado, entonces está muy bien que lo trabajen en conjunto, que lo cierren en conjunto y que ya hoy podamos cerrar ese capítulo, ¿vale? O sea, seguramente vamos a tener feedback, pero de alguna forma a mí me gustaría que hoy pudiéramos ya con el equipo cerrar ese camino. Porque Jeremy, la realidad es que hoy no creo que puedan completar nada, porque está en puro proceso de análisis del flujo de sellers, con lo cual creo que el objetivo de los semáforos y las cinco es que puedan cerrar esos temas.
+
+ ¿Vale? Entonces me siento con Jessica para verlo.
+
+6:26 - Jessica Tavira
+Que Dios te bendiga, porque sí está interesante y sí creo que se pasa como por donde quisieron, algunas redes de negocio importante. O sea, nadie cuestionó. Ahí se nota mucho lo que decía Alex, no? Fue otro portal que hicieron conía y pero conía cero supervisada. No conía de pues eso que quieras, güey, usa.
+
+6:52 - Iván López
+Chorrizo. Vale, entonces exactamente nosotros tenemos la capa de criterio, vale? Esa es la capa de Y a mi que por eso nos están pagando y van por ahí a capa de criterios para arreglar ahí el desmadrito. Efectivamente, yo creo que es el futuro del diseño.
+
+7:12 - Jose Alberto Montoya Santander
+Como ingeniería inversa, es lo que le decía ayer, ya estamos nosotros arreglando todo lo que hace mal la IA.
+
+7:19 - Unidentified Speaker
+Exactamente.
+
+7:20 - Iván López
+Lo chafa de la IA lo arregla el equipo de diseño. Lamentablemente estamos dándole la vuelta a la tortilla. De mi modo, lo que tenemos que hacer es ponerla a nuestro favor. Pero ya lo haré. Listo, bien. Beto, claridad de tareas, objetivos hoy. Cualquier cosa, me dicen y les comento. ¿Vale? Jeremy, ¿cómo vas tú? Bueno, creo que tienes claridad también de tareas. Pero cuéntanos un poquito cómo va a ser tu día y qué te está mostrando.
+
+
+
+7:51 - Alan Jeremy Jasso Vargas
+Sí, me parece que lo tengo dividido en dos. 1. Todavía algunos pendientes que tengo de Notion, sobre todo en lo de direcciones. Ayer me faltó subir al white frame, pero ya ahorita, al inicio del día, subí un white frame sobre la propuesta de incluirlo del PIN, ¿No? En el proceso de, del registro de un cliente nuevo, en el punto donde se solicita la dirección. Eso ya lo subí en Notion. Ayer también vi que me subiste algunos comentarios que tienen que ver con el checkout.
+
+ Y tenía que ver mucho con validar con negocio sobre las reglas de la tarjeta de pago. Entonces creo que eso podríamos validarlo en la sesión de las 5 en conjunto con el equipo de Total Play. Entonces tengo eso de Notion y por el otro lado, pues lo de Sellers. Creo que mi enfoque hasta que no platiquen qué onda con la, pues la actualización del diagrama de flujo, la demo, es yo revisar Miracle. Ahí lo que entendí es, vamos a ver cómo está resolviendo Miracle, toda la parte del registro de Sellers, para pues no hacer, no replicar, bueno, no inventar el hilo negro, ¿No?
+
+ Que muy bien mencionaba Chris, Cristina. Entonces me hizo mucha lógica lo que platicaron ayer, ya al final. Entonces me llevo eso y pues estaría avanzando con ver qué onda con Miracle. Entiendo que pues lo que está actualmente en Dev, pues no nos va a servir de mucho porque no están resueltas todas estas casos. Y pues eso estaría haciendo este día.
+
+9:49 - Iván López
+Creo que es importante, Jeremy, que hagas un poco de research con IA, con nuestra amiga Laia, y la documentación de Miracle para identificar estos tres elementos que hablábamos ayer de usuario, creador y comercio. ¿Cómo se relacionan? ¿Quién tiene qué datos? Que siento que los han metido todos en una coctelera, han hecho así, y venga, vámonos, todos juntitos, ¿vale? Pero la realidad es que son temas que nosotros tenemos que aclarar muy bien.
+
+ Persigue a Cristina para que te dé esa información. Se comprometió que hoy nos iba a dar un poquito un resumen de estos elementos, según ella los veía, pero creo que probablemente lo que tú puedas investigar con IA y Miracle te va a dar mucha más información y lo único que podemos hacer es validarlo con Cris. Y en paralelo a eso, o adicional a eso, mejor dicho, ya que tengas ese entendimiento, ya creo que podemos establecer las grandes...
+
+ La visión general del flujo. Es decir, a ver, entonces, ¿quién será de alta? ¿El usuario? O sea, ¿quién crea la cuenta? El usuario, ¿no? Ok. ¿Y el usuario qué puede crear? O sea, ¿puede crear acreedores? ¿O el usuario se convierte en acreedor? Y entonces, creo el comercio necesito crear un acreedor por comercio o son un acreedor y múltiples comercios y entonces cómo se divide la etapa o cómo es el proceso de seguimiento del alta de acreedor o de comercio y cómo y cómo puedo hacer varios al mismo tiempo o sea creo que hay que hacerse muchas preguntas con respecto a esto para entender cómo vamos a enfocar el flujo entonces bueno pues yo creo que enfócalo por ahí hoy a ver si consigues al menos tener esa visión de alto nivel y de esas steps que te estaba compartiendo Odilia, que Odilia también creo que no se ha parado de analizar justamente esto, pues de nuevo preguntémonos si ese flujo ¿a qué pertenece?
+
+ ¿Es del alta comercio? ¿Es el alta creador? ¿Son dos flujos en uno? Creo que esa parte no está resuelta y creo que ese sería tu primer objetivo de hoy. Conseguir entender eso y tener la claridad de eso para ya poder empezar a pintar diferentes etapas del flujo.
+
+12:06 - Alan Jeremy Jasso Vargas
+Sí. Ok. Solo tengo una duda. Entonces, por un lado tenemos, tenemos Miracle que nos ayuda a, pues al registro de Sellers y un poquito a el contacto que tiene que ver con los productos de los Sellers. Al revés. Al otro lado.
+
+12:23 - Iván López
+Justo al revés. O sea, Miracle es es la plataforma de gestión de las tiendas y productos y precios y ofertas que tienen los sales. Es como el hito final. Ya que consigo darte de alta y cumples todo y tienes el comercio y todo, entonces ahora ya entras en Miracle y configuras tu tienda y tus productos y todo. Eso es como... Imagínate que Miracle es un mega Shopify.
+
+12:51 - Unidentified Speaker
+Ajá.
+
+12:52 - Iván López
+¿Vale? Entonces, ellos entran ahí se les ponen los productos ahí y ya los pueden vender en una repositoria total.
+
+13:00 - Alan Jeremy Jasso Vargas
+Ok, pero entonces existe otro producto que se llama, bueno, que es Salesforce, ¿no?
+
+13:05 - Iván López
+Salesforce no tiene nada que ver en todo esto todavía. Salesforce, por lo que yo entendí a Cristina o a Odilia, Salesforce se supone que sería, Salesforce podría tener dos misiones. Salesforce es lo que construye el front, es decir, Miracle se conecta con Salesforce y Salesforce Commerce es lo que vemos en totalplayshop.net Es como el que genera todo el proceso de... Déjame que lo diga, tiene un nombre.
+
+ Después de seis años en e-commerce se me ha dado el nombre. Tiene todo el procesado de la orden y de los pedidos y sucede en Salesforce y todo eso también con el tema de pago. Lo gestiona Salesforce, ¿vale? Digamos que Miracle no está tan metido en el tema de pago. Entonces esa parte es la que consigue llevarlo de Miracle a la web y a la aplicación. Y luego hay otra parte de Salesforce que yo tenía en duda si están utilizando o no, que es la parte del CRM.
+
+ Pero por lo que yo entendí ayer, esa parte no la están utilizando y la señorita IA está haciendo un CRM como bien le apetece y entendiendo los procesos que quiere entender. Entonces, esa otra parte que veíamos ayer, ¿te acuerdas que te mostramos que el flujo de onboarding del seller... Ajá.
+
+14:23 - Unidentified Speaker
+Exactamente.
+
+14:24 - Iván López
+Ese CRM, lo ideal hubiera sido que fuera Salesforce, pero no existe Salesforce ahí. Y lo están haciendo, pues... By Aurelio.
+
+14:37 - Unidentified Speaker
+Made by Aurelio.
+
+14:39 - Unidentified Speaker
+Aurelia.
+
+14:39 - Iván López
+Aurelia. Aurel y A, a partir de ahora. ¿Vale?
+
+14:45 - Jessica Tavira
+Pasado y lanzar. Yo me pregunto si yo quiero poner Ivanna en el sistema de diseño. Ivannia.
+
+14:52 - Iván López
+Ivannia, andame.
+
+14:53 - Iván López
+Ivannia, Ivannia. Pero sí, ese sería el otro sistema que están construyendo y ese es el que te haría la demo. ¿Te acuerdas que ayer hablábamos de una demo? Lo que te van a hacer es una demo del CRM y del proceso del seller que tú vas a construir.
+
+15:12 - Alan Jeremy Jasso Vargas
+Sí, porque hay dos ventajas.
+
+15:15 - Unidentified Speaker
+Ok.
+
+15:15 - Iván López
+Así que, pues sí, yo creo que te tienes que llevar hoy muchas dudas e intentar aclarar este tema de relaciones y el proceso a qué implica. Yo creo que también, de verdad me parece que tenemos que plantearnos seriamente quitar partes del proceso, como el que comentábamos ayer con Odilia, el tema de carga y catálogo. Es como, bueno, pues si tienes nuevos efectos, ¿para qué te vas a meter dentro del proceso a que los Excel es lo único que haces de tener y generar fricción.
+
+ Entonces, me da igual que sea opcional. Es que no lo necesito. O sea, no es necesario en el proceso.
+
+15:53 - Alan Jeremy Jasso Vargas
+Eso es justo lo que tenemos que plantear.
+
+15:56 - Unidentified Speaker
+Vale.
+
+15:56 - Alan Jeremy Jasso Vargas
+Sí. Ok, pues nada.
+
+15:58 - Unidentified Speaker
+Foco en eso.
+
+15:59 - Iván López
+Y a ver, yo creo que no es necesario que presentes nada hoy. No creo que tengas nada. O a lo mejor validar. Lo que sí podríamos hacer hoy es intentar validar esta visión alto nivel de usuario a creador comercio y cómo te lo imaginas para que Cristina nos dé lo que hay. Pero solamente eso, eh. No creo que haga falta por ahora nada más.
+
+16:22 - Alan Jeremy Jasso Vargas
+Solo úsalo como checkpoint. Ok. La semana pasada me compartió el número de Cristina. Veo que la comunicación es mucho por WhatsApp. Entonces le voy a estar escribiendo. Nada más para... Espero que lo tome bien.
+
+16:36 - Jessica Tavira
+Sí. No, de hecho, ¿Cómo es esto? De hecho, ella sí te dice, dice, la neta, mi correo es más difícil que los respondas. Se me va ahí guardando, guardando, guardando.
+
+16:50 - Iván López
+Y si es algo que quiere, mándame un WhatsApp. Sí. Listo, pues, listo, Tim. Suerte con el día, suerte con los mocos. Y que les vaya bien. Bonito, que veo que esta tallera está mocosa.
+
+17:06 - Jessica Tavira
+la tota de piella cacharse y moco ajeno. Ahí vieron ese ajeno.
+
+17:11 - Iván López
+No, no, no. Jeremy lo debió agarrar en otro lugar. No puede ser. Yo creo que el jueves sí le afectó.
+
+17:20 - Jessica Tavira
+Yo me salvé entonces.
+
+17:22 - Iván López
+Entonces, ¿qué te digo?
+
+17:23 - Jessica Tavira
+Si los españoles nos conquistaron, que sus bichos no conquisten a los nuestros.
+
+17:29 - Iván López
+Ay, bueno, ahí valió ya. Devuélvanos el oro, devuélvanos el oro. Oro, ya, ya, ya.
+
+17:35 - Jessica Tavira
+No, está bien si me doro, o sea, te estoy diciendo que tus bichos ya conquistaron al bicho mexicano, pues.
+
+17:42 - Iván López
+No, mis bichos, ya, ya, los bichos, habla con los, habla con los chinos, ellos sí traen bichos.
+
+17:49 - Jessica Tavira
+Están muy cañones, sí, sí, sí.
+
+17:51 - Iván López
+Los españoles ya están, ya no traen bichos, ya, que se llevan. Van y llevan, pero bueno. Bueno, pues nada, listo, suerte hoy y cualquier cosa me comentan, por Hagan efecto wow esta tarde con la landing.
+
+18:12 - Jessica Tavira
+Hay altas expectativas. Ahí te lo dejo.
+
+18:20 - Iván López
+Tú veas lo que haces con este Obviamente no, Iván.
+
+18:31 - Jessica Tavira
+Obviamente no.
+
+18:32 - Iván López
+Bueno, pues que vaya bien.
+
+18:35 - Jessica Tavira
+Mucha suerte, Titi.
+
+18:36 - Iván López
+Cuídense. Buen día. Adiós. Vale. Bye bye.
+
+18:40 - Unidentified Speaker
+Bye.

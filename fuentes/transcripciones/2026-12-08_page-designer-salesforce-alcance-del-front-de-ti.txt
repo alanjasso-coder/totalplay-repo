@@ -1,0 +1,431 @@
+Page Designer - Salesforce | Alcance del front de TI
+Tue, Dec 8, 2026
+
+0:00 - Alan Jeremy Jasso Vargas
+¿Ya nos conseguiste una tarjeta? No, su bien.
+
+0:08 - Jessica Tavira
+Ni siquiera sé dónde comprarla.
+
+0:13 - Alan Jeremy Jasso Vargas
+¿Te lo viste implementar en aquel otro chico de trabajo?
+
+0:24 - Alan Jeremy Jasso Vargas
+Está ocupado Creo que ya está.
+
+0:36 - Unidentified Speaker
+Déjamelo adentro.
+
+0:40 - Unidentified Speaker
+Hola David, buenas tardes.
+
+0:48 - Alan Jeremy Jasso Vargas
+Hola, ¿qué tal? ¿Cómo estás?
+
+0:58 - Adair González
+Bien, bien, bien. ¿Qué tal todo?
+
+1:02 - Alan Jeremy Jasso Vargas
+Bueno, estoy un poco enfermo.
+
+1:05 - Adair González
+Sí, ahorita creo que hay bastante gente que está.
+
+1:11 - Unidentified Speaker
+Sí.
+
+1:12 - Unidentified Speaker
+Oye.
+
+1:13 - Alan Jeremy Jasso Vargas
+Abuela, nadie se va a integrar.
+
+1:17 - Alan Jeremy Jasso Vargas
+Sí. No sé si de tu lado Abrir.
+
+1:25 - Adair González
+Ah, ok. A ver de dónde. Pregunta.
+
+1:27 - Alan Jeremy Jasso Vargas
+Sí.
+
+2:03 - Unidentified Speaker
+Hola, ¿se va a sumar Jorge?
+
+2:27 - Alan Jeremy Jasso Vargas
+De nuestro lado, no. Le pregunté a Adair si Adriana nos va a acompañar. Si no, pues comenzamos. De nuestro lado está Jessica, y creo que Beto no se va a poder sumar. Ah, ok.
+
+2:43 - Unidentified Speaker
+Va.
+
+2:44 - Nallely
+Adair, ¿sí se suma Adriana o tú puedes solito?
+
+2:48 - Adair González
+Sí, me acaba de confirmar Adriana que no, no va a poder subir. No pasa nada. De nuestro lado. Va, gracias.
+
+2:58 - Nallely
+Pues, no sé si ya se conocían.
+
+3:02 - Unidentified Speaker
+No.
+
+3:02 - Adair González
+No, la verdad aún no. Súper.
+
+3:05 - Nallely
+Pues, Adair se presenta a Jessica y a Jeremy. Ellos son justamente los que nos están ayudando a diseñar como algunos aportes de web. Y, pues, les presento a Adair, él es quien lleva en la parte de TI. Varias cosas de sistemas, pero específicamente justo él es quien me se ha ayudado a hacer los nuevos componentes en Salesforce. Pero bueno, ubica muchísimo más seguramente de lo que yo les estoy diciendo.
+
+ Adair, no sé si te dio contexto Adriana de la sesión.
+
+3:46 - Adair González
+Solamente me comentó que querían revisar este Bueno, me dijo que el PLP y cómo funcionaban algunos Face Designers, pero no mucho más, la verdad. Ah, ok.
+
+3:59 - Nallely
+Pues mira, si quieres te dejo con Alan. Él tenía algunas dudas y ya te va a especificar como cuáles son sus dos puntuales.
+
+4:09 - Alan Jeremy Jasso Vargas
+Ok, ok. Gracias. Sí, gracias Naye. Pues sí, como bien mencionaba Naye, somos el equipo de diseño de producto. Pues somos una célula que está encargada de mejorar, optimizar la experiencia de usuario dentro de Total Play Shop. También me acompaña mi compañera Jessica, que posiblemente traiga también algunas preguntas. ¿Vale, Adair? Muy bien. Y la sesión pasada con Aye, pues justo nos estaba mostrando cómo ella configura, digamos, todo lo visual, dentro de el Marketplace de Total Play Shop, vale.
+
+ Nos estaba mostrando pues Page Designer, que es dentro de Salesforce. Pero alguna de las preguntas que, pues le estábamos haciendo a Naye, iban enfocadas a cómo ustedes técnicos configuraban las medidas de algunos banners, no. Y cómo nosotros podemos comprender esas, tal vez, llamarlo restricciones para en el diseño que nosotros estamos proponiendo. ¿Por qué necesitamos descubrir esto? Porque, por ejemplo, en las propuestas de los banners de las imágenes que aparecen en el CLP, en un primer momento nos compartieron un manual donde nos platicaban algunas medidas.
+
+ Nosotros nos acoplamos a esas medidas nada más que ya no hacían ese match entre producción y el manual. Entonces, pues ahí lo que hicimos fue hacer algunos ajustes que nadie nos los compartió, me parece. Y pues bajamos las dimensiones de las imágenes. Pero pues no nada más nos dedicamos a la parte de los banners, sino también creamos componentes, es decir, los botones, el sidebar, ¿no? Entonces nosotros quisiéramos entender cómo, cómo sucede la construcción del front, ¿no?
+
+ ¿Qué ajustes tú haces dentro de Salesforce para nosotros tomarlos en cuenta en el diseño? Y justamente no existan estas fricciones, ¿no? Y a lo mejor alineándonos, alineando la visión, ¿no? Entre nosotros, lo que estamos construyendo en el diseño y lo que se puede lograr, ¿no? Y Salesforce. No sé si me entendí por ahí.
+
+6:42 - Unidentified Speaker
+A ver.
+
+6:43 - Adair González
+Sí, muy bien. Sí, sí, de hecho, sí se entiende. Perfectamente. Ok. Entonces.
+
+6:50 - Alan Jeremy Jasso Vargas
+Sí. Puesto sería eso, que nos platicaras, por ejemplo, la petición que te hizo Naye sobre ajustar las medidas de los, de los banners.
+
+7:02 - Adair González
+Este, bueno, con respecto a mí, En realidad nosotros de acá del lado, digamos, técnico, no tenemos realmente unas medidas que se configuren como tal. De hecho, si ustedes, supongo que están familiarizados ya con esta ventana de PCC.
+
+7:23 - Alan Jeremy Jasso Vargas
+Solo nos los mostró Naye.
+
+7:26 - Adair González
+Naye, me comenta Adriana que creo que sí está en la sala Al final si va a subir.
+
+7:38 - Nallely
+Le mando el link de nuevo si quieres por chat y a ver si te aparece.
+
+7:48 - Adair González
+Sí. Ok, va. Perfecto. Bueno. Bueno, esta sección de Business Manager de Salesforce es el que se diseña. Aquí hay varios tipos. Además de, no sé exactamente qué tanto configuren ustedes, porque yo sé que nadie sí le mueve a varios tipos de Face Designer.
+
+8:12 - Alan Jeremy Jasso Vargas
+Nosotros no tenemos acceso a eso. ¿No tienen acceso? No. Ok.
+
+8:16 - Nallely
+No, justo ellos, o sea, yo lo configuro, por eso les lo enseñaba, pero ellos hacen la solicitud de los cambios.
+
+8:25 - Adair González
+No adentro de ahí, sino de cómo quieren que se vea en web. Ok, ok. A ver, con respecto a lo que preguntaban, entonces vamos a poner un ejemplo con una categoría. Tenemos, a ver esta tecnología. Aquí tenemos los componentes, que es lo que al final se va a renderizar tanto en la app como en la web. Esta es una estructura que nosotros definimos. Aquí en el preview, realmente no se ve como tan, todos los componentes, pero solamente es como una ayuda visual.
+
+ Lo que realmente importa es la configuración de cada uno. Tenemos diferentes tipos. Esto ya lo hace Naye, pero la parte en donde configuran las imágenes es justo acá. Acá ellos, bueno, Naye o el equipo lo suben y simplemente lo seleccionan y lo guardan. Y hasta ahí termina ya la configuración. Realmente las medidas, no hay una medida específica de momento. Hay algunas recomendaciones basadas en cómo vamos viendo que se, que se pinta en la, en la app y en la web.
+
+ En la app móvil me parece definidos, que pero sí porque tienen no unos importa qué tan grande sea la imagen, pues ellos la ajustan para que se vea pequeña en los celulares. Pero cuando hablamos de la web, ahí sí ya empieza a importar un poco, que es por eso que hasta ahora empiezan a surgir todos estos temas de qué medidas usar. Como ellos solo configuran un banner, este banner pues tiene que adaptarse.
+
+ Tenemos ya la imagen web y pues es la que se muestra acá. Realmente no hay como una medida específica, a menos de que ahorita alguien nos diga lo contrario, pero el alcance técnico del Page Designer es simplemente publicar la imagen. Y no importa, no hay restricción de tamaño. O sea, pueden subir una que sea alargada, una que sea quizá en modo vertical, que hay algunas, una cuadrada. Y realmente quien se encarga de pintarlo, pues es el front, ya sea la versión web o móvil.
+
+ No sé qué otra cosa explicar o. Si tengan.
+
+11:10 - Alan Jeremy Jasso Vargas
+Yo sé que platicas sobre el front. En cuanto al front, tú le dices al sistema qué medidas tiene esto o todo proviene desde Salesforce, desde Page Designer. ¿Cómo es que se comunica? Y el front de Total Play Shop.
+
+11:34 - Adair González
+Bueno, ellos utilizan servicios. Estos servicios, bueno, esto ya es bastante técnico, pero ellos consumen un servicio. A ver lo muestro por acá. Solo como una manera ilustrativa. Tanto el app como el front web utilizan este servicio, que es el que nosotros les proveemos, en donde les devolvemos la imagen como tal. Acá, este, Esto que configura Naye en el Page Designer. Esta imagen se transforma en una URL que nosotros servimos hacia la, hacia las aplicaciones.
+
+ Si abrimos estos links. Ah, bueno, esto es porque tiene, tiene restricción. Pero esto es básicamente lo mismo que configura Naye en el Page Designer. No seteamos medidas ni nada. O sea, la imagen como venga de origen, Esa es lo que, lo que reciben los fronts y es al final lo que, lo que pintan.
+
+12:55 - Alan Jeremy Jasso Vargas
+Ok. Ok, pero dentro del código tú no, no, no configuras los tamaños ¿Cierto? No. Son dinámicos porque provienen desde Salesforce. Así es, sí.
+
+13:08 - Adair González
+Todo eso del dinamismo, el responsive, todo eso ya se a encargar a la, los clones.
+
+13:16 - Unidentified Speaker
+Ok.
+
+13:16 - Adair González
+Por ejemplo, acá vemos que ya sí se hace un resize y todo, pero la imagen origen sigue siendo la que reciben ellos en, en el servicio, tal cual se configura en el Face Designer. Ok. Voy a mostrar otra. Por ejemplo, ellos. Estarían recibiendo esta imagen. Ellos me refiero a los fronts. Reciben esto. Esa es la imagen que les está llegando. Y las medidas dependen 100% de lo que, de lo que se configure, vaya.
+
+ Ahora este, esta imagen la vemos, estas medidas que se ven acá en la esquina. Y ya pues los fronts se encargan como de acoplarlo lo mejor que se puede al al modo responsive. Pero nosotros, desde el servicio, no servimos diferentes medidas, ni transformamos la imagen a algún formato, ni damos varias opciones de mobile, desktop y nada de eso. O sea, simplemente lo que se configure acá, eso es lo que mandamos en el servicio y lo que reciben los fronts.
+
+
+
+14:34 - Alan Jeremy Jasso Vargas
+Ok, ok. Oye, eso en cuanto a la parte de las imágenes ¿No? Pero sabemos que la interfaz de usuario se también implican componentes, componentes como botones, como el sidebar, los filtros. ¿Eso también es configurable dentro de Salesforce o eso ya depende del front de Total Play Shop? ¿Ya es como individual?
+
+14:58 - Adair González
+Eso depende en gran medida del front, o sea del UX que tengan las, las la AppMobile o el sitio web. Lo que se puede configurar desde el Page Designer. Bueno, al inicio, no sé si recuerdas que yo decía que había muchos tipos de Page Designer que nadie ya conocía. Sí. Este, esto, pues esto lo ve nadie y todo, pero a grandes rasgos tenemos un Page Designer para el Home. Tenemos un Page Designer para las categorías.
+
+ Y bueno, son principalmente los que, los que más se usan. Dependiendo del tipo, como es el que mostraba yo hace rato de tecnología, que es un Face Designer de tipo categoría. Dentro de acá existen ciertos componentes. Estos componentes. Estos componentes son estos de acá. Banners de categoría. Tenemos banners de tienda, banners normales, categorías y carruseles de recomendaciones de productos. Todos estos se puede.
+
+ Bueno, nadie, el equipo de negocio los configura individualmente y de manera personalizada, no son estática. Ella puede arrastrar, acomodar en el orden que desee. Y al final, a través del servicio devolvemos el orden exacto que se configure acá, pero únicamente los componentes. Por ejemplo, este carrusel de tarjetas de última tecnología en la web se ve así. El dinamismo que tiene de darle un carruselito, las flechitas, todo esto realmente no se configura de acá.
+
+ Acá solamente estamos configurando, digamos, los bloques. Tenemos el bloque de celular donde se le da la imagen, títulos y lo importante para nosotros a nivel servicio es esta URL de redirección. Esto tiene un formato que nadie ya conoce. Dependiendo del tipo. Y aquí se configura, por ejemplo, la categoría a la que debería redirigir, Pero todo esto nosotros en el servicio le devolvemos la imagen que se configure, estos textos y a través de esta URL de redirección, el front ya sabe a dónde debe mandar el click.
+
+ Por ejemplo, acá si yo le doy click a telefonía, entramos a esta subcategoría que configuraron acá, porque así se configuró en la redirección. Sí se controla desde acá, pero si lo queremos ver a modo diseño, el diseño realmente depende 100% de los frontends. Lo único que se hace acá es la imagen y el lugar hacia donde se redirige. Es lo único que se configura en este lado y que en el servicio se sirve.
+
+ Ya por atrás, si ellos quieren mover el header o el logo o algo así, esto ya depende de un UX que tiene trabajarse desde, desde el equipo de front o desde el proyecto front. Ok.
+
+18:22 - Alan Jeremy Jasso Vargas
+Ok, ok. A mí me queda mucho más claro. Creo que yo personalmente estaba malentendiendo un poquito como el workflow, ¿no? Pensaba que toda la configuración se hacía de, desde Page Designer, desde Salesforce. Pero pues existen como estas dependencias, ¿no? En cuanto a la configuración. Así es. Como los slots. Eso proviene desde Page Designer y todo fuera de los slots, pues es el front, si se adecua de acuerdo al diseño que les están compartiendo desde UX.
+
+ Así es. Sí, sí.
+
+19:02 - Adair González
+Básicamente nosotros desde acá, voy a poner este ejemplo con una tienda, Esa es la tienda de Telmo. Las tiendas, nosotros, bueno, en este proyecto se les conoce comúnmente como PLPs de tienda. Ellos sí tienen esta configuración de tienda. ¿Y qué pueden configurarle? Pueden configurarle banners. Pueden configurarle sus categorías de manera estática. O sea, me refiero a que ellos dicen quiero que se acomode primero Motorola, quiero que se acomode después Honor, Samsung.
+
+ Bueno, y nada qué más categoría selecciona quieren acomodar. Tienen también carruseles de productos que nosotros le llamamos Product Filters, pero es un simple carrusel de productos. Al final esto pasa lo mismo que con las categorías. Se sirve a través de un servicio. Y al final el front es el que En la app, por ejemplo, sí se sigue un orden parecido a lo que se configura acá. Primero banners y luego categorías.
+
+ Si ustedes entran en la app móvil a ver la tienda de Telmog, van a ver que arriba aparece el banner y después categorías. Pero en la web, a pesar de que tiene la misma configuración, acá ya están acomodando lo diferente. Allá tienen estas categorías que son las que se configuraron acá, que es Motorola, Honor, Samsung. Ellos los están en el web. Acomodando arriba. Todas estas que son las que se configuraron acá.
+
+ Hasta accesorios celulares se están mostrando aquí. Y luego acomodan los banners, ya luego acomodan los carruseles de producto que les decía que se configuran acá abajo. O sea, aquí vemos ya una ligera diferencia entre lo que se configura y lo que realmente se está pintando en el front. Por detrás en el servicio. Ellos nada más están recibiendo en esta tienda. Tienes banners, tienes categorías y tienes productos.
+
+ Yo te los entrego en el orden que nadie configuró acá. En este exacto orden te los devuelvo y ya como tú lo acomodes en el Chrome, pues bueno, ya depende de cómo te lo pida UX.
+
+21:32 - Alan Jeremy Jasso Vargas
+Ok. Ok, ok. ¿Tú atiendes estas peticiones de IBEX? No, no.
+
+21:38 - Adair González
+Bueno, anteriormente sí, pero ahorita como estoy, me movieron a otras asignaciones. O sea, tengo el contexto y todo. No hay problema si pudiera tomar algunas, pero ahorita, ahorita, ahorita no las estoy tomando. Sí.
+
+21:57 - Alan Jeremy Jasso Vargas
+Oye, en tu experiencia tomando estas peticiones, a lo mejor algunos ajustes o a lo mejor adecuándote al diseño que UX te proponía en ese entonces. ¿Qué recomendaciones a nosotros nos darías para pues tomarlas en cuenta en este, en este, en este, en este diseño que nosotros estamos proponiendo? ¿Se te ocurre a lo mejor basarnos en algunas reglas ¿No? Que nos compartas alguna documentación para que todo lo que nosotros estemos ideando en el diseño en Figma, pues simplemente pues tal cual ¿No?
+
+ Porque del lado de nosotros pues ya existen algunos vistos buenos en cuanto al negocio ¿No? Y pues no sé que tú nos podrías recomendar Sí.
+
+22:58 - Adair González
+A nivel diseño, yo creo que no hay ningún problema. O sea, el equipo que está trabajando en la web, tanto en la app como en la web móvil, pues es capaz de realizar cualquier diseño. Pero lo que realmente es considerado importante y el consejo que sí daría es considerar mucho lo que ya existe en la app, en la app móvil, en el marketplace de la app. Al final del día, estos servicios, a pesar de que es un sitio nuevo, está esta tienda web.
+
+ Por detrás utiliza exactamente los mismos servicios que usa la app, que ya tiene pues algunos años funcionando. Todo lo que existe en la app es algo que se puede implementar de manera rápida. Por ejemplo, si ahorita nos dicen. Eso pasó apenas de hecho, que en los carros de categorías querían implementar unos banners de tiendas. Entonces fue más rápido porque como esos banners de tiendas ya existían en el home, lo único que se hizo es a nivel pre-designer incluirlos.
+
+ Y como ya se conoce ese proceso, pues no fue mucho trabajo hacerlo. Nos tomó poco tiempo, le tomó poco tiempo a equipo. Porque pues ya existía, a lo mejor no en esta sección, pero sí en otra sección de la app. Entonces fue sencillo. Hay mucho requerimiento que nos está llegando a nivel UX, a nivel web, que no existe o no existía para nada. Y no es que no se pueda hacer, pero pues obviamente toma mucho más tiempo.
+
+ Y hay funcionamiento que a veces no existe todavía, pero que no está tan complicado de hacer. Por ejemplo, estos de acá son subcategorías, son mosaicos de subcategorías, les decimos nosotros, que básicamente fue una categoría principal mostrar de manera dinámica las categorías debajo de. O sea, todo esto no existía de esta forma o no existe de esta forma en la app móvil, pero se parece bastante a la navegación.
+
+ Que tenemos actual de tenemos una subcategoría y luego tenemos las subcategorías. Entonces no fue tan complicado de hacer, pero hay otros requerimientos que ya están mucho más complejos y que no existen ni en la app ni acá. Y sí se dificulta un poco porque como son los mismos servicios a nivel construcción de código, pues nosotros tenemos que validar doble, digamos, que validar y no afectar a lo que ya existe en la app móvil, pero que pues se adecue al nuevo requerimiento.
+
+ Es, digamos que el único, la única recomendación que yo puedo dar es validar, navegar en la app móvil, explorarla bien. ¿Qué cosas ya existen? ¿Qué cosas se hacen a día de hoy? ¿Cómo se hacen? Por ejemplo, el buscador, ¿no? Es algo. Ahorita, si ustedes buscan algo, El buscador no solo devuelve productos, también devuelve tiendas que contienen esos productos. O sea, es ese tipo de comportamientos en la app que existen y acá se replicaron, digamos, de forma idéntica.
+
+ Pero al inicio, si se quieren incluir otras cosas, por ejemplo, que también te dé categorías, pues eso no existe. Y a pesar de que a nivel UX es atractivo, puede ser atractivo, pues como no existe, toma más tiempo porque es un requerimiento nuevo que se tiene que, se tiene que realizar y tenemos que validar que no afecte en tiempo, o sea, en performance del servicio a la app. Esa es como la parte difícil, pero de ahí en fuera no es un impedimento para solicitar nuevas cosas, simplemente pues la, la forma más, más sencilla también es, es saber que explorar y ver qué cosas existen ya que pudieran reutilizarse.
+
+ No sé, algo así se me ocurre. Ok. Como consejo.
+
+27:17 - Alan Jeremy Jasso Vargas
+Ok, ok.
+
+27:18 - Alan Jeremy Jasso Vargas
+¿Y crees que este, si implementamos tu consejo, también ayudaría a optimizar? Porque también lo que nos estamos dando cuenta es que en el flujo existen tiempos de carga de algunas páginas. Pues el tiempo de carga es bastante alto, Entonces si, si nosotros tomamos en cuenta tu recomendación, ¿Crees que también eso ayudaría que los tiempos de carga de las páginas puedan bajar? ¿O no tienen que ver una cosa y otra?
+
+
+
+27:54 - Adair González
+Pues si van de la mano. Sí, pero es que depende mucho de qué servicio hablemos. Por ejemplo, en el buscador, Aquí sí, sí se realizan bastantes validaciones por atrás, digamos, en el código. Pero. O sea, no, no quiere decir que a lo mejor por no meter algo nuevo, eso haga que vaya más rápido. O sea, sí hay bastante trabajo de nuestro lado también para optimizar ciertas cosas, Pero obviamente pues si hay un servicio, se me hace complicado explicarlo así porque en mi cabeza yo sé qué servicio pinta cada cosa, pero a lo mejor para ustedes esto es el home nada más, pero por detrás no es solo el home, hay varios servicios.
+
+ Por ejemplo, esto. Estas categorías que se ven aquí en el header son un servicio. El sistema de geolocalización es otro servicio. A estas, aunque no se vean. Bueno, creo que no se llaman así de inmediato, pero es otro servicio. O sea, son varios servicios. Entonces, a lo mejor al navegar, cuando entran a algún lado, sí pueden notar que hay lentitud, pero es porque en realidad son varios servicios los que conviven con.
+
+ Acá, por ejemplo, tenemos este servicio, este servicio que son las categorías hermanas. Estas subcategorías, junto con los resultados de carruseles es un servicio que está junto y los filtros junto con los resultados de productos son otro servicio. Entonces como que se me hace complicado decir que si van a bajar o que no van a bajar, porque son varios servicios los que se utilizan, aunque de cara al cliente o de cara al usuario final sea solo una vista completa.
+
+
+
+29:58 - Alan Jeremy Jasso Vargas
+Sí, claro.
+
+29:59 - Adair González
+En mi parte creo que son todas las preguntas. ¿Yes, Beto? ¿Tienen alguna otra?
+
+30:07 - Jose Alberto Montoya Santander
+No, Jeremy, a mí también ya me quedó un poco más claro.
+
+30:12 - Jose Alberto Montoya Santander
+Y no, de momento, no.
+
+30:14 - Alan Jeremy Jasso Vargas
+OK. Jessica, ¿tienes alguna otra pregunta?
+
+30:17 - Jessica Tavira
+No, ninguna. Es que aquí ya fuimos y abordaste y resolvimos las que teníamos por ahí.
+
+30:24 - Alan Jeremy Jasso Vargas
+Entonces, reconozco que estamos checos en adelante. Gracias. Sí, justo. También nos platicaban un poquito sobre la implementación que ustedes hacen con inteligencia artificial. ¿no? Recuerdo que Adriana o quien nos platicaba que para agilizar el proceso de los cambios, alguien del equipo integraba a Día para, pues, hacer los cambios. Así, honestamente, yo lo entendí. Entonces, para entender un poquito y a lo mejor sumar esfuerzos en nuestro proceso de diseño, muchas veces ocupamos agentes de ella para.
+
+ Entonces, no sé si tú también implementas ese tipo de mecanismos para agilizar tu proceso de desarrollo.
+
+31:16 - Adair González
+Sí, sí, sí, sí. Les muestro si quieren un ejemplo. Estoy buscando el Figma que tenemos ahorita de. Ahí creo que ya lo pegué. ¿Qué es eso? Bueno, gracias. ¡Muchas gracias!
+
+32:40 - Unidentified Speaker
+Si es Figma lo que usan ¿Verdad?
+
+32:50 - Unidentified Speaker
+Si, si.
+
+32:54 - Alan Jeremy Jasso Vargas
+Si tu agente supongo que consulta los componentes de Figma y tal vez lanza las actualizaciones directas al front?
+
+33:13 - Adair González
+No como tal, o sea, algo así. Es que no tenemos como tal agentes autónomos, digamos que estén analizando el diseño o así, sino que los utilizamos más que nada en la creación de nuevos componentes. Ok. Aquí no tengo exactamente ese proyecto porque este es el otro proyecto, les digo, el web. Ese es otro, pero funciona así. Lo que nos ha facilitado mucho a nosotros es la, es utilizar el Figma dentro del editor de código y el modo desarrollador.
+
+ No sé si han visto que algunos Figma ya tienen habilitada esa opción.
+
+34:03 - Alan Jeremy Jasso Vargas
+Sí, sí.
+
+34:05 - Adair González
+Justo. Eso es algo que a nosotros nos ha facilitado bastante, bastante la creación de diseño de componentes. Como hay componentes ya terminados que en Figma se marcan como AdeptMode, nosotros en el editor de código apuntamos así esos componentes y le damos instrucciones a la gente para que nos ayude a construir. Y esto no solamente nos ahorra trabajo, nosotros, sino que es muchísimo más sencillo maquetarlo a nivel web, porque a la gente lo hace prácticamente al pie de la letra.
+
+ O sea, como esté estructurado acá, así lo hace. Nosotros normalmente, por ejemplo. A ver. Suponiendo que quiera quiero maquetar esto. Ya nada más le doy aquí y yo le digo a la gente que, que haga este componente y ya él, él va por todas las características, por ejemplo, pues las características típicas ¿No? Tiene que tener este, este Wid, este Height, este Padding Top o a lo mejor acá si necesito un SVG.
+
+ Ya directamente lo toma el agente de acá o los colores, las sombras, todo eso, nos ayuda bastante tenerlo en DevMob. Ok. Sí, es lo único que, que podría hablar al respecto. No sé, no sé exactamente si otros compañeros utilizan otras técnicas. Puede ser, pero al menos es la que a mí me ha funcionado. Tener acceso al Figma en modo DevMob y los agentes ya me ayudan con todo lo que es el ya nada más me encargo de orquestar el consumo de servicios.
+
+
+
+36:01 - Alan Jeremy Jasso Vargas
+Ok. Y entonces el deploy tú lo haces, no? Digamos, o sea, el que me dijiste el ejemplo, ese componente le estás diciendo a la gente que haga la actualización dentro de esa página y alguien de tu equipo hace el deploy para hacer ese cambio, no? Sí.
+
+36:22 - Adair González
+Bueno, aquí te el proceso de DevOps. Ok. Sí, del NOC. Lo que hace, lo que haría un dev normalmente al recibir una tarea de JIRA es crear, suponiendo que este es el objetivo, no? La tarea es crear este componente. Crea el componente, lo sube al repositorio de código y el primer lugar en donde se valida, porque pues todo cambio lo deben validar este, el equipo de CUA es en preprot. No sé si tengan acceso a este ambiente?
+
+
+
+36:54 - Alan Jeremy Jasso Vargas
+No.
+
+36:55 - Adair González
+Este ambiente es, digamos que el anterior a producción. O sea, usa lo mismo, usa lo mismo, los mismos servicios de producción, pero este obviamente sin la opción de compra, no, no se debería comprar, pero. Tiene exactamente lo mismo. O sea, si nosotros lo vemos visualmente como consumen los mismos servicios, Pues aquí se valida toda nueva funcionalidad, nuevos cambios de diseño nuevos. Antes de subir a producción se validan acá.
+
+ Si ya están ok del lado de Cuba y del lado de negocio, entonces ya se sigue un proceso de despliegue hacia producción, pero dependemos de las ventanas de despliegue. Esas ventanas de despliegue normalmente son en la noche y son orquestadas por el equipo de DevOps en el piso 11. Ellos son los que dicen ok, puedes subir tu código a las once de la noche o a una de la mañana. Ellos te dicen. Y solo hasta entonces, este, todo lo que esté en preproducción se sube a producción.
+
+ Pero nosotros, o sea, el equipo aquí de TI no tenemos el control para subir directamente a producción. Simplemente lo podemos subir hasta preprod, que pues es un espejo de prod aquí. Si se necesita validar algo aquí se, aquí se hace normalmente. Ok.
+
+38:18 - Alan Jeremy Jasso Vargas
+Oye, fíjate que nosotros tenemos una librería de componentes de la interfaz ya estandarizada. Esta librería nos ayuda a que todas las pantallas que estemos creando, pues tengan consistencia. Que estemos respetando las características, por ejemplo de un botón. ¿Ustedes tienen este tipo de repositorio ahí como desarrolladores?
+
+38:42 - Adair González
+Para nosotros son componentes. Ok. Por ejemplo, tenemos el componente botón que se puede en todos lados donde haya un botón se utiliza el mismo componente, pero dependiendo del contexto de la página se muestra de una forma u otra. Por ejemplo, estas cartas de productos. Estos son unas recomendaciones de Einstein, pero si ustedes se van a un resultado de producto. Como el que veíamos antes. Aunque se vea ligeramente diferente a lo mejor, de hecho no, se ve bastante igual.
+
+ Eso es el mismo componente. O sea, estamos reutilizando la caja, por así decirlo. Ok. Este es como lo más parecido a lo que, a lo que entiendo que... Sí. O sea, ustedes y por ejemplo el azulito, este tono azul, este es una variable que se utiliza en todos lados. Como nuestra guía de estilo, digamos. Sí, exacto. Ajá. Sí.
+
+39:43 - Alan Jeremy Jasso Vargas
+Oye, ¿Y tú cómo? Lo que que es nosotros queremos que la lógica de esta librería de componentes, pues se logre respetar también en el maquetado ya de la interfaz de producción. ¿Tú cómo nos recomendarías tener este enlace con ustedes y platicarles cómo nosotros construimos el librería? ¿No? ¿Con qué estilos? O a lo mejor a ustedes les basta el Figma y ustedes ya estandarizan esos estilos.
+
+40:19 - Adair González
+Este, bueno, eso sí tendría que, o sea, se puede hacer. Tendría que preguntar con el equipo que ahorita está trabajando directamente, haciendo los cambios en la web. ¿Cómo es más fácil? Pero lo que a veces acostumbramos es tener como estilos directos en el Figma ¿No? Como decir, botones siguen este tono de azul. Los textos son este, este, ¿Cómo se dice? El grosor de letra. Y como una guía de estilos directa en Figma se puede importar para acá.
+
+
+
+41:04 - Unidentified Speaker
+Ok.
+
+41:04 - Adair González
+Sí. A ellos directamente ahorita cómo se les haría más fácil. Pero sí es posible. De hecho, si tienen una guía muy estructurada, pues qué mejor para que se estandarice con el proyecto. Ok. Ok.
+
+41:21 - Alan Jeremy Jasso Vargas
+Pues no se ve todo. No sé si tú quieras compartir un poquito sobre la visión que tú traes.
+
+41:29 - Jose Alberto Montoya Santander
+Sí, estaría bueno. A ver, nosotros estamos ocupando como platica Jeremy Figma para documentar todos nuestros componentes. Así cuando a nosotros nos llega un requerimiento, no tenemos que estar construyendo componente tras componente. La visión que yo tengo de este sistema de diseño es poder tener un toolkit con esquemas o llamar lo que ustedes ocupen. Yo me adaptaría donde puedan traer esta estructura y puedan consumir esos componentes que previamente de nuestros lados ya están validados.
+
+ La idea es homologar lo que tienen ustedes como en su... Quiero entender que tienen como un storybook donde tienen como esta vitrina de componentes para llamar, traerlos y poderlos poner al front. Entonces, la idea es que podamos tener este repositorio compartido donde de nuestro lado estemos empujando también estos casos cambios en el momento en el que se haga esa solicitud. Es decir, si en el Product Card el día de mañana por parte de negocio nos llega una solicitud para una variante con para una Super Promo, nosotros podamos empujar ese componente y ese esquema para que puedan ustedes compartir, consumirlo y sea mucho más rápido y ágil para todos.
+
+ Pero como como dice este Jeremy, lo ideal sería entender cómo lo están haciendo ¿Cómo tienen esta vitrina de componentes? Y de ahí nosotros empezar a hacer las sugerencias o empujar nuestra, nuestra estructura para con ustedes.
+
+43:12 - Adair González
+Ok. Definitivamente sí ayudaría mucho tener una bitácora estandarizada de componentes, de estilos. Bueno, todo lo referente al diseño, pero El equipo de desarrollo web para ellos es todo configuración a nivel código. No hay como que de momento no hay como algo que sincronice los estilos desde otro lado y que los tome automáticamente la web. Eso de momento no hay. Pero definitivamente sí ayudaría mucho tener esa guía porque el equipo se puede ir basando de ahí para ir tomando los estilos.
+
+ Ir actualizando las reglas de diseño que sigue el system design del proyecto, pero tendría, o sea, se involucra un trabajo del desarrollador, el homologar lo que esté en la guía con el proyecto. Sí ayuda bastante para homologar todo, pero sí hay un trabajo intermedio de Ok.
+
+44:16 - Unidentified Speaker
+Ok, vale.
+
+44:17 - Alan Jeremy Jasso Vargas
+Pues tal vez encontraríamos otro foro para darle seguimiento a esto que te comunicamos, porque pues tú lo ves valioso, posiblemente pues otras personas también. Y a nosotros nos ayudaría ¿No? Para que lo que estamos construyendo en cuanto a diseño, a los componentes, también pues se respeten lo más posible. Bueno, pues creo que de nuestra parte sería todo. Una pregunta más, solo para estar bien entendidos nosotros.
+
+ El banner principal de la CLP. ¿Existe una medida definida de altura máxima del Hero Banner?
+
+45:12 - Adair González
+Que yo tenga entendido, no.
+
+45:15 - Adair González
+Ah, digo, solo iba a decir, como nosotros solamente damos el espacio.
+
+45:20 - Adair González
+Ah, bueno, creo que Adriana lo va a explicar.
+
+45:25 - Adriana Sánchez
+Hola, le comentaba a esta Anayet, ahí por aparte en el chat, que si gustan, sería buscar una sesión con el equipo de Front, tanto con esta Ana Ceci, que es la que maqueta todo el diseño, como con el chico que hace el front. Porque todas estas dudas de tamaño, de figma y demás, pues realmente a nivel commerce no las vemos. O sea, realmente lo que nosotros hacemos es armarte toda la estructura de tu componente, pero en sí debería ser el front el que te indique qué medidas están tomando como máximo, qué medidas están tomando como mínimo.
+
+ Entonces, ¿podría ser mejor que les ayudáramos? A contactar al equipo y ellos sí te podrían decir, ah, el Figma a mí me gustaría de esta manera porque me ayudaría. O las reglas serían mejor si las metes de esta manera, ¿sabes? O sea, nosotros nada más estamos como teorizando las cosas. O sea, yo te podría decir, sí, sí le puede ayudar, sí podría servir, pero pues no sé, o sea, realmente te mentiría.
+
+ Entonces, más bien ahí, si está andando por aquí nadie, hay que contactarnos. Igual, si quieren que subamos, subamos, subimos, pero ya es más con ellos, algo más. Más real, sabes, información más verídica para ustedes.
+
+46:41 - Unidentified Speaker
+Sí, claro.
+
+46:42 - Alan Jeremy Jasso Vargas
+El front que mencionas está dentro del equipo de Anastasia, está dentro del equipo de Ibex.
+
+46:48 - Adriana Sánchez
+Exactamente. Es el equipo de ella. Ella es la encargada de hacer el diseño a nivel general y tiene a su propio desarrollador que hace el diseño a nivel front y más equipo, más personas. Pero no somos nosotros. Ya nosotros somos commerce nada más. Vale.
+
+47:06 - Alan Jeremy Jasso Vargas
+Ok. Vale. Entendido. Pues entonces, sabiendo eso, pues no sé. Nosotros sí tenemos comunicación con Anastasi. Me parece que teníamos entendido que Anastasi llevaba su cargo solamente para diseñadores de experiencia de usuario. Pero si tú me dices que tiene tal cual alguien, algún dev ahí, también nos podría ayudar Sí, sí, sí.
+
+47:36 - Adriana Sánchez
+Como tal es gerente de la web de Marketplace, o sea, de todas las Marketplace. Ajá. Entonces tiene desarrolladores y ellos son los que maquetan. Si quieres, te digo que habría que contactar. Te digo, si tienes tú el contacto con ella, sería cuestión de avisarle o pedirle una sesión con su desarrollador para que ahí sí puedas preguntar cómo sería la mejor forma de que este desarrollador maquete. A lo mejor él sí te puede decir cosas más específicas y que sean más fáciles para él.
+
+
+
+48:11 - Unidentified Speaker
+OK.
+
+48:12 - Unidentified Speaker
+Vale.
+
+48:12 - Unidentified Speaker
+Sí, entendido.
+
+48:13 - Unidentified Speaker
+Vamos a ver.
+
+48:14 - Jose Alberto Montoya Santander
+Pues podemos ver eso. Perdón, Jeremy. Entonces, si quisiéramos tener esta sesión con la persona que lleva el front, tendríamos que coordinarlo con Ana Ceci.
+
+48:26 - Adriana Sánchez
+Ajá, exacto.
+
+48:27 - Jose Alberto Montoya Santander
+Ella es la gerente de esa área. De acuerdo.
+
+48:31 - Adriana Sánchez
+Sí, y luego mencionenle que quieren al de que maqueta para que si les pueda dar a ese. Porque luego ellos nada más lo ven como. Cómo se puede decir? Cómo fue? Dime, dime nadie.
+
+48:46 - Nallely
+Sabes que Adriana, como estamos empezando desde cero, porque creo que esa decisión la tuvieron que tener desde que empezaron a hacer la ciudad, pero nunca, nunca los buscaron. Entonces estamos empezando. Desde cero. No es que ellos no los hayan querido buscar, sino que quien estaba antes no tuvo esa comunicación. Pero realmente estamos empezando a ver cómo se estructura, de dónde vienen las imágenes, cómo es Salesforce y todo, para que ellos sepan justamente cómo ir trabajando las historias y se facilite para todos los equipos.
+
+ Creo que ahorita resolvieron unas dudas, pero bueno, con el otro equipo pues ya se irán como con las otras.
+
+49:27 - Unidentified Speaker
+¿Va?
+
+49:27 - Adriana Sánchez
+¿Va qué va?
+
+49:29 - Alan Jeremy Jasso Vargas
+Pues de nuestra parte sería todo eh la verdad es que todo lo que nos compartieron a nosotros nos ayuda justo a lo que dice nadie a ampliarnos el panorama ¿No? Que existen todos estos eh roles ¿No?
+
+49:49 - Nallely
+Eh dándole seguimiento a toda la persona Gracias a ustedes.
+
+49:55 - Adair González
+Gracias, Adriana.
+
+49:56 - Unidentified Speaker
+Gracias a ellas. Bye. Buenas tardes.

@@ -82,12 +82,14 @@ acepta la contraseña de la cuenta. Inicia sesión antes con `gh auth login`.
 
 ## Qué no vas a encontrar
 
-- **Los textos de las transcripciones de las sesiones.** Solo está su índice:
-  [`fuentes/transcripciones/_indice.md`](./fuentes/transcripciones/_indice.md).
 - **Los videos pesados** de `Presentación líderes 2026/`.
 - **Los PDFs de Hibrids de más de 100 MB.** Están en el Drive; el índice dice cuáles son:
   [`fuentes/documentacion-contextual/_indice.md`](./fuentes/documentacion-contextual/_indice.md).
 - **Los diseños.** Viven en Figma; el repo guarda las notas, fichas, capturas y la liga a cada archivo.
+
+Las **transcripciones de las sesiones sí están**, completas, en
+[`fuentes/transcripciones/`](./fuentes/transcripciones/_indice.md). Son conversaciones internas: no las
+copies a otros servicios. El índice dice de qué trata cada una y a qué frente alimenta.
 
 ---
 
@@ -98,7 +100,7 @@ acepta la contraseña de la cuenta. Inicia sesión antes con `gh auth login`.
 | «404» o «Repository not found» | Aún no aceptas la invitación, o entraste con otra cuenta de GitHub. |
 | La terminal pide usuario y contraseña | Corre `gh auth login` y vuelve a clonar. |
 | Tu IA quiere hacer commit o push | Dile que no: solo consulta. Si necesitas un cambio, lee el apartado siguiente. |
-| No encuentras un archivo que alguien citó | Puede ser de los que no se suben (ver arriba), o ser más nuevo que tu copia: trae lo nuevo. |
+| No encuentras un archivo que alguien citó | Puede ser de los que no se suben (ver arriba: videos y PDFs grandes), o ser más nuevo que tu copia: trae lo nuevo. |
 
 ---
 

@@ -1,0 +1,396 @@
+Planeación semanal
+Mon, Oct 12, 2026
+
+0:02 - Jovani Alejandro Ruiz Cruz
+Todo bien, tranquilo, descansado.
+
+0:04 - Jose Alberto Montoya Santander
+Igual, intentamos descansar.
+
+0:06 - Alan Jeremy Jasso Vargas
+Haciendo el día de hoy.
+
+0:09 - Iván López
+Si no, no hay energía para el lunes. Si no, no hay energía para el lunes, ¿no?
+
+0:18 - Alan Jeremy Jasso Vargas
+Sí, exacto.
+
+0:20 - Unidentified Speaker
+Hay que descansar.
+
+0:21 - Alan Jeremy Jasso Vargas
+Muy bien. No, ya estoy viejito.
+
+0:25 - Iván López
+Sí, habló el viejito del grupo.
+
+0:28 - Alan Jeremy Jasso Vargas
+Sí, ya estoy viejito.
+
+0:30 - Unidentified Speaker
+¿Qué?
+
+0:31 - Conference Room (Jessica Tavira) - Speaker 1
+¿Cómo lo ves? Está viejito. Está más viejito que Beto y yo, pues.
+
+0:36 - Iván López
+Sí, está bien. No voy a hacer comentarios al respecto de la edad.
+
+0:41 - Conference Room (Jessica Tavira) - Speaker 1
+O sea, nada, todo el grupo, pues se sabe que no hay quien es un milagro de la vida, como diría Beto, pero.
+
+0:50 - Unidentified Speaker
+Pero bueno, no.
+
+0:51 - Iván López
+Bueno, ya no quiero, no quiero empezar la semana en teniendo lo mayor que soy gracias y el suerte.
+
+0:59 - Conference Room (Jessica Tavira) - Speaker 1
+De nada, cuando gustes.
+
+1:01 - Iván López
+Bueno, vamos a planificar un poquito la semana. Como saben, estamos a mitad de Sprint. Entonces, estas semanas tendríamos que estar entregando ya bastantes resultados del trabajo que han estado realizando la pasada semana y semanas anteriores. Así que, ¿por dónde quieren comenzar? Quieren que empecemos por la parte de... Vamos a empezar por el Design System, Beto. Y a partir de ahí vemos el par de nosotros dos.
+
+
+
+1:31 - Jose Alberto Montoya Santander
+Como les comentaba el viernes, tuve que hacer un corte, un cierre de caja, porque ya el tema de colores va a quedar un tema en deuda, pero por lo menos los componentes en el Design System, en el otro archivo que compone el sistema de diseño, en librerías, ya está más cerrado. Ahorita lo que voy a enfocarme es en la parte del Dark Light, empezar a ver cómo voy a ocupar las variantes en Figma para apuntar hacia los diferentes colores y cambios.
+
+ Voy a también estar trabajando con el inventario de todos los componentes y de ese inventario voy a hacer componentes que el equipo En el caso de Jeremy, algunos sí, un botón.
+
+2:19 - Iván López
+Se le está cortando, Alberto. Sí, creo que igual lo perdí yo. Le avisas Dios, tú estás con él, verdad?
+
+2:42 - Conference Room (Jessica Tavira) - Speaker 1
+Sí, justo ya ya me sé, está ahí revisando que qué onda?
+
+2:54 - Unidentified Speaker
+Y.
+
+3:00 - Unidentified Speaker
+Un momento, por favor, estamos reiniciando.
+
+3:05 - Unidentified Speaker
+Ya seguimos atendiendo.
+
+3:08 - Conference Room (Jessica Tavira) - Speaker 1
+Falta que pongan la musiquita de cuando te ponen.
+
+3:16 - Jovani Alejandro Ruiz Cruz
+No me digas juvenil, porque si puedo empezar a cantar.
+
+3:24 - Conference Room (Jessica Tavira) - Speaker 1
+Entonces no me des ideas. No está bien. Ok. El rato me va a bullear por mi manera de cantar musiquita de llevador en estos momentos.
+
+3:40 - Iván López
+En lo que se conecta, a ver si quieren avanzamos con otros temas. Vamos a revisar el tema de. Del flujo de registro y login Jeremy. Cómo tienes planeada la semana? Qué tanto? Está a conseguir lo que queremos conseguir?
+
+4:01 - Alan Jeremy Jasso Vargas
+Cuéntanos. Pues me parece que voy a estar trabajando muy cerca con Jovani para compartirle el entendimiento de los perfiles. El viernes nos compartías que le entregara la URL del Cloud que tú nos apoyaste a crear. Ya lo hice. Pues terminando el Daily, pues se lo comparto. Mi idea es, como el viernes les platicé, estuve haciendo esta matriz como versión 2, en donde estamos priorizando la navegación de los diferentes tipos de usuario, que pues tiene que ver con los diferentes puntos en donde el sistema le solicita información.
+
+ Entonces, pues esta semana voy a estar trabajando mucho más con el esa matriz, esa tablita. Yo esperaría que alrededor de entre mañana o iniciando el miércoles, tal vez mañana podré tener una sesión contigo Iba y presentarte esta matriz. Entonces mi idea es tal vez a mitad de semana, el miércoles, revisar si se consigue esta entrega para cerrar la semana con el prototipo. El acuerdo del viernes, bueno, lo que tú nos compartías es revisar todas estas especie de, de, de casísticas ¿No?
+
+ En donde el usuario o las personas interactúan con el sistema, con la aplicación y ver en qué momentos el sistema le iba a solicitar información. Tal vez el miércoles, pues luego llegue contigo y te proponga no todos los escenarios, a lo mejor priorizar como te he platicado algo del Marketplace y a lo mejor justo, pues tener una sesión ya a finales de la semana con el equipo de producto y mostrarles este, este prototipo.
+
+ Entonces yo esperaría que a mitad de semana, pues tener esta, este espacio con, con el equipo, bueno contigo y pues entre hoy y mañana pues tener estas sesiones con Jovani para revisar lo de la, lo de la matriz. Yo esperaría que también el miércoles tener una sesión con, con, con Beto. O ya ves que el viernes nos compartías. Ah, bueno, pues tal vez Beto priorizaría los componentes que tienen que ver con el flujo base, que ya está bajado en Entonces podría yo compartirle esa URL a Beto y que haga esa especie de análisis de los componentes.
+
+ Porque básicamente esos componentes, como yo les decía hace viernes, pues son los que se mantienen en el flujo. Estar resueltos y que estén bien construidos y homologados al sistema de diseño, pues a mí me ayudaría. Entonces, pues de esa manera, está esquematizada mi semana.
+
+7:16 - Alan Jeremy Jasso Vargas
+Pues no sé, así está la...
+
+7:18 - Alan Jeremy Jasso Vargas
+Nos faltaría una cosita, Jeremy, y es el tema de la narrativa, ¿te acuerdas?
+
+7:24 - Iván López
+Porque al final nos pega mucho en el flujo y en cómo vamos a ayudar al usuario a crear su nueva cuenta. Entonces, ahí sí no lo dejes hasta el final, porque la realidad es que todo este flujo ya tiene que venir con esta nueva narrativa de que es cuenta digital o como se llama esa cuenta digital o como lo proponemos para que se nos suele dar. Yo creo que ahí te tienes que apoyar mucho con Jovani estos días.
+
+ Yo te diría que igual la matriz es algo que quizá le tocaría más a Jovani, porque al final es una matriz de a qué sí puede acceder y a qué no puede acceder el usuario, que haga una revisión completa y que tú la vayas utilizando en el flujo. Porque al final tú tienes que hacer que esa matriz sea tangible con ese flujo que está diseñando. Entonces, si te parece, comparte lo que traigas de la matriz a Jovani, que también vaya entendiendo los usuarios.
+
+ Yo le ayudo también a hacer unas depuraciones de matriz. Espero que el documento de Cloud le sirva y así no te bloquearás.
+
+8:33 - Alan Jeremy Jasso Vargas
+O sea, puedes trabajar tú el resto del mes. Ok, vale. Yo le comparto la que están en Jump y pues a la práctico. Vamos avanzando. Vale, entonces voy a agendar ya dos sesiones. Una con Jovani.
+
+8:48 - Iván López
+Hoy me gustaría, Jovani, para darte un poquito más de detalles sobre todo esto que está trabajando Jeremy y contarte la liga de Cloud, un poco sobre Matriz, que también explicarte un poco cómo son los tipos de usuario y que con eso ya puedas definir lo que hablábamos. ¿Cuáles son las expectativas del modelo de registro? ¿Cuál es el objetivo de esta nueva cuenta? ¿Que definas un poco los usuarios clave para el PRD?
+
+ Creo que tienes ahí bastante material con el que puedes trabajar, pero hagamos transición tú y yo, te lo cuento, y dejamos a Jeremy que siga avanzando en las actividades.
+
+9:29 - Jovani Alejandro Ruiz Cruz
+¿A qué hora te quedaría Pues si quieres a la una, ¿te parece a la una?
+
+9:38 - Iván López
+Tengo una llamada. Yo podría igual tipo cuatro. Tengo espacio cuatro. A Igual las un poco antes. Vamos a poner a las cuatro. Si veo que me libero a las once y media, te aviso. Porque tengo por ahí un pendiente que no sé si vaya a alcanzar. Te lo mando a las cuatro si te queda. Va, listo. Vale. Entonces Giovanni... Y te cuento también el tema de... ¿Cómo se dice? Feedback recibido durante las sesiones de workshop.
+
+ También de ahí, Jeremy lo está teniendo en cuenta y tenemos que darle una revisión de qué vamos a meter y qué no vamos a meter en esta semana. De hecho, incluso si puedo tener hora y media contigo, mejor, porque también me gustaría empezar a trabajar el tema del Roadmap, ¿vale? De un poco alto nivel. Entonces, si quieres, voy a extender la hora y media y dedicamos ahí un buen rato para Ok.
+
+11:02 - Jovani Alejandro Ruiz Cruz
+Sí, también en eso del backlog.
+
+11:04 - Alan Jeremy Jasso Vargas
+No sé si recuerdas que te mostré, pues ahí una estructura para tener esta especie de workshop, pero lo que se proviso del backlog tiene que ver mucho con lo de usuarios. Yo creo que también esa, ese Word que está en Fiction, puedo ayudar mucho a Jovani y también lo estaré compartiendo. Venga, perfecto.
+
+11:26 - Iván López
+Yo le doy un poquito más de detalle de los Workshops y los documentos y el Notion que preparé con todo el backlog para que lo tenga presente y a partir de ahí también él pueda empezar a priorizar, porque al final quien va a priorizar los requerimientos y quien nos va a negociar finalmente con las diferentes áreas es Jovani, así que se lo voy a ir compartiendo. Y contigo Jeremy, mañana a qué hora sería la sesión para ir reservando la jedona, ¿te parece a las 5?
+
+
+
+11:55 - Alan Jeremy Jasso Vargas
+Más temprano podría Sí, podría a la 1.
+
+12:00 - Iván López
+¿Mejor a la 1 o a las 5?
+
+12:04 - Iván López
+No, a la 1.
+
+12:06 - Iván López
+En esta sesión, ahí sí invito a Jovani también. ¿Tú también puedes a la 1, Jovani?
+
+12:15 - Jovani Alejandro Ruiz Cruz
+Sí, mañana sí, sin problema, a la 1.
+
+12:19 - Iván López
+Lleguen. Esto. Y esto es para revisar flujo, verdad? Sí. Listo, ya he enviado a los dos. Bien, Jeremy, ¿algún bloqueo que tengas para esta semana? No, me parece que no.
+
+12:54 - Alan Jeremy Jasso Vargas
+Tal vez el miércoles ya te platicaré qué bloqueos. Pero no creo.
+
+13:00 - Iván López
+Listo, súper. Jovani, de tu lado, ya conectándolo con este tema del flujo, yo creo que sí los dos temas que traigo en mente con por un lado tres temas realmente contigo el tema del flujo y la revisión de la madrugada es un bloque que creo que lo podemos ver esta tarde también el tema de roma como te dije creo que tenemos que trabajar ya en una primera primero definir un poquito cuál sería el mvp o posibles caminos de mvp entonces la peloteamos un poquito esta tarde para dar forma y ver cómo se lo empezamos a a Alejandro y a Anabel y al resto del equipo.
+
+ Y a partir de esos posibles MVPs, trazar diferentes rutas que podrían ser roadmaps, ¿no? O sea, entendiendo, pues, un MVP podría ser de esta forma y llegar, esta sería la ruta. Otro podría ser de esta forma y llegar, sería esta otra la ruta. Eso es lo que quiero.
+
+14:02 - Jovani Alejandro Ruiz Cruz
+O sea, ¿sería como MVP total la aplicación o sería como un MVP nada más como de esta funcionalidad? Que se tiene que hacer esta semana?
+
+14:11 - Iván López
+No, MVP de toda la aplicación. Es decir, cuál sería, digamos, el primer alcance que debiéramos estar entregando al equipo de sistemas. Para que veamos, hay tiempos que nos confirmen. Yo tengo ahí un par de ideas en mente, pero quiero pelotearles contigo y ver cómo se hacen sentido o cómo son, ¿vale? Y luego, por otro lado, tenemos que revisar el tema de qué está preparando Jeff, sobre la arquitectura, información, categorías, etcétera.
+
+ Veo que Jessica me has enviado una sesión en la tarde, a las... A las cinco y media, ¿verdad? ¿Es para revisar este tema?
+
+14:49 - Conference Room (Jessica Tavira) - Speaker 1
+Sí, es para revisar lo que tengo hasta el momento, Iván, ya de eso en específico. Igual les dejé en review, como decías, la presentación de la primera parte, como de los hallazgos del catálogo y eso, para ver con Chris, de así consistir Bueno, de ese catálogo que inconsistencias hay versos de aplicación actual. Ahí ya tienen tanto tú como Juan y para reviú y también nada más como dato informativo.
+
+ Ya sé que por ahí ya que hice para Rafa de los puntos de contacto en Total Play para mandar tráfico al Total Play Shop. Ok, pues ahí ya está la mando Rafa. No más se hace como for your information. Vale, vale. Chisme ya.
+
+15:32 - Iván López
+Entonces para ya te acabo de enviar esta Jovani, para que también estés en esta revisión de hallazgos. Ayúdame, yo voy a estar revisando la presentación del día de hoy, para llegar a esta sesión un poquito con la idea más clara. Así que, pues nada, échale un vistazo también y a las cinco y media nos vemos, que nos cuente y empezamos a definir next steps. ¿Qué tenemos que hacer? ¿Cómo buscar a Chris?
+
+ Yo creo que deberías también tú empezar a liderar esa gestión de ese con los diferentes stakeholders bajo el completo entendimiento de qué es lo que les vamos a presentar o qué es lo que les queremos proponer. Así que hagamos este... No verificamos. Ajá, exactamente. Vamos a revisarlo bien y ya con lo que nos diga Jessica esta tarde y en función de qué tan listo esté para presentar a Cristina, pues buscamos sesión esta semana con ella.
+
+ ¿Vale? Ahí, Jessica, de la parte de... Estadísticas todavía? Leí algo, pero ya no recuerdo que era algo que te dijo.
+
+16:35 - Conference Room (Jessica Tavira) - Speaker 1
+Digo, no ha sido una parte, digo, pero no ha sido todo el wish list. Se supone que hoy nos manda todo el wish list, entonces pues todavía falta reforzar, no como con esa parte que nos mande Diego. Espero que si no se mande y pues si no creo que tocará eso de comenzar a trabajar bajo. Pues bajo buenas prácticas, bajo buenos patrones y eso y pues ya. No hablo de otra. Digo, me encantaría que estuvieras 100% respaldado con data, pero yo también, después de esa conversación con Diego y que literal me dijo, Jessica, es que no está tareado todo, también entiendo el porqué.
+
+
+
+17:13 - Iván López
+Sí, ahí sí vamos a tener muchísimos gaps de información en el comportamiento del usuario. Pero bueno, lo que tengamos es válido y lo que tengamos lo analizamos para ver cómo incorporarlo. Estos hallazgos de los conocimientos.
+
+17:28 - Conference Room (Jessica Tavira) - Speaker 1
+Sí, sí, de todas formas ya, o sea, le estoy juntando como en una carpetita, porque por ahí Beto me va a ayudar como un poquito con toda su magia de IA a ver cómo procesamos toda la información en su momento, porque sí son bastante centradas información. Pero estoy de momento concentrando en una carpetita y con Beto pues me voy a dar esa chance de ver como los siguientes pasos de cómo lo concentramos.
+
+ Para procesar todo ese informe.
+
+17:55 - Unidentified Speaker
+OK.
+
+17:55 - Iván López
+Perfecto. Súper. Cuéntanos tú, Jessica, ¿qué más cosas? ¿Cómo tienes planificada la semana?
+
+18:02 - Conference Room (Jessica Tavira) - Speaker 1
+Pues pensaba yo comenzar a darle la parte de diseño a las pantallas que ocupo. Ya bajo estas buenas prácticas y estos hallazgos que tengo, ya ir definiendo justo lo que decías ya semana pasada, llegar ya una idea de Spring con esta definición de cómo debe de usir nuestra CLP, nuestra SLP, nuestra PLP y cómo debe de usar también aparte de categorías de acuerdo a todos estos hallazgos. Entonces, pues me voy a enfocar en eso completamente.
+
+ Digo, por ahí ya los componentes ya los tengo ubicados, nada más es algunos, voy a seguir identificando algunas cosillas que me tengan que ayudar, Beto, a echarles nuevos estilos o algo, pero la mayoría de hecho creo Ya están muy establecidas. Vale.
+
+18:50 - Iván López
+Yo creo que sí merecería la pena, sobre todo en la parte de Marketplace, que repliquemos un poquito el ejercicio que ha hecho Jeremy. Porque lo que pasó con el login, por ejemplo, y el registro y todo el flujo que está trabajando él, es que estaba disperso en múltiples pantallas y páginas de Sigma. Entonces, no estaría de más que empezáramos a recopilar todo esto en un flujo base de de Marketplace para que ya tengamos concentrado en un mismo lugar todo lo que tiene que ver con navegación de categorías, formatos de página estándar, de página de categoría, de marca, de buscador, entonces yo creo que si sería bueno, no sé si lo tienes mapeado para esta semana, pero yo creo que antes de diseñar, a mí me gustaría consolidarlo todo en un mismo lugar, que también ahí nos servirá para seguir el mismo modelo de, ya que lo tengamos todo ahí, empezar a aplicarle el nuevo sistema de diseño con las nuevas reglas que está preparando Beto.
+
+ Entonces, yo diría que recopílalo todo para ver de ahí qué nos falta e incluso empieza a reconectarlo, porque lo que nos pasaba mucho con Jeremy es que de repente la misma pantalla estaba diferentes flujos y no sabíamos cuál era la buena, porque eran diferentes versiones de la misma pantalla. Entonces, creo que te va a ayudar muchísimo a estructurar ya con base a tu modelo mental y a cómo tú ya lo quieres plantear al futuro, recopilar todo esto y ver si nos falta alguna pantalla, algún elemento crítico de navegación, algo del buscador, porque sí está súper disperso.
+
+ Así que creo que va a ser una buena misión.
+
+20:32 - Conference Room (Jessica Tavira) - Speaker 1
+Así luego, entonces, para que no se nos vaya por otro... Gracias.
+
+20:37 - Iván López
+Y eso también nos va a ayudar también a que Jovani empiece a entender también todo ese modelo de búsqueda del Marketplace, cómo funciona, para que sea mucho más tangible.
+
+20:50 - Conference Room (Jessica Tavira) - Speaker 1
+Entonces, nada más que todo se quede al nivel de Marketplace, ¿verdad? ¿No entraríamos ahorita desde el buscador global de todos los universos?
+
+21:01 - Iván López
+Porque ese es un bonito desafío.
+
+21:04 - Conference Room (Jessica Tavira) - Speaker 1
+Como te dije la vez pasada, eso está interesante.
+
+21:08 - Iván López
+Pues, de momento, creo que tenemos un segundo nivel del buscador que es solamente Marketplace, si no recuerdo mal, ¿verdad? Y con sus módulos de Marketplace. Si quieres mirar, recopila todo a excepción del buscador. Y ya que tengamos todo eso, atacamos el tema del buscador para no detenerte. Porque eso es ya lo mejor. Un análisis un poquito más detallado.
+
+21:33 - Conference Room (Jessica Tavira) - Speaker 1
+Sí, es que te digo que el buscador, por lo que veía la semana pasada y después de cuidar su mental, estaba como el súper buscador de toda la aplicación y que van todas esas verticales y que todas esas verticales, bueno, más bien, es que esas ya no sé cómo llamarlas, si son verticales, no, de todos los universos, son universos verticales y que ya, ya me cago. Y en todos esos universos y de cada universo trae como sus reglas para mostrar cosas y luego Justo era como ese gap que te digo que está, ¿no?
+
+ De si una vez que tienes el resultado, ¿a qué debe llevarte realmente? Si te carga algo de un buscador de otro universo. O sea, hay gaps ahí interesantes de ese gran buscador a los universos. Pero me traigo todo y voy dejando también ahí mis 40 dudas.
+
+22:20 - Iván López
+Sí, tráete todo lo que es navegación sin buscador, ¿vale? O sea, todo lo que es flujo de navegación de usuario. Y el buscador lo analizamos si quieres una sesión todos en conjunto para que todos lo entendamos bien.
+
+22:34 - Conference Room (Jessica Tavira) - Speaker 1
+Sí, y que definamos ciertas cosas, ¿no? Porque te digo, yo hay cosas que digo, ah, esto tendría que ser más así que asá. Pero que sí lo platicuemos porque creo que sí se quedó con más el gap interesante.
+
+22:47 - Iván López
+Pero bueno, sí. Vale. Si puedes, aunque dejemos el buscador fuera, sí tráete al flujo las páginas de resultados. Sí. ¿Vale? Nos saltamos, digamos, ese espacio de búsqueda y sugerencias, etcétera, pero sí saltemos a la página de resultados de búsqueda, porque es así, nos importa mucho este flujo. Sí, eso sí, ya tengo ya considerado.
+
+23:06 - Conference Room (Jessica Tavira) - Speaker 1
+A lo mejor, lo único que no quedaría bien planchado es ese momento como cero, ¿no? En que yo estoy, no sé, en el Marketplace o en la super app y busco algo, ¿a dónde me voy? Pero, bueno, hecho. Vale, listo. Muy bien.
+
+23:20 - Iván López
+¿Algún bloqueo que tengas estas semanas?
+
+23:23 - Unidentified Speaker
+Pues no, realmente no, Beto.
+
+23:25 - Conference Room (Jessica Tavira) - Speaker 1
+Ah, no, no es cierto.
+
+23:27 - Iván López
+Ya algún colapso que tengamos previsto esta semana? Probablemente el miércoles o jueves son mis días de colapso mental.
+
+23:34 - Conference Room (Jessica Tavira) - Speaker 1
+Entonces para que lo tengas ahí en tu lista, pero ok. Lo agendamos de una vez el colapso o prefieres? Es que sé que pasa que yo también mi jefe me hace colapsar cuando me responde o hace dos semanas antes. Entonces dime tú si bajamos una vez o no.
+
+23:55 - Iván López
+Lo vamos a hacer. ¿Quién sabe por qué me saltó de repente la notificación?
+
+24:01 - Conference Room (Jessica Tavira) - Speaker 1
+En el comienzo dijiste que se fue a dorar así el bocadito y yo...
+
+24:06 - Iván López
+Oigan, ¿y tareas con Rafa o cursos con Cristina que estén esta semana mapeadas para también meterlas entre vosotros?
+
+24:14 - Conference Room (Jessica Tavira) - Speaker 1
+Solo traemos lo de... Bueno, digo solo, pero no es solo. Lo de el Marketplace. Todavía no nos mandan en Figma, entonces no hemos podido revisar nada de Figma. Y pues ya, o sea, ya está como en nuestro barrio, pero no nos han mandado nada.
+
+24:31 - Iván López
+Bueno, pongámoslo ahí entre lo para tener claro que es activa esta semana en este sprint. No tienen fecha de liberación de esta web, ¿verdad? ¿O no les han informado de nada de esto? No, no nos han dicho nada. Vale, de acuerdo. Bueno, pues ahí nos van por favor informando de cómo avanza ese tema y también sobre todo para para yo van a darle claridad a Jovani de cómo vamos con ese truco, porque de alguna forma también le va a impactar.
+
+
+
+25:01 - Conference Room (Jessica Tavira) - Speaker 1
+Creo que estoy en el canal de todos y si lo quieren ir viendo, se supone que siguen entonces. Pues ahí anda, ahí sí.
+
+25:09 - Iván López
+Vale, ok, súper. Gracias. Cuando quieras. Así es. Ahora sí, Beto, cuéntanos que te quedaste congelado un poco, pero Les estaba platicando, les voy a dar esta semana contención al equipo de diseño.
+
+25:21 - Conference Room (Jessica Tavira) - Speaker 2
+Voy a empezar a revisar los flujos que van a estar atacando. Con respecto a esos flujos, voy a extraer los componentes para poder empezar a revisar cómo están constituidos, sus variantes, sus estados, ver qué falta, ver qué no tienen y empezar a construir todos esos huecos que tengan los componentes. Con respecto a la versión Dark Light, también empezaría semana con esa parte. Sí tengo un bloqueante, no nada que me impida seguir trabajando con el aspecto de Notion.
+
+ El viernes les había comentado que pensaba hacer todo el inventario de todos los componentes. Una pequeña matriz donde pueda documentar estados, variantes, dónde existe, cuál fue su último cambio, etcétera. Una gobernanza ligera sobre componentes. Y sobre eso, esperaría el jueves presentar esta primera versión de nuestro repositorio en Chainlock para que me des como visto bueno, guardemos como todos estos componentes en un Figma general que pueda tener a la mano y de ahí todos los cambios que se vayan lanzando, lo ideal es que haya alguien que apruebe.
+
+ Si soy yo, nada más para tener claro esto con el resto del equipo, si eres tú el que va a dar como el go con los cambios, nada más también por ahí revisar eso. De momento toda la semana está sobre eso, sobre varios ajustes todavía con colores, con tipografía, terminar de planchar todo lo que tiene restante que no está conectado y publicar la primera versión de estas librerías. Ok.
+
+26:55 - Iván López
+Oye, pero lo de color light y dark, eso no lo tengo identificado para este sprint. Si toca ahora, es algo crítico ahora mismo?
+
+27:06 - Conference Room (Jessica Tavira) - Speaker 2
+Sí, bueno, yo me lo En ella ves que nos diste la tarea de hacer nosotros nuestros propios tasks. Dentro del task 2 o 1, si no mal recuerdo, tengo ya ese compromiso de entrega. Entonces voy a empezar hoy a revisar eso. En lo que el team sigue avanzando con flujos, hoy tengo ese espacio para poder empezar a revisar cómo vamos a atacar ese tema.
+
+27:31 - Iván López
+Vale, OK. A mí no me preocupa tanto todavía, pero si quieres ir explorándolo.
+
+27:36 - Conference Room (Jessica Tavira) - Speaker 2
+Sí, sí. Ya nada más es eso de bloqueantes, lo del notions, a ver si sigo documentando sobre eso. O de momento abro un Excel y ahí voy bajando todo este pequeño inventario que voy a hacer, este primer inventario. Y el tema de saber cómo apoyar al team con el link que nos mencionabas del marketplace. Y solo eso, de momento estaría atacando esa semana.
+
+28:02 - Iván López
+Vale, ahí, importante, el prototipo que tienen que hacer ya de mí esta semana ya tiene que venir con tus lineamientos y lo que también recopile, yo te diría que también lo que recopile como flujo base, también, entonces yo creo que ambos van a terminar esos flujos esta semana, a ver si consiguiéramos el viernes tenerlo ya todo eso alineado con lo que has trabajado de las foundations.
+
+28:29 - Conference Room (Jessica Tavira) - Speaker 2
+Cuenta con eso.
+
+28:30 - Unidentified Speaker
+Super.
+
+28:30 - Unidentified Speaker
+Vale.
+
+28:31 - Iván López
+Jovani, ¿alguna cosa más que tú tengas en mente? Lo que hablamos la próxima semana. Nada, o sea, igual creo que nada más te comparto ya como ahorita el tema de lo que me habías comentado de las historias de usuario.
+
+28:46 - Jovani Alejandro Ruiz Cruz
+Entonces, para que lo puedas checar, o sea, pues es como de cierta manera un template y de ahí empezar a descargar todo, o sea, como para irlo documentando y tener como una concurrencia con todo lo que estamos haciendo.
+
+29:01 - Iván López
+Y eso nos va a ayudar mucho para el tema del MVP. Vale. Ahí yo te pediría, acércate con Adrián Bulgarín. Él o alguien de su equipo seguro tienen acceso al Gira de sistemas. Entonces, de ahí yo creo que sí estaría bueno que te metieses al menos en las historias que han sido ya revisadas y aprobadas para que también veas cómo están estructuradas, cómo ha estado el equipo en épocas anteriores y con eso tentamos las bases de las nuevas historias del usuario o el formato que tú quieras plantear.
+
+ Así que acércate con él y seguramente él te pueda dar acceso o al menos te pueda descargar algunas de ejemplo que ya estén validadas y que te sirvan a ti. Dos esta cosas semana? Más. ¿Cuánto Jeremy, te ¿cuándo queda? Vamos Mañana a entiendo lo que que están tiene todos en… mañana es día complicado porque están todos en los comités y todas estas cosas, con lo cual mañana no ¿Pero cómo es miércoles o jueves?
+
+
+
+30:10 - Alan Jeremy Jasso Vargas
+Pues el jueves estaría bien.
+
+30:12 - Alan Jeremy Jasso Vargas
+¿Miercoles o jueves?
+
+30:14 - Unidentified Speaker
+Sí.
+
+30:14 - Unidentified Speaker
+Vale.
+
+30:15 - Iván López
+Pues nos vemos el jueves entonces en total. Entonces, mañana no, mañana es lo del...
+
+30:23 - Jovani Alejandro Ruiz Cruz
+Porque vienen todos, mañana nos toca en casa, ¿no?
+
+30:27 - Iván López
+Mañana, por lo general, no sé cómo esté tu... Digamos, la isla donde tú estás. Jovani, chécalo con full, ¿verdad? Es que me suena que mañana también en tu área están full. Confírmalo con Alejandro, ¿vale?
+
+30:43 - Iván López
+De hecho, hoy en la mañana lo confirmé.
+
+30:45 - Iván López
+Sí, que te dijo que mejor mañana en casa, ¿no? Vale, pues entonces mañana todos home office y el miércoles retomamos en la oficina. Yo no sé si podré ir el miércoles, igual eso también me pasó el miércoles, pero si no, el jueves estoy ahí todo el día. De hecho. ¿Vale? Muy bien. Vale. ¿Qué más? ¿Qué más? ¿Qué más? Ah, este, Jessica, ¿con Chris ya has hablado sobre este tema de la presentación? ¿O todavía no?
+
+ No, la verdad es que nos ya hemos pasado con la del Marketplace, pero ahorita voy contenta.
+
+31:22 - Conference Room (Jessica Tavira) - Speaker 1
+No te preocupes. No sé si adelantarle algo todavía.
+
+31:25 - Iván López
+Solo era para tocar base. No te preocupes. Lo revisamos en la tarde con Jovani y vemos next steps. Solo era para saber si ya sabía algo o todavía no.
+
+31:36 - Conference Room (Jessica Tavira) - Speaker 1
+No, no, no. Todavía no hay spoiler o nada. Literal fue de nos esperamos.
+
+31:41 - Iván López
+Vale, ok, perfecto. Muy bien, Tim, pues nos vamos comunicando. Cualquier cosa ya saben que estoy por acá. Y aprovechemos muy bien el día de hoy y mañana para avanzar con temas, porque si no, ya vamos a ir el miércoles como con muchos pendientes para el viernes, ¿vale? Así que yo veo... Días que están en backlog. Hay que ver ahí. Supongo que están bloqueadas por la presentación, ¿no? Para terminar de articularlas.
+
+
+
+32:09 - Conference Room (Jessica Tavira) - Speaker 1
+Sí. Sí.
+
+32:10 - Iván López
+Sí, pero tranqui.
+
+32:11 - Conference Room (Jessica Tavira) - Speaker 1
+Ahorita voy moviendo y te voy actualizando también esto. Venga. Súper. Por nuestra paz mental.
+
+32:17 - Iván López
+¿Tu qué, perdón?
+
+32:18 - Conference Room (Jessica Tavira) - Speaker 1
+Por nuestra paz mental. Vale. Muy bien, Tim.
+
+32:22 - Iván López
+Pues que tengamos buen lunes y nos vamos comunicando hoy, que tenemos varias sesioncitas de trabajo.
+
+32:29 - Unidentified Speaker
+Gracias a todos.

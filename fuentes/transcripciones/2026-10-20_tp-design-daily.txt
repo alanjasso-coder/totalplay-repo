@@ -1,0 +1,412 @@
+TP Design Daily
+Tue, Oct 20, 2026
+
+0:30 - Jessica Tavira
+Hola, hola, buenos días.
+
+0:33 - Iván López
+Hola, buen día.
+
+0:36 - Unidentified Speaker
+¿Qué tal?
+
+0:37 - Unidentified Speaker
+Buenos días.
+
+0:39 - Unidentified Speaker
+¿Cómo están?
+
+0:41 - Jose Alberto Montoya Santander
+Bien. ¿Ustedes qué tal?
+
+0:44 - Unidentified Speaker
+Con frío.
+
+0:45 - Unidentified Speaker
+Está haciendo frijolito.
+
+0:48 - Iván López
+¿Cómo les fue ayer? ¿Qué tal? ¿Cómo viste la sesión, Beto?
+
+0:57 - Iván López
+La plática se relajó.
+
+1:00 - Jose Alberto Montoya Santander
+tanto desviado por la onda de que traemos ahí encima a marketing y construyendo en paralelo la interfaz, pero puntual con los comentarios con los que yo me salgo.
+
+1:12 - Iván López
+Entonces, revuelto, pero bien.
+
+1:14 - Iván López
+Pero yo entendí que lo que está haciendo la interfaz es solamente banners diferentes, ¿no? O sea, pero a nivel los banners, los hero banners, ¿no? ¿O estás identificando algún otro?
+
+1:28 - Jose Alberto Montoya Santander
+No, justo el hero banner, los banners secundarios que tenemos como en este evento, en el evento, y pues ya. Y las imágenes en general que íbamos instalando, como que se enfocó mucho la sesión en lo que está ya puesto, pero lo que yo trataba de comunicar era la interfaz. Entonces, ahí sí siento que se desvió un tanto con algo que se va a estar cambiando, ¿sabes? Entonces, siento que perdimos mucho tiempo con eso.
+
+
+
+1:53 - Iván López
+Sí, pero bueno, es que el equipo lo tenía que entender. Al final, como que nosotros ya llevamos un poquito más de profundidad en el tema y está bien explicarle más sobre todo para Alejandro que creo que todavía no tiene claridad de cómo está el sistema, no se ha metido tan en profundidad. A mí lo que me preocupa y es lo que quiero hablar con Rafa es el tema de la imagen. La realidad es que no me gustaría ir en esta línea.
+
+ Creo que no hay una identidad clara, unos elementos claros y de repente lo que vi de Halloween de ayer, la verdad es que no creo que vamos a ir por ese camino, la verdad.
+
+2:35 - Jose Alberto Montoya Santander
+Pero bueno, ya me encargaré de alinearlo. Justo tomando a propósito eso, es que esta Selma me pidió que le comparta los dos homes. Se le van a presentar ambas propuestas a Anabel. Entonces solamente para...
+
+2:49 - Iván López
+¿Sabes cuándo? Me acaba de escribir Selma, no tengo todavía como cuando o sea me pidió que en cuanto pueda se los mande ya los dos cons vale a pasármelos a mí antes de mandárselos a ser más vale para ver si tengo que estar con rafa algún punto ya me está pasando imágenes están mandando a ella las imágenes para verlo verdad ok pasa prepárala y me la paso si quieres hacernos una llamadita rápida y lo revisamos porque si hay que dar en corto este tema porque se va a volver una locura.
+
+ Aunque nosotros nos centremos en la interfaz, o sea, aunque tú tengas que centrar en la interfaz, a mí me están pidiendo la misión de dar línea un poco a Selma, entonces por eso me preocupa que de repente todas estas cosas estén sucediendo un poco en paralelo, pero te agradezco que me lo digas para poder ir controlándolo un poquito y haciendo ahí un poquito de ajustes. Bueno, muy bien, pues Pues comenzamos.
+
+ Vamos a hacer un checkpoint de puntos que están pendientes de los temas que traen y definimos los siguientes pasos. Vamos contigo, Beto, que ya estamos en conversación. Cuéntanos cómo está ese tema de la Home, qué te falta y qué te bloquea.
+
+4:06 - Jose Alberto Montoya Santander
+Ayer, con respecto a la sesión, salió el tema de incluir en la Home un carrusel de productos. Ahí voy a alinear lo que ya tenemos en la app. Tratar de homologar un poco el tema de los cart. Voy a tomar de referencia evidentemente lo que ya existe y solamente tratar de completar con componentes que tenemos en el sistema. Este cart. Tengo las correcciones que me está solicitando esta Selma con respecto a la instalación de imágenes.
+
+ Cambio del degradado para el home. Solamente tengo eso y de ahí todavía estoy junto con Jeremy revisando los componentes que está ocupando para Login y registro. Ahí este tema con el color. Necesito validar que todos los componentes cambien ya a su versión light para que él pueda construir si necesita jalar todo en dark. Ya nada más podamos prender y apagar light y sea mucho más rápido entregar esta parte.
+
+ Estaría trabajando también en eso y de momento es en lo que estaría trabajando el día de hoy.
+
+5:09 - Iván López
+Y no tengo momentos bloqueantes. Vale.
+
+5:13 - Iván López
+Dos puntos.
+
+5:14 - Iván López
+De la parte de la home, yo creo que más que adaptar lo que tienen ahora, Beto, yo te diría métale directamente los cards que tenemos. Literal, creo que sería el mismo proceso que con Jeremy. Ya los tenemos. Píntalos ahí, define el modo light y ahí está el componente. De hecho, ya tienes incluso lo que comentaba yo en la sesión, para un poco allanarte el camino, pues llévatelos incluso, porque tenemos dos tipos de componentes de cartas.
+
+ Bueno, supongo que los tres identificados. El carrusel de cartas normal, que aparecen tal cual, productos y un título agrupador. Y otro que teníamos, que era un carrusel de cartas, pero que eran a nivel promocional, que de repente teníamos un primer componente, que era una imagen con texto, una especie de banner, y luego ya los cartas. Entonces creo que tienes Mételos. Y yo creo que para la propuesta de Anabel sí convendría meterlos.
+
+ Antes de enviarse las Selma, yo creo que sí metería los cards para que entendiera completamente la visión que tenemos de la Home.
+
+6:21 - Jose Alberto Montoya Santander
+Te comparto antes de que los empiece a trabajar los que identifico como los dos carruseles que tenemos para que estemos alineados, para que no instale otra cosa.
+
+6:30 - Iván López
+Si quieres, te los muestro de una vez para que no haya dudas y aprovechemos la sesión. Dame un segundo que tengo aquí el... Están en el Marketplace 1, ¿verdad? Sí.
+
+6:48 - Unidentified Speaker
+Total Play...
+
+6:50 - Unidentified Speaker
+Perdón, TPA1.
+
+6:52 - Unidentified Speaker
+Dame un segundo, comparto pantalla.
+
+6:56 - Iván López
+Ahí se ve. Esta, ¿verdad? Vale. Veo dos. Y los tenemos aquí en la Home. De hecho, podría haber abierto la Home que tenemos de web. Tenemos dos. Este, Semana de Bebé, es un buen ejemplo. Este, Ficas, es un componente que tiene carruseles y un inicio con un bloque promocional, de Semana de Bebé. Y ese ya es un componente existente. Y luego el otro sería este. Para palucar un cel con título y ver todo.
+
+ Esos serían los dos componentes que yo creo que tendríamos que poner en la web.
+
+7:48 - Unidentified Speaker
+De acuerdo.
+
+7:49 - Iván López
+Ya los tengo.
+
+7:51 - Jose Alberto Montoya Santander
+Listo.
+
+7:51 - Iván López
+Mejor tengo uno para que no te quedes ahí atorado con esos temas. Y con respecto al Ayer estuvimos ahí también Jeremy y yo platicando. De hecho, ¿saben qué? Voy a abrir un canal para el sistema de diseño, para justamente decisiones de gobierno, de diseño y de tomar decisiones. Lo tengamos en un canal específico, porque de repente ayer Jeremy me mostraba algunas pantallas y viendo un poquito cómo quedan, de repente algunos elementos como que estaban un poco abiertos y hay que cerrarlos.
+
+ Hay que cerrar un poquito cómo vamos a bajarlo, que la versión light se queda un poco apagada. En dark funciona, pero en light sí. Jeremy recomendaba hacer algún uso diferente del color, pero creo que eso tenemos que gobernarlo, definirlo y establecerlo. ¿Vale? Entonces, abro canal, que Jeremy comparte esos temas que quedan pendientes, tomamos decisiones y a partir de ahí tú también, si tienes temas de decisión sobre el sistema de diseño, ese sería el canal para que ya lo tengamos ahí todo documentado, me parece.
+
+ ¿Entiendo que los requerimientos están en marcha para los diferentes módulos y componentes?
+
+9:03 - Jose Alberto Montoya Santander
+Sí, la idea es hoy atacar justo las versiones de los componentes que todavía no tienen una versión light, ver cómo va a ocuparse el color para esos componentes y empezar a disparar los cambios.
+
+9:18 - Iván López
+¿Te acuerdas que habíamos hablado de que cada componente tenía que tener un requerimiento para sistemas?
+
+9:26 - Jose Alberto Montoya Santander
+tendría que estar documentando el día de hoy y cómo se va a tener que presentar a sistemas estos componentes y cuáles son sus variantes para que puedan activarlas y que va a poder personalizar el equipo de marketing.
+
+9:40 - Iván López
+Vale, perfecto.
+
+9:40 - Iván López
+También te recomendaría para la versión... No tengo contexto de en qué momento es la parte con Anabel, en qué momento del día, si es ya urgente o no, pero mi recomendación sería presentemos ya la versión desktop que ya tienes con los carruseles, que sería lo último que falta. De hecho, alguna cosita de TechTaller, si quieres, ahorita te la paso. Y la versión tablet y la versión mobile. Porque creo que una de es que se rompe el móvil.
+
+ Me mandaba, de hecho, pantallazo, se me rompe el móvil. Entonces hay que asegurarle que lo que se está presentando en web ya está coherente en todos los breakpoints. ¿Vale? Entonces, eso mismo que hagas... Porque también incluso en las banners de... De Selma, por ejemplo, el hero banner, una cosa es el tamaño del hero banner para desktop, pero seguramente tengamos otro para tablet y otro para mobile.
+
+ Y no sé si está haciendo las tres versiones. No, solamente está haciendo todo desktop. Pues entonces ahí necesitamos identificar los gaps y solicitarle los diseños en los diferentes tamaños, porque no creo que se estén teniendo en cuenta. Por lo que vi yo en algunos ejemplos, estamos usando el mismo giro. Así que asegúrate de que esté eso para que podamos explicarle a Anabel la visión completa y vaya la sesión bien.
+
+ De acuerdo. Supergracias, Beto. Yaremi, adelante.
+
+11:06 - Unidentified Speaker
+Hola.
+
+11:06 - Alan Jeremy Jasso Vargas
+Bueno, pues el día de ayer estuve trabajando con el prototipo de mi cojo de registro de LoL. Y pues ahí las correcciones o comentarios que me hizo Ibai. Pero ya entiendo que ese flujo queda como una especie de stand-by. Hoy por la mañana estuve ya recomendando el prototipo, tal vez el tiempo pueda llegar a comunicar qué es lo que queremos alcanzar a desarrollo. También agregué algunas etiquetas ahí que nos van a ayudar a resolver las dudas que tenemos, que salieron en la sesión.
+
+ Ayer al final del día hice una, probé el flujo de compra. No sé si no está integrado la pasarela de porque no logré comprar tal cual. Mucho que.
+
+12:06 - Jessica Tavira
+No, no está Jeremy, tenemos el mismo problema. Tienen un tema para procesar el pago, cualquiera que sea.
+
+12:16 - Alan Jeremy Jasso Vargas
+Bueno, yo lo hice con usuario nuevo. Creo que hay mucho tiempo para mejorar en cuanto a hay diferentes momentos. Son muy repetitivos que solicita la dirección. Entonces, en una primera prueba yo recuerdo que retenía la compra, el carrito de compra. Ya en esta nueva prueba ya no retuvo el carrito de compra. Después tuve que volver a buscar el chicle y no pude pegarlo. Y pues eso esa inflexión tuve en la compra.
+
+ Pues el día de hoy tengo entendido que va a haber otro enfoque, ¿no? Los sellers. Entonces sería cuestión de que me platicaran con los sellers. Vale.
+
+13:11 - Alan Jeremy Jasso Vargas
+Eso necesito yo todavía documentarlo, ya de mí.
+
+13:15 - Iván López
+Entonces te voy a bloquear por lo menos hasta mañana ya. Yo creo que hay un punto de lo que pasó ayer del flujo, que es bastante preocupante, pero también es un tema que nosotros no podemos entrar a profundizar. Si estuviera con nosotros Giovanni, pues sí, el que se encargue de definir y tomar el requerimiento y tal, pero si nos metemos ahí nos vamos a volver locos.
+
+13:49 - Iván López
+te diría.
+
+13:50 - Iván López
+Documenta las dudas, ¿vale? O sea, todas estas dudas que tenemos en el flujo, prepara un pequeño documento resumiendo cuáles son las dudas que necesitamos y que eso se lo podamos compartir al equipo. Bueno, Odilia seguramente, ¿no? Y que ella nos ayude a definirlo. Y también comparte los enlaces al flujo de Figma base, el que tenemos del app base, que ya está definido. Incluso revísalos si nos falta algo, y al flujo propuesto para el app.
+
+ Que son los dos que ahora mismo están en pausa, digamos. Y define las dudas de los dos, te diría. O sea, define las dudas del de web y define las dudas del otro. Porque la realidad es que el otro también tenemos varias dudas que tendríamos que resolver. Y que eso ya se encarga Odilia de resolverlo. Para que de alguna forma puedas pausar esa con todo lo que implica pausarla, ¿no? Eso por un lado. Y segundo, yo creo que sí sería bueno que avanzaras, o sea, hacías revisión, hicieras otro barrido de cosas que estás identificando en las diferentes partes del ecosistema, ¿vale?
+
+ Checkout, dónde te falla, cosas que mejoraríamos, etcétera. Así que ese síguele adelante. Y hoy tenemos otra ronda de posibles mejoras y propuestas de mejora más transversales en lo que yo preparo la documentación. Hay algo que me gustaría cerrar, también un poco conectado con la actividad de Beto, que es el header y el footer. El header, digamos que ya hemos hecho varias propuestas, pero no tenemos una versión final del header de cómo nos gustaría que quedase.
+
+ Y lo mismo con el footer. Entonces no sé si, porque esa actividad creo que ha estado Beto con ella, también está Jessica, pero ninguna tiene ya la visión completa hacia la web nueva. No sé quién se puede encargar. Si Beto está atorado o Jessica está atorada... Por ahí es que, Iván, decías de irnos ya con el nuevo diseño y demás.
+
+15:56 - Jessica Tavira
+El diseño que les ponía ahí es el diseño justo con los nuevos enlaces que comentaba el equipo y que en su momento vemos con Cris Rafa en sesión y el nuevo header por ahí estaba haciendo justo una exploración con los componentes del app versus lo que hoy tenemos que es ese color morado raro o sea si quieres me lo puedo llevar no hay mayor tema nada más que como que hay entender el ADN si nos vamos justo por el diseño que hoy tienen estamos viendo tanto de app como de web?
+
+ O por qué dinero nos vamos si simplemente son mejoras de carácter? Cómo deberían de verse las opciones de navegación? No.
+
+16:47 - Iván López
+Cómo debe de verse el botón de mi cuenta? Hasta qué nivel llegamos? Yo no lo sé. O sea, quiero decir, no lo sé. Me encantaría darte una respuesta porque no dos posibles enfoques. El primero sería ya diseñarlo como lo queremos y alineado a lo que ya hicimos con Risva y pedírselo. Eso sería mi primera opción, pero esa tiene mucho riesgo. ¿Por qué? Porque en España decimos, se nos va a ver el plumero.
+
+ No sé si aquí se dice lo mismo. Creo que no, ¿verdad? ¿Qué significa?
+
+17:22 - Jessica Tavira
+Se nos va el plumero significa que se Ah, o sea, vamos a enseñar el cobre, Di.
+
+17:32 - Unidentified Speaker
+Exacto.
+
+17:32 - Unidentified Speaker
+Vamos a enseñar el cobre.
+
+17:34 - Iván López
+Entonces, claro, el problema de enseñar el cobre es que van a ver que queremos ir cambiándolo todo. O sea, que básicamente estamos cambiando todo su diseño. Y eso me parece un riesgo. Yo lo haría por pequeños componentes. ¿Por qué, por ejemplo, las cards no me preocupa? Porque la realidad es que nuestra versión light y sus cards Pues va a ser muy similar, o sea, no creo que haya grandes diferencias, simplemente es una reordenación de elementos, pero el concepto es el header y el footer, sin embargo...
+
+
+
+18:07 - Jessica Tavira
+No, sí hay una grande, ¿eh? Y ahí sí, cómo ya vamos a abordar, porque las nuestras sí abarcan un precio, como para decir, este es el precio actual y este es el precio antes.
+
+18:19 - Iván López
+Ah, bueno, pero... Solo que tenga eso, ¿eh? ¿Qué dices? ¿Que no piensas que tengan eso?
+
+18:27 - Jessica Tavira
+No sé si lo consideraron o no, porque incluso en el diseño que nos compartió Ana César, no hay una sola que considere eso.
+
+18:34 - Iván López
+Ah, pero ahí es justo donde nos tenemos nosotros que meter.
+
+18:37 - Unidentified Speaker
+Ah, porque es como el punto final.
+
+18:39 - Iván López
+Claro, porque son requerimientos que probablemente no han tenido en cuenta y que nosotros en el diseño de la app sí teníamos en cuenta. Pero, por ejemplo, con respecto al header, yo no sé si aventarnos el header completamente nuevo o decir, Vamos a cambiar esto, esto y esto, ¿sabes? Como para que no se toque demasiado su header, que es lo más visible. O sea, porque como los componentes estamos adaptándonos bastante a su idea, solo les estamos refinando, que es un poco lo que ha hecho Beto y lo que también estás haciendo tú con los diferentes módulos.
+
+ Pero, sin embargo, header y footer sí siento que tienen tanta presencia que puede asustar mucho, ¿vale? Entonces, hagamos el siguiente ejercicio. Tú ya lo traes y es, llévatelo tú. Hagamos un, para el footer, vamos a hacer una versión light, para que no se note tanto, ¿vale? Porque si lo metemos en dark, yo creo que va a chocar un poco más, entonces hagamos versión light e intentemos adaptar lo que tú ya tenías trabajado a versión light y ver cómo se ve.
+
+ Porque yo creo que eso va a dar menos salto estructural y mental, ¿vale?
+
+19:48 - Jessica Tavira
+Si yo ven el negro, va a ser lo mismo que nos ha pasado con todo.
+
+19:53 - Iván López
+cambiamos tantito de tipo u otro color y... Exacto. A todo el mundo. Vamos ahí. Y luego, para el header, yo sí creo que el header, por el momento, haría una versión intermedia. Es decir, mantendría la estructura del header Déjeme voy a compartir el web y les doy. Te alineo pautas a ver si estás de acuerdo o si es mejor alguno. No. Vamos.
+
+20:20 - Jessica Tavira
+Yo que si van ayer comentábamos con Beto que creo que si nos hace falta demasiado, demasiado, demasiado de lo que tú decías y a presencia de alguien tipo Giovanni. Que nos ayude, neta, a identificar otras cosas que hoy día, pues, no, ¿verdad? Y veíamos, sobre todo en el caso de Jeremy, en el caso de la Home que estaba presentando Beto, ¿no? Que muchas de las cosas se están yendo a gustómetro más que entender todo irracional, ¿no?
+
+ Y lo que estamos esperando y cómo funcione y cómo lo vemos, no sé, creciendo o conviviendo con otros escenarios. Entonces, por ahí. No sé cómo acotamos en algún punto las juntas a eso y a levantar también la mano con Alex. Oye, o sea, sí sabemos que está Odi, que está Cris, pero creo que están desde el punto muy de resolver dudas puntuales más que de meterse per se a o tener esa disponibilidad o ese algo.
+
+ Revisemos también los flujos, no? Digo, no hay un tema ahorita en que abordemos ciertas cosas porque a lo mejor tenemos el tiempo, si o quieres ver, pero pues eventualmente, pues creo que esa documentación o todo eso, pues nos estamos quedando nosotros, a lo mejor si lo compartimos, pero no está como esa certeza de producto va a tener el dominio de ella, ¿sabes?
+
+21:48 - Iván López
+Totalmente, por eso ayer paré un poco los pies en ese sentido en la sesión, Jessica, porque con el, y lo vimos con el flujo, es que yo no puedo poner a Jeremy a hacer una de los procesos de negocio, o sea, no es el foco. O sea, necesitamos que un Product Owner, o que nos definan ellos, si es Odilia, si es Adrián o quién es, para que haga esa revisión y con esa documentación nosotros podamos diseñar, si no estamos a ciegas.
+
+ Pues lo que voy a hablar con Alex, me lo voy a llevar, es que nos asignen a un... Bueno, pero es que, de hecho, nos dijo que era Christian. De hecho, nos dijo en la sesión quién sería el Product Owner, quién nos ayudaría con sus Entonces, todo lo que necesiten, háblenlo con Christian. Le voy a meter al chat y que él nos diga qué hacer. Y si no puede hacerlo, pues ya así lo escalamos con Alex. Pero se supone que él iba a hacer esa función, si yo no entendí mal, ¿no?
+
+
+
+22:48 - Jessica Tavira
+Pues yo más bien había entendido que Alex era como nuestro contacto de literal de gira con TI.
+
+22:55 - Iván López
+Pero para también las dos. Que necesitábamos, no, Cristian?
+
+22:59 - Iván López
+No, no recuerdo.
+
+23:00 - Jessica Tavira
+Yo recuerdo que se quedó muy vago, pues acérquense a Cristian o a Odi y a ver cómo lo resuelven, pero per se no, o sea, no nos dijo de ah, sabes qué, Odi trae todo el dominio del flujo de dogging, chequenlo con ella, no? Este Cristian trae todo el dominio del flujo de checkout, acérquense con él, que creo que es ese que a lo mejor ahorita nos falta, no? O nos acercamos y pues sino si se sabe es que no, pues levantaría mano, como dices, con Alex y que nos diga con quién.
+
+
+
+23:32 - Iván López
+Y yo creo que. Vale, me lo llevo a ver cómo le hacemos, pero sí, estoy de acuerdo.
+
+23:39 - Alan Jeremy Jasso Vargas
+Y con el tema de lo bien el registro, yo entendí que Alex nos iba a apoyar a detectar a quien va a enviarlas de aquel día.
+
+23:49 - Iván López
+Sí, sí, eso yo creo que por eso es el documento. Nosotros tenemos que preguntar el insumo que en este caso sería el documento con las dudas de los dos grupos y las digas y se lo pasamos al equipo de Alex. Vale, retomando el tema de Heather.
+
+24:07 - Jessica Tavira
+Hay un tema que por ahí con Rafa vimos y con Cris que también te comentamos y que eran estas cards de productos como super promo, por ahí los tiene Beto, me estaba comentando ahorita Rafa que si se los podemos este compartir aparte en imagen. Yo creo que ahí ve todo Iván, salvo su mejor opinión, creo que deberíamos de ver cómo integrar ellos incluso estos carruseles que van a integrar Day Home para darles esa visibilidad de cómo se estaría usando y ya vea de manera completa a Anabel como que toda la propuesta no y no sea de oye así se ve el car cuando tiene súper promo y así se ve el home con estos productos sino más radio en esa misma propuesta y que al fin y de cuentas pues es un componente que se va a reutilizar.
+
+
+
+24:53 - Iván López
+Sí, de acuerdo.
+
+24:55 - Unidentified Speaker
+Super.
+
+24:55 - Jessica Tavira
+Entonces, Beto, si quieres ya voy a decir a Rafa que vas a compartir en cuanto se comparta todo y home, ¿no?
+
+25:05 - Jose Alberto Montoya Santander
+Para ya no mandar yo separado.
+
+25:08 - Unidentified Speaker
+Sí, por favor, Jessica.
+
+25:09 - Iván López
+Y Jessica, retomando el tema del header, ¿dónde llegaría yo con el header? Intentarían normalizar este header con varios puntos. O sea, esto que no sé de repente por qué se ha regresado al centro, básicamente lo eliminaría como botón y lo pondría un poco tipo... Si estás compartiendo no se ve nada, Iván, perdón.
+
+25:32 - Unidentified Speaker
+Ah, perdón, no pensé que ya estaba.
+
+25:35 - Unidentified Speaker
+Disculpa.
+
+25:35 - Unidentified Speaker
+Ahí estás.
+
+25:36 - Iván López
+Ahí estamos. Vale, digo, esta es la versión de ahora. Como ven, ya han empezado a tocar cosas que no tenían que tocar. Entonces, este tema de los menús de segundo nivel, yo eliminaría, por ejemplo, los botones y lo alinearía con esto, aquí en blanco también, o sea, que es también un poco alineado con lo que ya traemos. Entonces, esa parte yo creo que sí podemos recuperarla como la teníamos, ¿vale?
+
+ El menú hamburguesa con el todo y luego ya las diferentes categorías sin la pastilla, ¿vale?
+
+26:07 - Jessica Tavira
+Sí, como opciones de navegación más que botones, ¿no?
+
+26:11 - Iván López
+Exactamente. Yo, de momento, el buscador lo de tal y como está. No creo que podamos mantenerlo. Ya agregaron además esta parte que tienes ahí. Solamente revisen si a nivel funcional cumple, porque, por ejemplo, yo no tiene aquí cambio de estado. No cambia, o sea, como que...
+
+26:27 - Jessica Tavira
+No, no hace cambio de estado, o sea, funciona, pero lo que decía Beto ayer, lo hicieron a medias, y yo también redactamos ahí qué onda, qué tiene que pasar, pero sí.
+
+26:38 - Iván López
+Vale, pues esto resolvamos en la medias. En mi experiencia, se había levantado un requerimiento para quitarlo de aquí, porque ya está en la parte de mis pedidos, cuando estás logueado, y este se había simplificado a un botón también redondeado para que no llamara demasiado la atención. Entonces, yo creo que como resumen sería normalizar tema de buscador, normalizar esto con lo que ya tenemos, quitar mis pedidos y cerrar este bloque de identificarte más el carrito y sus diferentes status de carrito para que ya te tengamos un header decente.
+
+ Yo este todavía no lo llevaría al header que traemos, de momento solamente a un primer nivel de decencia mínima y con eso ya estaría. Y el footer, ahí sí, lo mantendría en blanco, pero ya sí con la visión que tú traes, con la nueva estructura, con el tema de los botones de aquí de descarga, con lo que ya habíamos visto y está normalizado. Si vamos a poner el contacto, que no lo sé, evalúalo, No sé si es aquí y no sé si es así.
+
+ Así que también revísalo, porque igual esto nace de algún tipo de requerimiento que no conocemos.
+
+27:45 - Jessica Tavira
+Sí, por ahí era algo que nos comentaba Chris, porque sí nos lo comentó, pero creo que la visión tampoco era tenerlo así como lo pintaron, pero me dio. Y nada más comentarte, digo, si es todo. Dice Rafa que como que ahora se lo compartimos porque quiere compartir, al menos yo, de Oscar. Ahorita al final del comité comercial.
+
+28:06 - Iván López
+¿Y a qué hora termina el comité comercial?
+
+28:11 - Jessica Tavira
+Déjame, te cacho la hora.
+
+28:14 - Unidentified Speaker
+Ya le estoy preguntando, no me ha contestado.
+
+28:19 - Unidentified Speaker
+Sí.
+
+28:20 - Jessica Tavira
+Una disculpa, a mí tampoco me encanta estar de teléfono descompuesto, pero ya vi que es muy hacer eso.
+
+28:32 - Iván López
+Es que Rafa está en una sesión con Anabel y seguro quiere presentar la junta a la validad lo que vimos.
+
+28:39 - Jessica Tavira
+Sí, sí, sí, sí. Y ella siempre me dice es que Iván no me contesta rápido y yo pues es que chavo.
+
+28:46 - Iván López
+A mí no me, a mí ni siquiera me ha escrito. Así que no se, no se vale.
+
+28:52 - Jessica Tavira
+Es lo que yo pienso, yo así pues qué raro, a mí siempre me contesta.
+
+28:57 - Iván López
+Bueno, de todos modos, Beto, ya que nos confirme la Ahora, pues, manda lo que tengas.
+
+29:02 - Jessica Tavira
+Un firmo también ahora en el que diga. Y si nos dice algo muy cardíaco, ¿le compartimos aparte estos cards de Super Promo, Iván?
+
+29:10 - Iván López
+Sí, sí, lo que tengan. O sea, quiero decir, ya tenemos lo que presentamos ayer. Eso se lo podemos enviar. Y si tenemos alguna actualización antes del cierre de la sesión, pues, se la mandamos también. Es que si es tan urgente, yo lo haría así.
+
+29:24 - Jessica Tavira
+Sí, pues, que no sea de ahora, sino, pues, así como dices.
+
+29:29 - Iván López
+Entonces, de tu lado Jessica, simplemente ayúdame entonces a cerrar Header y Footer, que tú ya lo tienes prácticamente cerrado. ¿Algún bloqueo en cuanto a los requerimientos, digamos, que tenemos que levantar de los módulos? No, realmente no hay ninguno.
+
+29:44 - Jessica Tavira
+Creo que ahorita, con todo esto que cerró, también veo todo y home y nada más. Igual voy a compartir algunas cosas de cómo estoy documentando justamente componentes que yo estoy reutilizando para que justo no nos vayamos a hacer doble documentación del componente y más bien se refuerce esa documentación de como yo veo más el caso de uso de iHome, por llamarlo de alguna manera, y que así se tomen, ¿no?
+
+
+
+30:14 - Unidentified Speaker
+Vale.
+
+30:15 - Iván López
+Yo les diría, en Distend, todos los componentes, Beto y tú, y en Notion, asignes en los de cada uno y ahí les vamos dando seguimiento. Va, va, va.
+
+30:24 - Jessica Tavira
+Creo que eso suena mejor.
+
+30:25 - Iván López
+Importante, Jessica, hoy presentas tú en la de los cinco, ¿vale? Para concluir esta parte y tener todos los módulos, ¿vale? Y yo creo que siguiente serías tú, Beto, con todos los regimientos también que traes de la Entonces, hoy deberíamos presentar ya cómo son todos los componentes y cómo se van a documentar.
+
+30:43 - Unidentified Speaker
+Va, hecho. De acuerdo. Perdón, yo por ahí tengo un tema.
+
+30:47 - Jose Alberto Montoya Santander
+Me citaron en la consultora, entonces cualquier cosa aviso. La idea es que nada más vaya a una sesión de una hora. Lo más seguro termino el día por allá en las oficinas de multíplicas, pero cualquier cosa aviso con antelación. Vale, tiene que ser Sí, tengo que ir para allá.
+
+31:08 - Iván López
+Vale, OK, de acuerdo. Listo, pues avísanos, de todos modos. ¿A qué hora es la cita que tienes con ellos?
+
+31:16 - Jose Alberto Montoya Santander
+De 4 a 5.
+
+31:17 - Iván López
+¿Puedes intentar hablar con ellos para que te la pongan antes y que así no pongas en riesgo la sesión? Sí, les platiqué.
+
+31:25 - Jose Alberto Montoya Santander
+Al parecer, nada más es para la entrega de un plástico, entonces no me deberían de tardar tanto. Entonces, 4 y media, yo supongo que ya estoy libre, pero me voy a quedar en las oficinas para tomar la sesión.
+
+31:41 - Iván López
+Vale, de acuerdo.
+
+31:42 - Unidentified Speaker
+Súper.
+
+31:42 - Iván López
+Si no, igual... Bueno, si es urgente, adelante. Si no, igual puedes hacerlo en otro día, como tú quieras.
+
+31:51 - Unidentified Speaker
+Sí, de acuerdo.
+
+31:53 - Unidentified Speaker
+Listo.
+
+31:53 - Alan Jeremy Jasso Vargas
+Gracias, equipo. Gracias.

@@ -1,0 +1,1071 @@
+Ajustes CLP
+Tue, Dec 15, 2026
+
+0:03 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Hola, hola. ¿Qué tal, Jeremy?
+
+0:05 - Alan Jeremy Jasso Vargas
+¿Cómo estás? Bien, bien.
+
+0:08 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Y tú qué tal?
+
+0:10 - Unidentified Speaker
+Bien.
+
+0:10 - Alan Jeremy Jasso Vargas
+Subiendo las escaleras. ¿Cómo? Subiendo las escaleras. Ah, ya.
+
+0:15 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Oye, ¿a qué hora, para llegar a la fiesta, hasta qué hora vas a estar disponible?
+
+0:23 - Alan Jeremy Jasso Vargas
+Yo creo que como tres, por mucho, como cuatro, cuatro de la tarde.
+
+0:31 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, es que ahorita Jose está terminando temas de lo del workshop, entonces nos va a apoyar con esto hasta después de la hora de la comida y ahorita pues con Beto vamos a revisar las correcciones que surgieron. Lo de... Ah, no te he mandado el link, ¿verdad, Beto? Con Beto vamos a hacer correcciones de componentes pero contigo y con Jose me gustaría que revisemos ajustes de los flujos.
+
+1:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Da un momentito, eh.
+
+1:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, pues justo estamos en eso.
+
+1:15 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, mira, por acá está. Por acá está Odi y Jeremy.
+
+1:23 - Unidentified Speaker
+Ok.
+
+1:23 - Unidentified Speaker
+Hola, Odi.
+
+1:25 - Unidentified Speaker
+Hola.
+
+1:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Si te pasa el link, ¿verdad? Ah, ¿lo hacemos en línea?
+
+1:33 - Unidentified Speaker
+Con Jeremy.
+
+1:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si quieres.
+
+1:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Él va a actualizar la documentación.
+
+1:39 - Unidentified Speaker
+No, yo la voy a actualizar.
+
+1:42 - Unidentified Speaker
+¿Cuál vas a actualizar?
+
+1:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Todos los componentes que están nombrados. Y de firma.
+
+1:50 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Voy a hacer, reconectar todo a las últimas pantallas de estas.
+
+1:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Para ir mandando mis historias, justo quería, por eso venía. ¿Quieren ver eso primero o después? ¿Vemos todas las historias?
+
+2:05 - Unidentified Speaker
+No, a ver, de una vez quiero revisar contigo eso.
+
+2:09 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+De una vez juntos. Ay, disculpa, Jeremy, andamos organizando todo. No te preocupes. ¿Nos ayudas a proyectar de todo?
+
+2:18 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Empezar con Gira, ¿les parece? ¿Con Gira? Sí, me late.
+
+2:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+O sea, más bien, no.
+
+2:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Nappar secundario. Para que tu documentación esté igual que la mía. Hay que hacer ajustes.
+
+2:33 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Contexto Jeremy, hay que hacer ajustes en el Nappar secundario. Ya está en productivo el comportamiento final, pero nuestro Figma y en la documentación hace falta actualizarlo conforme a esto, a lo que ya está en productivo.
+
+2:53 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Tienes a la mano el link, Jeremy, para que conforme te...
+
+3:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+No, ¿verdad? ¿No te deja?
+
+3:07 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Es el de navegabilidad. Sí.
+
+3:11 - Unidentified Speaker
+Voy.
+
+3:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Qué vamos a hacer con lo que dijeron del cover?
+
+3:21 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, hay que quitar el fondo azul y ya nada más el hover es el cambio de color en la tipografía y ya ves que está como en regular que cambia volt y cambia el color y en ya versión seleccionada negro y negritas.
+
+3:40 - Alan Jeremy Jasso Vargas
+Ah, ya lo está proyectando Jeremy.
+
+3:43 - Alan Jeremy Jasso Vargas
+¿Cuál es?
+
+3:44 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Lo primero que quiero ver este Jeremy, ¿podrías ir a UI casos de uso?
+
+3:54 - Alan Jeremy Jasso Vargas
+Está cargando, ya.
+
+3:55 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Esto de aquí, ¿hay estas secciones de CLP cuando sí hay títulos de sección? ¿Y CLP cuando no hay títulos de selección?
+
+4:08 - Alan Jeremy Jasso Vargas
+¿Esto lo levantaste tú, amigo?
+
+4:11 - Unidentified Speaker
+No, son pantallas de análisis.
+
+4:13 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Es que justo el primer comentario nació de esto, porque en la documentación aparece que ¿En qué momento aparece este título con su cuerpo de texto? ¿Y cuándo no? En la documentación nada más viene que viene en desktop y tablet y mobile no aplican. Ese cambio yo no lo tenía registrado. Entonces, salió a luz y quieren saber cómo lo vamos a determinar. Pero no entendía yo por qué están estos niveles construidos.
+
+ Ya me acerqué con Jose y también ella no lo levantó. Entonces, tú me dices que estos son pantallas tal cual. Están asesinos compartió?
+
+4:52 - Alan Jeremy Jasso Vargas
+Sí, justo. Yo recuerdo que en el grupo de WhatsApp ella mencionó que había pegado estas pantallas que iban ligadas a nuestra actualización, a nuestro refinamiento. Y ella las había metido aquí, en este, en este Figma.
+
+5:12 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ya, es que ahí el problema se describe que el título y descripción de la sección sí aparecen en desktop, pero en mobile y en tablet no. Entonces, lo que estoy asumiendo es que representaron estos figmas con base en esa documentación. Lo que tenemos que hacer es homologar y el acuerdo fue. Que si aparezcan no tanto el título como la descripción, entonces hay que hacer ese cambio. O sea, que si estén representados el nombre de sección y la descripción de sección en los niveles N2 al 4.
+
+ ¿Correcto? Sí.
+
+5:52 - Alan Jeremy Jasso Vargas
+Tanto en desktop como en responsivo. Exacto.
+
+5:55 - Alan Jeremy Jasso Vargas
+Pero Jeremy, ahorita le voy a pedir a esta Anastasia.
+
+6:00 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ellos ya tienen más actualizado su CLP. Entonces ya hubo varios cambios en el comportamiento del facets y así. Entonces voy a traerme estos archivos y yo voy ajustando eso. Entonces cuando detecte que me puedes echar la mano para escribote.
+
+6:19 - Alan Jeremy Jasso Vargas
+Te va a estar en tiempo real.
+
+6:23 - Unidentified Speaker
+Ok.
+
+6:23 - Unidentified Speaker
+Vamos.
+
+6:24 - Unidentified Speaker
+Sí, súper.
+
+6:25 - Alan Jeremy Jasso Vargas
+Lo que nosotros estuvimos trabajando fue la parte de aquí abajo.
+
+6:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, sí, sí.
+
+6:32 - Alan Jeremy Jasso Vargas
+Pero pues aquí fue donde Anasisi copió, bueno, pegó sus pantallas. Y nada más eso.
+
+6:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, luego tenemos lo que no sé si ya pues entonces ya no van, ya lo deben de quitar porque ya tiene otro. Exacto. Para no tener un montón de cosas, pero realmente ya no sabes dónde.
+
+6:55 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Cuál es la fuente de verdad?
+
+6:57 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque justo las referencias que vienen en la documentación mandan a otros. Según yo, yo ya no solo me estoy basando en la que dice tecnología casos de uso, yo no me estoy metiendo.
+
+7:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+nada.
+
+7:09 - Alan Jeremy Jasso Vargas
+Que en realidad lo que está en tecnología, o sea, y UUI cascos de uso, pero los boards de aquí abajo es lo mismo. Los mismos componentes. Esto y tecnología, pero justo esto de acá arriba, pues yo no le metí mano aquí. Fueron pandillas que metió Anastasia y nos avisó por Whatsapp.
+
+7:35 - Unidentified Speaker
+Ok.
+
+7:35 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, no, pero al final, o sea, la cosa es que estas pantallas las generaron con base en lo que estaba documentado. Y justo, o sea, lo que estaba documentado tenía esta inconsistencia de por qué el nombre de sección y descripción de sección no aparecían en responsivos. Ok, ya. Pero sí, o sea, eso hay que homologarlo en la, en los figmas de Anasesi ya estaban homologados, no Ah, bueno, eso sí lo tenemos que homologar.
+
+ Este de ese componente alguna duda? Oye, si yo no lo he documentado. Ok. Ah, ok. Entonces estamos. Está pendiente y va a partir de estos acuerdos.
+
+8:19 - Unidentified Speaker
+Sí, va.
+
+8:20 - Alan Jeremy Jasso Vargas
+Eh, luego en cuanto al la ficha de resultados.
+
+8:24 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ficha de resultados. Category Results este. ¿Esta dijimos que ya la vamos a descartar? Porque ya no tiene numeración de resultados, ¿no?
+
+8:35 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Nada más el tema del paginador se quita y se queda nada más el número total de resultados.
+
+8:43 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+La ficha no se quita.
+
+8:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+La pantalla no se quita. Solo el número de resultados.
+
+8:50 - Unidentified Speaker
+O sea, puedes dejar nada más.
+
+8:52 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Yo creo que va a ser redondeado.
+
+8:56 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+si podemos obtener ese dato por parte de BAC, que sea 3,251. O sea, ahí sí podemos conseguir ese dato.
+
+9:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí.
+
+9:03 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Yo creo que lo mejor es evitar poner palabras, prefijos, antes de determinar cuántos resultados hay. Entonces, nada más 3,000 resultados para.
+
+9:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Se queda redondeado? Se queda redondeado.
+
+9:13 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, bueno, ese cambio ya lo pusiste, ¿no? Sí, sí, ya lo había corregido. Sí.
+
+9:18 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Voy a hacer otra vez un archivo, no un archivo, una página con el que Y con Ana Ceci voy a coordinar cada que ha llegado un cambio, me avise para que yo...
+
+9:30 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Para moverlo a la fuente de verdad.
+
+9:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, y por ejemplo, allí lo están cambiando en casos de uso, pero entonces sería en la de tecnología donde lo tengan que cambiar.
+
+9:41 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Lo, ahorita lo está diciendo aquí en casos de uso, pero no voy a abrir otra, otra, otro page. Aquí, el cero me lo va a hacer aquí. Aquí voy a meter todo el diseño final ya cerrado por parte de Anastasia y de nosotros.
+
+9:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y de ahí voy a hacer toda la conexión de la documentación a este punto de referencia. Y todos los casos en ese mismo, en ese mismo.
+
+10:10 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ok, luego en otro de los acuerdos fue que el carrusel Einstein es el mejor, es el del videíto con el botón de replay. Lo más visto. Lo más visto, exacto. Tiene un botón de replay y vamos a agregar uno de mute. Es el de sonido y el de sonido secreto. De sonido se queda, sí. Se quita el de replay. También de nuestro lado vamos a validar cuáles son los parámetros para optimizar el peso del video y que no comprometa el performance.
+
+ Pero de eso yo voy contactando a Adri. Luego tenemos inconsistencias entre documentación versus representado, principalmente en versiones responsivas. Bueno, eso justo tiene que ver con cuáles son los componentes que sí nos tenemos que llevar a responsivo. Aparte del nombre de categoría y de la descripción de categoría, ¿cuál otro teníamos mapeado?
+
+11:19 - Alan Jeremy Jasso Vargas
+¿En la documentación?
+
+11:20 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No, para el Figma.
+
+11:22 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Es que en la documentación hay varios componentes que decía que en responsivos ya no iban a Sí, y lo de las PLPs y eso.
+
+11:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El comportamiento que viene documentado del NAPFAR secundario, ¿ese está bien?
+
+11:41 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿El que está documentado?
+
+11:55 - Unidentified Speaker
+O sea, ahí dice composición.
+
+12:01 - Unidentified Speaker
+Dice, el primero es la categoría.
+
+12:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Los siguientes son sus categorías comerciales. Eso está mal. Que son categorías. En el Google Docs. El de composición punto dos. A la izquierda de la categoría de los cientos.
+
+12:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Si estás bien ajusto.
+
+12:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ambientes igual a N1.
+
+12:45 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+En el 4 de un máximo 8 links. ¿Por qué ocho links?
+
+12:54 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Es la recomendación, pero igual si hay una N número de links se puedan agregar.
+
+13:01 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Links te refieres a las categorías hermano?
+
+13:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Creo que hay que quitarlo, ¿no?
+
+13:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+El máximo.
+
+13:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Se queda abierto? Sí. Así dijimos ese día.
+
+13:11 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ok. Ahí, Jeremy, el comportamiento que está en productivo es que la primera categoría seleccionada aparece a la izquierda. Va a aparecer en negritas, en negritas y azul. El hover va a ser azul. Cuando selecciones una categoría, esa categoría seleccionada se pasa hasta la izquierda y ya no es cliqueable. Solo aparece resaltada el hover en azul y las categorías que se muestran. Hover en azul y letras en azul también.
+
+
+
+13:45 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Porque la versión es regular, el cover debe de cambiar a negritas, a color azul.
+
+13:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Viene aquí en la documentación?
+
+13:53 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No, eso ahorita apenas lo definimos con esta sesión.
+
+13:56 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Eso es lo que tú vas a documentar.
+
+13:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El comportamiento, categoría se va a negritas, todos los dispositivos. No se usa fondo ni fondo. Ajá. ¿Quién define el contenido comercial? ¿Decide que hay subcategoría? No. Sí, es el default que tenga.
+
+14:10 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿El default del árbol?
+
+14:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El árbol default.
+
+14:13 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ese nos ayudas a actualizarlo Jeremy en el Figma.
+
+14:19 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El NavBar. Dice si los links no caben, scroll horizontal sin flecha. Y luego responsive. Ese me interesa.
+
+14:30 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ese está bien documentado. Tablet.
+
+14:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Responsive. NavBar secundario. Arribita. Ese.
+
+14:42 - Alan Jeremy Jasso Vargas
+Yo tengo entendido que sí.
+
+14:44 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y por qué esto tiene que ver con el tamaño, no? Y más bien lo que lo que cambia es el comportamiento.
+
+14:53 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pensaba poner aquí en la composición el joven azul de extra pendiente.
+
+14:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ahorita lo reviso con arancel. Sí, sí, sí, sí.
+
+15:02 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Andale, porque ese es el que voy a copiar.
+
+15:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, voy copiando el de Esos para tenerla ahí, que ya son los últimos cinco. Y qué referencia visual puedo copiar y pegar? Es hasta que me pase esta la referencia.
+
+15:22 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Así es, ya lo dejó en el Figma actualizado.
+
+15:27 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Aja, le puedes poner el jovenes azul hexa pendiente sin negrito, no le pongas hexa pendiente. De nada más ponle azul y ya luego metemos el excel. El sin fondo no. Este menú popin.
+
+15:59 - Unidentified Speaker
+O poner como.
+
+16:03 - Unidentified Speaker
+Y.
+
+16:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No, ese comportamiento no está enlistado, ¿Verdad? La categoría siempre va en negritas y no se usa botón en fondo para marcarla. Sí, esa no comportamiento. El comportamiento está.
+
+16:55 - Unidentified Speaker
+Pero es la categoría seleccionada, no?
+
+17:01 - Unidentified Speaker
+¿Qué pasó?
+
+17:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si. Entonces categoría siempre va en negritas y pobrezas, no? Sí. Ok, ahí todo bien. La referencia no la voy a poner porque no me sé. No sé cuál tomar. Tomo la de tecnología.
+
+17:51 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Este si. De tecnología es la que está más.
+
+17:55 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El hover no viene, creo. Falta ese comportamiento.
+
+17:58 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Con ese nos puedes ayudar, Jeremy? Me parece que lo que tiene Anastasia lo van a actualizar. Entonces, sea checar si traemos lo de Anastasia y conformaría lo que te confirme Beto. O si falta representarlo, ¿no?
+
+18:12 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Falta representarlo, pero justo esta Anastasia se llevó ese caso de uso para pasarlo. Ah, OK. OK, OK.
+
+18:18 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Entonces, más bien sea que nos a traer ese caso cuando nos pasen ese Figma.
+
+18:24 - Unidentified Speaker
+Bueno, yo voy a poner como una vara y equis.
+
+18:28 - Unidentified Speaker
+Ya me avisa.
+
+18:29 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, te confirmamos.
+
+18:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, no. Ya después no va a poder cambiar historias de usuario. Nosotros no cambiamos historias de usuario una vez que se entrega.
+
+18:39 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ya una vez entregadas está cerrado. Y si necesitáramos actualizar ese comentario o que.
+
+18:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Como hay que por eso.
+
+18:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Hay que ver antes de entregar, pero está bien. Este ya lo para. Porque este ya la va a empezar a trabajar Jose. Entonces, por eso ya no podemos cambiar esto. Entonces Navarro ya. Ok, bueno, ustedes actualicen lo que tengan que actualizar para que esté homologado, porque dice encargará directamente el árbol y los límites. En mi caso, se los toro en la página. Eso no pasa nada. Ese está bien. Ahora sí, Giro Banner.
+
+
+
+19:15 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Giro Banner va a ser.
+
+19:17 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Va a incluir videos GIF, falta definir los parámetros para no comprometer performance. Este la definición de las variables según la altura. Esa tú no las propones en la documentación y confirma a Jeremy para ver cómo ajustar en el Figma. Este porque no sé. Bueno, igual checa cómo está en el Figma para que lo tomemos como punto de base.
+
+19:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces de eso de de giro, nada más revisar los links que vienen ahí. No lo voy a revisar ahorita, pero por ejemplo, presentar campaña cuando ser solo en N1.
+
+19:57 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, eso está bien, solo en N1. No hay nombre.
+
+20:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Dice cuándo no usar para todos sus cinco. Categorías con descuento.
+
+20:09 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Categorías con descuento. Cuando no usar.
+
+20:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Se van, no? Eso no aplica. Ahora lo más bueno.
+
+20:24 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Hasta acá falta algún comentario. Estos componentes si no tienes alguno. Por componente en específica parte del giro?
+
+20:37 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Si, falta que revisemos los mini...
+
+20:39 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, las mini cards.
+
+20:41 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Prefiero que cerremos el giro.
+
+20:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Dice imagen del composition, imagen del banner, incluye foto de gradado y mensaje, pero viene dentro de la imagen, ¿no? El mensaje. Sí.
+
+20:54 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No hay un mensaje aparte.
+
+20:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El texto va dentro de la imagen, el componente no le supone texto. Eso, pero eso se va ¿No?
+
+21:05 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+El texto va dentro de la imagen, el componente no se le superpone texto.
+
+21:11 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque no incluye. Ese, ese está bien como lo tienes. O sea, regrésalo. Más bien quítale y mensaje.
+
+21:19 - Unidentified Speaker
+Y mensaje porque no.
+
+21:20 - Unidentified Speaker
+Ajá.
+
+21:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y mensaje no, porque si no quieren poner mensaje.
+
+21:25 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Oye, te hace sentido que para próximos componentes en general, te marquemos cuando ¿Cuándo va renderizado dentro de la imagen y cuándo es indexado?
+
+21:35 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Renderizado en la imagen es cuando se elma ya lo. Sí, cuando ya está. Imagen pura. Sí. Imagen pura. Y luego, cuando va indexado, te refieres que si tiene el nombre, es un solo componente, imagen y nombre, ¿no? Exacto. Ajá.
+
+21:52 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Que pueda ir el texto desde el page designer que lo puedan escribir, el título.
+
+21:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso sí está bien. Sí, me lo ponen en vector.
+
+22:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Luego dice e centrados sobre los indicadores para pasar la imagen. Estos indicadores y si eso existe.
+
+22:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y les vamos a degradar la tapa. Dice comportamiento de 1 a 5 banners, más bien de 1 a Y ya tú ponle. Se recomiendan cinco. Eso está bien. Se recomiendan cinco. Se ve uno a la vez. Cambio manual con los puntos. Falta lo de automático. Entonces esto no puede ser un cambio manual.
+
+22:40 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Puede ser manual.
+
+22:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, si no te quieres esperar los cinco segundos, los vas a pasar. ¿Es autoplay o cómo le llaman?
+
+22:57 - Unidentified Speaker
+¿Esa swipe automático?
+
+22:58 - Unidentified Speaker
+Sí, cambia.
+
+23:00 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Sí, ahorita sí está.
+
+23:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Cada cinco segundos va cambiando la imagen y es un ciclo infinito, eso sí. Imágenes, una para web y otra para app. Y ponle una para web. Y entre paréntesis online, desktop, mobile, tablet, mobile, no sé qué. Y lo otro es para app. Este, no sé cómo. Tablet.
+
+23:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque es este, para app.
+
+23:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, sí, déjalo ahí.
+
+23:35 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Igual sería, imagínense una para web page, para que haga match con cómo lo están documentando, que es WP en el gira.
+
+23:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ajá.
+
+23:48 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Lo dejamos así.
+
+23:49 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ajá, web page.
+
+23:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ajá. ¿SW page? ¿No era SW? ¿Sitio web?
+
+23:55 - Unidentified Speaker
+Yo no vi esa nomenclatura.
+
+23:57 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Nos la mencionó, pero sí. ¿Cómo está en el JIRA?
+
+24:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Es que no es tanto por cómo está en el JIRA. PUA tiene ciertas nomenclaturas para efectos de su... Para métricas. Entonces le ponen nomenclaturas. Le llaman SP. SW al sitio web.
+
+24:18 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Hay que usarlo igual.
+
+24:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y ya, todo el banderilla, eso está bien.
+
+24:25 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bajan eso. Este del vestuario, sí. Aquí voy a hacer las medidas.
+
+24:32 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Colocar los tamaños que vamos a recomendar para chico, mediano y grande. Exacto, iba a decir. Porque allí tiene. Y esas medidas que Esas son las estándares que tenemos ahorita, que es la medida grande del sitio. Y de ahí voy a hacer la medida mediana y la medida chica.
+
+24:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+OK.
+
+24:56 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, cada panel tiene que tener tres opciones. Esa es el page design. Sí. Hay muchas opciones en el lado de sistemas, pero debe ser la medida grande, mediana y chica.
+
+25:09 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+OK. Entonces, allí hay que poner, se recomienda, Portamiento con la versión. Portamiento o composición. Y pone que su. Consideren tamaños. No consideren tres tamaños de imágenes para. Es. Y allí y allí lo vas a poner. Y también.
+
+25:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok, ok.
+
+25:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, yo no lo voy a poder compartir, pero voy a poner la página. Gracias. Puse video GIF, te falta el video GIF, ¿no? Incluye foto, GIF o video.
+
+26:54 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿El degradado siempre va? El degradado siempre va.
+
+27:04 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Y si consideras que deba poner el? ¿Cómo se llama el que está hasta abajo? ¿El responsive? ¿El responsive? Ese. ¿Pongo la historia o crees que vaya a cambiar?
+
+27:18 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Va a cambiar?
+
+27:20 - Unidentified Speaker
+Sí.
+
+27:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, porque la tabla la tengo que actualizar con las tablas.
+
+27:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ah, entonces no la pongo.
+
+27:28 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, si se respeta, no sé qué, Eso lo vas a actualizar. Donde estamos arriba. Ahí. Cómo sabemos que quedó bien? Dice solo aparecen en uno. Respeta no sé qué. Allí acuérdate que lo vas a tener que actualizar.
+
+27:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Texto viene dentro de la imagen.
+
+27:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Este más bien acepta de 1 a n banners. Y de ponerse. Pujo a N Banners. A N Banners con uno solo no hay indicadores, con uno solo no hay indicadores.
+
+28:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Si no hay que mostrar. Si, si, si, que estar.
+
+28:26 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero bueno, esas ya son criterios de aceptación. Cada una de las 7 imagen para web y para quitar este de las inconsistencias también ya estaría resuelto ahorita. Yo digo que ya ni lo ponen aquí. Este ok, entonces ese ya cierro. Sí, el giro ya. Ahora me voy a ir a la categoría Discounts.
+
+28:56 - Unidentified Speaker
+Ok.
+
+28:57 - Unidentified Speaker
+Categoría Discount Card, ¿no?
+
+28:59 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ajá, en Categoría Discount Card.
+
+29:03 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Yo ya puse allí varias cosas, pero voy a ponerlo del. Responsivieso. Ahí. A ver, déjame. Propósito. Ajá. Solo en el uno, pero dijimos que puede estar en cualquiera o no. No, verdad?
+
+29:24 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No, solamente en el uno, pero están así si lo puso en el dos, porque mi documentación decía que también se permitía. N2, pero es que no aparece aquí en la documentación de N2. Dice cuándo usar solo en el en N1, el N1, cuándo no usar en N2 a N4.
+
+29:52 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y en el diseño que nos mostró.
+
+29:56 - Unidentified Speaker
+Si estaban.
+
+29:57 - Unidentified Speaker
+Si alcanzé a verlo.
+
+29:59 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Es que ya nos pasó ese Figma, no?
+
+30:08 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Sí, lo dejó solo en nivel uno.
+
+30:11 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Entonces este sí lo podemos dejar tal cual está en la documentación.
+
+30:15 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok. Y tú a ver, pársalo, seas que al tuyo.
+
+30:19 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Quiero ver nuestro diseño o a la documentación a tu diseño.
+
+30:23 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No más quiero ver que porque si te das cuenta, tú está diferente.
+
+30:28 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Si ellas hicieron este cambio de pasar el título, su título y el Chevron a la parte de arriba, alargaron del doble componente.
+
+30:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y está bien eso.
+
+30:39 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Les vamos a respetar lo que está.
+
+30:41 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Y ya está el componente, no?
+
+30:44 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Esos componentes ya están en su librería.
+
+30:46 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Por qué?
+
+30:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Por qué los tienen en su librería?
+
+30:50 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Por qué vas a respetar ese y no se van a decorar el tuyo?
+
+30:55 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ahí no podemos solicitar que se adopten al de nosotros. Habían dicho si tenía una razón. Nos había comentado que el texto lo habíamos, lo habían estado poniendo pegado a la esquina superior, porque si es como lo están ocupando los bandos y para mantener la línea gráfica de Total Play, lo dejaron también.
+
+31:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+También las categorías minicars. Y si ustedes están de acuerdo. Y por qué?
+
+31:23 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Se ha visto que mi documentación está manchando con lo que ellos están presentando.
+
+31:31 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Porque aparte las letras están muy grandes.
+
+31:34 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Eso sí hay que asentarlo, pero dejarlo como comentario en el Google Docs, que sí estamos proponiendo cierta modificación, porque al ver la propuesta de ellos, el componente de ellos, no nos hace sentido el tamaño de tipografía. O sea que eso sí lo necesitamos actualizar desde, según nuestra Porque yo no voy a poder descender. O sea, más ese componente, así como lo voy a decir. Si.
+
+32:06 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Si lo actualizo desde nuestra propia, en el archivo final que va además, lo dejo ya cerrado con lo que nosotros estamos presentando.
+
+32:15 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Y ahí ponle por la causa, no? O sea, que es por el tamaño de letra este.
+
+32:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y el ancho que ajusta donde nos checa el tamaño de letra por Ese de cátedra y discón card se me hacen muy grandes. A ver, regrésate al tuyo ahorita que puedas. Al tuyo. O sea, las letras. No tiene nada que ver con el tuyo. Cuánto más está grande sus sus cards en sus cards?
+
+32:52 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Cuántos caben? 196. Cuarenta. Es muchísimo. Sí, otra vez. Si regresamos, adecuemos a lo que nosotros tenemos. Hago el comentario con Ana Ceci y que tomen de referencia nuestro categorías. Sí, exacto. Pero que sepan por qué no.
+
+33:10 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, si lo estamos retomando del tamaño de ellas, pero no, no, no. No el tamaño de la carta. Ah, ok, ok, ok.
+
+33:22 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y les voy a decir algo. Cuba hasta revisa la separación que existe entre una y otra.
+
+33:31 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Necesito ver cómo. Porque hay dos Chevron.
+
+33:34 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Todo eso le tienes que decir porque hay dos Chevron. Parece que está sobrepuesto. Aquí parece que hay cuatro, pero no son cuatro, porque el último no está, no está completo dentro de Ese carrusel, si me explico.
+
+33:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+A ver, no es el tuyo.
+
+33:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces es 4 y un pedazo y el pic del otro y la separación es más. Entonces. Por favor, revisa eso. No dejen pasar de hoy porque ya dijo que ya está el componente, que ustedes ya lo podían retomar, pero más bien el componente tiene estas fallas, pero más bien díganle. Sabes que haces? O sea, estamos bien. Estábamos tratando de recuperar tu componente, pero la verdad está.
+
+34:27 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+No sabes cuáles son los tiempos?
+
+34:30 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Dependientemente de que se manda la documentación o no, simplemente la actualizamos, pero defiende. Y las letras están muy grandes. A mí me parece que tú no estás dejando que va abajo la letra.
+
+34:46 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Entonces empujó este componente, le platicó por qué lo está dejando de esa manera y que ellos actualicen ese componente.
+
+34:55 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Igual esto lo voy a incluir en la minuta, pero como fuera de la reunión, o sea, que ahorita estamos revisando y que estamos detectando esto para que ya tengan el antecedente del cambio que vas a aplicar.
+
+35:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Bueno, entonces, bueno, Pero no he terminado, así que regrésate.
+
+35:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Dice, fila, carrozal horizontal, imagen de fondo, una para web y otra para app. Dijimos que puede aceptar video y gif. Puede aceptar video y gif.
+
+35:26 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Este es de Category y Disponga. Ahora, es que aquí ya tanto video y tanto gif va a ser bien lento el performance de la página. Dejaría el video solamente en el banner. Pero no necesariamente.
+
+35:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, lo que quiero darles es entender es, puede que, un negocio decida subir un video en giro, pero abajo no. Ellos son conscientes del performance, entonces ellos más bien lo que quiero dejar preparado es que no limitemos lo que ellos quieran configurar. Si Anabel me dice hoy no quiero ningún manera en giro y quiero que pongas una categoría, un video en esa categoría que lo puedan hacer, que nosotros no seamos la limitante de ellos deben ser conscientes de que si ponen todo video, todo no sé qué.
+
+ Para ser lento y todo. Pero si lo saben, o sea, si lo saben, nada más quiero dejar preparado el back y todo el page para que no les limitemos a incorporar lo que nos piden en su momento. Ok. Como lo pueden usar, como ni siquiera lo vayan a usar. Ok. Entonces imagen, no sé qué, degradado oscuro. Título y descripción. Eso sí va. Y allí dice arriba a la izquierda. Chevron arriba a la derecha. Donde dice en título Chevron dice uno dice arriba a la izquierda y el otro dice arriba a la derecha.
+
+ Pero el correcto es arriba a la derecha, no? Para mí era abajo, no? Abajo izquierdo. Arriba a la izquierda. Ya. Escapó. Y aquí tomaron el comentario de Sucar.
+
+37:37 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Aunque también en ese aspecto sí nos dijeron que estaban retomando de otros componentes que ya tienen en que el texto sube arriba. De todas formas, si nuestras propuestas que vaya abajo.
+
+38:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Si nosotros la situación. Sería el comportamiento es igual el máximo, no hay máximo de tarjetas, es en.
+
+38:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, la tarjeta en la cada tarjeta nos traen un chevron en la parte inferior. Derecha, no? Sí. Cuando existen pocas tarjetas, o sea, cuando existen. Este es voluntario, van centradas igual como este.
+
+38:40 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Aquí también el comportamiento es en cuatro, no?
+
+38:47 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, cuatro menos. Existen. O. ¿Qué daría hacer este hoy? Pero igual incluiría ¿Con cuánto? Y nunca ellos con el mundo. Ah, ok. Eso es seguro. Y. Cuando. No. Un título era, como si, como le dijiste a Roberto para revisar tantito. Arriba. No, no, no, no Siempre. Inferior, izquierda, derecha. Y. Y. Pero no son cuatro cartas. Caben cuatro.
+
+40:46 - Unidentified Speaker
+la quinta.
+
+40:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si hay más de cinco, se habilita la en Chevron en la parte superior derecha, ¿cierto?
+
+41:05 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+En Responsive están ok, ¿no? Los números de ¿Están ok los números de cards, no? Conforme a la documentación.
+
+41:20 - Unidentified Speaker
+Tres y dos.
+
+41:22 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, bueno, son dos más PIC y uno más PIC, ¿no? Ajá.
+
+41:29 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+A ver, ¿puedes regresarte a la documentación?
+
+41:33 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Es que dice una completa y la segunda en PIC.
+
+41:40 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+pero más bien son dos completas y la tercera con PIC. Ya lo checamos y la documentación no estaba mal.
+
+42:07 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+tres más pic.
+
+42:11 - Unidentified Speaker
+Ay, tres.
+
+42:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ah, yo.
+
+42:16 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, bueno, a ver, espera, dice, imagen, Chevron, mínimo de dos a M, ¿Textos opcionales le recomiendo usarlo?
+
+42:37 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Textos opcionales?
+
+42:38 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Ah, OK. El texto que tenemos aquí. Y ese sí es indexado.
+
+42:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Para el contraste.
+
+42:46 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, sí, porque Odi me comentaba que justo le preocupaba cuando va texto que tuviera elegibilidad. Pero no sé si en la documentación ya lo tenemos. Bueno, en este caso no hay texto renderizado dentro de ¿No? Para este componente. Ah, OK.
+
+43:06 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+¿Cómo sabemos que quedó bien? Solo aparecen aceptas de 2. También es falta actualizar este, ¿no? Ajá. 3 más PIC y 2 más PIC en mobile.
+
+43:15 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Qué hizo Jani lo leído? O sea, ¿cómo sabemos que quedó bien?
+
+43:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ya vieron que lo único que les interesa es lo que vos poniendo sobre los componentes. Sobre los, sí. O sea, esos ya no se desgastan. Entonces, problemas si de lectura no nos traen.
+
+43:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí.
+
+43:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+También para lo que no se use.
+
+43:39 - Unidentified Speaker
+Ya nos confirmó Cris, ahorita checamos eso.
+
+43:45 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Oigan, otro componente que me interesa checar es lo de Facets, también para que nos ayude Jeremy. Lleva el ajuste de esta desde Ana Ceci y ella nos lo pasa con la barra de personalización de agua, nada más para que te entendas. Los cambios en fase es que las listas amplias ya no se van a popup, se van a ver más y se despliegan todas las opciones. Por ejemplo, cuando hay muchas marcas y los rangos de precio en single select.
+
+ Cambian por una barra de personalización por rango, pero eso nos lo van a pasar.
+
+44:33 - Unidentified Speaker
+Ok.
+
+44:33 - Alan Jeremy Jasso Vargas
+En cuanto a los facets, entonces esos cambios solo lo hacemos en las pantallas o también en esta sección de la documentación de casos de uso de los componentes?
+
+44:46 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah, nos faltaría más bien pasarlo a documentación y casos de uso, pero ellas nos van a pasar el mockup que actualizaron. Ahí, en cuanto a Facets, tengo duda. ¿También ellas van a poner la barra de personalización de rangos de costo? En la maqueta que nos van a pasar. Ah, sí, no te preocupes. Facets, la personalización de rangos de precio. ¿Ellas van a hacer ese ajuste y nos lo pasan? Ok. Y que Jeremy nos ayude a casos de uso.
+
+
+
+45:22 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+es que los casos de uso ya no los tendría que pasar.
+
+45:29 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ah, ok. Se quedó con todo.
+
+45:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Ok.
+
+45:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 2
+Pero solo tienes que poner en tu minuta que ya lo tengo.
+
+45:40 - Alan Jeremy Jasso Vargas
+Si quieres de esta sesión, Jorge, te puedo pasar la transcripción.
+
+45:46 - Alan Jeremy Jasso Vargas
+Sí, por favor.
+
+45:48 - Alan Jeremy Jasso Vargas
+Me recuerdas?
+
+45:50 - Alan Jeremy Jasso Vargas
+La vez pasada me me dijiste que justo te pasara como un resumen.
+
+45:57 - Unidentified Speaker
+Ajá.
+
+45:58 - Alan Jeremy Jasso Vargas
+¿Cuáles eran los puntos? ¿Me recuerdas?
+
+46:01 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Ah ya de de la estructura eh pues nada más bueno para este caso nada más ponle que te desglose a detalle los acuerdos y las acciones en curso Ok, ok, ok, es solamente para entregar.
+
+46:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+No se está escuchando. Sí, es que no se entiende. Y también en el 1 diseño recomendamos 3 de 4 a 12 tarjetas.
+
+47:04 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Negocio puede configurar desde una tarjeta y no existe un número máximo técnico documentado.
+
+47:14 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero acuérdate que esas minicars son las categorías. Entonces el negocio no recoge, no configura. El negocio nada más pone, jálame. Está conforme el árbol. Sí, sí. Pero ahí sí deberían de escogerlas, ¿no?
+
+47:27 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Porque al final necesitan poner la imagen de. Porque la imagen ya vive en Salesforce.
+
+47:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+O sea, hace cuenta que ellos ya tienen configurado en Salesforce. Imagen. Imagen. Y el nombre.
+
+47:39 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Y ya lo jalan nada más en automático. En la categoría.
+
+47:44 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, o sea, lo único que va a ser es el componente y ponerle subcategorías, no? Y automáticamente las va a empezar a pintar lo que tenga configurado.
+
+48:02 - Unidentified Speaker
+Ese es el que te mandé.
+
+48:06 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Pero sí puede quitarse. Subcategorías, es decir, si puede decidir si el si el árbol la rojo 12 opciones puede quitar tres, cuatro que no quiera.
+
+48:17 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso es bajar todas y a menos que ellos configuren en Salesforce, que es lo que les dije, se pueden saltar un nivel de categoría y sube. Eso sí pueden hacerlo, pero eso lo hacen en Salesforce. En vez de lo que sí estoy dejando es que puedan ellos decir llámenlos a como no. Y me puso primero zapatos y luego mujer.
+
+48:38 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Bueno, no puedo.
+
+48:39 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Eso sí puse que puedan cambiar el orden.
+
+48:43 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Hay algún otro componente que nos falte revisar a detalle?
+
+48:48 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Es que quiero mandar estos bien para que es que documentación mido y el Figma que en el país me interesa revisar lo de la nomenclatura para que estemos todos al tanto hecho ahorita le llamar a Jose para que estemos todos ok de que le estamos llamando PLP y así.
+
+49:12 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Pero bueno, eso lo dejo al final. A ver, tenemos, las voy a ir enlistando. Es que esas yo no me guié así, me fui guiando conforme está el diseño. De arriba hacia abajo. Entonces, aunque me las digan, no me las sé así. O sea, me las iba yo investigando.
+
+49:33 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Entonces, si negocio no saco, no puede configurar como dices negocio, no configura lo que se muestra.
+
+49:42 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Más bien, si la categoría solo tiene una opción, no?
+
+49:48 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si la categoría, así como lo tienen, nada más regresan como lo tienes. Si quita el negocio.
+
+49:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Si la categoría subcategoría.
+
+50:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Subcategoría categoría. Contiene una sola opción. Contiene la opción y quita tu figura, pero además ya lo tienes. Se muestran a indicar centros listos, no? Acaso con un de hablar con Susana, esa no, porque no es el que no aplica. Si negocio con Fioran no aplica. Sin sustituirlo por categoría. No, pero ella no aplica. Creo que ya lo hemos hecho.
+
+50:59 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Oye, Beto, también otra duda en cuanto a tarjetas de producto.
+
+51:06 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Todos los casos ya estaban representados para. Quieren ver algo?
+
+51:13 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bueno, terminamos este minicar y voy por mi cargador y pronto. Entonces a ver eso que dice es lo Imagen cuadrado trae el nombre de la subcategoría y se aplica una promoción corta.
+
+51:32 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Esa es anular. Trae el nombre de la subcategoría.
+
+51:36 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Decimos que configura solo el link de la categoría que han sido test con el comportamiento y no. No sé si es usarlo con de arriba y lo de recomendaciones a 12, pues es hasta lo que tengo. No se puede criticar.
+
+51:56 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Es el cuerpo. Esta es la representación.
+
+52:00 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+O sea, no podemos troncarlo a 12 y tiene de 4 a.N.
+
+52:08 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Todo esto se tendría que quedar a.N., no? Sí, eso sí. Ajá. Sí, porque aunque no puedes configurarlo.
+
+52:19 - Unidentified Speaker
+La maldeza.
+
+52:21 - Unidentified Speaker
+Es.
+
+52:21 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Sí, sí, sí, Es que aquí no tenemos ese caso.
+
+52:51 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Abajo está 3 6 y el 7 es con PIC.
+
+53:00 - Unidentified Speaker
+Para texto, no?
+
+53:03 - Unidentified Speaker
+4 6 4.
+
+53:05 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Y 3 es más PIC. Regrésate a tu domicilio. Documentación. 6, 3, 4, 5, 6, 6, 6 Yo tengo. Y si quieren, sigan con lo que tengan y ahorita subo y vemos lo demás.
+
+53:47 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+De las fichas que tienes documentadas ODI son las únicas que es mi querido ODI. Cuál más para también empezar la revista?
+
+53:58 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Así tú crees? Voy a por el. Y me ayudas a conectarlo. Y con la de categoría y votos vento y las recomendaciones de este. Categoría, votos, votos, votos.
+
+54:33 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Quedamos que azul. Ellos van a definir qué azul. Ya están documentados los casos de uso con la subcategoría con el nombre largo.
+
+54:50 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+¿Sabes qué otra actualización?
+
+54:52 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿El contorno gris sombreado?
+
+54:55 - Unidentified Speaker
+Sí.
+
+54:56 - Unidentified Speaker
+Ah, OK.
+
+54:58 - Unidentified Speaker
+Va. OK.
+
+54:59 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+¿Lo del contorno sombreado? No. ¿Cuándo ellas nos confirmen la propuesta, necesitamos homologarlo con nuestro diseño?
+
+55:32 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Ok.
+
+55:32 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Aquí en dónde te apoyarías con VDM?
+
+55:36 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Es que literal todo cae de su lado y de nuestro lado, lo único que quedó fue la definición de los tamaños de los banners, las especificaciones para el video. Ok. O sea, realmente.
+
+55:56 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+No es tanto. Ok, ok, ok. Pero mencionaron lo del NAPAR, ¿no?
+
+56:01 - Alan Jeremy Jasso Vargas
+El secundario.
+
+56:02 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+El secundario igual también se lo dijeron.
+
+56:05 - Conference Room (Jorge Hashley Castillo Perez) - Jose Alberto Montoya Santander
+Lo van a confirmar. Ana, ella le hizo el comentario de que el cover de esa propuesta está raro. También están de acuerdo. También ellas no saben de dónde salió como este fondo azul que se propone. Lo van a quitar y además van a dejar el texto en color azul.
+
+56:26 - Alan Jeremy Jasso Vargas
+Ok. Lo único que apunté de esta sesión es que me iba a llevar lo del Navar secundary, pero entonces también queda pendiente, ¿no? Del lado de Anasisi.
+
+56:38 - Alan Jeremy Jasso Vargas
+Sí, y también lo agregaste a la minuta.
+
+56:42 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí.
+
+56:42 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Pues creo que sería eso, lo de la nomenclatura, lo podemos ver en la sesión de la una, que ya falta muy poquito. Este, porque sí, o sea, principalmente que ayer, y yo creo que ahí sí te voy a pedir ayuda para revisar la documentación, es que en casi todas las fichas de componentes se incluyó el nivel N5, o sea, el nivel 5 se considera PLP, sin embargo, o sea, lo tenemos que descartar, ahorita no hablemos de nivel 5, y también llaman a la landing de tienda ¿No?
+
+ A la store page. Ajá, a la store page. Entonces eso está generando confusión. Te pedí ayuda con, o sea, darle una barrida a todos los componentes y eliminar todas las referencias a nivel 5. O sea, donde veas que se va a nivel 5, recórtalo a nivel 4. Ajá. Y subrayanos donde tengas dudas para empezar a revisarlo. En la sesión en un ratito. Ok.
+
+57:54 - Alan Jeremy Jasso Vargas
+Vale. Sí. Va, pues muchas gracias, Jeremy.
+
+57:56 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+Creo que era más corto de atender, pero de todas formas está bien que estés al tanto por cualquier cosa que surja de aquí a las, me dijiste a las 3, ¿verdad?
+
+58:09 - Alan Jeremy Jasso Vargas
+Sí, entre 3 y 4. Está bien. Pero de todas maneras, o sea, pues si necesitan algo urgente, digo... Te busca Beto.
+
+58:18 - Alan Jeremy Jasso Vargas
+Ajá, y prioricemos eso.
+
+58:20 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 3
+Sí, sí. Y pues digo, si hay que sacar algo prioritario, pues igual y me quedo, ¿sabes?
+
+58:26 - Alan Jeremy Jasso Vargas
+O sea, y no voy, o llego muy tarde y mejor les ayudo. Va, digo, espero que no.
+
+58:34 - Conference Room (Jorge Hashley Castillo Perez) - Jorge Hashley Castillo Perez
+La verdad es que como que ya ahorita ya tengo más planchado por dónde va todo. Pero sí, lo que me da más pendiente ahorita es lo de nivel 5, que no Ayúdame a barrer esto para que no hagamos referencia en nivel 5.
+
+58:53 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Ok, va.
+
+58:55 - Unidentified Speaker
+Gracias.
+
+58:55 - Alan Jeremy Jasso Vargas
+Bye.
+
+58:56 - Conference Room (Jorge Hashley Castillo Perez) - Speaker 1
+Bye, bye.

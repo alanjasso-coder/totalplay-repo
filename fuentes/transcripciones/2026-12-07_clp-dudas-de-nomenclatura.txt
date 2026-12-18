@@ -1,0 +1,235 @@
+CLP | Dudas de nomenclatura 
+Mon, Dec 7, 2026
+
+0:07 - Jorge Hashley Castillo Perez
+Hola Jeremy. Hola. Oye, te pongo en contexto rápido. Bueno, con dos cosas. Una es que ya tenemos cuenta de Notion. Está a nombre de Alex, entonces nos tiene que habilitar el acceso con una verificación de dos pasos. Lo voy a buscar al rato para ver cuándo podemos coordinar eso. Y que por cierto, eso nos va a mover un poco las actividades para el rescate de información, pero bueno, ya lo revisamos a detalle mañana.
+
+ Y lo otro es sobre el motivo de esta sesión. Pues estoy terminando de entregar el diseño y la documentación del CLP y sus componentes incluidos. Pero, bueno, tú no has visto este giro. A compartir la pantalla. ¿Ya la puedes ver?
+
+1:05 - Alan Jeremy Jasso Vargas
+Sí.
+
+1:05 - Jorge Hashley Castillo Perez
+Este, mira, esta es la épica en la que me subió Odilia. Pero de hecho, ella va a ser quien se va a encargar de subir estos, esta documentación. Pues cuando estaba navegando, el problema que vi es que varios componentes ya existen en nuestra documentación, como el Hero Banner, pero aquí está puesto como PLP. Este, el Vento que aquí está en CLP, etcétera. O sea, hay varios que están repetidos y que van a causar conflicto para el momento en que subamos esta información.
+
+ Entonces, lo que nos comentó Jeff, no sé si estabas al tanto, pero que hay una tabla de equivalencia. Bueno, no es una tabla en realidad, no está tan formal, pero hay equivalencias de cómo se están nombrando internamente en todo el play esto, estos niveles de navegación versus la documentación técnica. Entonces, antes de mandarle el correo a Audi, pues busqué esta sesión para resolver estas dudas y hacerle llegar el correo y mantener paralelo el proceso de homologación.
+
+ O sea, creo que sí. Bueno, yo sí lo veo retado en cuanto a que esta nomenclatura se ha usado desde hace mucho tiempo. Pero a nosotros nos va a obstaculizar escalar y la modularidad del sistema. Entonces, a grandes largos es eso. Oigan, está habiendo un problema con Jeff, ¿Verdad? Con los correos. Yo estoy intentando mandarle la. Bueno, agregarla a tu Meet, pero no puedo. Al correo que me den.
+
+2:44 - Jose Alberto Montoya Santander
+Yo igual no puedo agregarlo.
+
+2:47 - Jose Alberto Montoya Santander
+Desde aquí intenté darle añadir personas. Copié el correo, pero tampoco me permite.
+
+2:54 - Unidentified Speaker
+Ya.
+
+2:54 - Jorge Hashley Castillo Perez
+Este sí, no es que hace rato que moví una invitación de hora. Me llegó correo de que no estaba bloqueado a su cuenta. Y veo que ha habido problema hoy, verdad? Con qué entra? Sí, con que entre, pero. Hasta ya no me sale ese correo, pero me salió una notificación de error en el envío cuando cambié de horario, una invitación.
+
+3:29 - Alan Jeremy Jasso Vargas
+Bueno, pero ya está aquí.
+
+3:31 - Jorge Hashley Castillo Perez
+Bueno, estamos pendientes de si le mandamos correo a Jessica, si entran este.
+
+3:37 - Jorge Hashley Castillo Perez
+Lo dije.
+
+3:38 - Jorge Hashley Castillo Perez
+Si llegan los correos y así. Ya va a entrar, lo dije. Oye, ya nos ayudó a agendar una sesión con... Ah, sí, para mañana, ¿verdad? Con Adri. Ajá. Y los de eliminar los teléfonos. Este es más complicado de lo que pienso. Va a ser más complicado. Sí, tenemos que tocar vamos a hacer un pase con Sheila ¿OK? Partió su número.
+
+4:19 - Odilia Gomez
+Hola, hola.
+
+4:20 - Jorge Hashley Castillo Perez
+Hola, Odín. Hola, Odín. Gracias por este espacio. Este me voy a ir un poquito rápido que este bueno estamos viendo temas de la entrega de este LP también queremos hacer base contigo sobre la actualización del footer porque estamos pendientes de de una plática con Alex sobre el proceso de hacer el envío de este diseño. Me confirmó que te deseamos llegar a ti este diseño para que nos ayudes a subir los tickets al Gira y asignarlos correctamente.
+
+ Pero bueno, cuando vi el tablero al que me incluiste, que es la épica de mejoras web del portal público, detecté varias, es que ni siquiera le llamaría problemas. Más bien es como que hay que alinear algunas ideas en torno a cómo están nombrados aquí los componentes. Yo creo que tú estás más familiarizada que nadie, pero por ejemplo, acá tenemos el CLP para el vento promocional, el PLP carrusel Einstein, etcétera.
+
+ Y entonces te quería mostrar cómo tenemos documentado acá. Tenemos un primer componente que es el diseño integral de la CLP. Ya tiene la documentación En lugar de incluir capturas de pantalla, tenemos los links que te redirigen en tiempo real a la última versión del Figma. La propuesta que tenemos aquí es donde se muestra la arquitectura en sitio, las reglas de negocio y de operación que ya validamos con diferentes contrapartes.
+
+ Y tenemos un inventario de componentes de CLP. O sea, en lugar de entregar una pieza suelta, están enlistados estos componentes y hay una matriz del comportamiento por profundidad. Aquí a grandes rasgos podemos ver en qué nivel de profundidad se integra cada componente y esto está pensado para hacerlo más modular y escalable. Entonces, en ese sentido, pues en el drive tenemos 16 fichas de componentes documentados a profundidad con el comportamiento y la validación que ya habíamos revisado contigo, como el número de que van a incluir, qué reglas de negocio intervienen, los criterios de aceptación, medidas responsivas, etcétera.
+
+ Pero este sistema de diseño está pensado como en medidas estandarizadas y lo que me comentó Jeff hace unos minutos es que aquí hay un sistema de equivalencias, o sea, a qué le llaman PLP, a qué le llaman CLP, etcétera. Y ahí es donde encontramos pues un problema de de esa alineación, ¿no? O sea, que entendamos de que estamos hablando de los mismos componentes del mismo nivel de profundidad. Entonces, antes de hacerte llegar este correo, pues justo me interesaba hacer base de cómo te puede funcionar.
+
+ O sea, lo voy a enviar, pues estamos abiertos a seguir homologando estos componentes de manera que no se haga doble trabajo, no se pierda el avance de lo que ya está en curso. Porque revisando algunos de los tickets, Vuelvo al ejemplo del evento promocional. Vi que Ana Ceci ya está reportando avances, o sea, incluso de hace unos días, sobre estos componentes. Entonces, acá la propuesta es que actualicemos y sustituyamos la información.
+
+ O también otra alternativa que estábamos encontrando es ponerle un subtítulo a nuestras fichas con la equivalencia. Pero sí necesitaríamos tener una tabla de equivalencias que podamos interpretar tanto tú como nosotros, y que nos pueda funcionar en todas las partes involucradas.
+
+8:06 - Odilia Gomez
+Ok, la primera parte de la documentación, no le, no sé, no he visto que tanto es, traten por que no sea tan largo, Egyda no acepta mucho en una historia editorial, entonces si tienen que ver una versión corta y en el Sigma documentar cosas muy particulares de comportamiento y dejar a nivel de historia de usuario, reglas, o sea, lo que sí sea una regla de negocio y lo que sí sea un criterio de aceptación, pero de un comportamiento general, eso lo pueden en el mismo sistema documentar.
+
+ Y eso nos ayuda de referenciarlo solamente en las historias de usuario, porque de verdad, que no me aceptó completo, entonces lo tuve que marchar. Entonces, eso es importante. Ahora, sí, o sea, todo eso que tú ves en el Gira es todo lo que Beto y los tres, Jessica y Jeremy, han documentado de todo el tiempo que se estuvo trabajando con Iván y eso es lo que se subió, ¿no? Copy-paste de lo que ellos hicieron, tal cual.
+
+ Entonces sí, si ya está respondiendo este producto ya tiene tiempo que se subió eso, primero lo de CLP se subió como una incidencia, después ya lo tomaron como una historia de luchorio, que más bien ahí es un tema porque ya es como bien lo puse en el título dice evento, no dice toda la CLP completa, pues nada más era que tomaran pero el como evento, estamos referenciando toda la pantalla completa, pues así es como ellos lo toman, entonces nada más por eso es que a mí sí me gusta poner la referencia a la pantalla a la que nos estamos refiriendo, la sección a la que nos estamos refiriendo, por eso sí me gusta poner pantallas.
+
+ Pero como ustedes vean también, o como tú veas, la mejor estrategia. Y en cuanto a las equivalencias, sí, o sea, lo que le dije ayer ya te ve todo el equipo, incluso CUA, conoce cómo le llamamos a cada sección. Entonces es lo que le pase también creo a Jane, donde SLP es todo el form que tenemos, PLP es la pantalla de productos de la página de cada seller o una marca. Y también tenemos PLP genéricas, así se pero no sé qué, más bien no sé si eso es claro o qué es lo que más bien se busca por nosotros.
+
+
+
+10:46 - Jorge Hashley Castillo Perez
+Pues mira, o sea, el primer, el principal, la principal barrera que vemos es cómo hacemos una equivalencia entre cómo estamos nombrando nosotros este sistema, o sea, este Esta nomenclatura también ya la estamos definiendo con UX, pero tampoco queremos romper cómo están operando ustedes en QA. Entonces, queremos ver hasta dónde retomar y si es necesario renombrar o ponerle subtítulos a estos componentes, pues totalmente en esa disposición.
+
+ Lo que mencionas de la extensión de las fichas de Jira, ¿tienes algún ejemplo de ¿Puedo hacer yo la prueba de ver hasta dónde cabe texto?
+
+11:32 - Odilia Gomez
+Sí, si quiere. O sea, sí hay un límite, no te dejan tanto. Y también comprender que TI no lee. O sea, tiene que ser algo que no tengas que leerlo. OK.
+
+11:44 - Jorge Hashley Castillo Perez
+Sí, justo estamos buscando, o sea, el objetivo es llegar a una documentación más sintética, pero la que viene bastante extendida, la verdad, es la de CLP, porque vienen, pues cierto, específicas y te vincula con cada uno de los componentes. O sea, ahí ya tenemos hipervínculos para dirigirte a todos los componentes.
+
+12:04 - Odilia Gomez
+¿Qué tanto es extendido?
+
+12:05 - Unidentified Speaker
+¿Qué tanto?
+
+12:06 - Jorge Hashley Castillo Perez
+¿Recuerdas Jessica? Es que son más de 10 páginas, ¿verdad?
+
+12:09 - Odilia Gomez
+No es posible que lo metas en directo. Una historia editorial no puede tener más de 10 páginas, no es posible.
+
+12:16 - Unidentified Speaker
+No es posible.
+
+12:17 - Jose Alberto Montoya Santander
+No puede tener que, Odilia, yo no te alcanzo a escuchar, perdón.
+
+12:22 - Odilia Gomez
+No, una historia diferente no te la aceptan. Gira no te va a aceptar bien meter eso. Yo no me acuerdo cuál, pero de verdad que todo este cortado, no, ya no te dejamos.
+
+12:36 - Unidentified Speaker
+Ya ni siquiera lo leen tampoco.
+
+12:39 - Jorge Hashley Castillo Perez
+Ya, sí, o sea, para componentes sí estamos sintéticos, pero justo porque estos son replicables, tienen un comportamiento específico, pero la agrupa bastantes comportamientos, casos de uso y niveles de navegación y queremos dejar asentado ese comportamiento. ¿Cómo nos recomendarías o cómo lo has documentado tú cuando es necesario hacer mayor trazabilidad? O sea, como historias de usuarios separadas.
+
+ Sí. O sea, puede ser una épica grande eso, sí.
+
+13:05 - Odilia Gomez
+Y de ahí las vas metiendo. O sea, ¿te haces cuenta cómo el hub? No sé si por eso lo están haciendo tan largo. Pero, por ejemplo, si te das la del home. Esa la tienen superseccionada. Y allí sí puedes meter lo que quieras. La del home. Mira, si te das cuenta, ahí dice, es todo habla del home, pero hay un home donde te habla solamente del cart container de categorías diferentes. Luego solo de banner y crochet, luego solo product cart, luego solo tiendas oficiales, marcas destacadas.
+
+ O sea, todo está partidito. Todos hablan del home, pero todo está partidito con la finalidad de que no se extienda. Y ahí sí te puedes extender. O sea, yo te puedo decir, por ejemplo, la PLP, Giro Banners. Entonces, sí estamos hablando del comportamiento de un Giro Banners dentro de la PLP, pero solamente del Giro Banners. Entonces, tú puedes meter ahí muchas cosas, ahí sí. Pero si me vas a decir que vas a hablar no lo creo.
+
+ No es el caso.
+
+14:15 - Jorge Hashley Castillo Perez
+La que es de 10 páginas es la TLP, pero porque integra todos estos componentes. Exacto.
+
+14:23 - Odilia Gomez
+Entonces tú tienes que hacer una historia por cada componente para saber cómo se va la funcionalidad como la que vimos ese día. No sé. Estoy inventando. Dentro del TLP vamos a tener un es que cuando tú agregas una imagen o un video o un X, vuelve a ser el comportamiento de cada uno, eso del switch que le pueden dar o que puede pasar automáticamente o las flechitas que se ponen cuando ya termina, a la izquierda, a la derecha, eso sí lo puede estar ahí manejando.
+
+ Puede subir cualquier tipo de formato, vídeo, no sé, lo que sea, y sobre todo cuál es el peso que ustedes recomiendan, ¿sabes? Ese tipo de cosas que lo pueden poner. Y ya, terminamos el giro. Eso, así igualito, como decía, el HOT, y luego todos los componentes del HOT separado. Y luego PLP, todos los componentes. Lo mismo esperaría yo.
+
+15:35 - Jorge Hashley Castillo Perez
+O sea, esta fragmentación que nos comentas, sí la tenemos, pero justo la parte central de CLP es la que integra todos estos comportamientos. Déjame que mude. Ah, pues justamente es esto. O sea, tenemos la visión y el alcance y las limitaciones, lo que se encuentra fuera del alcance de la CLP, la arquitectura. O sea, al final esto nos da la big picture de cómo van a interactuar con los componentes que estamos documentando.
+
+ Las reglas de jerarquización. O sea, veo que hay partes de este documento que sí podemos replicar individualmente para cada componente. Pero en la visión modular que estamos teniendo, no nos hace tanto match. Luego tenemos un inventario de componentes, que es la lista que te comentaba, con su matriz de en qué nivel debe aparecer cada uno, ¿no? Entonces, justo ahí tenemos dudas de, o sea, pues tenemos una visión.
+
+
+
+16:32 - Odilia Gomez
+es que puedes ir separando historias de usuarios. O sea, tú haces el análisis, o a veces está bien la presentación que hicieron ellos, pero tú haces el análisis para separar historias de usuarios pequeñas para cada regla. O sea, incluso hay que pensar que hay reglas que ya a lo mejor no son necesarias. O sea, los niveles de categoría actuales ya no es algo que podamos cambiar después. O sea, actualmente es el mejor árbol de categoría, tiene diferentes niveles de profundidad a él, no está limitado, nadie puede crearlo, las categorías que requiera, no sé si están descubriendo alguna otra regla para estos niveles de profundidad, los niveles por ejemplo me quieres decir, no, ¿sabes qué?
+
+ Es que no tienes que poner zapatos en boda, sino boda en zapatos. Y eso tampoco es una regla que puedas poner, porque al final, entonces, es un árbol de categorías. Y al propio negocio, el negocio tendría que mover todos árboles de categorías. Estoy poniendo ejemplos, ¿no? Que sea así. O sea, pero tú tienes que ver, yo creo que ya funciona. Realmente ya está configurado. Porque no vamos a empezar a decir, ¿Cómo se configura los niveles de profundidad de cada categoría?
+
+ Eso también hay que determinarlo, ¿no? Y la matriz, no sé, no sé de qué se trata la matriz, pero está bien, yo también siempre me dicen que es una matriz de comportamiento, es decir, ok, te pongo un ejemplo, de producto, ¿no? ¿Cómo se combina, cómo se cuando tiene una promisión. Así se ve cuando tiene dos promisiones. Así se ve cuando tiene tres. Y cosas así. Eso es una matriz de comportamiento. Eso sí es súper necesario.
+
+ Porque es visualmente cómo espero. Pero si tú quieres cambiar una arquitectura, eso no es posible. Porque ya existe la arquitectura. De categorías. Yo no lo sé. Yo nada más te estoy dando como ejemplo para poder determinar cómo lo preparamos.
+
+19:05 - Odilia Gomez
+Yo qué he hecho.
+
+19:07 - Jose Alberto Montoya Santander
+Cuando son reglas. Perdón. Mencionabas que para el tema de las variantes de los componentes, te han hecho esta matriz de componentes.
+
+19:20 - Odilia Gomez
+hace bajo no tienes a la mano algún ejemplo que me puedas compartir para entender también cómo lo han hecho para que yo pueda abordarlo desde ese punto y ya sobre eso hacer las sugerencias perdón perdón que te interrumpa ya también se ha compartí este a ver cómo es la combinación de elementos es está padrísimo. Tengo otra de promociones. Esto también se los puedo compartir. Y eso ya no, sí lo pongo en la historia de historia, pero yo lo que más que poner y detallarle es que en el discurso es apegarse a las reglas definidas en el mátrix del comportamiento del chico.
+
+ Evito yo meterlo en el discurso de historia porque de verdad no lo leo, pero en el discurso sí, porque es como van diseñando ellos el comportamiento de cada caso. Ese es un ejemplo, si quieren yo les paso más en tipo de cómo me documentaban las matrices. Si quieren mañana que los vean en social media, no sé si les hace sentido. No que lo tengan que hacer así, podemos nosotros ver la otra manera que ustedes y mejor se adapten.
+
+ Tampoco quiero que documenten mucho para no retrasarlos en nada. Lo único que yo me refiero es detectemos claramente cuál es su Y no es posible. Y lógicamente tampoco es posible. Que haya su diferencia de riesgo.
+
+21:33 - Unidentified Speaker
+Ok.
+
+21:33 - Jorge Hashley Castillo Perez
+O sea, sí entiendo cómo podemos empezar a fragmentar la información.
+
+21:40 - Jorge Hashley Castillo Perez
+O sea, como te digo, realmente cada componente ya tiene su documentación. O sea, nos interesa justamente hacerle llegar esta big picture al área correspondiente. Y lo podemos hacer por un al transversal a través de workshops, por ejemplo, y retomar esta documentación donde definamos estas reglas de comportamiento específicas que esperamos. Sin embargo, o sea, sí sigo teniendo dudas sobre la nomenclatura y los componentes que ya están en curso, o sea, justo son comportamientos transversales.
+
+ Sin embargo, la documentación que tenemos ahorita ya tiene definidas ciertas reglas de negocio, medidas que están alineadas con el equipo de UX, que no estaban previamente documentadas en los tickets que ya tenemos arriba, ¿no? Entonces, mira, yo ahorita estaba preparando un correo con esta liga de Drive y todos los archivos completos. O sea, bueno, entiendo cuál es el obstáculo de echarlos a andar, pero igual sí quisiera que nos ayudaras a revisar una lista desglosada que preparé, donde identifique cuáles son los componentes nuevos que no tenemos documentados.
+
+ Estos nueve incluyen el CLP global. Hay algunos que necesitamos alinear porque ya existen y ya están avanzados desde el GIRA y tenemos que ver si tenemos que renombrarlos o ajustar el criterio de aceptación más las reglas de comportamiento documentada. Y en una tercera categoría tenemos componentes que no están incluidos en este ticket, bueno, que no están incluidos en la CLP en general y que no implican ningún tipo de cambio desde tu lado.
+
+ Entonces, digo, lo voy a mandar al final de esta sesión, pero justo como el antecedente y voy a mencionar todo esto que nos comentas, ¿no?, de que la documentación está muy larga, necesitamos hacer los ajustes para incluir ciertas reglas específicas dentro de Figma.
+
+23:43 - Odilia Gomez
+Y, bueno, aparte de los criterios de alineación de nomenclatura de estos componentes. Y como es que decías que tenían todas las literaturas.
+
+23:56 - Jorge Hashley Castillo Perez
+¿Cuáles son? Sí, pues, por ejemplo, tienen que ver con la tabla de equivalencia.
+
+24:05 - Unidentified Speaker
+Ahorita la voy a checar por acá.
+
+24:10 - Jorge Hashley Castillo Perez
+Por ejemplo, el SLP es equivalente al PLP. Es una página de tienda oficial. CLP es página de una categoría con subcategoría. O sea, hay diferentes equivalencias que nosotros ya estamos nombrando de una forma, pero no hacen match a cómo se ha utilizado en TotalPlay. Como te digo, estamos en la disposición de adaptarnos a lo que está operando actualmente, pero nos interesa mantener la nomenclatura que estamos definiendo, porque al final esto va a ser modular.
+
+ O sea, buscamos que cada uno de estos eh pantallas se puedan escalar y y cambiarse otras transportales y demás entonces justo son estas dudas digo ahorita no tengo la la tabla a la mano te tendrá que proyectar el mensaje de WhatsApp que recibí pero pues justo creo que sea mejor tener algo más estructurado para compararlo si pues si quieres ponerlo tengo en mi búsqueda y vemos.
+
+25:13 - Odilia Gomez
+O sea, no es regla que tengas que manejarlo así. Lo que les digo es lo que nosotros ya por tres años hemos usado con todo el equipo de negocio TI y CUA. Pero quizás quieren cambiar. O sea, no quiero ser yo ni siquiera la bloqueante. Yo le pasé eso con la finalidad de que ustedes que ya usamos actualmente. Más que bloquearlos a ustedes, que usen lo que nosotros. No es ley, ni tampoco es que alguien nos los haya definido que así deba ser de su vida.
+
+ Adelante, los que ustedes quieran cambiar, yo no quiero ser ni siquiera la bloqueante para eso. No me tienes que pedir permiso. Claro, sí, justo.
+
+26:03 - Jorge Hashley Castillo Perez
+Y es que traigo esto demasiado a la mesa porque también lo estamos viendo con en UX, ¿no? O sea, hay otra nomenclatura y otras equivalencias de ese lado y estamos buscando alinear este canal. Pero de acuerdo con este comentario, me parece bien. Me gustaría tener algo más preparado para validar contigo y empezar a echarlo a andar. Pero de acuerdo. Entonces, preparo este consolidado de información. Si bien te vas a compartir el correo, tengo claro que de este lado todavía quedan algunos puntos por pulir.
+
+
+
+26:38 - Odilia Gomez
+Sí, sí, cuando tengan algo, si necesitan algo, me buscan y busco la documentación. O sea, no quieras que tengan que cambiar nada ahorita. Es por si les sirve a ustedes esa documentación y no que escriban tanto. O sea, vaya, no estaba yo tan acostumbrada a que yo escribiera tanto. Porque nos entregan una documentación así básica, pero ustedes hacen esta palabra.
+
+27:04 - Jose Alberto Montoya Santander
+Si Odilia, por favor, en cuanto puedas, para que pueda tener eso como base.
+
+27:11 - Odilia Gomez
+Si, vale. Es compartirlo a Rafa Rocha, ¿verdad?
+
+27:16 - Jose Alberto Montoya Santander
+No sea contigo, ¿no?
+
+27:18 - Unidentified Speaker
+Contigo, Beto.
+
+27:19 - Jorge Hashley Castillo Perez
+Puede ser igual por WhatsApp, Odilia, para que sea más rápido.
+
+27:25 - Odilia Gomez
+Sí, sí, sí, te lo mando.
+
+27:28 - Odilia Gomez
+Lo voy a buscar.
+
+27:30 - Jose Alberto Montoya Santander
+Gracias.
+
+27:33 - Jorge Hashley Castillo Perez
+De acuerdo, no sé si quieren agregar alguna otra duda.
+
+27:40 - Jose Alberto Montoya Santander
+No, en parte no. No, tampoco ninguna.
+
+27:45 - Jorge Hashley Castillo Perez
+Pues de acuerdo, muchas gracias por estos minutos.
+
+27:51 - Odilia Gomez
+Gracias a ustedes.
+
+27:53 - Unidentified Speaker
+Bye bye.

@@ -1,0 +1,301 @@
+Flujo de trabajo | Brief PLP
+Tue, Dec 15, 2026
+
+2:36 - Jorge Hashley Castillo Perez
+Hola, ¿Qué tal Alex? Hola. De nuevo por acá. Este, aquí está acompañándonos Odi, está con Alberto. Entonces, pues ya podemos empezar. Les voy a compartir mi pantalla para revisar el proceso que tuvimos mapeando el equipo. Ya hicimos varias iteraciones las recomendaciones para esta propuesta ¿Eh? ¿Perdón? Ah, sí, nos falta Adrián. Le escribo un momentito Si quieren lo vemos nosotros, Adrián salió.
+
+3:28 - Alejandro Serrano Vera
+O sea, no se va a poder subir la sesión.
+
+3:32 - Jorge Hashley Castillo Perez
+Va de acuerdo. Pues bueno, entonces esta propuesta ya la revisamos internamente en la célula. También tuvimos previamente una sesión con Odi y Adrián donde nos platicaron cuál es el flujo de trabajo desde IPTV. Y pues con base en esto hicimos un match entre ambos procesos. Realmente también está cruzado con lo que hemos ido trabajando en cuanto a CLP, no fue el orden en el que lo trabajamos. Sin embargo, esta es la propuesta bajo la que queremos empezar a abordar las siguientes iniciativas.
+
+ Y bueno, tenemos acá diferentes carriles por actor y varias etapas, que es la fila en gris. La idea es que esto lo podamos convertir en un treloj, como te comentábamos, Alex, para poderlo mapear y también darte la visibilidad de en qué va cada Entonces los actores que tenemos es negocio o stakeholder que puede venir este, pues es quien levanta la necesidad. En cuanto a producto, tenemos a Audi para que nos apoye con varios puntos del proceso.
+
+ Yo como producto owner de la célula, en cuanto a la célula tenemos un carril para diseño y otro para design system. Y también ya tenemos mapeados a QA y desarrollo en el proceso. Entonces, digamos, empezamos con una etapa cero que es cuando inicia una necesidad. El stakeholder levanta esta necesidad y yo me encargo de levantar el requerimiento para empezar la planificación. Acá nos gustaría tener un punto de contacto con ODI para empezar a mapear cuál es la necesidad real y un brief o un pre-brief de cuáles son las implicaciones que podría tener.
+
+ O sea, esto no es exhaustivo, sino que nos puede ayudar a empezar a mapear las variables que tenemos que considerar. También tenemos propuesto hacer un punto de contacto con el equipo de desarrollo para revisar la viabilidad técnica y también hacer el cruce en cuanto al sistema de diseño, que esto ya estamos pues arrancando. Bueno, además ya lo tenemos iniciado. Luego tenemos una etapa de idear. Aquí hay un, como un matchup con Design Thinking.
+
+ La idea es que involucrarnos con la necesidad de comprender qué es lo que necesitamos resolver y con base en eso integrar un backlog ya estructurado. Para este caso, yo me hace responsable de la actualización, la estrategia, el mapeo de actores y un cronograma. Desde el equipo de diseño, pues, va a haber una etapa de ideación de la experiencia, research, benchmark o discovery, según sea la necesidad, y la complejidad Desde el lado de Design System vamos a hacer un mapeo de los componentes que ya existen, o sea, cuáles vamos a tomar desde la biblioteca que estamos armando con el equipo de UX, cuáles componentes podrían requerir actualizaciones y cuáles son los nuevos componentes que podemos llegar a necesitar.
+
+ Al cierre de esta etapa empezamos con la empatización. Aquí vamos a necesitar un Search Point con quien solicitó, ya sea el stakeholder o negocio, y verificar que los resultados de las etapas interiores están alineadas con la necesidad. Con ODI vamos a necesitar un mapeo del impacto en sistemas. Realmente eso es lo que ahorita estamos viendo con CLP. Primero hicimos el diseño y luego hicimos este mapeo, pero la idea es que primero hagamos el mapeo antes de empezar a diseñar.
+
+ Desde mi lado, pues justo arrancar esta parte de Discovery, Benchmarking, etcétera. Junto con, con el equipo de diseño. Todo esto consolidado. O sea, este orden es ascendente. Nosotros hacemos Research, Discovery, Benchmarking. Hacemos base con ODI para verificar el impacto en el sistema, las reglas del negocio, etcétera. Y al final, Hacemos este touchpoint y validación con negocio. Una vez que tenemos este ok, iríamos a la etapa de definición.
+
+ Aquí hacemos otro touchpoint con el equipo de desarrollo para ver la viabilidad técnica de la propuesta aterrizada a nivel conceptual. Se hace una definición de los componentes y definición de la experiencia. Yo hago el brief del proyecto y Odi paralelamente nos empezará a con el tema de las historias de usuario, las reglas y casos de uso. O sea, bueno, esto nos lo proveería ella para definir exactamente cuáles flujos vamos a representar, cuáles son las historias que necesitamos resolver y cuáles son las variantes que podríamos necesitar.
+
+ Posteriormente, la etapa cuatro será el prototipo. O sea, ya el diseño en sí. Está el diseño del prototipo. Yo me encargo de esta revisión y consolidación. Todos estos procesos son iterativos para asegurar que todo el equipo esté alineado. Una vez que tenemos consolidado el prototipo, pasaríamos a una etapa de refinamiento y revisión, que también eso es lo que estamos trabajando desde la semana pasada con ODI.
+
+ O sea, la idea es que ya tengamos un mapeo muy completo del diseño y no ¿no? O sea, primero el diseño y luego mapear. Aquí ya estaríamos arrancando con el equipo de UX para hacer una sesión de comprensión del requerimiento, las funcionalidades y la expectativa de esta iniciativa o actualización. Ahorita pues hemos llevado, o sea, bueno, al poner el ejemplo del CLP, han sido procesos muy paralelos, pero la idea es poder distinguir el alcance de todas estas etapas.
+
+ Con QA también nos gustó incluir para asegurar la comprensión del requerimiento, las matrices de prueba y una validación de pase productivo a partir del refinamiento del prototipo. Desde mi lado, yo me encargo justo también de la revisión o consolidación del prototipo. Odin nos va a ayudar con esta parte de refinamiento, o sea, finalizar historias de usuario, la subida a JIRA, y el objetivo es que en esta etapa ya quede congelada la propuesta, o sea, que ya no hagamos cambios en diseño ni en documentación, porque ya este sería el pase a productivo.
+
+ También este proceso ahorita lo estamos llevando paralelo, o sea, cuenta, hemos estado llevando varias etapas una sobre otra con CLP, pero la idea es agregarlas de una forma más eficaz. Al finalizar este FRICS de la propuesta, haríamos el touch point con el stakeholder, ya sea Anabel o quien solicitó esta mejora, para tener el ok del diseño o el feedback para volver a iterar cualquier ajuste que sea necesario.
+
+ Al tener la aprobación, pasaríamos al Handoff. Este de este lado, o sea, aquí voy a empezar un poco al revés. Este sería la subida de gira. Yo me encargo del seguimiento y desarrollo, la construcción del front y back y resolución de nudas, ya sea conmigo o con ODI, según corresponda. Luego pasamos a en preproducción. Aquí pues la idea es que el equipo de desarrollo nos presente el demo de flujos o de los avances.
+
+ Justo tuvimos una sesión ahorita con el equipo de anestesia donde revisamos avances y estamos refinando la homologación de documentación. Pero bueno, la idea es que en esta parte ya sea la demo de qué es lo que está en preproducción. Paralelamente arrancar, concluir las pruebas en ambiente, ya sea en productivo oculto o en seguimiento de incidencias que puedan surgir. Desde nuestro lado de la célula también hacer la revisión y pruebas y tener una demo con el stakeholder que solicito para también darnos un ok y hacer el pase a deployment.
+
+ Finalmente, la validación en productivo, donde pues todos nos involucramos para asegurar que se está cumpliendo con el objetivo y la representación final, perdón, la presentación final con stakeholder para el OK final. Entonces, a grandes rasgos, este es el mapeo. Tenemos aquí un par de dudas que todavía están pendientes de resolver, que son ¿cuáles son los checkpoints clave o cuáles son los filtros que nos van a permitir avanzar o seguir iterando una etapa, y en cuáles puntos pedimos un ok, pero justo también para eso queríamos aprovechar esta sesión, conocer la retro de Alex, de Odi, y pues a partir de esto hacer la actualización que sea necesaria, o si ya estamos ok, arrancar con esto para PLP.
+
+ No sé si tengan alguna duda, si quieren comentar algo al respecto, desde el lado de Odi también me interesa conocer si te hace sentido conforme lo has trabajado y les dejo la palabra.
+
+12:58 - Unidentified Speaker
+Soy Beto Odi.
+
+12:59 - Jose Alberto Montoya Santander
+Puedes poner otra vez tu presentación, por favor. A mí me parece bien, lo único que siento que hay como puntos donde puede ser como mucho lo mismo, lo mismo, lo mismo. Nada más, o sea, ese es el proceso base, nada más sería como como ciertas cositas, ¿no? Que si bien lo hacemos, pero no tardamos tanto en esos puntos. Por ejemplo, vi dos veces Bench. No sé si lo vi mal. Sí, ¿no? Acá.
+
+13:31 - Unidentified Speaker
+Ajá.
+
+13:31 - Jose Alberto Montoya Santander
+Entonces, dice, idean la experiencia, research, ver si no sé qué, y otra vez en el siguiente proceso. Entonces, más bien es una vez que hacemos Bench, lo que hacemos es se lo mostramos al negocio. Negocio de todo eso. Le gusta, que no le gusta, que quiere integrar o no en nuestra propuesta, lo tomamos como nota para que cuando empecemos a hacer el maquetado, ya con eso, pues, ya llevamos como una noción de lo que más o menos quiere el negocio, ¿no?
+
+ Sería como eso, nada más que es como algo más rápido. Incluso dice definición de la experiencia, que es ya más que definiciones, ya el maquetado de la experiencia, ¿no? Porque la definición la hacemos pues en este proceso con negocio cuando le enseñamos lo que hay, lo que proponemos y también yo creo que hay puntos donde no vamos a necesitar benchmark, no vamos a necesitar todo ese punto porque es algo que ya tenemos o es algo muy rápido, entonces ese punto es directo que queremos, reglas de negocio, casos de uso y empezar a generar la maqueta y luego este que yo más o menos vi.
+
+ La parte de, sí, o sea, la parte donde tú validas todo el proyecto que ellos te están dando es en la parte del prototipo, revisión y consolidación del prototipo. Allí es donde tú tienes que ser más minucioso. Por ejemplo, el caso que hoy, ¿no? Que ver a ver si bien está la documentación pero tú tienes que ver que esté homologada esa experiencia y esa definición que estamos que o que vamos a entregar entonces eso yo creo que sí es y yo creo que lo tienes que hacer como de manera transversal que toda la documentación esté homologada y y la parte del lidera el refinamiento puedes pasarte al otro al otro carrito Ándale, súbele, súbele.
+
+ Ándale, yo creo que va como de la mano, o sea, más bien es primero subo las historias de usuario, las épicas y todo, y una vez que ya estén, entonces empezamos la parte del refinamiento, porque dice subida de gira en el siguiente carril, documentación y todo eso, entonces más bien es primero hago toda esa documentación, después hacemos la solicitud de refinamiento, y ya con el refinamiento se hace la entrega formal ya del proyecto.
+
+
+
+16:16 - Alejandro Serrano Vera
+En general yo creo que eso son nada más mis comentarios. Sí, me parece bien, justo creo que...
+
+16:30 - Jorge Hashley Castillo Perez
+Justo lo que me es ver cómo lo podemos simplificar, ahorrar pasos. O sea, también estas etapas ya están pensadas como una fase más divergente de entender la necesidad de explorar opciones y luego hacer algo más convergente para aterrizar una sola propuesta, ¿no? Voy a simplificar esta parte del proceso y evitar estas repeticiones justo para que no tengamos, o sea, para hacerlo más ágil, pero ¿Sí? Me parece bien su reto.
+
+
+
+17:05 - Unidentified Speaker
+¿Alex?
+
+17:06 - Alejandro Serrano Vera
+La verdad que es se ven muchos pasos este es un excelente intento yo creo que de empezar a tener eh perfectamente claro por todas las partes de nuestra área que es lo que estamos haciendo todos en conjunto este todos los pasos si si unos no son tan largos. Evidentemente tampoco tiene un tiempo, pero la idea es que este no es que a lo mejor tengamos que seguir paso a paso todos los requerimientos. Este siempre habrá algunos que lo ameriten, habrá algunos que sean más cortos por su tamaño o alcance.
+
+ Y en ese caso, pues solamente pensar en una versión recortada sin que eso conlleve algún mal, algún desacuerdo. O algo de duda. Entonces, si quieres, hagan eso justo. Traten de pulirlo exactamente como sea la versión más corta posible y pongámoslo en práctica.
+
+18:13 - Jorge Hashley Castillo Perez
+Sí, me parece bien porque justo como mencionas y es una duda que traemos es ¿Qué de lo de estos procesos que están representados son un proceso tal cual que es iterativo, y cuáles pasos en realidad son un touch point donde todos nos sentamos a revisar y dar el ok, ¿no? Entonces voy a hacer esta segmentación para tener más claro también evitar juegos de botella. O sea, quisiera evitar que tengamos tantas validaciones para que podamos agilizar, ¿no?
+
+ O sea, cuando tengamos una validación es porque algo ya se concretó y está muy completo. Y sí, también estoy de acuerdo en sintetizarlo. O sea, también como un contexto general, cuando empezó esta idea de hacer el mapeo, teníamos aproximadamente 15 etapas. Las hemos ido sintetizando cada vez más. Ahorita tenemos 8, pero justo de estas 15 vimos que en realidad había muchos procesos que eran paralelos o que eran diferentes áreas o actores los que intervenían.
+
+ Entonces, con esta retroalimentación, pues sí puedo organizar algo mucho más sintetizado, que tenemos cuellos de botella, y que tenga más clara la segmentación. Vale. Ok.
+
+19:26 - Alejandro Serrano Vera
+Y si quieres, mira, yo. Puntos decisivos del proceso. Que yo alcanzo a ver ahorita es uno, la aprobación evidentemente de Anabel en cuestión de diseño funcionalidad. De esa no nos la vamos a poder brincar. Yo no quiero que después ella me diga que podríamos llegar a tener algo que no concuerda con su visión. Sin embargo eso tiene un riesgo de que ella va a ser un tanto cuello de botella. Entonces vayamos primero con las aprobaciones y yo creo que lo que podemos lograr en el momento en algún momento con ella es, conforme ella vaya viendo que todo se va homologando a ese criterio que ya tenemos, seguramente nos va a estar empezando a dar rienda suelta para que caminemos sin que ella nos tenga que estar dando el bobo.
+
+ Ese es uno. Otro, sí que pase por las manos de la revisión de ODI en cuestión de lo que se tiene que alinear con el back-end y con las cuestiones que a lo mejor son muy particulares de nuestro entorno de desarrollo back-end y que tiene que ver justamente con los temas de page designer, ¿no? Y otro más que veo, pues, es el go para las pruebas, ¿no? Cuando ya tengamos la confirmación de TI que está terminado, ¿cómo justamente podemos avisar que ya está para las pruebas?
+
+ Y eso es muy importante porque dependiendo lo que traigamos en los dos carriles, vamos a tener que estar y jugando mucho con los recursos, con la otra parte del equipo de Adrián. Ver cómo nos vamos a hacer esa organización, que realmente yo la dejo en manos de Adrián 100%. Pero la idea es que ustedes, en lo que necesiten que se pruebe, pues también tengan claridad en qué momento se prueba y cuánto tiempo se va a tomar probarlo.
+
+ Porque sin eso no podemos tener una estimación apegada a la realidad de qué día va a salir cada pieza del producto.
+
+21:37 - Jorge Hashley Castillo Perez
+Sí, justo como mencionas, ahorita un reto ha sido tener un mapeo real de cuánto tiempo puede tomar un proceso. Justo, ¿no? O sea, por esta parte de identificar los actores, cuáles son las etapas. O sea, esto lo hemos ido mapeando sobre la marcha, pero ya que tengamos una segmentación más detallada. Desglosada que la que te acabo de presentar, pues justo el objetivo es tener claridad de las fechas, los centros de ejecución, dónde podríamos acogernos en cuanto a acollo de botella, etcétera.
+
+ Pero el objetivo también es darle una trazabilidad más realista conforme a las capacidades de todos los actores.
+
+22:18 - Alejandro Serrano Vera
+Sí, si quieres a nivel trazabilidad, podemos ir empezando con lo básico. Por lo menos saber en qué posición está en el backlog cada ficha. Y este, la planeación que traemos ya para, para las versiones, sobre todo de la app y alguna fecha estimada de web. Si por lo menos podemos dar esos momentos de verdad, creo que estamos muy cubiertos con lo que por ahora espera el negocio.
+
+22:47 - Alejandro Serrano Vera
+Va de acuerdo, me parece bien.
+
+22:50 - Jorge Hashley Castillo Perez
+Entonces voy mapeando también en qué puntos podemos definir los tiempos de ejecución. O sea, más allá de tener uno por cada etapa, más bien por lo que no sé, por decir algo del paso 1 al 3 nos toma una semana, del paso 2, perdón, del paso 4 al 6 nos toma tres días, etcétera. O sea, dejarte esta claridad, lo puedo ir mapeando.
+
+23:14 - Alejandro Serrano Vera
+Sí, espero que ninguno sea de semanas. Ya sabemos que va a haber uno que sí, que es justamente la construcción y es esta inclusión. A veces como indefinido. Pero la labor justamente que tenemos nosotros aquí con ODI y con Julio incluso, es que esas fechas que le pidamos a TI sobre los desarrollos, por lo menos las tengamos planeadas y estarles dando seguimiento, ¿no?
+
+23:42 - Jorge Hashley Castillo Perez
+Claro.
+
+23:42 - Unidentified Speaker
+De acuerdo.
+
+23:43 - Jorge Hashley Castillo Perez
+Bueno, en cuanto al truco de trabajo, creo que ya estamos más aterrizados, estamos más claros. El otro tema que queríamos revisar en esta sesión es un break general de PLP. Justo hoy que estábamos revisando avances con el equipo de UX, detectamos que tenemos ahí alguna diferencia de nomenclatura de qué se está considerando PLP. Desde nuestro lado de célula, lo estábamos considerando un nivel 5 de navegación.
+
+ O sea, el nivel 5 ya tenemos el desglose de productos. Sin embargo, nos comentan en ACI y ODI que PLP también se considera una store page. Entonces, por ese lado, o sea, nos hace falta pues segmentarlo bien para abordarlo. O sea, el objetivo ahorita es hacer una navegación más profunda. O sea, pensar en un PLP como un nivel 5 de navegación. Y queremos empezar más son las reglas, los que tenemos que considerar, con qué actores acercarnos.
+
+ O sea, bueno, primero, o sea, ya Conodino para, para trazar todo esto, arrancando, o sea, considerando este flujo de trabajo inicial.
+
+24:58 - Alejandro Serrano Vera
+O sea, pues. Perdón, ahí nada más. Perdón la interrupción Jorge. Ahí nada más. ¿Qué podemos hacer para alinearnos en conceptos con ellos? Porque el otro que mencionaste que era un Store Page. No sé, no sé a qué se refiere, pero yo no lo conozco o al menos nunca lo he visto en mis vidas pasadas. Entonces para mí siempre antecede un, perdón, antecede siempre un PLP de un Category Landing Page o este, o nunca de un SLP ¿No?
+
+ Pero no sé para ellos qué significa. Perdón Odile, dale.
+
+25:35 - Jose Alberto Montoya Santander
+No, más bien es que de este lado el Ellos le llaman store page, lo que nosotros le llamamos PLP. Entonces, lo que en su momento le pasé una listita a Yes de todas las páginas que nosotros manejamos ya ahora, ¿no? Tenemos PLPs, tenemos SLP, tenemos SCP, tenemos PCP, tenemos muchas. Incluso le hice una listita de lo que tenemos y nada más homologar y llamarle lo mismo, porque lo que les decía es que TI ya yo lo tiene súper identificado.
+
+ Entonces nada más es homologar términos para hablar en el mismo idioma y ya para no confundirlos a ellos en las solicitudes que estamos haciendo.
+
+26:26 - Alejandro Serrano Vera
+Ok. Ok. Y como Store Page, como página de tienda, si tenemos alguna habilitada ahorita.
+
+26:33 - Jose Alberto Montoya Santander
+Nosotros no tenemos Bueno, a ver, si tenemos StorePage, como ellos le llaman, son las PLP de tiendas oficiales. O sea, de la PLP de una tienda Samsung, la PLP del MOV, son, es la página de una tienda. Entonces, eso le llamamos PLP. Y sí, tenemos PLP default y tenemos PLP de cada tienda. Las default son las que Chris no configura porque son tiendas muy chiquititas. Entonces, no le configuran. Una PLP, pero cuando es una tienda grande que lo amerita como Telmov, como este Círculo K y así, tienen sus propias PLPs.
+
+ Ok.
+
+27:13 - Alejandro Serrano Vera
+Y cómo llegó a esa, Sodi? Yo he llegado a ella solo con el buscador predictivo, pero no sé si hay otra forma. Tiendas oficiales.
+
+27:22 - Jose Alberto Montoya Santander
+Entra en tu app. Tienes un apartado que se llama tiendas oficiales. Ah, en app.
+
+27:28 - Unidentified Speaker
+Ajá.
+
+27:28 - Jose Alberto Montoya Santander
+Y te lleva una PLP. Entiendo que en la web también ya está. En la web ya también está, también si entras a tiendas oficiales, ahí ya te lleva a una PLP.
+
+27:43 - Alejandro Serrano Vera
+Estoy buscando dónde está tiendas oficiales. Nada más para entender.
+
+27:48 - Jose Alberto Montoya Santander
+En el home, si quieres en el home te vas hasta después.
+
+27:53 - Alejandro Serrano Vera
+¿Están marcas destacadas? ¿Es el carrusel?
+
+27:56 - Jose Alberto Montoya Santander
+No, otro. Dice tiendas oficiales de tecnología, por ejemplo.
+
+28:00 - Alejandro Serrano Vera
+Ah, es el que sigue, es el que sigue.
+
+28:04 - Unidentified Speaker
+Ok.
+
+28:05 - Jose Alberto Montoya Santander
+Aquí está el de Telmof.
+
+28:07 - Alejandro Serrano Vera
+Ajá, si entras a Telmof. Realmente es como otro CLP, pero.
+
+28:12 - Jose Alberto Montoya Santander
+No, la serie. Está feo. El Telmof estaba feísimo. Es justo lo que nos van a ayudar aquí los, este, los buenazos en diseño. Pero eso es una Entonces dentro de una tienda puede haber también categorías. Cada tienda tiene sus categorías. Entonces ahí se les llama. Tiene su propio nombre. Vale, vayan. Creo que son PSP, pero así básicamente una CLP es literal una de árbol de categorías, categoría listo, hecho.
+
+
+
+28:48 - Jessica Tavira
+Sí, ahí voy a sumar dos cosas justo lo que nos comentaba. La tabla tiene equipo desde hace dos semanas. O sea, todos deberíamos estar alineados ya a saber a qué nos estamos refiriendo, el acuerdo de equivalencia que nos diste. Por ese lado, nada más sería a nivel documentación, en todo caso, empezar a homologar y ver qué vamos a hacer con los avances que ya se tienen. Y justo en efecto, si lo queremos ver en esencia, una store page básicamente es PYP de tienda, pero necesita ciertas particularidades que en su momento se revisaron con Chris, con Iván, ¿no?
+
+ De ahí es que ya hay un template armado justo para poder habilitar cuestiones como menús internos, un buscador interno, otro tipo de componentes que nutran al posicionamiento de la marca y a la vez de que esa marca sí o sí nos suma este auto-typing. Entonces, creo que son las cosas ahí interesantes que hacer. Simplemente mover los nombres y regresarnos a revisar con ODI casos de uso, bien punto de vista específico, sé cómo van a funcionar.
+
+
+
+30:04 - Jorge Hashley Castillo Perez
+Pero tal vez sea.
+
+30:06 - Unidentified Speaker
+Vale.
+
+30:06 - Jorge Hashley Castillo Perez
+Gracias, Dieter. Ahí quería nada más comentar que esta lista de equivalencias sí la tenemos, pero es un mensaje de WhatsApp. Entonces, la verdad es que ya está perdido en un chat muy largo. Que a ver si Odi nos lo puedes pasar por correo o al menos a mí, yo lo redistribuyo con el equipo. Estamos construyendo también una fuente de verdad. O sea, como viste, para CLP tenemos una matriz de componentes.
+
+ Creo que valdría la pena replicar esta tabla de nomenclatura en otras propuestas para que todos estemos alineados. Pero sí, la verdad es que en WhatsApp es difícil llegar a encontrar, sobre todo cuando las keywords son siglas que utilizamos en el día a día, ¿no?
+
+30:50 - Jose Alberto Montoya Santander
+Sí, yo te lo mando.
+
+30:52 - Jose Alberto Montoya Santander
+Yo lo mandé a Jessica en WhatsApp hace mucho, pero como para nosotros eso ya es la Biblia y ya ni siquiera es que necesitamos tenemos nomenclaturas, pero te lo mando para que lo tengas. Pero para nosotros TI, PTB y CUA es la Biblia, que ya todo reza. Buenísimo, sí.
+
+31:11 - Jorge Hashley Castillo Perez
+O sea, justo es para que lo tengamos homologados desde nuestro lado de la célula. Pero te digo, sí, en WhatsApp ha sido difícil darle continuidad. Oigan, no voy a ir a su lado de la computadora porque ya se me va a morir. Ya tengo cargado.
+
+31:29 - Unidentified Speaker
+¿A quién se le olvidó o a quién se le perdió el suyo?
+
+31:42 - Jorge Hashley Castillo Perez
+No, es que le presté el mío a Odi porque también se le la compu, pero ahora a mí se me está apagando. Ya llevamos un ratito trabajando acá arriba juntos.
+
+32:03 - Unidentified Speaker
+Ok.
+
+32:03 - Jorge Hashley Castillo Perez
+No, pero este sí, o sea, con esta tabla para homologar la nomenclatura, este, podemos empezar a arrancar, a mapear cuáles son las necesidades que queremos atacar y, este, y pues arrancar con esta fase de ideación de PLP. ¿De acuerdo?
+
+32:23 - Unidentified Speaker
+Muy bien.
+
+32:24 - Alejandro Serrano Vera
+¿Y a mí?
+
+32:25 - Jorge Hashley Castillo Perez
+Sí, creo que justo ese es un ejemplo, ¿No?
+
+32:31 - Alan Jeremy Jasso Vargas
+De nuestra propuesta de de carriles, de de lo que estaba mostrando Jorge. Eh lo del PLP ya está iniciando desde me parece que es el punto tres, la etapa tres, el paso tres, de acuerdo a los requerimientos, pudiéramos alinearlos, alinearlos a cualquier pasito, ¿no? A lo mejor, este, mañana resulta que Annabelle nos saca una prioridad que es mejorar el home, ¿no? Entonces, a lo mejor ya no vamos a entrar desde la etapa de entendimiento, discovery, porque ya tenemos todo el contexto, entonces nada más tendríamos que entrar a la etapa de de prototipar, porque es meramente este refinamiento.
+
+ Entonces creo que es lo noble de estos pasos que estamos estableciendo. Cualquier requerimiento podría entrar de acuerdo a la lógica, en cualquier paso. Entonces creo que también pudiéramos consolidar de esa manera el flujo de trabajo también con esa idea, con esa lógica de las TAS que vayan a estar entrando.
+
+33:51 - Jorge Hashley Castillo Perez
+Sí, justo. O sea, también la flexibilidad que nos da este esquema, que según el requerimiento y el nivel de avance, o sea, si hay un componente que no existe, pues sí es una parte, un proceso que empieza de cero, ¿no? Pero si hay algo que ya se tiene que refinar o mejorar, probablemente la etapa desde la que arranquemos no sea el paso cero que está mapeado, sino una etapa más avanzada como definición o actualización del prototipo.
+
+ Pero me parece que esos son los puntos que queríamos revisar en esta sesión. Si tienen algo más que comentar, podemos continuar. Y si no, Sí, solo a mí me gustaría agregar otra cosa.
+
+34:48 - Alan Jeremy Jasso Vargas
+Una de las cosas que en esta sesión de ideación, llamémoslo así, del flujo de trabajo, era integrar en alguna etapa el recopilado de información a partir de la telemetría o de la analítica. Pero entendemos que tal vez es un poquito prejuicio Entonces creo que esa estrategia la vamos a poder abordar una vez que consolidemos o probemos este flujo de trabajo. Eso solo quería mencionar, porque también es importante tener ese insumo para rediseñar la experiencia o proponer mejoras de la experiencia.
+
+ Pero creemos que en este punto todavía no es, es como muy prematuro, integrar ese insumo de información?
+
+35:42 - Jessica Tavira
+Hay como insumo, a lo mejor no, pero creo que Diego también nos ha comunicado y ha tenido, o al menos platicando con él, lo que me hacía es, si ese UX comienzan a decirnos también que quieren comenzar a medir cada que salga algo nuevo, sería bueno que nos integren para nosotros saber cómo lo vamos a empezar a medir y que ustedes justamente tengan con qué, este, cómo se llama, con qué mejorar su propuesta o validar si en efecto está funcionando o no.
+
+ Entonces, si vaya yo mejor agregar en el carril que si no tenemos data, proponer cómo vemos para eventualmente vigilar y mejorar.
+
+36:31 - Jorge Hashley Castillo Perez
+De acuerdo, sí, justo la idea es robustecer o simplificar el proceso conforme vayamos explorando, ¿no? O sea, esto está pensado como un piloto, pero es susceptible a mejoras que podamos identificar sobre la marcha, como esto que nos comentan Jessica y Jerem.
+
+36:55 - Unidentified Speaker
+Listo, pues me parece que si ya no tenemos algo más, este, podríamos continuar con nuestras actividades.
+
+37:08 - Jorge Hashley Castillo Perez
+Yo les preparo la minuta para que estemos al corriente de los acuerdos. Tanto del flujo de trabajo como de esta primera exploración de PLP y los acuerdos en nomenclatura, que más bien es que desde nuestro lado nos alineemos a lo que ya está definido. ¿Va? Ok.
+
+37:34 - Jose Alberto Montoya Santander
+¿No íbamos a revisar también PLP para empezar a verificar un poco?
+
+37:40 - Jorge Hashley Castillo Perez
+Pues era esta parte de alinear la nomenclatura. Tenemos ya un ¿Qué estás haciendo? Ya tenemos un wireframe de PLP, pero de nuestro lado hace falta homologarlo con estos últimos ajustes de PLP. Creo que podríamos partir de ahí, tener algo ya más armado y empezar a identificar componentes para continuarlo. Como mencionó Jeremy, o sea, hay cosas que si ya están avanzadas, no tienen que arrancar de cero, sino más bien de paso donde se haya quedado.
+
+ Les late?
+
+38:16 - Alejandro Serrano Vera
+Nada más una pregunta de de PLP. Tienen algún input de comercial? No, aún no.
+
+38:25 - Jorge Hashley Castillo Perez
+Bueno, hasta donde yo me quede, no. Este sería el primero que nace.
+
+38:32 - Alejandro Serrano Vera
+Este es el primero que nace 100 por ciento nuestro, no?
+
+38:39 - Jessica Tavira
+Más bien, creo que depende. Porque, según yo, en la sesión pasada donde se subió Chris, revisamos justamente el white frame de PYP, que nada, o sea, que no es por ser ni una store page, ni una PYP de tienda, sino PYP bruto. Y, según yo, no sé algunos inputs que teníamos que alinear, más o que decía, creo que Beto, ¿no? O Jeremy, de alineario a los últimos cambios que tiene CYP. Y también si hay una vez.
+
+ Y te decía, hay un avance de la página de tienda o el PYP de tienda, que está a nivel wide frame o a nivel en grises. No tiene todavía ninguna lógica ni nada de eso. Está documentado así, pero todavía no tiene, pues, una lógica ni ha recapitulado todos los cambios que hemos hecho de CYP ni de lo que hemos visto con Asphalt, esas capas. Y ya tendrían que integrarse como que de esa manera al proceso.
+
+
+
+39:37 - Jessica Tavira
+por llamar a de alguna manera.
+
+39:41 - Alejandro Serrano Vera
+Si bien De acuerdo. Ya recordé que si lo vimos con ella.
+
+39:49 - Unidentified Speaker
+Ok, ok.
+
+39:50 - Jorge Hashley Castillo Perez
+De acuerdo, pues muchas gracias a todas y todos. Seguimos en contacto.
+
+39:58 - Alan Jeremy Jasso Vargas
+Vale, gracias.
+
+39:59 - Alejandro Serrano Vera
+Gracias, chicos.
