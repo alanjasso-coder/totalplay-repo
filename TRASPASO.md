@@ -24,7 +24,7 @@
 | Del 18 dic al 4 ene | **Yuvia Figueroa**, dueña de la vertical Servicios / Experiencias, está de vacaciones. Sus comentarios sobre el CLP de Experiencias llegan hasta que vuelva. | [Sesión del 11 dic](./fuentes/transcripciones/2026-12-11_clp-aplicado-a-servicios.txt) |
 | 17 dic | **Weekly Alignment de los jueves:** se iba a mostrar la PLP aplicada a Experiencias. No hay transcripción de esa sesión: el resultado no consta. | [Sesión del 11 dic](./fuentes/transcripciones/2026-12-11_clp-aplicado-a-servicios.txt) |
 | Sin fecha | **Responsivos de la PLP**, cuando Beto termine de curar los componentes. Antes, el brief de Odilia. | [Roadmap](./docs/roadmap.md) → «PLP» |
-| Sin fecha | **Auditar el registro completo.** Falta un número de prueba que dé TI, y una cuenta con préstamo activo que pida QA. | [Auditoría del 17 dic](./portal-web/30-acceso-y-cuenta/auditoria-experta-acceso-y-compra.md) |
+| Sin fecha | **Auditar el registro completo.** Falta un número de prueba que dé TI, y que Sheila borre los teléfonos de prueba. (La cuenta con préstamo activo que pide QA es del frente de financiamiento, no de esta auditoría.) | [Auditoría del 17 dic](./portal-web/30-acceso-y-cuenta/auditoria-experta-acceso-y-compra.md) |
 
 ---
 
