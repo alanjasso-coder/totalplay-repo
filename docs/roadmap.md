@@ -333,7 +333,8 @@ es la PLP.
   Jessica (23 y 24 nov). La revisión de la fase 1 del portal con Mariana (TI), prevista para el 1 dic,
   no está documentada.
 - **Videos.** El video de la reunión de líderes se cerró en la v12 (16 nov). El video de logros para
-  la fiesta de fin de año (láminas del 2 dic) quedó cancelado o en pausa (7 dic).
+  la fiesta de fin de año (láminas del 2 dic) quedó cancelado o en pausa (7 dic); se retomó el 11 dic y la
+  versión vigente es la v8k (15 dic). Ver [`TRASPASO.md`](../TRASPASO.md).
 
 **Reparto de la semana (planning del 2026-10-26, Iván):**
 

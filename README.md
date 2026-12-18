@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <b>¿Primera vez aquí?</b> 👉 <a href="./COMO-CONSULTAR.md"><b>Cómo consultar el repo y conectar tu IA</b></a>
+  <b>¿Primera vez aquí?</b> 👉 <a href="./COMO-CONSULTAR.md"><b>Cómo consultar el repo y conectar tu IA</b></a><br>
+  <b>¿Vas a retomar el trabajo?</b> 👉 <a href="./TRASPASO.md"><b>Traspaso: qué sigue, quién lo lleva y qué lo frena</b></a>
 </p>
 
 ---
