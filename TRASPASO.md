@@ -220,5 +220,6 @@ Hasta hoy estaban solo en las transcripciones. Lo dicho, sin interpretar, está 
 | Consultarlo con tu IA | [`COMO-CONSULTAR.md`](./COMO-CONSULTAR.md) |
 | Prioridades y quién decide | [`docs/roadmap.md`](./docs/roadmap.md) |
 | Qué se hizo y cuándo | [`changelog/`](./changelog/) (los nombres empiezan por fecha) |
+| Los archivos de más de 100 MB (videos y PDF de Hibrids) y los documentos de traspaso | [Drive del equipo](https://drive.google.com/drive/folders/1s8CXZNJuCamkxvNM3yvLXL5d0V-ztKBB): mismo árbol y mismos nombres que este repo, con un Léeme por carpeta |
 | Lo dicho en cada sesión | [`fuentes/transcripciones/_indice.md`](./fuentes/transcripciones/_indice.md) |
 | Cómo está ordenado el repo | [`docs/estructura-del-repo.md`](./docs/estructura-del-repo.md) |

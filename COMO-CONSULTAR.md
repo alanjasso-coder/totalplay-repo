@@ -84,6 +84,9 @@ acepta la contraseña de la cuenta. Inicia sesión antes con `gh auth login`.
 
 - **Los videos pesados** de `Presentación líderes 2026/`. Los 3 vigentes están en el
   [release «Videos vigentes»](https://github.com/alanjasso-coder/totalplay-repo/releases/tag/videos-2026-12-17), en la pestaña Releases del repo; las versiones intermedias no se subieron.
+- **Los mismos archivos pesados, en el Drive del equipo.** Los 3 videos vigentes, 2 videos 4K y los 4 PDF de
+  Hibrids están también en [Totalplay Marketplace · Drive del equipo](https://drive.google.com/drive/folders/1s8CXZNJuCamkxvNM3yvLXL5d0V-ztKBB),
+  en la misma ruta que tendrían en el repo. Si el enlace no abre, pide acceso a Jorge Castillo.
 - **Los PDFs de Hibrids de más de 100 MB.** Están en el Drive; el índice dice cuáles son:
   [`fuentes/documentacion-contextual/_indice.md`](./fuentes/documentacion-contextual/_indice.md).
 - **Los diseños.** Viven en Figma; el repo guarda las notas, fichas, capturas y la liga a cada archivo.

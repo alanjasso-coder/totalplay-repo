@@ -18,6 +18,10 @@ Son entregables de Hibrids y se pueden consultar en el Drive. En la tabla de nom
 | Assessment técnico, Tech-Data-AI (15 oct 2025) | Diagnóstico técnico del ecosistema Totalplay (60 págs.) | 104 MB | [abrir](https://drive.google.com/file/d/1BdhkxjkVkAmFwZg6DBW9eF-5jWGdXcSw/view?usp=drivesdk) |
 | TotalPlay-Tech-Data-AI (15 oct 2025) | Copia idéntica del Assessment, con otro nombre | 104 MB | [abrir](https://drive.google.com/file/d/1VASjtfYzfvKepw2ZRmFNKQL5jhEZhMwe/view?usp=drivesdk) |
 
+Los mismos cuatro PDF están también en el
+[Drive del equipo](https://drive.google.com/drive/folders/1s8CXZNJuCamkxvNM3yvLXL5d0V-ztKBB), en
+`fuentes/documentacion-contextual/documentos-estrategicos/…`, la misma ruta que tendrían aquí.
+
 El acceso a esos archivos del Drive es privado: si un enlace no abre, pide acceso a quien los compartió. Lo que dicen se resume en
 [`docs/design-system.md`](../../docs/design-system.md) (voz, tono e ilustración) y en [`docs/architecture.md`](../../docs/architecture.md)
 (assessment técnico).

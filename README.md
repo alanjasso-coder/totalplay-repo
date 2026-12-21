@@ -115,6 +115,11 @@ Presentación líderes 2026/   → video y slides de la reunión de líderes (se
 - **Repo privado en GitHub:** `alanjasso-coder/totalplay-repo` (cuenta personal de Alan; pendiente decidir
   si se pasa a la organización de Multiplica). Solo está `main`: los respaldos locales
   (`refs/original`, `refs/codex/…` y la rama `respaldo-antes-de-quitar-pdfs`, unos 9 GB) **no** se suben.
+- **Drive del equipo, para lo que GitHub no aguanta:**
+  [Totalplay Marketplace · Drive del equipo](https://drive.google.com/drive/folders/1s8CXZNJuCamkxvNM3yvLXL5d0V-ztKBB).
+  Tiene el mismo árbol y los mismos nombres que este repo: una carpeta de Drive es la carpeta del repo con su
+  ruta. Guarda los archivos de más de 100 MB (los videos y los 4 PDF de Hibrids) y los archivos de traspaso. El texto
+  vive solo aquí. Cada carpeta de Drive trae un Léeme que dice qué hay y qué falta.
 - **Subida automática:** cada commit en `main` se sube solo. Lo hace un hook local,
   `.git/hooks/post-commit`, con una llave de despliegue de ese repo (escritura, sin acceso a nada más).
   Corre en segundo plano, **nunca fuerza el push** y no bloquea el commit. El resultado de cada intento

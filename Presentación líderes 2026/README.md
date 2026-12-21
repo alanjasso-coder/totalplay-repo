@@ -5,6 +5,8 @@ reunión de líderes 2026 de Totalplay, un evento en Vallarta. Es un encargo fue
 no es una ficha de mejora para TI, sino comunicación hacia el liderazgo.
 **Videos:** los 3 vigentes (líderes v12 en 4K, cine v2 v8k en 1080p y teaser v4) están en el
 [release «Videos vigentes»](https://github.com/alanjasso-coder/totalplay-repo/releases/tag/videos-2026-12-17) del repo, privado. Aquí solo se versionan los documentos y los scripts.
+Los 3 vigentes y 2 videos 4K de apoyo están también en el
+[Drive del equipo](https://drive.google.com/drive/folders/1qPThzEWpI4oVH7K166z23jNmVp7CYmiS), en la misma ruta que aquí.
 **Audiencia:** los directores comerciales de las geografías, que llevan las oficinas de cada región y
 responden por la venta de suscripciones.
 **Quién presenta:** no consta por escrito. El encargo del 11 nov decía que Rafa y Cristina; en la retro
